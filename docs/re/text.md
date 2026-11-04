@@ -1,19 +1,40 @@
 # Text engine and script layout (Zero4 Champ RR-Z, J)
 
 HiROM FastROM, 3 MB, header map $31, cart type $02 (ROM + RAM + battery), 8 KB SRAM, no DSP. Header title
-"ｾﾞﾛﾖﾝﾁｬﾝﾌﾟRRZ". RR (LoROM + DSP-1) notes: github.com/lasombra49/zero4-champ-rr-english docs/re/text.md.
+"ｾﾞﾛﾖﾝﾁｬﾝﾌﾟRRZ". File offset of $BB:AAAA = (BB & 0x3F) << 16 | AAAA. RR (LoROM + DSP-1) notes:
+github.com/lasombra49/zero4-champ-rr-english docs/re/text.md. Nothing of RR's engine code or font is reused
+byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ = 07 instead of 09).
 
-## First look (2026-11-04, by comparison with RR)
-- No byte match for RR's font glyphs, its renderer ($00:DBC0), char step ($00:DA76) or message open ($00:D83C),
-  and no RR-encoded words: code and font were rebuilt (or the font is compressed).
-- Dialogue IS in RR's encoding family (relative search, decoded by eye): 1-byte hiragana in RR's order with
-  あ = `07` (RR: `09`), i.e. RR code - 2. `00` = line break, `00 00` = page end, `01`-`04 xx` = 2-byte kanji as in
-  RR, but kanji numbers differ. Katakana and punctuation do not follow the same -2 shift: map them separately.
-- Script found in at least $CC:5900-$CC:5C60 (file 0xC5900+; "さゆりをよろしくたのむ", "このままでは らちがあかん").
-  New character さゆり (Sayuri) and someone called "...さん" written in katakana (not mapped yet).
-- Scratch decoder used: shift RR's jp.tbl by -2 for 1-byte codes (to be replaced by tbl/jp.tbl).
+## Encoding (verified: opening scene decoded, decode -> encode byte-exact; table `tbl/jp.tbl` from `tools/re/mktbl.py`)
+- `07`-`FF` = one glyph of the 1-byte font, glyph = byte - 6. Order: hiragana (07-), digits, A-Z (`5C`=8...),
+  `86` = full-width space, katakana (`87`-), punctuation (`E1` ・, `E2` 。, `E3` :, `E4`/`E5` 「」, `DC`/`DD` ( ),
+  `D8`-`DA` = left/middle/right pieces of one long dash), a-z (`E7`-`FF`, z = `100`: not reachable, see below).
+  `83` is both "-" and the katakana long vowel ー.
+- `01`-`06 xx` = kanji, index = code - 0x100 (0x000-0x547 in the font; written {kNNN} until read: tbl/kanji.txt).
+- `00 xx` = control code, never with argument bytes (jump table $D0:715E, 26 entries 00-19):
+  00 end (or return from a substring) · 01 new line (+16 px, scrolls at y >= $CA) · 02 wait key + clear big box ·
+  03 wait key, continue · 04 substring from RAM pointer $58/$5A · 05 +4 px · 06 half line (+8) · 07 wait + clear ·
+  08 +6 px · 09 substring at [$B0:647C] (the hero's name; `{hero}:` starts his lines) · 0A wait + clear the
+  dialogue box (page end) · 0B clear dialogue box · 0C decimal number $06B6 · 0D no-wait flag · 0E end-of-message
+  wait · 0F-13 colour ($06BC = 20/24/28/2C/00) · 14 new line +24 · 15/16 clear (other boxes) · 17 32-bit number ·
+  18 signed number · 19 substring from table $CF:4A41 indexed by $58 (names list).
+- A message is `... {next}{end}` (00 0A 00 00); messages sit back to back.
+
+## Fonts (verified by render, `tools/re/fontview.py`)
+- 1-byte font: $CF:EF10 (file 0x0FEF10), 8x16 1bpp, 16 bytes per glyph (1 byte per row), drawn by $D0:76FA,
+  pen +8 px. Already holds A-Z, a-z, digits and . - ? ! / ( ) : - an English set exists, fixed 8 px wide.
+  Glyph 250 (z) needs byte 0x100: unreachable as 1 byte, so plain "z" needs a code change or a moved glyph.
+- Kanji font: $CF:9000 (file 0x0F9000), 12x12 1bpp packed, 18 bytes per glyph (3 bytes = two 12-bit rows),
+  drawn by $D0:7842, pen +12 px. Index 0x49 = 元, 0x13 = 気.
+- Both draw into a WRAM bitmap at $7F:E400 (rows $20 bytes apart): a VWF needs only the pen advance changed.
+
+## Text VM ($D0:6FE5)
+- Pointer $0690 (addr) / $0692 (bank), offset $0694; pen x $069A (left margin $0696), pen y $069C (top $0698).
+- Substring calls save the return pointer in $06A8/$06AA/$06A6 (one level).
+
+## Where messages are (partial)
+- Opening scene: $CD:F76E onward (file 0x0DF76E). Other story text at $CC:5900 (file 0x0C5900; Sasuke scene).
 
 ## Next
-- Map katakana / punctuation / digits from more hits; find the font (ROM-read log while a message prints,
-  `snes_romreads.lua`); kanji sheet as in RR (`tools/re/kanji_sheet.py`).
-- Find the message open / pointer tables (RR: $3F-$41 table pointer, scene group tables, event VM).
+- Who sets $0690/$0692 (message pointer tables, scene scripts); full inventory of text ranges.
+- Kanji reading (tbl/kanji.txt), as in RR (`tools/re/kanji_sheet.py` style labelled sheets).
