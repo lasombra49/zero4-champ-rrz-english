@@ -15,4 +15,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
      record in `docs/re/`.
   3. Port tools one by one (check_rom paths, extract, tbl, build, lint); debug warp tool (phase 2).
 - **Open bugs:** none.
-- **Waiting on the user:** creating the empty private repo lasombra49/zero4-champ-rrz-english so it can be pushed.
+- **Repo:** github.com/lasombra49/zero4-champ-rrz-english (private), pushed 2026-11-04.
+- **Waiting on the user:** nothing.
