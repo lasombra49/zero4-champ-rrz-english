@@ -1,0 +1,33 @@
+# Zero4 Champ RR-Z (SNES, 1995) English translation
+
+Skill: translate-retro-game; `python3 tools/skill.py` prints its folder. Read its SKILL.md before ROM, text or QA work.
+Sequel to Zero4 Champ RR: its finished translation (github.com/lasombra49/zero4-champ-rr-english, private) is the
+base. Tools in `tools/` were copied from it and still target RR until each is ported (docs/status.md lists which).
+
+## Commands (run from repo root)
+- Check ROM: `python3 tools/check_rom.py`
+- Smoke (original): `MESEN=$PWD/tools/mesen/Mesen python3 -X utf8 "$(python3 tools/skill.py)/scripts/emu.py" "rom/Zero 4 Champ RR-Z (Japan).sfc" --out work/qa/smoke --frames 3600 --shot-every 300 --sheet`
+- Build / check / warp / release: ported from RR once the engine is mapped (RR's AGENTS.md has the RR forms).
+
+## Fresh session setup (nothing copyrighted is in git; the user attaches these)
+- ROM -> `rom/Zero 4 Champ RR-Z (Japan).sfc` (SHA-1 in `rom.sha1`). No DSP chip: HiROM FastROM, 3 MB, battery SRAM.
+- RR ROM for engine comparison (optional) -> `rom/Zero 4 Champ RR (Japan) (Rev 1).sfc` (SHA-1 18d1a25f6d05cd1969745816d4cfb134e6474da7).
+- Mesen 2.2.1 Linux zip -> unzip into `tools/mesen/`; copy `tools/emu-config/mesen-settings.json` to `tools/mesen/settings.json`.
+  Pass `MESEN=` since emu.py looks for Mesen.exe.
+- Asar 1.91 -> `tools/asar/asar` (Linux: `git clone --branch v1.91 https://github.com/RPGHacker/asar`, `cmake -S src -B b`,
+  `cmake --build b`, copy `b/asar/bin/asar`).
+- Skill: clone github.com/minhnhattonthat/translate-retro-game (RR-Z started at e519c00, 2026-11-04) and point
+  `TRANSLATE_SKILL` at its `skills/translate-retro-game` (or symlink it to the default path `tools/skill.py` prints).
+
+## Paths
+- Text: `script/*.json` (one file per table; jp/en/max/list). Tables: `tbl/`. Engine: `asm/main.asm`. RE notes: `docs/re/`.
+- Glossary: `glossary.md`. Voice, era, series canon, terminology: `docs/style-reference.md` (binding, carried over from RR).
+  Decisions: `docs/decisions.md` (RR's D1-D20 carry over; RR-Z rulings start at D21).
+
+## Rulings
+- Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool or tools/fix.py; never sed/heredoc.
+- Period-correct 1995 English (D8): the lint enforces terms; tone is reviewed by reading against the style reference.
+- Names, terms and UI wording match RR's English wherever RR-Z reuses them.
+
+## Status
+`docs/status.md`: done, next, open bugs. Update it at the end of every session.

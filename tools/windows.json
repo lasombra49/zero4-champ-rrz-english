@@ -1,0 +1,95 @@
+{
+ "_doc": "Per-table box overrides for tools/textfit.py. '*' applies to the whole table: px/lines for wrapped text, item_px for menu items. Verify each in game (docs/re/windows.md).",
+ "00FC11": {
+  "*": {
+   "item_px": 48
+  }
+ },
+ "00FC2A": {
+  "*": {
+   "item_px": 96,
+   "px": 96
+  }
+ },
+ "012151": {
+  "*": {
+   "item_px": 60
+  }
+ },
+ "01730B": {
+  "*": {
+   "item_px": 40
+  }
+ },
+ "018F96": {
+  "*": {
+   "item_px": 232
+  }
+ },
+ "01BCB1": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "01BDE7": {
+  "*": {
+   "item_px": 84
+  }
+ },
+ "01C087": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "029122": {
+  "*": {
+   "item_px": 160,
+   "indent_jp": true
+  }
+ },
+ "036E2B": {
+  "*": {
+   "item_px": 132
+  }
+ },
+ "0031C7": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "003399": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "00384B": {
+  "*": {
+   "item_px": 60
+  }
+ },
+ "003872": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "00936F": {
+  "*": {
+   "item_px": 48
+  }
+ },
+ "03F07C": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "03F28A": {
+  "*": {
+   "item_px": 156
+  }
+ },
+ "03F62F": {
+  "*": {
+   "item_px": 120
+  }
+ }
+}
