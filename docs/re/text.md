@@ -32,9 +32,15 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
 - Pointer $0690 (addr) / $0692 (bank), offset $0694; pen x $069A (left margin $0696), pen y $069C (top $0698).
 - Substring calls save the return pointer in $06A8/$06AA/$06A6 (one level).
 
-## Where messages are (partial)
+## Where messages are: one global table (verified)
+- **$CF:4A41** (file 0x0F4A41): 3-byte entries `lo hi bank`, ~4510 of them (to file ~0x0F7F1B; exact end still to
+  confirm from the code's maximum index). Read by the event opcode at $E1:3B87 (`LDA [$00],y` = byte index
+  into the table, next word -> $06B4 = speaker/portrait; box at x $44, y $A9) and by control code 19.
+- 4227 distinct targets, all decode cleanly; 306,558 bytes of Japanese (RR had ~76 KB) in banks $CC, $CD, $CE, $CF.
+  1338 distinct kanji used.
 - Opening scene: $CD:F76E onward (file 0x0DF76E). Other story text at $CC:5900 (file 0x0C5900; Sasuke scene).
+- Since every pointer is 24-bit, English can be relocated anywhere (3 MB ROM; HiROM can grow to 4 MB).
 
 ## Next
-- Who sets $0690/$0692 (message pointer tables, scene scripts); full inventory of text ranges.
+- Exact table length (code bound), messages reached another way (menus, names, graphics text), event VM.
 - Kanji reading (tbl/kanji.txt), as in RR (`tools/re/kanji_sheet.py` style labelled sheets).

@@ -2,18 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** Step 0 (repo setup), started 2026-11-04.
+- **Phase:** 1 (recon), started 2026-11-04.
 - **Done:**
   - Repo seeded from the RR translation (commit 5cae514 there): glossary, style reference, decisions D1-D20,
-    subagent types and briefs, build/lint/release tools (still RR-specific).
-  - Dump pinned (`rom.sha1`): ｾﾞﾛﾖﾝﾁｬﾝﾌﾟRRZ, HiROM FastROM (map 0x31), 3 MB, ROM+RAM+battery, 8 KB SRAM, no DSP.
-    RR is LoROM + DSP-1, so all bank/address code needs remapping.
-  - Original boots in Mesen 2.2.1: title, attract demo, back to title (start alone does not leave the title loop).
+    subagent types and briefs, build/lint/release tools (still RR-specific; RR-only recon scripts dropped).
+  - Dump pinned (`rom.sha1`): HiROM FastROM, 3 MB, battery SRAM, no DSP. Boots in Mesen 2.2.1.
+  - Route to the opening dialogue (title -> new game -> name entry -> story, ~1900 frames with --mash 40):
+    see the route string in docs/re/debug.md (to write) / this session's notes below.
+  - Encoding, both fonts (1-byte 8x16 with A-Z a-z; kanji 12x12), text VM and its 26 control codes, the global
+    message table at $CF:4A41 (~4510 pointers, 4227 messages, ~306 KB): `docs/re/text.md`. `tbl/jp.tbl` from
+    `tools/re/mktbl.py` (kanji as {kNNN} until read). Decode -> encode is byte-exact on all 4227 messages.
 - **Next:**
-  1. Boot route into a new game; smoke passing on the original.
-  2. Recon (phase 1): compare RR-Z with RR (font, encoding, control codes, pointer tables, print routine);
-     record in `docs/re/`.
-  3. Port tools one by one (check_rom paths, extract, tbl, build, lint); debug warp tool (phase 2).
+  1. Kanji: 1338 used. Template-match the 12x12 glyphs against a 12 px JIS bitmap font, then check by eye on
+     labelled sheets; write tbl/kanji.txt.
+  2. Exact message-table length; text reached outside the table (menus, car/part names, graphics text survey).
+  3. Port extract.py / check.py (roundtrip test) to RR-Z; boot route into tools/routes/; debug warp tool (phase 2).
+- **Opening route** (emu.py --route-str, plus --mash 40): `500 -;6 start;120 -;6 start;120 -;6 a;200 -;6 a;200 -;6 a;300 -;6 a;30 -;6 a;30 -;6 a;30 -;6 start;200 -;6 a;200 -;6 start;200 -`
 - **Open bugs:** none.
-- **Repo:** github.com/lasombra49/zero4-champ-rrz-english (private), pushed 2026-11-04.
+- **Repo:** github.com/lasombra49/zero4-champ-rrz-english (private).
 - **Waiting on the user:** nothing.
