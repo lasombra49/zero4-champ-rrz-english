@@ -414,10 +414,10 @@
     4137
    ],
    "jp": "「おやすみなさーい　バイビ{dashL}{dashR}♡」{page}{end}",
-   "en": "",
+   "en": "\"Nighty-night! Bye-bye!♡\"{page}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6476",
@@ -425,10 +425,10 @@
     4138
    ],
    "jp": "「ああ{dashL}{dashR}ん{br24}　もう　ダメ{dashL}{dashR}ッ!」{page}{end}",
-   "en": "",
+   "en": "\"Oh nooo!{br}I can't hold it!\"{page}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D648D",
@@ -436,10 +436,10 @@
     4139
    ],
    "jp": "あーあ　トモちゃんやっちゃった　グッスン{br24}あと　ちょっとだったのにな　とっても残念{wait}{br24}よく考えたら　あそこのショッピングモールにも{br24}トイレは　あったハズよ{wait}{br24}もう　ふてくされて寝ちゃいましょ{page}{end}",
-   "en": "",
+   "en": "Aww, Tomo-chan did it. Sniffle.{br}I was sooo close. What a shame.{wait}{br}Come to think of it, that shopping mall had a restroom too, I bet.{wait}{br}I'll just sulk and go to bed.{page}{end}",
    "max": 109,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D64FA",
@@ -447,10 +447,10 @@
     4140
    ],
    "jp": "「おやすみなさ{dashL}{dashR}い」{page}{end}",
-   "en": "",
+   "en": "\"Nighty-niiight.\"{page}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEE26",

@@ -458,10 +458,10 @@
     4241
    ],
    "jp": "「そこまでだな　ジョー・・では　死んでもらおう・・・」{wait}{br24}{end}",
-   "en": "",
+   "en": "\"That's as far as you go, Joe... Now die...\"{wait}{br24}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D654D",
@@ -469,10 +469,10 @@
     4242
    ],
    "jp": "「はあっ　はあっ・・ゆ　夢か・・・」{br24}最近　よく夢を見る・・あの頃の夢だ{wait}{br24}しかし・・俺が特殊部隊を引退してから{br24}もう10年も経っている・・{wait}{br24}何で今さら　あの頃の夢を・・ちょっと嫌な予感{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Huff, huff... A d-dream...\"{br}Lately I dream a lot... about those days.{wait}{br}But... it's been ten years since I retired from special forces...{wait}{br}Why dream of those days now... I've got a bad feeling.{wait}{br24}{end}",
    "max": 129,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D65CE",
@@ -480,10 +480,10 @@
     4243
    ],
    "jp": "プルルルル　プルルルル・・・{page}こんな早朝に電話?　すご{dashL}{dashR}く　嫌な予感・・・{wait}{br24}{end}",
-   "en": "",
+   "en": "Brrring, brrring...{page}A phone call this early? A reeeally bad feeling...{wait}{br24}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6602",
@@ -491,10 +491,10 @@
     4244
    ],
    "jp": "「はい　今中ですけど{wait}　あ　長官　どうも　お久し・・{wait}{br24}　え?　特殊任務?{wait}　いえ・・{wait}はい　いや　しかし・・{wait}{br24}　私が引退して　もう10年ですよ・・{wait}え?　MAP?{wait}{br24}　南米・麻薬シンジケートの・・{wait}はい　覚えてます{br24}　あそこのことは忘れませんよ　はい・・{wait}でも　それなら{br24}　スマイリーの奴が・・{wait}え?{wait}　スマイリーが・・{wait}死んだ?{wait}{br24}　・・はい　わかりました・・{wait}少し考えさせてください」{page}{end}",
-   "en": "",
+   "en": "\"Hello, Imanaka speaking.{wait} Ah, Director, it's been a long...{wait} What? A special mission?{wait} No...{wait} Yes, but...{wait} It's been ten years since I retired...{wait} What? MAP?{wait} The South American drug syndicate...{wait} Yes, I remember. I'll never forget that place. Yes...{wait} But then Smiley could...{wait} What?{wait} Smiley...{wait} is dead?{wait} ...Yes, I understand...{wait}{p}Let me think it over.\"{page}{end}",
    "max": 243,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D66F5",
@@ -502,10 +502,10 @@
     4245
    ],
    "jp": "そう　あれは10年前・・俺の最後の任務だった{wait}{br24}最高にして最強の仲間　スマイリー　ボガードと共に{br24}潜入した　南米・麻薬シンジケート・・・{wait}{br24}当時　史上最強のチームと呼ばれ　任務成功率{br24}100%を誇っていた俺達が　唯一　失敗し・・{wait}{br24}そして　ボガードの命を奪った作戦だった・・・{wait}{br24}あの夏の暑さは　忘れられない・・・・・・{wait}{br24}そして　今度はスマイリーまでが　奴らの手に・・?{page}しかし・・今の俺には　妻も子もいるし{br24}それなりの　社会的地位もある・・・{wait}{br24}何も今さら　任務を引き受ける必要なんかない{wait}{br24}それに　あの作戦のチームで　生き残ったのは{br24}これで俺1人だ・・死んだ2人の分まで生きなきゃな{wait}{br24}・・寝よ寝よ　おやすみなさ・・お?{wait}{br24}妻が　俺の方を　じ{dashL}{dashM}{dashR}っと見ている?{page}「どうした?　今の電話の話なら断るから・・・」{wait}{br24}「でも　本当は　行きたいんでしょ?」{wait}{br24}「え・・?」{wait}{br24}「あなたは昔から　とても仲間を大切にする人だったわ{br24}　だから　ボガードさんが死んだときには　引退した・・{wait}{br24}　でも　スマイリーさんまで死んだと聞かされちゃ{br24}　絶対　仇をとりたいはずよ・・そうでしょ?」{page}言われた通りだった・・しかし　お前と子供が・・{wait}{br24}「大丈夫・・仇は他の若い奴がとってくれるよ」{wait}{br24}「でも　そこに行ったことあるの　あなただけなんでしょ?{br24}　それに麻薬で苦しむ人ヵをなくすための大事な任務{wait}{br24}　・・行ってらっしゃいよ・・私が　ちゃーんと{br24}　お留守番してるから♡　その代わり・・・」{wait}{br24}「その代わり?」{wait}{br24}「・・おみやげは　忘れないでね♡」{page}俺は　少しふるえてる　彼女を抱きしめて言った{br24}「必ず生きて帰ってくる　大丈夫　無理はしないよ」{wait}{br24}そうだとも　お前達を残して死ねるもんか!!{br24}　　　　　　　　　　　　　　・{br24}　　　　　　　　　　　　　　・{br24}　　　　　　　　　　　　　　・{br24}{end}",
-   "en": "",
+   "en": "Yes, that was ten years ago... my last mission.{wait} With the best and strongest partners there were, Smiley and Bogart, I infiltrated a South American drug syndicate...{wait} Back then they called us the strongest team ever, with a 100% success rate. It was the one mission we failed...{wait} the one that took Bogart's life...{wait}{p}I'll never forget the heat of that summer......{wait} And now Smiley, too, at their hands...?{page}But... I have a wife and child now, and a decent place in society...{wait}{br}There's no need to take on a mission now.{wait}{br}Besides, I'm the only one left from that team. I have to live for the two who died.{wait}{br}...Bed, bed. Good ni... Oh?{wait}{br}My wife is staring right at me?{page}\"What is it? If it's about that call, I'm turning it down...\"{wait} \"But you really want to go, don't you?\"{wait} \"Huh...?\"{wait} \"You always cared so much for your friends. That's why you retired when Bogart died...{wait} But now that you've heard Smiley is dead too, you must want to avenge him... Right?\"{page}She was right... But you and the kids...{wait} \"It's all right... Some younger guy will avenge him.\"{wait} \"But you're the only one who's ever been there, aren't you? And it's an important mission, to stop people suffering from drugs.{wait} ...Go on... I'll mind the house just fine.♡ But in return...\"{wait} \"In return?\"{wait} \"...don't forget my souvenir.♡\"{page}I hugged her, trembling a little, and said, \"I'll come back alive, I promise. Don't worry, I won't overdo it.\"{wait}{br}That's right, I'm not dying and leaving you two behind!!{br}...{br24}{end}",
    "max": 994,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6AD7",
@@ -535,10 +535,10 @@
     4248
    ],
    "jp": "ダダダダダダダダダダダダダダダダ・・・うわ{dashL}{dashM}{dashM}{dashR}っ!!{wait}{br24}{end}",
-   "en": "",
+   "en": "Rat-a-tat-tat-tat-tat-tat-tat-tat... Waaaaagh!!{wait}{br24}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7CA3",
