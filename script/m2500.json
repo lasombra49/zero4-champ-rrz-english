@@ -1,0 +1,1084 @@
+{
+ "file": "m2500",
+ "segments": [
+  {
+   "id": "0ED0C2",
+   "idx": [
+    2500
+   ],
+   "jp": "どっかで見たような・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED0D3",
+   "idx": [
+    2501
+   ],
+   "jp": "・・・・・・・・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED0E1",
+   "idx": [
+    2502
+   ],
+   "jp": "あっ　これは!{br}練馬オートのガンさんが{br}いつもかぶってる帽子だ!{next}{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED10B",
+   "idx": [
+    2503
+   ],
+   "jp": "そうか　ガンさんが・・・{br}でもガンさんって{br}けっこう　女っぽい字書くんだな{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED139",
+   "idx": [
+    2504
+   ],
+   "jp": "とりあえず　帽子を返しに行くか{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED150",
+   "idx": [
+    2505
+   ],
+   "jp": "おお　{hero}か{br}久しぶりじゃな{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED164",
+   "idx": [
+    2506
+   ],
+   "jp": "ガンさん　これ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED16F",
+   "idx": [
+    2507
+   ],
+   "jp": "おお　わしの帽子じゃないか{br}探しとったのじゃ{br}どこにあった?{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ECFA4",
+   "idx": [
+    2508
+   ],
+   "jp": "パワーは上がってるみたいだけど{br}アイスコースじゃ　今いちみたいだし{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED196",
+   "idx": [
+    2509
+   ],
+   "jp": "ガンさんが　メモを入れといて{br}くれたんだね{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED1B1",
+   "idx": [
+    2510
+   ],
+   "jp": "ん?　メモ?{br}何のことじゃ{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED1C4",
+   "idx": [
+    2511
+   ],
+   "jp": "いいんだよ　とぼけなくって{br}サンキュー{br}また来るよ{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED1E4",
+   "idx": [
+    2512
+   ],
+   "jp": "ガンさん　ありがとう・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED1F5",
+   "idx": [
+    2513
+   ],
+   "jp": "はい　赤沢です{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED202",
+   "idx": [
+    2514
+   ],
+   "jp": "よお　オレだ　大輔だよ{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED213",
+   "idx": [
+    2515
+   ],
+   "jp": "おお　大輔か　どうした?{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED225",
+   "idx": [
+    2516
+   ],
+   "jp": "アイスコース開催が来週に決まったぞ{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED23F",
+   "idx": [
+    2517
+   ],
+   "jp": "来週か　ずいぶん急だな{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED251",
+   "idx": [
+    2518
+   ],
+   "jp": "ああ　やっとすべての準備が{br}整ったんでな{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ECFCC",
+   "idx": [
+    2519
+   ],
+   "jp": "もう一度　セッティングし直してみるか{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED26D",
+   "idx": [
+    2520
+   ],
+   "jp": "けっこう　みんな速いぞ{br}お前も　ウカウカしてられ{br}ないんじゃないのか{next}{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED297",
+   "idx": [
+    2521
+   ],
+   "jp": "オレは　大丈夫だよ{br}なんたってスーパーEFIがついてるからな{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED2C8",
+   "idx": [
+    2522
+   ],
+   "jp": "ヒ・ミ・ツ♡{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED2D2",
+   "idx": [
+    2523
+   ],
+   "jp": "気持ち悪いな・・・{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED2E2",
+   "idx": [
+    2524
+   ],
+   "jp": "まあ　いいや{br}とにかく　お前もがんばれよ{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED2FC",
+   "idx": [
+    2525
+   ],
+   "jp": "まかしとけ{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED305",
+   "idx": [
+    2526
+   ],
+   "jp": "じゃあな{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED30D",
+   "idx": [
+    2527
+   ],
+   "jp": "ああ　電話サンキュー{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED2BD",
+   "idx": [
+    2528
+   ],
+   "jp": "何だそりゃ?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ECFE5",
+   "idx": [
+    2529
+   ],
+   "jp": "あっ　またあのメモだ{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ECFF3",
+   "idx": [
+    2530
+   ],
+   "jp": "誰だろう　一体・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED004",
+   "idx": [
+    2531
+   ],
+   "jp": "ふむふむ{br}そうか　だからアイスコースを走ると{br}なんか違う感じがしたのか{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED030",
+   "idx": [
+    2532
+   ],
+   "jp": "でも　気温でそんなにも変わるとはなあ{br}温度計　買っとかなきゃ{next}{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED05A",
+   "idx": [
+    2533
+   ],
+   "jp": "でも　気温でそんなにも変わるとはなあ{br}温度計　買っといて良かった{next}{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED087",
+   "idx": [
+    2534
+   ],
+   "jp": "でも　一体誰がこんなメモを・・・{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE8A1",
+   "idx": [
+    2535
+   ],
+   "jp": "{clear16}{nowait}{col24}出かける{br}車を見る{br}ゼロヨンレース{br}道具{br}セーブ・ロード{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE8CE",
+   "idx": [
+    2536
+   ],
+   "jp": "{clear16}{nowait}{col24}出かける{br}車を見る{br}ゼロヨンレース{br}地図を見る{br}道具{br}セーブ・ロード{end}",
+   "en": "",
+   "max": 55,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE905",
+   "idx": [
+    2537
+   ],
+   "jp": "{clear16}{nowait}{col24}Wチャンス!{br}ルミナスロード{br}パーフェクト7{br}景品交換所{br}店を出る{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE939",
+   "idx": [
+    2538
+   ],
+   "jp": "{clear16}{nowait}{col24}景品に交換{br}貯玉する{br}説明を聞く{br}{num32}コ{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE961",
+   "idx": [
+    2539
+   ],
+   "jp": "{k102}{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEBFB",
+   "idx": [
+    2540
+   ],
+   "jp": "{clear16}{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB22",
+   "idx": [
+    2541
+   ],
+   "jp": "{col24}サーキット{br}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB2D",
+   "idx": [
+    2542
+   ],
+   "jp": "{col24}草レース{br}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB38",
+   "idx": [
+    2543
+   ],
+   "jp": "{col24}ウエット練習{br}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB46",
+   "idx": [
+    2544
+   ],
+   "jp": "{col24}アイス練習{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEBFF",
+   "idx": [
+    2546
+   ],
+   "jp": "{clear}{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C14CE",
+   "idx": [
+    2547
+   ],
+   "jp": "{sub58}を　手に入れた!{page7}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C14DE",
+   "idx": [
+    2548
+   ],
+   "jp": "すでに　開けてある{page7}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C14EC",
+   "idx": [
+    2549
+   ],
+   "jp": "持ち物が　いっぱいだ{page7}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C14FC",
+   "idx": [
+    2550
+   ],
+   "jp": "鍵が　かかっている{page7}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C150A",
+   "idx": [
+    2551
+   ],
+   "jp": "開かない・・・{page7}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1516",
+   "idx": [
+    2552
+   ],
+   "jp": "秘石を見つけた!{page7}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED31D",
+   "idx": [
+    2553
+   ],
+   "jp": "{clear16}{clear}どこを　変えますか?{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED32E",
+   "idx": [
+    2554,
+    2555
+   ],
+   "jp": "{clear16}{clear}壁は何色にしますか?{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED341",
+   "idx": [
+    2556
+   ],
+   "jp": "{clear16}{clear}カーテンは何色にしますか?{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED356",
+   "idx": [
+    2557
+   ],
+   "jp": "{clear16}{clear}カーペットは何色にしますか?{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED36C",
+   "idx": [
+    2558
+   ],
+   "jp": "{clear16}{clear}ソファーは何色にしますか?{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED381",
+   "idx": [
+    2559
+   ],
+   "jp": "{clear16}{clear}どのポスターを貼りますか?{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED395",
+   "idx": [
+    2560
+   ],
+   "jp": "{clear16}{clear}これでいいですか?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED3BA",
+   "idx": [
+    2561
+   ],
+   "jp": "{clear16}{clear}ふう　やれやれ{br}やっと　片づいたか・・・{next}あの縁起のわりい車も{br}売っ払ったことだし{br}心機一転　ガンバルぜっ!!{next}{end}",
+   "en": "",
+   "max": 77,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED407",
+   "idx": [
+    2562
+   ],
+   "jp": "{nowait}{col24}壁{br}カーテン{br}カーペット{br}ソファー{br}ベッド{br}ポスター{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED42D",
+   "idx": [
+    2563
+   ],
+   "jp": "{nowait}{col24}壁{br}カーテン{br}カーペット{br}ソファー{br}ポスター{br}終了{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED454",
+   "idx": [
+    2564
+   ],
+   "jp": "{nowait}{col24}白系{br}黒系{br}赤系{br}青系{br}黄系{br}緑系{br}ピンク系{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0ED483",
+   "idx": [
+    2565
+   ],
+   "jp": "{nowait}{col24}アイドル{br}バイク{br}風景画{br}印象派{br}スーパーカー{br}シュール{br}ロボット{br}動物{end}",
+   "en": "",
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4BF1",
+   "idx": [
+    2566
+   ],
+   "jp": "{sp4}　　　　　　　　　　フィールド{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C04",
+   "idx": [
+    2567
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　ファーミアの町{endwait}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C19",
+   "idx": [
+    2568
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　レリジオンの町{endwait}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C2E",
+   "idx": [
+    2569
+   ],
+   "jp": "{sp6}　　　　　　　　　アンシアの町{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C42",
+   "idx": [
+    2570
+   ],
+   "jp": "{sp6}　　　　　　　　　ユニバスの町{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C56",
+   "idx": [
+    2571
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　　農夫の家{endwait}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C6B",
+   "idx": [
+    2572
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　　農夫の家{endwait}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C80",
+   "idx": [
+    2573
+   ],
+   "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4C93",
+   "idx": [
+    2574
+   ],
+   "jp": "{sp6}　　　　　　　　　　道具屋{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4CA7",
+   "idx": [
+    2575
+   ],
+   "jp": "{sp4}　　　　　　　　　　　宿屋{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4CBA",
+   "idx": [
+    2576
+   ],
+   "jp": "{sp4}　　　　　　　　　　　倉庫{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4CCD",
+   "idx": [
+    2577
+   ],
+   "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4CE0",
+   "idx": [
+    2578
+   ],
+   "jp": "{sp6}　　　　　　　　　　大寺院{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4CF4",
+   "idx": [
+    2579
+   ],
+   "jp": "{sp6}　　　　　　　　　　道具屋{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D08",
+   "idx": [
+    2580
+   ],
+   "jp": "{sp4}　　　　　　　　　　　宿屋{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D1B",
+   "idx": [
+    2581
+   ],
+   "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D2E",
+   "idx": [
+    2582
+   ],
+   "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D41",
+   "idx": [
+    2583
+   ],
+   "jp": "{sp4}　　　　　　　　　修行者の家{endwait}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D57",
+   "idx": [
+    2584
+   ],
+   "jp": "{sp4}　　　　　　　　　修行者の家{endwait}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D6D",
+   "idx": [
+    2585
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　　長老の家{endwait}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D82",
+   "idx": [
+    2586
+   ],
+   "jp": "{sp4}　　　　　　　宿屋　兼　道具屋{endwait}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4D9B",
+   "idx": [
+    2587
+   ],
+   "jp": "　　　　　　　　　　妖術学校{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4DAF",
+   "idx": [
+    2588
+   ],
+   "jp": "{sp4}　　　　　　　　　　　　?{endwait}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4DC0",
+   "idx": [
+    2589
+   ],
+   "jp": "{sp4}　　　　　　　　　妖術師の家{endwait}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4DD6",
+   "idx": [
+    2590
+   ],
+   "jp": "{sp4}　　　　　　　　　妖術師の家{endwait}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4DEC",
+   "idx": [
+    2591
+   ],
+   "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4DFF",
+   "idx": [
+    2592
+   ],
+   "jp": "{sp6}　　　　　　　　　　道具屋{endwait}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E13",
+   "idx": [
+    2593
+   ],
+   "jp": "{sp4}　　　　　　　　　　　宿屋{endwait}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E26",
+   "idx": [
+    2594
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　北の賢者のほこら{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E3E",
+   "idx": [
+    2595
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　西の賢者のほこら{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E56",
+   "idx": [
+    2596
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　南の賢者のほこら{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E6E",
+   "idx": [
+    2597
+   ],
+   "jp": "{sp6}　　　　　　　　秘石商のほこら{endwait}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E84",
+   "idx": [
+    2598
+   ],
+   "jp": "{sp4}　　　　　　　　　時空のほこら{endwait}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4E99",
+   "idx": [
+    2599
+   ],
+   "jp": "　　　　　　　大惨寺の洞窟　1階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

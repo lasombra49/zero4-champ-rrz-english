@@ -1,0 +1,1105 @@
+{
+ "file": "m3400",
+ "segments": [
+  {
+   "id": "0EDFC5",
+   "idx": [
+    3400
+   ],
+   "jp": "何で　オレの来るのを待ってたの?{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDFDC",
+   "idx": [
+    3401
+   ],
+   "jp": "あっ　そうそう{br}いい仕事が入ったのよ{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDFF6",
+   "idx": [
+    3402
+   ],
+   "jp": "何の仕事?{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE002",
+   "idx": [
+    3403
+   ],
+   "jp": "ある人物の身辺調査をするんだけど{br}そのギャラが破格なのよ{br}いわゆる　おいしい仕事ってやつね{next}{end}",
+   "en": "",
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE03F",
+   "idx": [
+    3404
+   ],
+   "jp": "へえ　当然オレのバイト代も高いんだろ{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE059",
+   "idx": [
+    3405
+   ],
+   "jp": "もちろんよ　アガリは折半{br}この人物の調査をしてもらいたいの{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDE42",
+   "idx": [
+    3406
+   ],
+   "jp": "そうよ{br}今　電話しようと思ってたところ{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE081",
+   "idx": [
+    3407
+   ],
+   "jp": "チャ　チャンプ!!!{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE08F",
+   "idx": [
+    3408
+   ],
+   "jp": "何か言った?{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE09B",
+   "idx": [
+    3409
+   ],
+   "jp": "い　いや別に・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE0A9",
+   "idx": [
+    3410
+   ],
+   "jp": "チャンプのことは黙っといた方が{br}良さそうだな{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE0C7",
+   "idx": [
+    3411
+   ],
+   "jp": "どうして　依頼主は{br}この人のことを調べてるんだろう?{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE0EB",
+   "idx": [
+    3412
+   ],
+   "jp": "さあね　探偵はそんなことに{br}首を突っ込んじゃいけないのよ{br}依頼されたことをやるだけ{next}{end}",
+   "en": "",
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE121",
+   "idx": [
+    3413
+   ],
+   "jp": "ただ　身辺調査の依頼理由で{br}1番多いのは{br}結婚前に行う　相手の素行調査よ{next}{end}",
+   "en": "",
+   "max": 62,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE15F",
+   "idx": [
+    3414
+   ],
+   "jp": "でも　この依頼は違うわね{br}私のカンでは　何か別の理由があるわ{br}もっと危険な何かが・・・{next}{end}",
+   "en": "",
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE19B",
+   "idx": [
+    3415
+   ],
+   "jp": "危険な何か・・・{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE1AA",
+   "idx": [
+    3416
+   ],
+   "jp": "まあ　そんなに気にすることは無いわ{br}私達はただ{br}この男の調査をすればいいのよ{next}{end}",
+   "en": "",
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDE5E",
+   "idx": [
+    3417
+   ],
+   "jp": "そんなに　オレに会いたかった?{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE1DD",
+   "idx": [
+    3418
+   ],
+   "jp": "住所を調べといたわ{br}今はまだ家にいるはずよ{br}間違い電話のフリして確認しといたわ{next}{end}",
+   "en": "",
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE215",
+   "idx": [
+    3419
+   ],
+   "jp": "じゃあ　さっそく行ってくれるかしら{br}今日1日　この男を張ってちょうだい{br}そして　こと細かに報告して欲しいの{next}{end}",
+   "en": "",
+   "max": 69,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE25A",
+   "idx": [
+    3420
+   ],
+   "jp": "わかった{br}行ってくるぜ{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE26B",
+   "idx": [
+    3421
+   ],
+   "jp": "くれぐれも　気付かれないようにね{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE281",
+   "idx": [
+    3422
+   ],
+   "jp": "あそこだな・・・{br}思ったより　安っぽい家に{br}住んでるんだな{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE2A8",
+   "idx": [
+    3423
+   ],
+   "jp": "しかし　誰がチャンプの調査なんか{br}依頼したんだろう{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE2CB",
+   "idx": [
+    3424
+   ],
+   "jp": "レイコさんは　首を突っ込むなって{br}言ってたけど{br}やっぱ気になるよなあ・・・{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE2FB",
+   "idx": [
+    3425
+   ],
+   "jp": "う{dashL}{dashR}ん{br}いったい誰が・・・{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE30F",
+   "idx": [
+    3426
+   ],
+   "jp": "おっ　出て来た!{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE31D",
+   "idx": [
+    3427
+   ],
+   "jp": "出かけるみたいだな{br}よし　追跡だ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDE72",
+   "idx": [
+    3428
+   ],
+   "jp": "ええ　とっても{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE335",
+   "idx": [
+    3429
+   ],
+   "jp": "あれ?　ここは・・・{br}練馬オート!{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE34D",
+   "idx": [
+    3430
+   ],
+   "jp": "なんで　チャンプが練馬オートに・・・{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE365",
+   "idx": [
+    3431
+   ],
+   "jp": "くそう　あのじじい{br}オレには愛想笑い一つしなかったくせに{br}あんなに楽しそうに・・・{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE399",
+   "idx": [
+    3432
+   ],
+   "jp": "・・・・・・・・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE3A7",
+   "idx": [
+    3433
+   ],
+   "jp": "そうか　わかったぞ!{br}あのじじい{br}チャンプとグルになってやがったんだ!{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE3D0",
+   "idx": [
+    3434
+   ],
+   "jp": "だから　サーキットに来て{br}オレの車のセッティングをしてくれる様に{br}頼んだときも　断ったんだ{next}{end}",
+   "en": "",
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE408",
+   "idx": [
+    3435
+   ],
+   "jp": "きっと　チューンも{br}手を抜いてたに違いない{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE425",
+   "idx": [
+    3436
+   ],
+   "jp": "くっそう　汚ねえぜ・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE436",
+   "idx": [
+    3437
+   ],
+   "jp": "また　どこかに行くみたいだな{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE449",
+   "idx": [
+    3438
+   ],
+   "jp": "なんだ　この家は・・・{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDE7D",
+   "idx": [
+    3439
+   ],
+   "jp": "そうか・・・{br}ついにレイコさんも　気づいてくれたか{br}このオレの魅力に・・・{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE459",
+   "idx": [
+    3440
+   ],
+   "jp": "うわっ!{br}な　なんだ　あの女{br}昼間っから{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE476",
+   "idx": [
+    3441
+   ],
+   "jp": "いい女だったなあ・・・{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE486",
+   "idx": [
+    3442
+   ],
+   "jp": "何なんだよ!　あいつは!!{br}佳代さんという人がいながら{br}あんな女と!!!{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE4B5",
+   "idx": [
+    3443
+   ],
+   "jp": "なんて　うらやま・・・{br}いや　ひどい奴だ!{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE4D0",
+   "idx": [
+    3444
+   ],
+   "jp": "そろそろ　1時間たつな・・・{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE4E4",
+   "idx": [
+    3445
+   ],
+   "jp": "おっ　出て来た{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE4F1",
+   "idx": [
+    3446
+   ],
+   "jp": "なんだ?{br}顔をどうかしたのか・・・?{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE509",
+   "idx": [
+    3447
+   ],
+   "jp": "キ　キスマークを　消してんだな!{br}くっそう　なんて奴だ!!{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE52D",
+   "idx": [
+    3448
+   ],
+   "jp": "オレには　さんざん{br}偉そうなことを言っといて{br}自分は何なんだよ!{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE558",
+   "idx": [
+    3449
+   ],
+   "jp": "ったく　ムカつく野郎だぜ{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDEAB",
+   "idx": [
+    3450
+   ],
+   "jp": "さあ　レイコさん{br}思う存分　愛し合おう!{br}この胸に飛び込んでおいで!!{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE56A",
+   "idx": [
+    3451
+   ],
+   "jp": "今度はどこに行きやがんだ?{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE57E",
+   "idx": [
+    3452
+   ],
+   "jp": "か　佳代さん{br}いつ見ても　キレイだなあ・・・{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE59C",
+   "idx": [
+    3453
+   ],
+   "jp": "他の女と会ってて{br}遅刻しましたってかあ{br}ふざけた野郎だぜ{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE5C5",
+   "idx": [
+    3454
+   ],
+   "jp": "・・・・・・・・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE5D3",
+   "idx": [
+    3455
+   ],
+   "jp": "よおし　いいことを思いついたぜ{br}あんにゃろ　今に見てろ{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE5F6",
+   "idx": [
+    3456
+   ],
+   "jp": "ちょっとお　これ本当なの?{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE609",
+   "idx": [
+    3457
+   ],
+   "jp": "ああ　本当さ{br}オレもびっくりしたよ{br}人は見かけによらないもんだなあってね{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE637",
+   "idx": [
+    3458
+   ],
+   "jp": "ふーん{br}ちょっと好みのタイプだったのになあ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE652",
+   "idx": [
+    3459
+   ],
+   "jp": "まさか　チカンに下着泥棒{br}女装の趣味まであるとはねえ{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE679",
+   "idx": [
+    3460
+   ],
+   "jp": "まあ　とにかくご苦労様{br}これ今日のギャラよ　はい10万円{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDEDC",
+   "idx": [
+    3461
+   ],
+   "jp": "何バカなこと言ってんのよ{br}私が　あなたを必要なのは{br}ビジネスについてだけよ{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE6A1",
+   "idx": [
+    3462
+   ],
+   "jp": "サンキュー{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE6AA",
+   "idx": [
+    3463
+   ],
+   "jp": "へっ　ざまあみろ{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE6B6",
+   "idx": [
+    3464
+   ],
+   "jp": "誰が何の為に{br}チャンプの調査をしてるのか知らねえが{br}これであいつの評判は落ちるに違いない{next}{end}",
+   "en": "",
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE6F2",
+   "idx": [
+    3465
+   ],
+   "jp": "いずれ佳代さんの耳にも入るだろうけど{br}あんな男とは早く別れた方がいいからな{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE724",
+   "idx": [
+    3466
+   ],
+   "jp": "最初は　つらい思いをするだろうけど{br}このままチャンプにだまされてるよりはいい{br}彼女のためだ・・・{next}{end}",
+   "en": "",
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE75F",
+   "idx": [
+    3467
+   ],
+   "jp": "佳代さんには　チャンプなんかより{br}もっといい男が　ふさわしい{br}例えば　このオレのような{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE794",
+   "idx": [
+    3468
+   ],
+   "jp": "チャンプと別れた後は{br}このオレが　なぐさめてやろう{br}うん　それがいい{next}{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE7BE",
+   "idx": [
+    3469
+   ],
+   "jp": "それは　いいとして{br}何でチャンプは練馬オートなんかに{br}用があったんだろう?{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE7ED",
+   "idx": [
+    3470
+   ],
+   "jp": "じじいと親しそうにしてたところを見ると{br}かなり以前からの知り合いだな{next}{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE81A",
+   "idx": [
+    3471
+   ],
+   "jp": "チャンプはチューンも{br}すべて自分で　やっているっていうし・・・{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDF0C",
+   "idx": [
+    3472
+   ],
+   "jp": "ガガガ{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}ン!{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE840",
+   "idx": [
+    3473
+   ],
+   "jp": "う{dashL}{dashR}ん　わからねえ・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EE851",
+   "idx": [
+    3474
+   ],
+   "jp": "誰か　このへんのことに{br}詳しい奴は　いないかな{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDF1C",
+   "idx": [
+    3475
+   ],
+   "jp": "バカなこと・・・・・{br}バカなことって言った・・・?{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE5C8",
+   "idx": [
+    3476
+   ],
+   "jp": "ファーミアの町{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE5D2",
+   "idx": [
+    3477
+   ],
+   "jp": "レリジオンの町{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE5DC",
+   "idx": [
+    3478
+   ],
+   "jp": "アンシアの町{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE5E5",
+   "idx": [
+    3479
+   ],
+   "jp": "ユニバスの町{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE5EE",
+   "idx": [
+    3480
+   ],
+   "jp": "絶対者の塔{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C17D6",
+   "idx": [
+    3481
+   ],
+   "jp": "　道　具{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C17DE",
+   "idx": [
+    3482
+   ],
+   "jp": "　装　備{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C17E6",
+   "idx": [
+    3483
+   ],
+   "jp": "{sp4}ステータス{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C17EF",
+   "idx": [
+    3484
+   ],
+   "jp": "　　術{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C17F5",
+   "idx": [
+    3485
+   ],
+   "jp": "{sp4}　セーブ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C17FD",
+   "idx": [
+    3486
+   ],
+   "jp": "{sp4}入れかえ{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1806",
+   "idx": [
+    3487
+   ],
+   "jp": "　ど　れ　?{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C180E",
+   "idx": [
+    3488
+   ],
+   "jp": "　誰　に?{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1816",
+   "idx": [
+    3489
+   ],
+   "jp": "　誰　の?{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C181E",
+   "idx": [
+    3490
+   ],
+   "jp": "　誰　が?{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1525",
+   "idx": [
+    3491
+   ],
+   "jp": "{sp4}名前{br}{sp4}職業{br}{sp4}レベル{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C153C",
+   "idx": [
+    3492
+   ],
+   "jp": "　HP{br}{br}　MP{br}{brhalf}{sp4}攻撃{br}{sp4}防御{br}{sp4}機動{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1562",
+   "idx": [
+    3493
+   ],
+   "jp": "{sp4}　力{br}{sp4}体力{br}すばやさ{br}{sp4}装備{br}{sp4}妖力{br}{sp4}法力{br}{sp4}会心{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1597",
+   "idx": [
+    3494
+   ],
+   "jp": "{sp4}　　使　う{sp4}　　捨てる　　説　明{br}{br}{br}{sp6}戦　闘　ア　イ　テ　ム　　　　　通常アイテム{end}",
+   "en": "",
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C15D2",
+   "idx": [
+    3495
+   ],
+   "jp": "{sub58}を捨てた{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C15DB",
+   "idx": [
+    3496
+   ],
+   "jp": "{sub58}を　{hero}に　使った{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C15E9",
+   "idx": [
+    3497
+   ],
+   "jp": "{sp6}戦　闘　ア　イ　テ　ム{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C15FA",
+   "idx": [
+    3498
+   ],
+   "jp": "　　攻撃力　　　　{br}　　防御力　　　　{br}　　機動力　　　　{br}{br}{br}右:{br}左:{br}体:{br}頭:{end}",
+   "en": "",
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C163C",
+   "idx": [
+    3499
+   ],
+   "jp": "{sp4}H　P{sp4}　　　　/{br}{sp4}M　P{sp4}　　　　/{br}{sp4}攻撃{sp4}{br}{sp4}防御{sp4}{br}{sp4}機動{sp4}{br}　力{sp4}　　　　　　　　　　　Lv　　　　Ex{br}{sp4}体力{sp4}　　　　　　　　　　Lv　　　　Ex{br}すばやさ　　　　　　　　　　Lv　　　　Ex{br}{sp4}装備{sp4}　　　　　　　　　　Lv　　　　Ex{br}{sp4}会心{sp4}　　　　　　　　　　Lv　　　　Ex{br}{sp4}妖力{sp4}　　　　　　　　　　Lv　　　　Ex{br}{sp4}法力{sp4}　　　　　TOTAL　Exp.{end}",
+   "en": "",
+   "max": 245,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

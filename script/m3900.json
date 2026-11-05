@@ -1,0 +1,1105 @@
+{
+ "file": "m3900",
+ "segments": [
+  {
+   "id": "0F2912",
+   "idx": [
+    3900
+   ],
+   "jp": "もうそろそろ{br}レースの終わる時間だな{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F292C",
+   "idx": [
+    3901
+   ],
+   "jp": "はい　ゼロヨン事務局です{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F29E0",
+   "idx": [
+    3902
+   ],
+   "jp": "どういうことだって聞いてるんだ!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F29F5",
+   "idx": [
+    3903
+   ],
+   "jp": "い　いや　いろいろとやってみたんだが{br}時間が無くて　うまくいかなかった・・・{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2A23",
+   "idx": [
+    3904
+   ],
+   "jp": "ふざけるな!{br}娘がどうなってもいいのか!{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2A3D",
+   "idx": [
+    3905
+   ],
+   "jp": "頼む{br}娘にだけは手を出さないでくれ!{br}次からは　うまくやる{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2A65",
+   "idx": [
+    3906
+   ],
+   "jp": "じゃあ　もう1度だけチャンスをやる{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2A7B",
+   "idx": [
+    3907
+   ],
+   "jp": "来週のノーマルコースのレースに{br}ランキング6位の{br}高田って奴が出場するハズだ{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2AAF",
+   "idx": [
+    3908
+   ],
+   "jp": "そいつを負けさせろ{br}もう　時間が無かったなんて{br}言い訳はきかないぞ{next}{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2ADC",
+   "idx": [
+    3909
+   ],
+   "jp": "わかった{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2AE4",
+   "idx": [
+    3910
+   ],
+   "jp": "誰がてめえの言うことなんかきくもんか!{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2AFD",
+   "idx": [
+    3911
+   ],
+   "jp": "はい　高木探偵・・・{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F293F",
+   "idx": [
+    3912
+   ],
+   "jp": "今日のレース結果を知りたいんですが{br}優勝者は誰ですか?{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2B0F",
+   "idx": [
+    3913
+   ],
+   "jp": "オレだよ　レイコさん{br}あいつから　また電話があったよ{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2B30",
+   "idx": [
+    3914
+   ],
+   "jp": "何て言ってた?{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2B3D",
+   "idx": [
+    3915
+   ],
+   "jp": "それが傑作なんだよ{br}あいつが負けさせろって言った{br}白井選手がさ　優勝したんだ{next}{end}",
+   "en": "",
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2B73",
+   "idx": [
+    3916
+   ],
+   "jp": "んなもんでさ{br}血相変えて　電話してきたよ{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2B91",
+   "idx": [
+    3917
+   ],
+   "jp": "バカのひとつ覚えみたいに{br}娘がどうなってもいいのかって{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2BB3",
+   "idx": [
+    3918
+   ],
+   "jp": "キャハハハ{br}いい気味ね{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2BC5",
+   "idx": [
+    3919
+   ],
+   "jp": "あの様子だと{br}相当　損したみたいだな{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2BE1",
+   "idx": [
+    3920
+   ],
+   "jp": "それで　あなたは何て言ったの?{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2BF6",
+   "idx": [
+    3921
+   ],
+   "jp": "娘にだけは手を出さないでくれって{br}拝み倒しといたよ{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2C19",
+   "idx": [
+    3922
+   ],
+   "jp": "そしたら　また来週のレースで{br}選手を負けさせろって　言ってきたよ{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2968",
+   "idx": [
+    3923
+   ],
+   "jp": "白井選手です{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2C44",
+   "idx": [
+    3924
+   ],
+   "jp": "何ていう選手を?{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2C53",
+   "idx": [
+    3925
+   ],
+   "jp": "高田って言ってた{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2C62",
+   "idx": [
+    3926
+   ],
+   "jp": "ふ{dashL}{dashR}ん　高田選手・・・{br}彼が優勝するといいわね{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2C86",
+   "idx": [
+    3927
+   ],
+   "jp": "ああ　そうだね{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2C91",
+   "idx": [
+    3928
+   ],
+   "jp": "じゃあまた何かあったら連絡ちょうだい{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2CAA",
+   "idx": [
+    3929
+   ],
+   "jp": "わかった{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2976",
+   "idx": [
+    3930
+   ],
+   "jp": "そうですか　どうもありがとう!{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2989",
+   "idx": [
+    3931
+   ],
+   "jp": "やったあ{br}あいつら大損だ　ザマアミロ!{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F29A3",
+   "idx": [
+    3932
+   ],
+   "jp": "あいつだな{br}ア{dashL}{dashR}　ア{dashL}{dashR}　よし{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F29B8",
+   "idx": [
+    3933
+   ],
+   "jp": "もしもし　藤原だ{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F29C6",
+   "idx": [
+    3934
+   ],
+   "jp": "どういうことだ!{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F29D2",
+   "idx": [
+    3935
+   ],
+   "jp": "ああ　お前か・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2CB2",
+   "idx": [
+    3936
+   ],
+   "jp": "今日は例のレースがある日だ{br}もう　終わったかな{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2CD3",
+   "idx": [
+    3937
+   ],
+   "jp": "はい　ゼロヨン事務局です{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2DA1",
+   "idx": [
+    3938
+   ],
+   "jp": "もういい{br}貴様には　もう頼まん!{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2DB9",
+   "idx": [
+    3939
+   ],
+   "jp": "そんなこと言わずに{br}もう1度　もう1度だけ・・・{br}頼む!{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2DDF",
+   "idx": [
+    3940
+   ],
+   "jp": "これが最後だぞ{br}次は無いと思え{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2DF8",
+   "idx": [
+    3941
+   ],
+   "jp": "わかった{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2E00",
+   "idx": [
+    3942
+   ],
+   "jp": "来週のアイスコースに出場する{br}関って奴を負けさせろ{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2E25",
+   "idx": [
+    3943
+   ],
+   "jp": "もし　今度{br}そいつが優勝するようなことになったら{br}わかってるだろうな{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2E51",
+   "idx": [
+    3944
+   ],
+   "jp": "わ　わかった{br}今度こそうまくやる{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2E68",
+   "idx": [
+    3945
+   ],
+   "jp": "バ{dashL}{dashR}カ!{br}やんねえよ{dashL}{dashM}{dashR}だ!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2E7D",
+   "idx": [
+    3946
+   ],
+   "jp": "はい　高木探偵・・・{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2E8F",
+   "idx": [
+    3947
+   ],
+   "jp": "オレだよ　レイコさん{br}あいつから電話あったよ{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2CE6",
+   "idx": [
+    3948
+   ],
+   "jp": "今日の優勝者を教えてください{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2EAC",
+   "idx": [
+    3949
+   ],
+   "jp": "高田選手が優勝したもんだから{br}大変さ{br}あいつらの慌てぶりが目に浮かぶよ{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2EE0",
+   "idx": [
+    3950
+   ],
+   "jp": "でも　相当頭にきてるみたいだから{br}そろそろ用意しといた方がいいかも{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F0C",
+   "idx": [
+    3951
+   ],
+   "jp": "そうね{br}それで　次の指示はあったの?{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F26",
+   "idx": [
+    3952
+   ],
+   "jp": "ああ{br}なんとかって言ってたな{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F3A",
+   "idx": [
+    3953
+   ],
+   "jp": "誰を負けさせろって言ってたの?{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F50",
+   "idx": [
+    3954
+   ],
+   "jp": "ええっと　誰だっけ{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F5E",
+   "idx": [
+    3955
+   ],
+   "jp": "もう　しっかりしてよ!{br}ちゃんと思い出しなさいよ{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F7D",
+   "idx": [
+    3956
+   ],
+   "jp": "誰だっていいじゃん{br}どうせ何もしないんだから{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2F9A",
+   "idx": [
+    3957
+   ],
+   "jp": "それじゃ　困るのよ{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2FA8",
+   "idx": [
+    3958
+   ],
+   "jp": "何が?{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2CFE",
+   "idx": [
+    3959
+   ],
+   "jp": "高田選手です{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2FB0",
+   "idx": [
+    3960
+   ],
+   "jp": "そ　そのう　あれよ{br}優勝者がわかっても　奴らが{br}損したかどうか　わからないじゃないの{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2FE5",
+   "idx": [
+    3961
+   ],
+   "jp": "そうか・・・{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2FEF",
+   "idx": [
+    3962
+   ],
+   "jp": "ええっと{br}そうだ　確か関って言ってたな{br}関選手だ!{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3014",
+   "idx": [
+    3963
+   ],
+   "jp": "そう　関選手ね{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3022",
+   "idx": [
+    3964
+   ],
+   "jp": "ああ　間違いない{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3030",
+   "idx": [
+    3965
+   ],
+   "jp": "じゃあまた何かあったら{br}連絡ちょうだい　きっとよ{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3050",
+   "idx": [
+    3966
+   ],
+   "jp": "わかった{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2D0C",
+   "idx": [
+    3967
+   ],
+   "jp": "そうですか　どうもありがとう{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2D1E",
+   "idx": [
+    3968
+   ],
+   "jp": "い{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}やっほう!!{br}また　あいつら大損だ!{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2D3E",
+   "idx": [
+    3969
+   ],
+   "jp": "きたきた{br}ウ　ウン　ア{dashL}{dashR}　ア{dashL}{dashR}{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2D54",
+   "idx": [
+    3970
+   ],
+   "jp": "もしもし　藤原だ{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2D62",
+   "idx": [
+    3971
+   ],
+   "jp": "貴様　何やってんだ!{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F2D73",
+   "idx": [
+    3972
+   ],
+   "jp": "い　いや申し訳ない{br}もう1度だけ　チャンスをくれ{br}次こそきっとうまくやる{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3058",
+   "idx": [
+    3973
+   ],
+   "jp": "今日のレース結果を聞くか{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F306D",
+   "idx": [
+    3974
+   ],
+   "jp": "はい　ゼロヨン事務局です{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3155",
+   "idx": [
+    3975
+   ],
+   "jp": "お父さま!{br}助けて!!{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3167",
+   "idx": [
+    3976
+   ],
+   "jp": "や　やよい!{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3171",
+   "idx": [
+    3977
+   ],
+   "jp": "どうだ{br}娘を人貢にとられた感想は{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F318B",
+   "idx": [
+    3978
+   ],
+   "jp": "頼む{br}娘には手を出さないでくれ{br}お願いだ!{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F31AB",
+   "idx": [
+    3979
+   ],
+   "jp": "俺は約束は守るタチでね{br}次は無いと言ったハズだ!{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F31CF",
+   "idx": [
+    3980
+   ],
+   "jp": "頼む!{br}娘にだけは{br}娘にだけは手を出さないでくれ{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F31F2",
+   "idx": [
+    3981
+   ],
+   "jp": "何でもする　お願いだ!{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3203",
+   "idx": [
+    3982
+   ],
+   "jp": "今度　失敗してみろ!{br}お前の娘を{br}体じゅうアナだらけにしてやる!{next}{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3230",
+   "idx": [
+    3983
+   ],
+   "jp": "次はうまくやる{br}だから　娘には手を出さないでくれえ{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3252",
+   "idx": [
+    3984
+   ],
+   "jp": "来週のウェットコースに出場する{br}伊東だ　伊東を負けさせろ{br}失敗したら　わかってるな{next}{end}",
+   "en": "",
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3080",
+   "idx": [
+    3985
+   ],
+   "jp": "今日のレースの{br}優勝者を知りたいんですが{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F328C",
+   "idx": [
+    3986
+   ],
+   "jp": "わかった{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3294",
+   "idx": [
+    3987
+   ],
+   "jp": "今度はうちの電話か{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F32A5",
+   "idx": [
+    3988
+   ],
+   "jp": "はい　赤沢です{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F32B2",
+   "idx": [
+    3989
+   ],
+   "jp": "大変だ{br}やよいがいなくなった!{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F32C8",
+   "idx": [
+    3990
+   ],
+   "jp": "大輔か{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F32D1",
+   "idx": [
+    3991
+   ],
+   "jp": "やよいが　やよいが・・・{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F32E1",
+   "idx": [
+    3992
+   ],
+   "jp": "知ってるよ{br}まあ　落ち着け{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F32F6",
+   "idx": [
+    3993
+   ],
+   "jp": "落ち着けって　お前!{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3307",
+   "idx": [
+    3994
+   ],
+   "jp": "いいから　オレを信じろ{br}やよいちゃんは　きっと無事だ{br}オレが保証する{next}{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3334",
+   "idx": [
+    3995
+   ],
+   "jp": "何でそんなことが　わかるんだよ!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F309F",
+   "idx": [
+    3996
+   ],
+   "jp": "関選手です{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3349",
+   "idx": [
+    3997
+   ],
+   "jp": "作戦があるんだ{br}このオレに任せろ{br}今　お前が動き回ったら逆効果だ{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3379",
+   "idx": [
+    3998
+   ],
+   "jp": "それより親父さんどうしてる?{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F338D",
+   "idx": [
+    3999
+   ],
+   "jp": "親父はまだ{br}やよいがいなくなったことは知らない{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

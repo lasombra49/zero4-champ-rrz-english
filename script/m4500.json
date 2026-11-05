@@ -1,0 +1,115 @@
+{
+ "file": "m4500",
+ "segments": [
+  {
+   "id": "0F4A29",
+   "idx": [
+    4500
+   ],
+   "jp": "それにしても何だろ　賭博って・・・{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F47D2",
+   "idx": [
+    4501
+   ],
+   "jp": "まあ　そうケチケチすんなって{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F47E4",
+   "idx": [
+    4502
+   ],
+   "jp": "ん?　何だ?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F47EF",
+   "idx": [
+    4503
+   ],
+   "jp": "イヤッ!{br}やめてください{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F4800",
+   "idx": [
+    4504
+   ],
+   "jp": "てめえら{br}何やってんだ!{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F4812",
+   "idx": [
+    4505
+   ],
+   "jp": "なんだ　てめえ{br}正義の味方のつもり・・・{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F482F",
+   "idx": [
+    4506
+   ],
+   "jp": "ひぃ{dashL}{dashR}　ごめんなさいっ{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F483F",
+   "idx": [
+    4507
+   ],
+   "jp": "てめえら!{br}力づくで女の子をものにしようたあ{br}とんでもない野郎だ!{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E1632",
+   "idx": [
+    4508
+   ],
+   "jp": "よしわかった{br}もう一度　優勝すりゃいいんだな{br}そうすりゃチャンプに挑戦できんだな{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E81E4",
+   "idx": [
+    4509
+   ],
+   "jp": "もっと聞きますか?{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

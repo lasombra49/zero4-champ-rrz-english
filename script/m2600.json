@@ -1,0 +1,1084 @@
+{
+ "file": "m2600",
+ "segments": [
+  {
+   "id": "0C4EB1",
+   "idx": [
+    2600
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下1階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4ECD",
+   "idx": [
+    2601
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下3階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4EE9",
+   "idx": [
+    2602
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下2階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4F05",
+   "idx": [
+    2603
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下4階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4F21",
+   "idx": [
+    2604
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下5階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4F3D",
+   "idx": [
+    2605
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下6階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4F59",
+   "idx": [
+    2606
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下7階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4F75",
+   "idx": [
+    2607
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下8階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4F91",
+   "idx": [
+    2608
+   ],
+   "jp": "{sp4}　　　　　大惨寺の洞窟　地下9階{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4FAD",
+   "idx": [
+    2609
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下10階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4FC8",
+   "idx": [
+    2610
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下11階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4FE3",
+   "idx": [
+    2611
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下12階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C4FFE",
+   "idx": [
+    2612
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下13階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5019",
+   "idx": [
+    2613
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下14階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5034",
+   "idx": [
+    2614
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下15階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C504F",
+   "idx": [
+    2615
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下16階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C506A",
+   "idx": [
+    2616
+   ],
+   "jp": "　　　　　大惨寺の洞窟　地下17階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5085",
+   "idx": [
+    2617
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下3階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C50A0",
+   "idx": [
+    2618
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下7階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C50BB",
+   "idx": [
+    2619
+   ],
+   "jp": "　　　　　　　謎の洞窟　地下3階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C50D3",
+   "idx": [
+    2620
+   ],
+   "jp": "{sp4}　　　　ノーザン山の洞窟　地下1階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C50EE",
+   "idx": [
+    2621
+   ],
+   "jp": "{sp4}　　　　ノーザン山の洞窟　地下2階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5109",
+   "idx": [
+    2622
+   ],
+   "jp": "{sp4}　　　　ノーザン山の洞窟　地下3階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5124",
+   "idx": [
+    2623
+   ],
+   "jp": "　　　　　イーストウッドの洞窟　地下1階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C513F",
+   "idx": [
+    2624
+   ],
+   "jp": "　　　　　イーストウッドの洞窟　地下2階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C515A",
+   "idx": [
+    2625
+   ],
+   "jp": "　　　　　イーストウッドの洞窟　地下3階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5175",
+   "idx": [
+    2626
+   ],
+   "jp": "　　　　　　　謎の洞窟　地下1階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C518D",
+   "idx": [
+    2627
+   ],
+   "jp": "　　　　　　　謎の洞窟　地下2階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C51A5",
+   "idx": [
+    2628
+   ],
+   "jp": "　　　　　　　謎の洞窟　地下4階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C51BD",
+   "idx": [
+    2629
+   ],
+   "jp": "{sp4}　　　　　　絶壁の洞窟　地下1階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C51D8",
+   "idx": [
+    2630,
+    2631
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下2階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C51F3",
+   "idx": [
+    2632
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下6階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C520E",
+   "idx": [
+    2633
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下4階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5229",
+   "idx": [
+    2634
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下5階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5244",
+   "idx": [
+    2635
+   ],
+   "jp": "{sp4}　　　　　　　　僧院遺跡　1階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C525C",
+   "idx": [
+    2636
+   ],
+   "jp": "{sp4}　　　　　　　　僧院遺跡　2階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5274",
+   "idx": [
+    2637
+   ],
+   "jp": "{sp4}　　　　　　　　僧院遺跡　3階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C528C",
+   "idx": [
+    2638
+   ],
+   "jp": "{sp4}　　　　　　　　僧院遺跡　4階{endwait}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C52A4",
+   "idx": [
+    2639
+   ],
+   "jp": "{sp4}　　　　　　砂漠の洞窟　地下1階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C52BF",
+   "idx": [
+    2640
+   ],
+   "jp": "　　　　　イーストウッドの洞窟　地下4階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C52DA",
+   "idx": [
+    2641
+   ],
+   "jp": "{sp4}　　　　　　絶対者の塔　地下1階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C52F5",
+   "idx": [
+    2642
+   ],
+   "jp": "{sp4}{sp6}　　　　　　絶対者の塔　小部屋{endwait}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5311",
+   "idx": [
+    2643
+   ],
+   "jp": "{sp4}　　　　　　絶対者の塔　地下2階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C532C",
+   "idx": [
+    2644
+   ],
+   "jp": "{sp4}　　　　　　絶対者の塔　地下3階{endwait}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5347",
+   "idx": [
+    2645
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　1階{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5361",
+   "idx": [
+    2646
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　2階{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C537B",
+   "idx": [
+    2647
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　3階{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5395",
+   "idx": [
+    2648
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　4階{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C53AF",
+   "idx": [
+    2649
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　5階{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C53C9",
+   "idx": [
+    2650
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　時空の狭間　1層{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C53E3",
+   "idx": [
+    2651
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　時空の狭間　2層{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C53FD",
+   "idx": [
+    2652
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　時空の狭間　3層{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5417",
+   "idx": [
+    2653
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　時空の狭間　4層{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5431",
+   "idx": [
+    2654
+   ],
+   "jp": "{sp4}{sp6}　　　　　　　時空の狭間　5層{endwait}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E0083",
+   "idx": [
+    2656
+   ],
+   "jp": "うーん　高いなあ・・・{br}よし　値切ってやる{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E00A0",
+   "idx": [
+    2657
+   ],
+   "jp": "いくら　まけさせようかな{br}{br}{nowait}　　　　　　　　　　万円{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E00C2",
+   "idx": [
+    2658
+   ],
+   "jp": "{clear}じゃあさ{br}{num}万円くらいまけてよ{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E00DB",
+   "idx": [
+    2659
+   ],
+   "jp": "えっ　{num}万円ですか{br}・・・・・・・・{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E00F3",
+   "idx": [
+    2660
+   ],
+   "jp": "{clear}わかりました{br}{num}万円　値引かせていただきます{br}これで買っていただけますね{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E0125",
+   "idx": [
+    2661
+   ],
+   "jp": "うん　買わせてもらうよ{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E0135",
+   "idx": [
+    2662
+   ],
+   "jp": "{clear}それはちょっと無理です・・・{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E014B",
+   "idx": [
+    2663
+   ],
+   "jp": "そう{next}ちょっと欲ばりすぎたかな{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E0160",
+   "idx": [
+    2664
+   ],
+   "jp": "では　{num}万円{br}お値引きさせていただきます{next}これで何とか{br}買っていただけないでしょうか{next}{end}",
+   "en": "",
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E0198",
+   "idx": [
+    2665
+   ],
+   "jp": "うーん{br}しょうがない{br}それでいいや{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CD59D",
+   "idx": [
+    2666
+   ],
+   "jp": "おお　{hero}{br}まさか　お主に助けられるとはな・・{wait}{br}あの牛鬼には　ワシも苦戦しておったのじゃ{page}この短期間に　よくぞここまで強くなったものじゃ{br}ワシを追い越すのも時間の問題じゃろう{page}お主なら　これを使うことができるかもしれん{br}「免許皆伝の書」じゃ　受け取るがよい{page}これがあれば　忍者に転職することができる{br}むろん　すべてのパラメータが{br}基準を満たしていればの話じゃが・・・{page}では　さらばじゃ{br}さゆり殿に　よろしくな{next}{end}",
+   "en": "",
+   "max": 255,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A4D",
+   "idx": [
+    2667
+   ],
+   "jp": "　出　発{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A55",
+   "idx": [
+    2668
+   ],
+   "jp": "仲間選択{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A5F",
+   "idx": [
+    2669
+   ],
+   "jp": "仲間作成{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A69",
+   "idx": [
+    2670
+   ],
+   "jp": "　装　備{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A71",
+   "idx": [
+    2671
+   ],
+   "jp": "{sp4}ステータス{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A7A",
+   "idx": [
+    2672
+   ],
+   "jp": "　転　職{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A82",
+   "idx": [
+    2673
+   ],
+   "jp": "仲間削除{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1826",
+   "idx": [
+    2674
+   ],
+   "jp": "　　　　　　　　　　　　　Lv　　　　Ex{br}　{sp4}H　P{sp4}　　{sp4}M　P{sp4}　　攻　撃　　防　御　　機　動{end}",
+   "en": "",
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1865",
+   "idx": [
+    2675
+   ],
+   "jp": "{sub58}と　{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C186B",
+   "idx": [
+    2676
+   ],
+   "jp": "{sub58}で出発します{br}　いいですか?{nowait}{br}{col24}　　　　はい　　　　いいえ{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1893",
+   "idx": [
+    2677
+   ],
+   "jp": "{sub58}を削除します　いいですか?{nowait}{br}{col24}　　　　はい　　　　いいえ{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C18B9",
+   "idx": [
+    2678
+   ],
+   "jp": "性別を決めてください{nowait}{br}{col24}　　　　男　　　　　　女{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C18DC",
+   "idx": [
+    2679
+   ],
+   "jp": "　　　　　　　　　　　　　Lv　　　　Ex　　　　　　　　　{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C18FC",
+   "idx": [
+    2680
+   ],
+   "jp": "　HP　　　　　　　　　　　　　　　　　　　　　{sp4}Lv{br}　MP　　　　　　　　　　　　　　　　　　　　　{sp4}Lv{br}　力　　　　　　　　{sp4}攻撃　　　　　　　　　　{sp4}Lv{br}{sp4}体力　　　　　　　{sp4}防御　　　　　　　　　　{sp4}Lv{br}すばやさ　　　　　　　機動　　　　　　　　　　{sp4}Lv{br}{sp4}装備　　　　　　　　　　　　　　　　　　　　　Lv{br}{sp4}会心{brhalf}　　　　　　　　　　　　　　　　{sp6}右手:　　　　　　　　　{brhalf}{sp4}妖力{brhalf}　　　　　　　　　　　　　　　　{sp6}左手:{brhalf}{sp4}法力{brhalf}　　　　　　　　　　　　　　　　　{sp4}体{sp6}:{br}ボーナスポイント　　　　　　　　　{sp4}頭{sp6}:{end}",
+   "en": "",
+   "max": 325,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A41",
+   "idx": [
+    2681
+   ],
+   "jp": "{sub58}㊚{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A47",
+   "idx": [
+    2682
+   ],
+   "jp": "{sub58}㊛{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3C7E",
+   "idx": [
+    2683
+   ],
+   "jp": "おっ　「練馬オート」か{br}チューニングショップみたいだな{br}ちょっと　行ってみよう{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3CAE",
+   "idx": [
+    2684
+   ],
+   "jp": "こんちは{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3CB6",
+   "idx": [
+    2685
+   ],
+   "jp": "なんじゃ　何か用か{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3CC5",
+   "idx": [
+    2686
+   ],
+   "jp": "あのさ　ここチューニングショップでしょ{br}ゼロヨンのチューンできる?{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3CEB",
+   "idx": [
+    2687
+   ],
+   "jp": "できるかじゃと?{br}貴様　人をバカにしとるのか!{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3D0A",
+   "idx": [
+    2688
+   ],
+   "jp": "いや　別にバカにしてる訳じゃ・・・{page}ただ　オレがやってもらいたいのは{br}ウエットコースっていう{br}ちょっと特殊な奴だから・・・{next}{end}",
+   "en": "",
+   "max": 73,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3D53",
+   "idx": [
+    2689
+   ],
+   "jp": "なに!　ウエットコースだあ{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3D64",
+   "idx": [
+    2690
+   ],
+   "jp": "やっぱり　知らねえんだな{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3D75",
+   "idx": [
+    2691
+   ],
+   "jp": "いいかい　ウエットコースってのはね{br}ぬれた路面でやるゼロヨンで{br}グリップ力が低いため{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3DA9",
+   "idx": [
+    2692
+   ],
+   "jp": "そんなことは　わかっとる!!{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3DBB",
+   "idx": [
+    2693
+   ],
+   "jp": "そんなに　いちいちどなんなくても・・・{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3DD2",
+   "idx": [
+    2694
+   ],
+   "jp": "声がでかいのは生まれつきじゃ!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3DE7",
+   "idx": [
+    2695
+   ],
+   "jp": "でもまあ　知ってるのなら話は早い{br}オレの車　チューンしてくれよ{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3E0F",
+   "idx": [
+    2696
+   ],
+   "jp": "いやじゃ{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3E17",
+   "idx": [
+    2697
+   ],
+   "jp": "え?{next}{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3E1D",
+   "idx": [
+    2698
+   ],
+   "jp": "いやじゃと　言ったんじゃ{br}お前のような奴の車は{br}チューンしてやらん!{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E3E49",
+   "idx": [
+    2699
+   ],
+   "jp": "じじい　人が下手に出てりゃ{br}調子に乗りやがって!{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

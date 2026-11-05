@@ -1,0 +1,1105 @@
+{
+ "file": "m0800",
+ "segments": [
+  {
+   "id": "0C1AFF",
+   "idx": [
+    800
+   ],
+   "jp": "チンタオさん{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B07",
+   "idx": [
+    801
+   ],
+   "jp": "ジャック{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B0D",
+   "idx": [
+    802
+   ],
+   "jp": "牛頭{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B13",
+   "idx": [
+    803
+   ],
+   "jp": "馬頭{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B19",
+   "idx": [
+    804
+   ],
+   "jp": "鉄壁マン{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B21",
+   "idx": [
+    805
+   ],
+   "jp": "特攻隊長{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B2B",
+   "idx": [
+    806
+   ],
+   "jp": "三代目総長{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B37",
+   "idx": [
+    807
+   ],
+   "jp": "えーぶい{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B3D",
+   "idx": [
+    808
+   ],
+   "jp": "銀の王様{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B46",
+   "idx": [
+    809
+   ],
+   "jp": "青龍{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B4C",
+   "idx": [
+    810
+   ],
+   "jp": "泥田坊{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B54",
+   "idx": [
+    811
+   ],
+   "jp": "青大将{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B5C",
+   "idx": [
+    812
+   ],
+   "jp": "意地悪ばばあ{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B67",
+   "idx": [
+    813
+   ],
+   "jp": "赤バニー{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B6E",
+   "idx": [
+    814
+   ],
+   "jp": "ガマの油売り{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B78",
+   "idx": [
+    815
+   ],
+   "jp": "ウネラー{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B7E",
+   "idx": [
+    816
+   ],
+   "jp": "人面ぐも{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B86",
+   "idx": [
+    817
+   ],
+   "jp": "バクザーン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B8D",
+   "idx": [
+    818
+   ],
+   "jp": "ムウ{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B91",
+   "idx": [
+    819
+   ],
+   "jp": "トレント{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B97",
+   "idx": [
+    820
+   ],
+   "jp": "赤尻{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1B9D",
+   "idx": [
+    821
+   ],
+   "jp": "バリアマン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BA4",
+   "idx": [
+    822
+   ],
+   "jp": "千年樹{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BAC",
+   "idx": [
+    823
+   ],
+   "jp": "サンドマン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BB3",
+   "idx": [
+    824
+   ],
+   "jp": "鬼ぐも{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BB9",
+   "idx": [
+    825
+   ],
+   "jp": "なまけもの{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BC0",
+   "idx": [
+    826
+   ],
+   "jp": "毒沼坊{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BC8",
+   "idx": [
+    827
+   ],
+   "jp": "ホワイトスラグ{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BD1",
+   "idx": [
+    828
+   ],
+   "jp": "ぢょそーまにあ{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BDA",
+   "idx": [
+    829
+   ],
+   "jp": "青アジャ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BE1",
+   "idx": [
+    830
+   ],
+   "jp": "氷龍{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BE7",
+   "idx": [
+    831
+   ],
+   "jp": "黒尻{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BED",
+   "idx": [
+    832
+   ],
+   "jp": "不知火{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BF5",
+   "idx": [
+    833
+   ],
+   "jp": "しゅう{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1BFA",
+   "idx": [
+    834
+   ],
+   "jp": "ホタテマン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C01",
+   "idx": [
+    835
+   ],
+   "jp": "イソギン{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C07",
+   "idx": [
+    836
+   ],
+   "jp": "桃ナース{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C0E",
+   "idx": [
+    837
+   ],
+   "jp": "鉄人{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C14",
+   "idx": [
+    838
+   ],
+   "jp": "お墟さん{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C1B",
+   "idx": [
+    839
+   ],
+   "jp": "ミノタウロス{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C23",
+   "idx": [
+    840
+   ],
+   "jp": "夜叉{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C29",
+   "idx": [
+    841
+   ],
+   "jp": "灼熱蛙{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C31",
+   "idx": [
+    842
+   ],
+   "jp": "黄尻{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C37",
+   "idx": [
+    843
+   ],
+   "jp": "ダークブライド{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C40",
+   "idx": [
+    844
+   ],
+   "jp": "とちじ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C45",
+   "idx": [
+    845
+   ],
+   "jp": "三冠馬{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C4D",
+   "idx": [
+    846
+   ],
+   "jp": "クーザ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C52",
+   "idx": [
+    847
+   ],
+   "jp": "桃バニー{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C59",
+   "idx": [
+    848
+   ],
+   "jp": "赤夜叉{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C61",
+   "idx": [
+    849
+   ],
+   "jp": "ブラックスラグ{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C6A",
+   "idx": [
+    850
+   ],
+   "jp": "白ナース{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C71",
+   "idx": [
+    851
+   ],
+   "jp": "アガースラ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C78",
+   "idx": [
+    852
+   ],
+   "jp": "雷牛鬼{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C80",
+   "idx": [
+    853
+   ],
+   "jp": "炎龍{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C86",
+   "idx": [
+    854
+   ],
+   "jp": "ブリトラ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C8C",
+   "idx": [
+    855
+   ],
+   "jp": "金の王様{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C95",
+   "idx": [
+    856
+   ],
+   "jp": "鉄人2号{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1C9E",
+   "idx": [
+    857
+   ],
+   "jp": "パール兄弟{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CA7",
+   "idx": [
+    858
+   ],
+   "jp": "パンプキンマン{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CB0",
+   "idx": [
+    859
+   ],
+   "jp": "いてまえ牛{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CB8",
+   "idx": [
+    860
+   ],
+   "jp": "けうけげん{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CBF",
+   "idx": [
+    861
+   ],
+   "jp": "ウィスプ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CC5",
+   "idx": [
+    862
+   ],
+   "jp": "ダルマガウ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CCC",
+   "idx": [
+    863
+   ],
+   "jp": "白夜叉{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CD4",
+   "idx": [
+    864
+   ],
+   "jp": "牛魔オックス{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CDE",
+   "idx": [
+    865
+   ],
+   "jp": "キョンシー{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CE5",
+   "idx": [
+    866
+   ],
+   "jp": "青ナース{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CEC",
+   "idx": [
+    867
+   ],
+   "jp": "パールの王様{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1CF6",
+   "idx": [
+    868
+   ],
+   "jp": "長老なまけもの{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D01",
+   "idx": [
+    869
+   ],
+   "jp": "メサイジャ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D08",
+   "idx": [
+    870
+   ],
+   "jp": "ダルマガウ2{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D10",
+   "idx": [
+    871
+   ],
+   "jp": "闇の五将{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D19",
+   "idx": [
+    872
+   ],
+   "jp": "闇の五将{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D22",
+   "idx": [
+    873
+   ],
+   "jp": "闇の五将{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D2B",
+   "idx": [
+    874
+   ],
+   "jp": "封魔人{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D33",
+   "idx": [
+    875
+   ],
+   "jp": "メタルブライド{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D3C",
+   "idx": [
+    876
+   ],
+   "jp": "キングシェフ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D44",
+   "idx": [
+    877
+   ],
+   "jp": "ダルマガウ3{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D4C",
+   "idx": [
+    878
+   ],
+   "jp": "ヒドラ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D51",
+   "idx": [
+    879
+   ],
+   "jp": "闇の五将{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D5A",
+   "idx": [
+    880
+   ],
+   "jp": "妖魔人{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D62",
+   "idx": [
+    881
+   ],
+   "jp": "絶対者{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D6A",
+   "idx": [
+    882
+   ],
+   "jp": "ラーヴァナ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D71",
+   "idx": [
+    883
+   ],
+   "jp": "ブート{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D76",
+   "idx": [
+    884
+   ],
+   "jp": "プレタ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D7B",
+   "idx": [
+    885
+   ],
+   "jp": "ジャラー{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D81",
+   "idx": [
+    886
+   ],
+   "jp": "偽絶対者{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D8B",
+   "idx": [
+    887
+   ],
+   "jp": "マサーン{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D91",
+   "idx": [
+    888
+   ],
+   "jp": "ドーント{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D97",
+   "idx": [
+    889
+   ],
+   "jp": "メーガナーダ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1D9F",
+   "idx": [
+    890
+   ],
+   "jp": "チュレル{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DA5",
+   "idx": [
+    891
+   ],
+   "jp": "アーリマン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DAC",
+   "idx": [
+    892
+   ],
+   "jp": "アーリマン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DB3",
+   "idx": [
+    893
+   ],
+   "jp": "七冠馬{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DBB",
+   "idx": [
+    894
+   ],
+   "jp": "死埋樹{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DC3",
+   "idx": [
+    895
+   ],
+   "jp": "オレンジャ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DCA",
+   "idx": [
+    896
+   ],
+   "jp": "かぼちゃ仮面{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DD4",
+   "idx": [
+    897
+   ],
+   "jp": "ジバッカ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DDA",
+   "idx": [
+    898
+   ],
+   "jp": "フーグ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1DDF",
+   "idx": [
+    899
+   ],
+   "jp": "八岐大蛇{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

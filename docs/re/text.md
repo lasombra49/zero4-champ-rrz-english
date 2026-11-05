@@ -35,8 +35,14 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
 - **$CF:4A41** (file 0x0F4A41): 3-byte entries `lo hi bank`, ~4510 of them (to file ~0x0F7F1B; exact end still to
   confirm from the code's maximum index). Read by the event opcode at $E1:3B87 (`LDA [$00],y` = byte index
   into the table, next word -> $06B4 = speaker/portrait; box at x $44, y $A9) and by control code 19.
-- 4227 distinct targets, all decode cleanly; 306,558 bytes of Japanese (RR had ~76 KB) in banks $CC, $CD, $CE, $CF.
-  1338 distinct kanji used.
+- Exactly 4510 entries: entry 4510 would point into bank $80 (code). Entries 3508/3509 point at 0xFF padding
+  ($CE:F770): unused. 93 entries point into the middle of a longer message (fall-through pages).
+- 4226 distinct targets + 2 orphan messages no entry reaches ($CC:97BE, $CC:D378; tools/re/textscan.py) =
+  4228 segments in 6 contiguous regions, 207,006 bytes (RR had ~76 KB): `tools/inventory.py`. Other gaps:
+  4 bytes at $CC:E71B (kanji fragment) and a debug label 大作イベントメッセージ at $CE:7E9D. 1338 distinct kanji.
+- The table also holds menus (セーブ/ロード, 車を買う/売る, yes/no prompts), car names and car descriptions, and
+  placeholder entries "だみーメッセージ". A whole-ROM scan found no other text in the script encoding;
+  text drawn as graphics is a separate survey (docs/re/graphics.md, to write).
 - Opening scene: $CD:F76E onward (file 0x0DF76E). Other story text at $CC:5900 (file 0x0C5900; Sasuke scene).
 - Since every pointer is 24-bit, English can be relocated anywhere (3 MB ROM; HiROM can grow to 4 MB).
 

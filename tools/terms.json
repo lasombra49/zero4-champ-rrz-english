@@ -13,8 +13,8 @@
   "\\bdrift king\\b": "anachronistic title",
   " / ": "review_dump.py shows {br} as ' / ': write {br}, never a literal slash-with-spaces"
  },
- "allow": ["017248"],
- "_allow": "ids checked by hand: 017248 says 'race' for ゼロヨン in a run of Zero-Yon lines",
+ "allow": [],
+ "_allow": "segment ids checked by hand where a rule misfires (carried over from RR, which had one such id)",
  "require": {
   "フライング": ["false start", "jump(ed|ing)? the (light|start)"],
   "ゼロヨン": ["Zero-Yon", "drag"],

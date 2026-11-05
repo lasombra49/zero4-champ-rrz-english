@@ -1,52 +1,58 @@
-"""Text lint over every translated segment: encodable, splices match, fits its box (tools/textfit.py).
-Run by tools/check.py (pre-commit). Exit 1 on any problem."""
+"""Text lint over every translated segment in script/ (run by tools/check.py, the pre-commit check). Exit 1 on any
+problem. Box widths are not checked yet: that needs the English font and box sizes (engine spike, phase 5).
+
+Checks per segment with English:
+- no Japanese left in the English (kana, kanji, full-width forms), and no {kNNN} placeholders;
+- the control codes the game acts on are kept, in the same order: {hero} {num} {num32} {snum} {sub58} {subtab}
+  (inserted text), {page} {page7} {next} {wait} {endwait} {end} (page flow) and {nowait} (menu prompt);
+- period/terminology rules from tools/terms.json (reasons in docs/style-reference.md).
+"""
 import json
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-import textfit  # noqa: E402
+KEEP = ("hero", "num", "num32", "snum", "sub58", "subtab", "page", "page7", "next", "wait", "endwait", "end", "nowait")
+JAPANESE = re.compile(r"[　-ヿ一-鿿＀-￯]")
 
 
-def splices(s):
-    return re.findall(r"\{(c0[56])\}", s)
+def kept(s):
+    return [t for t in re.findall(r"\{(\w+)\}", s) if t in KEEP]
 
 
 def term_problems(jp, en, rules):
-    """Period/terminology rules from tools/terms.json (reasons in docs/style-reference.md)."""
     out = [f"term: '{m.group(0)}' ({why})" for rx, why in rules["banned"].items() for m in [re.search(rx, en, re.I)] if m]
     out += [f"term: JP has {k}, English needs one of {opts}" for k, opts in rules["require"].items()
             if k in jp and not any(re.search(o, en, re.I) for o in opts)]
     return out
 
 
+def problems(seg, rules):
+    jp, en = seg["jp"], seg["en"]
+    out = []
+    if JAPANESE.search(en):
+        out.append(f"Japanese left: {JAPANESE.findall(en)[:5]}")
+    if re.search(r"\{k[0-9A-F]{3}\}", en):
+        out.append("kanji placeholder {kNNN} in English")
+    if kept(jp) != kept(en):
+        out.append(f"control codes differ: jp {kept(jp)} en {kept(en)}")
+    if seg["id"] not in rules.get("allow", []):
+        out += term_problems(jp, en, rules)
+    return out
+
+
 def main():
     rules = json.loads((ROOT / "tools" / "terms.json").read_text(encoding="utf-8"))
-    allow = set(rules.get("allow", []))
     bad = n = 0
     for f in sorted((ROOT / "script").glob("*.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
-        prof, _ = textfit.profile(d["table"], d["kind"], d["segments"])
-        for s in d["segments"]:
-            if not s.get("en"):
+        for seg in json.loads(f.read_text(encoding="utf-8"))["segments"]:
+            if not seg.get("en"):
                 continue
             n += 1
-            probs = []
-            if splices(s["en"]) != splices(s["jp"]):
-                probs.append("splices differ from JP")
-            if s["id"] not in allow:
-                probs += term_problems(s["jp"], s["en"], rules)
-            try:
-                text, p = textfit.fit_segment(s, prof)
-                probs += p
-                textfit.table().encode(text)
-            except ValueError as e:
-                probs.append(str(e))
-            for p in probs:
+            for p in problems(seg, rules):
+                print(f"{f.stem} {seg['id']}: {p}")
                 bad += 1
-                print(f"{d['table']} {s['id']}: {p}")
     print(f"lint: {n} translated segments, {bad} problems")
     sys.exit(1 if bad else 0)
 

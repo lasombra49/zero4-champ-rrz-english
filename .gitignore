@@ -11,6 +11,8 @@ tools/*/
 !tools/lua/
 !tools/re/
 !tools/emu-config/
+!tools/hooks/
+!tools/rr/
 *.sfc
 *.smc
 *.gba

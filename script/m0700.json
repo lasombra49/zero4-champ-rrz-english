@@ -1,0 +1,1095 @@
+{
+ "file": "m0700",
+ "segments": [
+  {
+   "id": "0E01D0",
+   "idx": [
+    700,
+    701
+   ],
+   "jp": "{clear}車を選んでください{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E01DF",
+   "idx": [
+    702
+   ],
+   "jp": "{clear}{nowait}{col24}　　　　　　　　車を買う{br}{br}　　　　　　　　車を売る{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8707",
+   "idx": [
+    703
+   ],
+   "jp": "勝った・・・{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8712",
+   "idx": [
+    704
+   ],
+   "jp": "おい　やったな!{br}{hero}　勝ったんだぞ!!{br}日本一だ!!!{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8803",
+   "idx": [
+    705
+   ],
+   "jp": "そうか　チャンプのだよね・・・{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8816",
+   "idx": [
+    706
+   ],
+   "jp": "ガンさんは　君の応援に来たんだよ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E882E",
+   "idx": [
+    707
+   ],
+   "jp": "違うぞ{br}ワシャ　自分のチューンした車を{br}見に来たのじゃ{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8855",
+   "idx": [
+    708
+   ],
+   "jp": "どっちでも　うれしいよ{br}ありがとう{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E886B",
+   "idx": [
+    709
+   ],
+   "jp": "でも　ガンさんは　なぜ{br}急にオレの車をチューンしてくれるように{br}なったんだい?{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E889A",
+   "idx": [
+    710
+   ],
+   "jp": "それはな{br}こいつに頼まれたんじゃ{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E88B0",
+   "idx": [
+    711
+   ],
+   "jp": "えっ?{br}チャンプに!?{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E88C0",
+   "idx": [
+    712
+   ],
+   "jp": "そうじゃ{br}見どころのある奴じゃから{br}チューンしてやって欲しいと・・・{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E88EB",
+   "idx": [
+    713
+   ],
+   "jp": "ワシャ　生意気な奴は{br}嫌いじゃったんじゃがのう{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E890C",
+   "idx": [
+    714
+   ],
+   "jp": "よく言うよ{br}今どき　めずらしく骨のある奴じゃ{br}なんて言ってたくせに{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8738",
+   "idx": [
+    715
+   ],
+   "jp": "わかってる・・・{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8938",
+   "idx": [
+    716
+   ],
+   "jp": "・・・・・そうだったのか{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8948",
+   "idx": [
+    717
+   ],
+   "jp": "チャンプ・・・{br}オレ　あんたのこと誤解してたよ{br}ゴメン{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E896B",
+   "idx": [
+    718
+   ],
+   "jp": "謝ることなんてないさ{br}別に　君のためにやったことじゃない{br}自分の為にやったんだ{next}{end}",
+   "en": "",
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E899E",
+   "idx": [
+    719
+   ],
+   "jp": "自分の為に?{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E89AB",
+   "idx": [
+    720
+   ],
+   "jp": "そうさ{br}速い奴がいなくちゃ{br}レースやってても　つまんないだろ{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E89D1",
+   "idx": [
+    721
+   ],
+   "jp": "強敵がいるからこそ{br}燃えることができるんだ{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E89EE",
+   "idx": [
+    722
+   ],
+   "jp": "強敵がいるから燃える・・・{br}そうか・・・{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8A0A",
+   "idx": [
+    723
+   ],
+   "jp": "でも　オレ・・・{br}今回　優勝できたのは{br}ガンさんのおかげだし・・・{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8A35",
+   "idx": [
+    724
+   ],
+   "jp": "何言ってんだよ{br}オレの車だって{br}ガンさんに　チューンしてもらってるぜ{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8A60",
+   "idx": [
+    725
+   ],
+   "jp": "え　そうなの?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8744",
+   "idx": [
+    726
+   ],
+   "jp": "本当に　わかっているのか?{br}ハハーン　あんまりうれしいもんで{br}気が動転してるな{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8A6B",
+   "idx": [
+    727
+   ],
+   "jp": "ああ{br}オレの車は　昔っから{br}ガンさんに　チューンしてもらってるんだ{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8A94",
+   "idx": [
+    728
+   ],
+   "jp": "自分で全部やってるんじゃあ・・・{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8AAC",
+   "idx": [
+    729
+   ],
+   "jp": "だいたいは自分でやるけど{br}最後の調整は{br}ガンさんに　やってもらってるよ{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8ADB",
+   "idx": [
+    730
+   ],
+   "jp": "オレ達は　ドライバーだろ{br}チューンもできるにこしたことはないけど{br}基本的には最高の走りをすればいい{next}{end}",
+   "en": "",
+   "max": 62,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8B19",
+   "idx": [
+    731
+   ],
+   "jp": "でも　オレ{br}スーパーEFI使ってるから・・・{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8B35",
+   "idx": [
+    732
+   ],
+   "jp": "なんだって?{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8B3F",
+   "idx": [
+    733
+   ],
+   "jp": "スーパーEFIっていう{br}すごいパーツ　つけてるんだ{br}だから　オレの方が有利なんだ{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8B70",
+   "idx": [
+    734
+   ],
+   "jp": "ハッハッハ{br}そんなの　オレもつけてるよ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8B88",
+   "idx": [
+    735
+   ],
+   "jp": "え?{br}だって　藤春商会のおやじが開発した{br}世界初のパーツなのに・・・{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8BB9",
+   "idx": [
+    736
+   ],
+   "jp": "なに言ってんだよ{br}あれは　まゆみちゃんが作ったんだぜ{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8776",
+   "idx": [
+    737
+   ],
+   "jp": "そんなんじゃないよ・・・{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8BDA",
+   "idx": [
+    738
+   ],
+   "jp": "え???{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8BE2",
+   "idx": [
+    739
+   ],
+   "jp": "何も知らないのかい?{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8BF2",
+   "idx": [
+    740
+   ],
+   "jp": "あのスーパーEFIは{br}まゆみちゃんが　君の為に作ったんだ{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8C16",
+   "idx": [
+    741
+   ],
+   "jp": "君が初めてチャンプになったとき{br}あのパーツをつけてたんだよ{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8C3A",
+   "idx": [
+    742
+   ],
+   "jp": "あの時は　まだ試作段階だったから{br}まゆみちゃんが付きっきりじゃないと{br}セッティングできなかったけど{next}{end}",
+   "en": "",
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8C77",
+   "idx": [
+    743
+   ],
+   "jp": "今は　誰にでもできるようになったんだ{br}オレや君にでもね{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8C9A",
+   "idx": [
+    744
+   ],
+   "jp": "でも　なんで　まゆみは・・・{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8CAC",
+   "idx": [
+    745
+   ],
+   "jp": "まゆみちゃんはね{br}君に　真のチャンプに{br}なってもらいたかったんだ{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8CD4",
+   "idx": [
+    746
+   ],
+   "jp": "だから　チャンプになり慢心した{br}君の態度を見て　腹を立てたのさ{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8D00",
+   "idx": [
+    747
+   ],
+   "jp": "そうだったのか・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8786",
+   "idx": [
+    748
+   ],
+   "jp": "どうしたんだよ{br}チャンプに勝ったんだぞ{br}うれしくないのか!?{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8D0E",
+   "idx": [
+    749
+   ],
+   "jp": "そして　オレのところに{br}完成した　スーパーEFIを持って{br}やって来たんだ{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8D3C",
+   "idx": [
+    750
+   ],
+   "jp": "君のハナをあかしてやってくれってね{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8D52",
+   "idx": [
+    751
+   ],
+   "jp": "スーパーEFIをつけた後{br}オレのタイムは飛躍的に上がった{br}もう　誰にも負ける気はしなかった{next}{end}",
+   "en": "",
+   "max": 59,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8D8D",
+   "idx": [
+    752
+   ],
+   "jp": "そのオレを　君は破ったんだぜ{br}同じ条件で　このオレに勝ったんだ{br}自慢していい{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8DC1",
+   "idx": [
+    753
+   ],
+   "jp": "そうか　そうだったのか・・・{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8DD3",
+   "idx": [
+    754
+   ],
+   "jp": "イヤッホ・・・{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8DDE",
+   "idx": [
+    755
+   ],
+   "jp": "ただし!{br}いつまでもチャンプでいられると{br}思わない方がいいぜ{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8E04",
+   "idx": [
+    756
+   ],
+   "jp": "今度は　オレがチャレンジャーだ{br}君をブチ抜いてやる!{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8E27",
+   "idx": [
+    757
+   ],
+   "jp": "えっ　チャンプまだゼロヨンやるの?{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8E3C",
+   "idx": [
+    758
+   ],
+   "jp": "あたり前だ{br}オレは　まだ22だぜ{br}引退するような歳じゃない{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E87AB",
+   "idx": [
+    759
+   ],
+   "jp": "いや{br}うれしいには　うれしいんだが・・・{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8E63",
+   "idx": [
+    760
+   ],
+   "jp": "まだ22なの?{br}もっと上かと思ってた{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8E7C",
+   "idx": [
+    761
+   ],
+   "jp": "オレだけじゃないぜ{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8E89",
+   "idx": [
+    762
+   ],
+   "jp": "ゼロヨンやってる全ての奴らが{br}君を倒しに　やってくるんだ{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8EAE",
+   "idx": [
+    763
+   ],
+   "jp": "チャンプの座を守り抜くことが{br}いかに大変か　思い知るぜ{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8ED5",
+   "idx": [
+    764
+   ],
+   "jp": "・・・ウカウカしてられないな{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8EE7",
+   "idx": [
+    765
+   ],
+   "jp": "今日のところは　君の勝ちだ{br}早く表彰台に登るといい{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F0E",
+   "idx": [
+    766
+   ],
+   "jp": "ありがとう!{br}オレ　頑張るよ!!{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E87C4",
+   "idx": [
+    767
+   ],
+   "jp": "なんだよ{br}ハッキリしない奴だな{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E87D9",
+   "idx": [
+    768
+   ],
+   "jp": "{hero}{br}いい走りじゃったぞ{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E87EB",
+   "idx": [
+    769
+   ],
+   "jp": "ガンさん{br}応援に来てくれたの!?{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F25",
+   "idx": [
+    770
+   ],
+   "jp": "ま　まゆみ!{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F2F",
+   "idx": [
+    771
+   ],
+   "jp": "おめでとう!{br}カッコよかったよ{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FCD",
+   "idx": [
+    772
+   ],
+   "jp": "{hero}君!{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FD6",
+   "idx": [
+    773
+   ],
+   "jp": "なんだい?{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FDF",
+   "idx": [
+    774
+   ],
+   "jp": "だ{dashL}{dashM}{dashM}{dashR}い好きっ!{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F82",
+   "idx": [
+    775
+   ],
+   "jp": "ううん{br}とっても変わった{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F43",
+   "idx": [
+    776
+   ],
+   "jp": "・・・・・・・・・・{br}いろいろ　ありがとう{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F5D",
+   "idx": [
+    777
+   ],
+   "jp": "{hero}君　変わったね{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F6C",
+   "idx": [
+    778
+   ],
+   "jp": "オレが?{br}別に　変わってないよ{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8F94",
+   "idx": [
+    779
+   ],
+   "jp": "そうかなあ・・・{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FA0",
+   "idx": [
+    780
+   ],
+   "jp": "{hero}君{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FA8",
+   "idx": [
+    781
+   ],
+   "jp": "ん?{next}{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FAE",
+   "idx": [
+    782
+   ],
+   "jp": "{hero}君　{hero}君{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E8FBB",
+   "idx": [
+    783
+   ],
+   "jp": "何だよ{br}ヘンな奴だなあ{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A8C",
+   "idx": [
+    784
+   ],
+   "jp": "土転び{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A93",
+   "idx": [
+    785
+   ],
+   "jp": "ちみ{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A97",
+   "idx": [
+    786
+   ],
+   "jp": "大蛙{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1A9D",
+   "idx": [
+    787
+   ],
+   "jp": "シールドマン{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AA5",
+   "idx": [
+    788
+   ],
+   "jp": "大ナメクジ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AAD",
+   "idx": [
+    789
+   ],
+   "jp": "大蛇{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AB3",
+   "idx": [
+    790
+   ],
+   "jp": "ぢょしこーせー{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1ABC",
+   "idx": [
+    791
+   ],
+   "jp": "壷触手{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AC4",
+   "idx": [
+    792
+   ],
+   "jp": "ノビー{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AC9",
+   "idx": [
+    793
+   ],
+   "jp": "黒バニー{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AD0",
+   "idx": [
+    794
+   ],
+   "jp": "ヘビメタ土転び{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1ADB",
+   "idx": [
+    795
+   ],
+   "jp": "牛鬼{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AE1",
+   "idx": [
+    796
+   ],
+   "jp": "バクザーン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AE8",
+   "idx": [
+    797
+   ],
+   "jp": "メガテリウム{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AF0",
+   "idx": [
+    798
+   ],
+   "jp": "レディース{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1AF7",
+   "idx": [
+    799
+   ],
+   "jp": "大はまぐり{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

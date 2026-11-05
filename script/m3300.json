@@ -1,0 +1,1094 @@
+{
+ "file": "m3300",
+ "segments": [
+  {
+   "id": "0EDC1D",
+   "idx": [
+    3300
+   ],
+   "jp": "そういうこと{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDC27",
+   "idx": [
+    3301
+   ],
+   "jp": "・・ってことは　この1カ月で{br}じいさんは3歳としをとったんだろ{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDC4D",
+   "idx": [
+    3302
+   ],
+   "jp": "だったら　ばあさんより{br}年上になったんじゃないのかい?{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDC6F",
+   "idx": [
+    3303
+   ],
+   "jp": "たしか　ばあさんの理想は{br}年上の男じゃなかったけ?{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDC92",
+   "idx": [
+    3304
+   ],
+   "jp": "ヒュー　ヒュー{br}熱いよ　お2人さん!{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDCAB",
+   "idx": [
+    3305
+   ],
+   "jp": "バ　バカモン!{br}何を言っとる{br}年寄りをからかうとは・・・{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDCD1",
+   "idx": [
+    3306
+   ],
+   "jp": "サユリ殿・・・{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDCDD",
+   "idx": [
+    3307
+   ],
+   "jp": "じゃま者は　消えるよ{br}じゃあな　サイナラ!{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDCF9",
+   "idx": [
+    3308
+   ],
+   "jp": "コ　コラ　{hero}!!{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDA22",
+   "idx": [
+    3310
+   ],
+   "jp": "おお　気が付いたか{br}なんとも　ないようじゃの{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDA3F",
+   "idx": [
+    3311
+   ],
+   "jp": "まったく・・・{br}こんなになるまで戦いおって{br}このバカタレが!!{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDA65",
+   "idx": [
+    3312
+   ],
+   "jp": "サスケが連れ帰ってくれなかったら{br}どうなったと思うんじゃ!{br}以後　気をつけい!!{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDA99",
+   "idx": [
+    3313
+   ],
+   "jp": "申し訳ない・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDAA7",
+   "idx": [
+    3314
+   ],
+   "jp": "う{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}ん・・・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDAB8",
+   "idx": [
+    3315
+   ],
+   "jp": "おお　気がついたか{br}体は大丈夫なようじゃの{br}他の仲間はみんな元気じゃ{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDAEA",
+   "idx": [
+    3316
+   ],
+   "jp": "仲間が失神したお主を{br}連れて来てくれたんじゃぞ{br}あとで礼を言っとくんじゃな{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDB1E",
+   "idx": [
+    3317
+   ],
+   "jp": "は{dashL}{dashM}{dashR}い{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDB27",
+   "idx": [
+    3318
+   ],
+   "jp": "こりゃ大変じゃ{br}おおい無道!　ちょっと来てくれ!{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDB49",
+   "idx": [
+    3319
+   ],
+   "jp": "バカタレが!!{br}何をやっとるんじゃ{br}仲間がこんなになるまで　戦いおって!{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDB77",
+   "idx": [
+    3320
+   ],
+   "jp": "ごめん・・・{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDB81",
+   "idx": [
+    3321
+   ],
+   "jp": "おお　全員無事じゃったか{br}ご苦労じゃったのお{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDBA2",
+   "idx": [
+    3322
+   ],
+   "jp": "バツとして{br}ギルは安く　買い取らせてもらうぞ{br}ほれ{num32}00円じゃ{next}{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDBCC",
+   "idx": [
+    3323
+   ],
+   "jp": "しゅん・・・{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDBD6",
+   "idx": [
+    3324
+   ],
+   "jp": "なんじゃ　ギルを持っとらんのか{br}それでは　1円も払うわけにはいかんのお{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC01",
+   "idx": [
+    3325
+   ],
+   "jp": "ゲッ・・・{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC0A",
+   "idx": [
+    3326
+   ],
+   "jp": "1ギル1円で　買い取らせてもらうぞ{br}ほれ　{num32}00円じゃ{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC2F",
+   "idx": [
+    3327
+   ],
+   "jp": "サンキュ!{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC38",
+   "idx": [
+    3328
+   ],
+   "jp": "あ　そうだ{br}今日　変な奴に会ったよ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC53",
+   "idx": [
+    3329
+   ],
+   "jp": "変な奴とは?{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC5F",
+   "idx": [
+    3330
+   ],
+   "jp": "いや　それがいい奴なんだよ{br}爆弾なんかくれちゃってさ{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC81",
+   "idx": [
+    3331
+   ],
+   "jp": "爆弾?{br}もしや・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDC92",
+   "idx": [
+    3332
+   ],
+   "jp": "いや　そんなはずは無い{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDCA2",
+   "idx": [
+    3333
+   ],
+   "jp": "なに1人で　しゃべってんだよ{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDCB5",
+   "idx": [
+    3334
+   ],
+   "jp": "なんでもない・・・{br}妖魔の中にも　良い奴はいるのじゃ{br}すべてを　悪者と決めつけてはいかん{next}{end}",
+   "en": "",
+   "max": 58,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDCEF",
+   "idx": [
+    3335
+   ],
+   "jp": "ふーん{br}そんなもんかねえ・・・{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDD03",
+   "idx": [
+    3336
+   ],
+   "jp": "あっ　それと{br}さっき　例のサスケって忍者に会ったよ{page}なんか　「免許皆伝の書」とかいう{br}巻物をくれたけど・・・{next}{end}",
+   "en": "",
+   "max": 72,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDD4B",
+   "idx": [
+    3337
+   ],
+   "jp": "なんと!!{wait}{br}そりゃ　お主　すごいことじゃぞ{br}あのサスケに　認められたのじゃから{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDD7C",
+   "idx": [
+    3338
+   ],
+   "jp": "ふうん　そんなもんかねえ・・・{wait}{br}じゃあ　オレも忍者に{br}転職しちゃおっかな{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDDAC",
+   "idx": [
+    3339
+   ],
+   "jp": "そりゃ無理じゃ{br}お主は「妖魔の目」を開眼しただけで{br}正式な修行を積んどらんからのお{next}{end}",
+   "en": "",
+   "max": 60,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDDE8",
+   "idx": [
+    3340
+   ],
+   "jp": "へえ　そうなの・・まあいいや{br}別に忍者なんかに　なりたくねえもの{br}他の仲間に　忍者に転職してもらおう{page}そういえば　あのサスケって忍者{br}さゆり殿によろしくって言ってたけど{br}「さゆり」って誰なんだろ　美人かな?{next}{end}",
+   "en": "",
+   "max": 129,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDE69",
+   "idx": [
+    3341
+   ],
+   "jp": "さゆりはワシの名じゃ{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDE78",
+   "idx": [
+    3342
+   ],
+   "jp": "ゲッ!　ばあさんが　さゆり・・・{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDE8C",
+   "idx": [
+    3343
+   ],
+   "jp": "なんかオレ{br}すっげえ　イヤな気持ちになってきた・・{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDEAC",
+   "idx": [
+    3344
+   ],
+   "jp": "失敬な・・・{page}それにしても　サスケの奴{br}今だに　このワシに　ホレとるようじゃな{page}しかし　ワシは　頼りがいのある{br}年上の男が　好きじゃからのう{page}残念じゃがサスケは{br}ワシより2歳も年下なのじゃ{page}そう・・初めて告白されたのは{br}ワシが二十歳{br}サスケが十八歳のときじゃった・・・{page}なつかしいのお・・・{next}{end}",
+   "en": "",
+   "max": 182,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDF62",
+   "idx": [
+    3345
+   ],
+   "jp": "ばあさんが「さゆり」・・・{page}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDF73",
+   "idx": [
+    3346
+   ],
+   "jp": "・・マジで気持ち悪くなってきた{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CDF89",
+   "idx": [
+    3347
+   ],
+   "jp": "帰って寝るわ{br}さいなら・・・{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDD06",
+   "idx": [
+    3348
+   ],
+   "jp": "{clear16}{clear}ルミナスロードは{br}RPGのシステムを取り入れた{br}ざん新なパチンコ台です{next}中央のチャッカーに玉が入ると{br}ドラムが回転し　絵が3つそろうと{br}大当たりします{next}そろい方は{br}上中下段とナナメ2列の{br}5ラインです{next}大当たりするとアタッカーが16回開き{br}その間　中央のモニタに{br}RPGのストーリーが表示されます{next}その後　戦闘モードに入り{br}敵に勝つことができれば{br}連続して大当たり(連チャン)します{next}連チャンは最高3回続きます{next}{end}",
+   "en": "",
+   "max": 272,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE5F9",
+   "idx": [
+    3349
+   ],
+   "jp": "ここは地底のなんでも屋だよ{br}武器・防具・その他なんでもあるよ{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
+   "en": "",
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE63B",
+   "idx": [
+    3350
+   ],
+   "jp": "他にも何か用があるかい?{br}{col24}{br}{nowait}　　　　　　　　　　買う　　　売る{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE667",
+   "idx": [
+    3351
+   ],
+   "jp": "{clear}何を買うんだい?{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE675",
+   "idx": [
+    3352
+   ],
+   "jp": "{clear}持ち物がいっぱいだね{br}少し売ったらどうだ?　高く買い取るよ{wait}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE6A0",
+   "idx": [
+    3353
+   ],
+   "jp": "{clear}その薬はもう持てないようだね{br}でも　それだけあれば安心だよね?{wait}{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE6CA",
+   "idx": [
+    3354
+   ],
+   "jp": "{clear}それを買うには　もう少し稼がないと...{wait}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE6E7",
+   "idx": [
+    3355
+   ],
+   "jp": "{clear}買うのかい?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE70D",
+   "idx": [
+    3356
+   ],
+   "jp": "{clear}いくつ買うんだい?{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE71F",
+   "idx": [
+    3357
+   ],
+   "jp": "{clear}いやいや　ありがたいねぇ{wait}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE731",
+   "idx": [
+    3358
+   ],
+   "jp": "{clear}おやおや　売るものは持ってないようだね{wait}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE74C",
+   "idx": [
+    3359
+   ],
+   "jp": "{clear}何を売るんだい?{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE75A",
+   "idx": [
+    3360
+   ],
+   "jp": "{clear}いくつ売るんだい?{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE768",
+   "idx": [
+    3361
+   ],
+   "jp": "{clear}{num32}00ギルで買い取るよ{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE795",
+   "idx": [
+    3362
+   ],
+   "jp": "{clear}いやいやありがたいねぇ{wait}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE7A6",
+   "idx": [
+    3363
+   ],
+   "jp": "{clear}どうもありがとう{br}また　よろしく頼むよ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE7C1",
+   "idx": [
+    3364
+   ],
+   "jp": "いらっしゃいませ{br}何の御用かしら?{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE7F1",
+   "idx": [
+    3365
+   ],
+   "jp": "{clear}他にも何か御用がある?{br}{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE81F",
+   "idx": [
+    3366
+   ],
+   "jp": "{clear}何を買ってくれるのかな?{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE831",
+   "idx": [
+    3367
+   ],
+   "jp": "{clear}やだ　荷物がいっぱいじゃない{wait}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE847",
+   "idx": [
+    3368
+   ],
+   "jp": "{clear}その薬は十分あるでしょ{br}それとも　そぉんなにその薬が好き?{wait}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE870",
+   "idx": [
+    3369
+   ],
+   "jp": "{clear}あら　お金が足りないみたいね{br}おまけしてあげたいけど..ちょっと無理かな{wait}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE89F",
+   "idx": [
+    3370
+   ],
+   "jp": "{clear}どお　気に入った?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE8C9",
+   "idx": [
+    3371
+   ],
+   "jp": "{clear}何個　買ってくれるの?{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE8DB",
+   "idx": [
+    3372
+   ],
+   "jp": "{clear}どうも　ありがとう{wait}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE8EA",
+   "idx": [
+    3373
+   ],
+   "jp": "{clear}あらあら　何も持ってないじゃない{br}大人をからかっちゃダメよ{wait}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE912",
+   "idx": [
+    3374
+   ],
+   "jp": "{clear}何を売ってくれるのかな?{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE924",
+   "idx": [
+    3375
+   ],
+   "jp": "{clear}何個　売ってくれるの?{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE936",
+   "idx": [
+    3376
+   ],
+   "jp": "{clear}{num32}00ギルでいいかな?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE961",
+   "idx": [
+    3377
+   ],
+   "jp": "{clear}どうも　ありがとう{wait}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE970",
+   "idx": [
+    3378
+   ],
+   "jp": "{clear}ありがとうございました{br}また来てね{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE989",
+   "idx": [
+    3379
+   ],
+   "jp": "ここには世界で最高の装備品が揃っています{br}どうぞご覧ください{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
+   "en": "",
+   "max": 67,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE9CC",
+   "idx": [
+    3380
+   ],
+   "jp": "{clear}他に御用はありますか?{br}{br}{nowait}　　　　　　　　　　買う　　　売る{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CE9F7",
+   "idx": [
+    3381
+   ],
+   "jp": "{clear}何をお求めでしょう?{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEA07",
+   "idx": [
+    3382
+   ],
+   "jp": "{clear}いやいや　ずいぶん沢山の品をお持ちですね{br}何でしたら高くお引き取りしますよ{wait}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEA3B",
+   "idx": [
+    3383
+   ],
+   "jp": "{clear}そんなに同じ薬を大量に持つのはどうかと...{br}いつでも新鮮なものを御用意しますので{br}今あるものを使ってからお求めください{wait}{end}",
+   "en": "",
+   "max": 81,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEA8C",
+   "idx": [
+    3384
+   ],
+   "jp": "{clear}残念ですがお金が不足しています{br}しかし金額に見合うだけの一品ですので{br}どうぞお金を準備できるときにお求めください{wait}{end}",
+   "en": "",
+   "max": 79,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEADB",
+   "idx": [
+    3385
+   ],
+   "jp": "{clear}気に入っていただけたでしょうか?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEB0C",
+   "idx": [
+    3386
+   ],
+   "jp": "{clear}おいくつ　お求めいただけますか?{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEB21",
+   "idx": [
+    3387
+   ],
+   "jp": "{clear}ありがとうございます{wait}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEB31",
+   "idx": [
+    3388
+   ],
+   "jp": "{clear}お客様　何もお持ちになられていないようですが...{wait}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEB54",
+   "idx": [
+    3389
+   ],
+   "jp": "{clear}何をお譲りいただけますか?{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEB67",
+   "idx": [
+    3390
+   ],
+   "jp": "{clear}おいくつ　お譲りいただけますか?{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEB7C",
+   "idx": [
+    3391
+   ],
+   "jp": "{clear}{num32}00ギルでお引き取りします{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEBAC",
+   "idx": [
+    3392
+   ],
+   "jp": "{clear}ありがとうございます{wait}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0CEBBC",
+   "idx": [
+    3393
+   ],
+   "jp": "{clear}ありがとうございました{br}また　おこしください{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDE16",
+   "idx": [
+    3394
+   ],
+   "jp": "アラ　{hero}君{br}よく来たわ　待ってたのよ♡{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDE32",
+   "idx": [
+    3395
+   ],
+   "jp": "えっ?　待ってた・・・{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDF3B",
+   "idx": [
+    3396
+   ],
+   "jp": "ケケケケッ{br}そうだよ　オレはバカだよ{br}どうせ大バカだよ{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDF5D",
+   "idx": [
+    3397
+   ],
+   "jp": "ケ{dashL}{dashM}{dashR}ッケッケ{br}うんこ　もらしてやる{dashL}{dashR}っ!!{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDF7A",
+   "idx": [
+    3398
+   ],
+   "jp": "・・・・・{br}あなたに彼女ができないわけ{br}よ{dashL}{dashM}{dashR}っく　わかったわ・・・{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EDFA5",
+   "idx": [
+    3399
+   ],
+   "jp": "真顔で　そんな・・・{br}ちょっとした　ジョークじゃん{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

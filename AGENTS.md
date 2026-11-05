@@ -6,8 +6,13 @@ base. Tools in `tools/` were copied from it and still target RR until each is po
 
 ## Commands (run from repo root)
 - Check ROM: `python3 tools/check_rom.py`
-- Smoke (original): `MESEN=$PWD/tools/mesen/Mesen python3 -X utf8 "$(python3 tools/skill.py)/scripts/emu.py" "rom/Zero 4 Champ RR-Z (Japan).sfc" --out work/qa/smoke --frames 3600 --shot-every 300 --sheet`
-- Build / check / warp / release: ported from RR once the engine is mapped (RR's AGENTS.md has the RR forms).
+- Check:   `python3 -X utf8 tools/check.py` (tests/ incl. the extraction roundtrip + `tools/lint.py`); the pre-commit
+  hook runs it: `git config core.hooksPath tools/hooks` once per clone.
+- Extract: `python3 -X utf8 tools/extract.py [--force]` -> script/m0000.json ... (100 table entries per file) + orphans.json.
+  Inventory summary: `python3 -X utf8 tools/inventory.py`. Table: `python3 -X utf8 tools/re/mktbl.py` (from tbl/kanji.tsv).
+- Smoke (original): `MESEN=$PWD/tools/mesen/Mesen python3 -X utf8 "$(python3 tools/skill.py)/scripts/emu.py" "rom/Zero 4 Champ RR-Z (Japan).sfc" --out work/qa/smoke --frames 3600 --shot-every 300 --sheet`;
+  opening dialogue: `--route tools/routes/opening.txt --mash 40 --frames 3200`.
+- Build / warp / release: ported from RR once the engine is done. RR's versions are in `tools/rr/` (reference only).
 
 ## Fresh session setup (nothing copyrighted is in git; the user attaches these)
 - ROM -> `rom/Zero 4 Champ RR-Z (Japan).sfc` (SHA-1 in `rom.sha1`). No DSP chip: HiROM FastROM, 3 MB, battery SRAM.

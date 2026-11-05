@@ -1,0 +1,875 @@
+{
+ "file": "m0200",
+ "segments": [
+  {
+   "id": "0C24C7",
+   "idx": [
+    200
+   ],
+   "jp": "烈火の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24D0",
+   "idx": [
+    201
+   ],
+   "jp": "爆炎の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24D9",
+   "idx": [
+    202
+   ],
+   "jp": "縛氷の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24E2",
+   "idx": [
+    203
+   ],
+   "jp": "氷塊の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24EB",
+   "idx": [
+    204
+   ],
+   "jp": "烈風の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24F4",
+   "idx": [
+    205
+   ],
+   "jp": "爆嵐の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24FD",
+   "idx": [
+    206
+   ],
+   "jp": "滅光の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2506",
+   "idx": [
+    207
+   ],
+   "jp": "光神の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C250F",
+   "idx": [
+    208
+   ],
+   "jp": "雷撃の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2518",
+   "idx": [
+    209
+   ],
+   "jp": "極雷の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2521",
+   "idx": [
+    210
+   ],
+   "jp": "睡魔の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C252A",
+   "idx": [
+    211
+   ],
+   "jp": "不覚の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2533",
+   "idx": [
+    212
+   ],
+   "jp": "黄泉の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C253C",
+   "idx": [
+    213
+   ],
+   "jp": "増強の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2545",
+   "idx": [
+    214
+   ],
+   "jp": "防御の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C254E",
+   "idx": [
+    215
+   ],
+   "jp": "幻惑の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2557",
+   "idx": [
+    216
+   ],
+   "jp": "脱力の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2560",
+   "idx": [
+    217
+   ],
+   "jp": "小回復術{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C256A",
+   "idx": [
+    218
+   ],
+   "jp": "中回復術{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2574",
+   "idx": [
+    219
+   ],
+   "jp": "全回復術{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C257E",
+   "idx": [
+    220
+   ],
+   "jp": "治癒の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2587",
+   "idx": [
+    221
+   ],
+   "jp": "復活の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2590",
+   "idx": [
+    222
+   ],
+   "jp": "防壁の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2599",
+   "idx": [
+    223
+   ],
+   "jp": "分身の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25A2",
+   "idx": [
+    224
+   ],
+   "jp": "瞬殺の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25AB",
+   "idx": [
+    225
+   ],
+   "jp": "水とんの術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25B4",
+   "idx": [
+    226
+   ],
+   "jp": "火とんの術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25BD",
+   "idx": [
+    227
+   ],
+   "jp": "自爆の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25C6",
+   "idx": [
+    228
+   ],
+   "jp": "極限の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25CF",
+   "idx": [
+    229
+   ],
+   "jp": "変わり身{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25D7",
+   "idx": [
+    230
+   ],
+   "jp": "百烈拳{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25DF",
+   "idx": [
+    231
+   ],
+   "jp": "超百烈拳{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25E9",
+   "idx": [
+    232
+   ],
+   "jp": "超居合斬{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25F3",
+   "idx": [
+    233
+   ],
+   "jp": "居合斬{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C25FB",
+   "idx": [
+    234,
+    235,
+    236,
+    237,
+    238,
+    239
+   ],
+   "jp": "おりゃっ!!{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2603",
+   "idx": [
+    240
+   ],
+   "jp": "回復の薬{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C260C",
+   "idx": [
+    241
+   ],
+   "jp": "長寿の薬{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2615",
+   "idx": [
+    242
+   ],
+   "jp": "奇跡の薬{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C261E",
+   "idx": [
+    243
+   ],
+   "jp": "魔法の小ビン{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2629",
+   "idx": [
+    244
+   ],
+   "jp": "魔法の大ビン{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2634",
+   "idx": [
+    245
+   ],
+   "jp": "エリクサー{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C263B",
+   "idx": [
+    246
+   ],
+   "jp": "治療の薬{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2644",
+   "idx": [
+    247
+   ],
+   "jp": "爆弾攻撃{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C264E",
+   "idx": [
+    248
+   ],
+   "jp": "烈火の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2657",
+   "idx": [
+    249
+   ],
+   "jp": "爆炎の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2660",
+   "idx": [
+    250
+   ],
+   "jp": "縛氷の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2669",
+   "idx": [
+    251
+   ],
+   "jp": "氷塊の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2672",
+   "idx": [
+    252
+   ],
+   "jp": "烈風の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C267B",
+   "idx": [
+    253
+   ],
+   "jp": "爆嵐の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2684",
+   "idx": [
+    254
+   ],
+   "jp": "滅光の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C268D",
+   "idx": [
+    255
+   ],
+   "jp": "光神の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2696",
+   "idx": [
+    256
+   ],
+   "jp": "雷撃の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C269F",
+   "idx": [
+    257
+   ],
+   "jp": "極雷の術{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26A8",
+   "idx": [
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276
+   ],
+   "jp": "術{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26AC",
+   "idx": [
+    277
+   ],
+   "jp": "火を吐いた{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26B5",
+   "idx": [
+    278
+   ],
+   "jp": "凍気を吐いた{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26C0",
+   "idx": [
+    279
+   ],
+   "jp": "ごおおーっ{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26C7",
+   "idx": [
+    280
+   ],
+   "jp": "見えない糸{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26D0",
+   "idx": [
+    281
+   ],
+   "jp": "くしゃみ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26D6",
+   "idx": [
+    282
+   ],
+   "jp": "はくしょん{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26DD",
+   "idx": [
+    283
+   ],
+   "jp": "動けない{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26E4",
+   "idx": [
+    284
+   ],
+   "jp": "水龍召還{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26EE",
+   "idx": [
+    285
+   ],
+   "jp": "凍気を発した{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C26F9",
+   "idx": [
+    286
+   ],
+   "jp": "ローリングアタック{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2704",
+   "idx": [
+    287
+   ],
+   "jp": "雷を呼んだ{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C270D",
+   "idx": [
+    288
+   ],
+   "jp": "雷神の怒り{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2717",
+   "idx": [
+    289
+   ],
+   "jp": "泥攻撃{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C271F",
+   "idx": [
+    290
+   ],
+   "jp": "炎を吐いた{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2728",
+   "idx": [
+    291
+   ],
+   "jp": "なまけている{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2730",
+   "idx": [
+    292
+   ],
+   "jp": "幸せそうだ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2738",
+   "idx": [
+    293
+   ],
+   "jp": "あくび{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C273D",
+   "idx": [
+    294
+   ],
+   "jp": "すごい連続攻撃{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C274A",
+   "idx": [
+    295
+   ],
+   "jp": "凍気集中{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2754",
+   "idx": [
+    296
+   ],
+   "jp": "火龍召還{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C275E",
+   "idx": [
+    297
+   ],
+   "jp": "のびのびのびのび{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2768",
+   "idx": [
+    298
+   ],
+   "jp": "うにうにうにうに{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2772",
+   "idx": [
+    299
+   ],
+   "jp": "げしょげしょげしょげしょ{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

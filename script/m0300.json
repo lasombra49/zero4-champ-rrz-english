@@ -1,0 +1,1075 @@
+{
+ "file": "m0300",
+ "segments": [
+  {
+   "id": "0C2780",
+   "idx": [
+    300
+   ],
+   "jp": "電磁場{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2788",
+   "idx": [
+    301
+   ],
+   "jp": "爆弾を投げた{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2793",
+   "idx": [
+    302
+   ],
+   "jp": "妖魔召還{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C279D",
+   "idx": [
+    303
+   ],
+   "jp": "時空震を起こした{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27AB",
+   "idx": [
+    304
+   ],
+   "jp": "ブルセラアタック{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27B5",
+   "idx": [
+    305
+   ],
+   "jp": "究極の尻文字{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27C2",
+   "idx": [
+    306
+   ],
+   "jp": "ローリング裏拳{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27CD",
+   "idx": [
+    307
+   ],
+   "jp": "いけーっ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27D3",
+   "idx": [
+    308
+   ],
+   "jp": "もう1回いけーっ{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27DE",
+   "idx": [
+    309
+   ],
+   "jp": "厨房の炎{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27E7",
+   "idx": [
+    310
+   ],
+   "jp": "すげー千切り{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27F1",
+   "idx": [
+    311
+   ],
+   "jp": "邪気放散{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C27FB",
+   "idx": [
+    312
+   ],
+   "jp": "超回復{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2803",
+   "idx": [
+    313
+   ],
+   "jp": "極雷空間!!{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C280F",
+   "idx": [
+    314
+   ],
+   "jp": "極炎空間!!{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C281B",
+   "idx": [
+    315
+   ],
+   "jp": "神回復{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2823",
+   "idx": [
+    316
+   ],
+   "jp": "!!!!!{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C282A",
+   "idx": [
+    317
+   ],
+   "jp": "ヘル{end}",
+   "en": "",
+   "max": 4,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C282E",
+   "idx": [
+    318
+   ],
+   "jp": "ヘヴン{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2833",
+   "idx": [
+    319
+   ],
+   "jp": "邪気発散{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C283D",
+   "idx": [
+    320
+   ],
+   "jp": "再形成{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2845",
+   "idx": [
+    321
+   ],
+   "jp": "回復{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C284B",
+   "idx": [
+    322
+   ],
+   "jp": "百裂斬っ!!{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2856",
+   "idx": [
+    323
+   ],
+   "jp": "スピードアップ{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C285F",
+   "idx": [
+    324
+   ],
+   "jp": "私は戦いたくない・・・{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E0AB0",
+   "idx": [
+    325
+   ],
+   "jp": "{clear}{nowait}{col24}　　　　　　　パーツを買う{br}{br}　　　　　　　チューンする{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5AE8",
+   "idx": [
+    326
+   ],
+   "jp": "{hero}:{br}やあ　どうだい　調子は?{page}う・・・{page}ぐぐぐぐ・・・{page}あ　頭が痛い・・・{page}ぐわああああああ!!{next}{end}",
+   "en": "",
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5B27",
+   "idx": [
+    327
+   ],
+   "jp": "{hero}:{br}だ　だいじょうぶ?{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5B39",
+   "idx": [
+    328
+   ],
+   "jp": "さ　さわるなあああっ!!!{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5B7A",
+   "idx": [
+    329
+   ],
+   "jp": "くっ　このままでは　らちがあかん!{page7}赤沢殿!　さゆり殿をよろしくたのむ!{page7}守ってやってくれい!!!{page7}究極忍法「せつな」!!!!{page7}{end}",
+   "en": "",
+   "max": 79,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5BC9",
+   "idx": [
+    330
+   ],
+   "jp": "{hero}:{br}サスケさ{dashL}{dashM}{dashM}{dashM}{dashR}ん!!!{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5BDF",
+   "idx": [
+    331
+   ],
+   "jp": "サ　サスケ・・・?{page}サスケさんが　どうかしたのか?{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5BFD",
+   "idx": [
+    332
+   ],
+   "jp": "{hero}:{br}貴様が殺したんじゃないか!!{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5C17",
+   "idx": [
+    333
+   ],
+   "jp": "わ　わたしが　サスケさんを・・・{page}おおおお・・・・{br}なんてことだ・・・{page}だから　早く私を殺してくれれば{br}良かったのに・・・{next}{end}",
+   "en": "",
+   "max": 73,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5C60",
+   "idx": [
+    334
+   ],
+   "jp": "{hero}:{br}なんだって?{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5C6F",
+   "idx": [
+    335
+   ],
+   "jp": "サスケさんは　知っていたのだ{br}私が　地底の穴の主だということを・・・{page}私は時ヵ　自分で自分を{br}コントロールできなくなる{br}その間に　我を忘れ　暴れ回ってしまうのだ{page}だから私は　正気のときにサスケさんに{br}殺してくれるようにたのんだのだ{page}しかし　サスケさんは私を殺してくれなかった{br}清らかな心を少しでも持っている間は{br}殺すことはできないと・・・{page}だから私は　私が正気にもどらなくなったときは{br}迷わず殺してくれるように{br}サスケさんに　たのんでいたのだ{page}それなのに・・・{page}私がサスケさんを・・・{page}たのむ!　私を殺してくれ!{br}私の体は　今の戦闘で　もうボロボロだ{br}君なら一撃で　私を殺すことが出来るだろう{page}お願いだ　やってくれ{br}{br}　　　　　　　攻撃する　　　攻撃しない{end}",
+   "en": "",
+   "max": 405,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5E04",
+   "idx": [
+    336
+   ],
+   "jp": "ぐふっ・・・{wait}{br}あ　ありがとう{page}これで　サスケさんのところに行ける・・・{page}いつまでも　見守っているよ{br}本当にありがとう{page}さようなら・・・{next}{end}",
+   "en": "",
+   "max": 83,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5E57",
+   "idx": [
+    337
+   ],
+   "jp": "そうか・・・{wait}{br}最後までやさしいんだな{page}でも　私の決心は変わらない{br}サスケさんのところに行くよ・・・{page}本当にありがとう{page}いつまでも　見守っているよ{br}さようなら・・・{next}{end}",
+   "en": "",
+   "max": 104,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5EBF",
+   "idx": [
+    338
+   ],
+   "jp": "{hero}:{br}うおおおおおおおおおおおお!!!!!{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5EDA",
+   "idx": [
+    339
+   ],
+   "jp": "そうか・・・　サスケが・・・・・{br}ごくろうじゃったの{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F29",
+   "idx": [
+    340
+   ],
+   "jp": "え　こんなに?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F34",
+   "idx": [
+    341
+   ],
+   "jp": "ボーナスじゃ　取っとけ{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F44",
+   "idx": [
+    342
+   ],
+   "jp": "そんな・・・{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F4E",
+   "idx": [
+    343
+   ],
+   "jp": "すまんが　今日はもう帰ってくれんか{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F66",
+   "idx": [
+    344
+   ],
+   "jp": "・・・・・・・・・・{br}わかった{page}ばあさん　気をおとすなよ{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5EF9",
+   "idx": [
+    345
+   ],
+   "jp": "今日の賞金を渡そう{br}{num32}00円じゃ{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F15",
+   "idx": [
+    346
+   ],
+   "jp": "それと　ほれ{br}{num32}00円じゃ{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F89",
+   "idx": [
+    347,
+    348,
+    349,
+    350
+   ],
+   "jp": "だみーメッセージ{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5B4A",
+   "idx": [
+    351
+   ],
+   "jp": "何をしておるっ!　奴は正気ではござらん!{page7}倒さねば　さゆり殿が危ない!!{page7}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1361",
+   "idx": [
+    352
+   ],
+   "jp": "{sub58}が現れた!{page7}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C136D",
+   "idx": [
+    353
+   ],
+   "jp": "戦いに勝った!{page7}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C137A",
+   "idx": [
+    354
+   ],
+   "jp": "{num}の経験値を得た{page7}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C138B",
+   "idx": [
+    355
+   ],
+   "jp": "{num}00ギルを得た{page7}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1399",
+   "idx": [
+    356
+   ],
+   "jp": "戦いに敗れた・・・{page7}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C13A8",
+   "idx": [
+    357
+   ],
+   "jp": "{sub58}のレベルが上がった{page7}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C13B8",
+   "idx": [
+    358
+   ],
+   "jp": "HPが　{num}ポイント増えた{page7}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C13CA",
+   "idx": [
+    359
+   ],
+   "jp": "MPが　{num}ポイント増えた{page7}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C13DC",
+   "idx": [
+    360
+   ],
+   "jp": "力が　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C13EB",
+   "idx": [
+    361
+   ],
+   "jp": "体力が　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C13FC",
+   "idx": [
+    362
+   ],
+   "jp": "すばやさが　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C140D",
+   "idx": [
+    363
+   ],
+   "jp": "妖力が　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C141E",
+   "idx": [
+    364
+   ],
+   "jp": "法力が　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C142F",
+   "idx": [
+    365
+   ],
+   "jp": "会心率が　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1442",
+   "idx": [
+    366
+   ],
+   "jp": "装備力が　{num}上がった{page7}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C1455",
+   "idx": [
+    367
+   ],
+   "jp": "新しい術をおぼえた{page7}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F95",
+   "idx": [
+    368
+   ],
+   "jp": "待って{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5F9D",
+   "idx": [
+    369
+   ],
+   "jp": "待ってくれ{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5FA7",
+   "idx": [
+    370
+   ],
+   "jp": "私は戦いたくない・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C5FB8",
+   "idx": [
+    371
+   ],
+   "jp": "ありがとう・・・{page}私は体内で{br}破魔の火薬を作り出すことができる{br}・・・これをあげよう{page}爆弾を手に入れた!!{next}{end}",
+   "en": "",
+   "max": 74,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C6002",
+   "idx": [
+    372
+   ],
+   "jp": "その爆弾は{br}魔法で作られた壁や岩を破壊することができる{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C602B",
+   "idx": [
+    373
+   ],
+   "jp": "爆弾をムダに使ってしまったのか・・・{br}仕方がない　新しい爆弾をあげよう{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C605B",
+   "idx": [
+    374
+   ],
+   "jp": "私に向かって{br}普通に話しかけてくれる人間は君が初めてだ{br}・・・ありがとう{next}{end}",
+   "en": "",
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C608E",
+   "idx": [
+    375
+   ],
+   "jp": "がんばってくれ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB51",
+   "idx": [
+    376
+   ],
+   "jp": "{nowait}{col24}{num}　　　　　　　　　　時間　　分{br}{br}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB6F",
+   "idx": [
+    377
+   ],
+   "jp": "{nowait}{col24}{num}　　　　　　空　　き{br}{br}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB86",
+   "idx": [
+    378
+   ],
+   "jp": "{nowait}{col24}　　　　　セーブ　　　ロード{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEB9A",
+   "idx": [
+    379
+   ],
+   "jp": "ファイル{num}にセーブします{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEBBD",
+   "idx": [
+    380
+   ],
+   "jp": "ファイル{num}をロードします{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EEBE0",
+   "idx": [
+    381
+   ],
+   "jp": "{clear}そのファイルには何もセーブされていません{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF32A",
+   "idx": [
+    382
+   ],
+   "jp": "セリカ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF32F",
+   "idx": [
+    383
+   ],
+   "jp": "MR2{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF334",
+   "idx": [
+    384
+   ],
+   "jp": "スープラ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF33A",
+   "idx": [
+    385
+   ],
+   "jp": "R32GTーR{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF343",
+   "idx": [
+    386
+   ],
+   "jp": "R33GTーR{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF34C",
+   "idx": [
+    387
+   ],
+   "jp": "FTO{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF351",
+   "idx": [
+    388
+   ],
+   "jp": "ランサー{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF357",
+   "idx": [
+    389
+   ],
+   "jp": "GTO{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF35C",
+   "idx": [
+    390
+   ],
+   "jp": "RX7{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF361",
+   "idx": [
+    391
+   ],
+   "jp": "コスモ{end}",
+   "en": "",
+   "max": 5,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF366",
+   "idx": [
+    392
+   ],
+   "jp": "NSXーR{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF36D",
+   "idx": [
+    393
+   ],
+   "jp": "インプレッサ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF375",
+   "idx": [
+    394
+   ],
+   "jp": "レガシィ{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF37B",
+   "idx": [
+    395
+   ],
+   "jp": "ZERO1{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF382",
+   "idx": [
+    396
+   ],
+   "jp": "エクリプス{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EF389",
+   "idx": [
+    397
+   ],
+   "jp": "ファニーカー{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C6099",
+   "idx": [
+    398
+   ],
+   "jp": "{clear}{col00}WRCにおいて　2年連続シリーズチャンプとなった{br}トヨタが誇る　ラリーカーの市販車バージョン{br}超個性的なマスクは　好き嫌いが　はっきり分かれる{end}",
+   "en": "",
+   "max": 93,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C60F6",
+   "idx": [
+    399
+   ],
+   "jp": "{clear}{col00}2シーターのミッドシップを採用したピュア・スポーツカー{br}MRだからこそできる　シャープなスタイリング&ハンドリング{br}バイクで例えるなら　250ccレーサーレプリカだ{end}",
+   "en": "",
+   "max": 93,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

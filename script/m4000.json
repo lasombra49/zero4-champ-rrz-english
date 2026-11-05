@@ -1,0 +1,1105 @@
+{
+ "file": "m4000",
+ "segments": [
+  {
+   "id": "0F33AC",
+   "idx": [
+    4000
+   ],
+   "jp": "そうか　好都合だ{br}いいか　大輔{br}お前の親父さんに　こう言うんだ{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F33DA",
+   "idx": [
+    4001
+   ],
+   "jp": "やよいちゃんは　安全なところに{br}預かってもらっているから{br}心配はいらないって{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F340B",
+   "idx": [
+    4002
+   ],
+   "jp": "しかし・・・{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3415",
+   "idx": [
+    4003
+   ],
+   "jp": "いいから　言う通りにしろ{br}今　親父さんが騒ぎ出したら{br}元もこもないんだ{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3446",
+   "idx": [
+    4004
+   ],
+   "jp": "信じていいんだな{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3453",
+   "idx": [
+    4005
+   ],
+   "jp": "ああ{next}{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3459",
+   "idx": [
+    4006
+   ],
+   "jp": "わかった{br}やよいを・・・{br}やよいを頼む{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F30AB",
+   "idx": [
+    4007
+   ],
+   "jp": "そうですか　どうもありがとう{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3473",
+   "idx": [
+    4008
+   ],
+   "jp": "まかしとけ{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F347C",
+   "idx": [
+    4009
+   ],
+   "jp": "とは言ったものの{br}うまくいくかなあ・・・{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F30BD",
+   "idx": [
+    4010
+   ],
+   "jp": "よくやった　関選手!!{br}これであいつら3連敗だ!{br}相当ひどい損をしたハズだぞ!{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F30F2",
+   "idx": [
+    4011
+   ],
+   "jp": "そろそろ電話　かかってくる頃だな{br}のどの調子を整えておくか{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F311A",
+   "idx": [
+    4012
+   ],
+   "jp": "そらきた{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3122",
+   "idx": [
+    4013
+   ],
+   "jp": "もしもし　藤原だ{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3130",
+   "idx": [
+    4014
+   ],
+   "jp": "何度言っても　わからないようだな{br}いいもの聞かせてやる!{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3496",
+   "idx": [
+    4015
+   ],
+   "jp": "今日がレースの日だ{br}運命の別れ道ってやつだな{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F34B8",
+   "idx": [
+    4016
+   ],
+   "jp": "はい　ゼロヨン事務局です{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F357B",
+   "idx": [
+    4017
+   ],
+   "jp": "お前の娘の叫び声を{br}実況中継してやる{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F359A",
+   "idx": [
+    4018
+   ],
+   "jp": "できるもんなら　やってみろ{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F35AB",
+   "idx": [
+    4019
+   ],
+   "jp": "なに?{br}脅しだと思っているのか{br}いいだろう　待ってろ{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F35CE",
+   "idx": [
+    4020
+   ],
+   "jp": "おい　お前ら{br}女を好きにしていいぞ!{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F35E8",
+   "idx": [
+    4021
+   ],
+   "jp": "かわいそうな娘だ{br}これから生き地獄を味わうことになる{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F360C",
+   "idx": [
+    4022
+   ],
+   "jp": "そうかな{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3614",
+   "idx": [
+    4023
+   ],
+   "jp": "ボス!　大変です{br}娘がいません!{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F362C",
+   "idx": [
+    4024
+   ],
+   "jp": "何だと　よく捜せ!{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F363B",
+   "idx": [
+    4025
+   ],
+   "jp": "ギャ{dashL}{dashM}{dashR}ッハッハ{br}残念だったな{br}やよいちゃんは　そこにはいねえよ{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3664",
+   "idx": [
+    4026
+   ],
+   "jp": "き　貴様　誰だ!{br}藤原じゃないな{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F34CB",
+   "idx": [
+    4027
+   ],
+   "jp": "今日の優勝者を教えてください{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F367E",
+   "idx": [
+    4028
+   ],
+   "jp": "今頃　気がついたのか{br}このバカ野郎!!{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F369B",
+   "idx": [
+    4029
+   ],
+   "jp": "てめえは　このオレを{br}今まで　藤原大作だと思って{br}電話してたんだよ{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F36CA",
+   "idx": [
+    4030
+   ],
+   "jp": "とんだ抜け作だな{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F36D8",
+   "idx": [
+    4031
+   ],
+   "jp": "キ　キサマー{br}誰だ!!{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F36E9",
+   "idx": [
+    4032
+   ],
+   "jp": "さあね{br}てめえの様なウスノロには{br}一生わかんねえよ{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F370B",
+   "idx": [
+    4033
+   ],
+   "jp": "その代わり　いいことを教えてやる{br}表を見てみろ{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F372B",
+   "idx": [
+    4034
+   ],
+   "jp": "なに?{br}おい　外を見てみろ!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3740",
+   "idx": [
+    4035
+   ],
+   "jp": "ボス　大変です!{br}表を警票が取り囲んでます{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3761",
+   "idx": [
+    4036
+   ],
+   "jp": "な　なに?{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F376A",
+   "idx": [
+    4037
+   ],
+   "jp": "オレのプレゼントは{br}気に入ってくれたかな{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F34E3",
+   "idx": [
+    4038
+   ],
+   "jp": "本日の優勝者は伊東選手です{next}{end}",
+   "en": "",
+   "max": 26,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3785",
+   "idx": [
+    4039
+   ],
+   "jp": "てめえみてえなクズは{br}一生　臭いメシ食ってろ!{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F37A5",
+   "idx": [
+    4040
+   ],
+   "jp": "ぐぐぐぐ　キ　キサマ・・・{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F37B6",
+   "idx": [
+    4041
+   ],
+   "jp": "ハ{dashL}{dashR}ッハッハ{br}ザマ{dashL}{dashR}ミロ!!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F37CB",
+   "idx": [
+    4042
+   ],
+   "jp": "あ{dashL}{dashR}　スッとした{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F37E5",
+   "idx": [
+    4043
+   ],
+   "jp": "オレだ　{hero}だ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F37F0",
+   "idx": [
+    4044
+   ],
+   "jp": "{hero}か{br}やよいは?{br}やよいは無事か{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3809",
+   "idx": [
+    4045
+   ],
+   "jp": "ああ{br}ちょっとこっちに来てくれないか?{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3822",
+   "idx": [
+    4046
+   ],
+   "jp": "わかった　すぐ行く{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3830",
+   "idx": [
+    4047
+   ],
+   "jp": "レイコさん{br}大輔を連れて来たよ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3848",
+   "idx": [
+    4048
+   ],
+   "jp": "お兄さま{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F34FD",
+   "idx": [
+    4049
+   ],
+   "jp": "そうですか　どうもありがとう{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3851",
+   "idx": [
+    4050
+   ],
+   "jp": "や　やよいが2人・・・{br}どうなってんだ!?{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F386C",
+   "idx": [
+    4051
+   ],
+   "jp": "こういうことよ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3877",
+   "idx": [
+    4052
+   ],
+   "jp": "レイコさん{br}おい　{hero}{br}一体どういうことだ　説明しろ{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F389B",
+   "idx": [
+    4053
+   ],
+   "jp": "お前　床屋のとみえ　知ってるだろう{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F38B4",
+   "idx": [
+    4054
+   ],
+   "jp": "ああ　あの特殊メイクが得意な・・・{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F38CD",
+   "idx": [
+    4055
+   ],
+   "jp": "そう　あのとみえに協力してもらったんだ{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F38E6",
+   "idx": [
+    4056
+   ],
+   "jp": "まず　オレがお前の親父に変装して{br}あいつのところに行き{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F390C",
+   "idx": [
+    4057
+   ],
+   "jp": "オレの携帯電話に{br}すべての連絡を入れるように{br}指示したんだ{next}{end}",
+   "en": "",
+   "max": 44,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3938",
+   "idx": [
+    4058
+   ],
+   "jp": "あいつから八百長の指示があっても{br}オレは無視し続けた{br}電話では言うことを聞くふりをしてな{next}{end}",
+   "en": "",
+   "max": 62,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3976",
+   "idx": [
+    4059
+   ],
+   "jp": "あいつらは賭けに負け続けて{br}相当　損したみたいだ{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F350F",
+   "idx": [
+    4060
+   ],
+   "jp": "伊東選手が優勝したか・・・{br}順当なところだな{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3999",
+   "idx": [
+    4061
+   ],
+   "jp": "そこで　やよいちゃんを誘拐して{br}言うことを　きかせようとしたんだ{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F39C1",
+   "idx": [
+    4062
+   ],
+   "jp": "でも　誘拐したやよいちゃんは{br}変装したレイコさんだった{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F39E5",
+   "idx": [
+    4063
+   ],
+   "jp": "そこから先は私が説明するわ{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F39FA",
+   "idx": [
+    4064
+   ],
+   "jp": "あいつらは私をやよいちゃんだと思って{br}誘拐した後　隠れ家の一室に{br}閉じ込めたわ{next}{end}",
+   "en": "",
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3A32",
+   "idx": [
+    4065
+   ],
+   "jp": "一応　ロープで縛られたけど{br}あんな縛り方じゃ{br}1分もあれば　すぐ解けるわ{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3A63",
+   "idx": [
+    4066
+   ],
+   "jp": "私はつかまってる間{br}写真やテープに{br}あいつらの犯罪の証拠を揚りまくった{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3A95",
+   "idx": [
+    4067
+   ],
+   "jp": "そして　今日のレースの結果がでる{br}直前に　抜け出して{br}その足で　警票に向かったって訳{next}{end}",
+   "en": "",
+   "max": 61,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3AD2",
+   "idx": [
+    4068
+   ],
+   "jp": "あいつらの犯罪の証拠を{br}山ほど持ってね{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3AF0",
+   "idx": [
+    4069
+   ],
+   "jp": "そうだったのか・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3AFE",
+   "idx": [
+    4070
+   ],
+   "jp": "その間　やよいちゃんは{br}ずっとここにいたんだ{br}ねっ　やよいちゃん{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3532",
+   "idx": [
+    4071
+   ],
+   "jp": "さてと{br}あいつらがどうでるか・・・{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3B25",
+   "idx": [
+    4072
+   ],
+   "jp": "はい{next}{end}",
+   "en": "",
+   "max": 6,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3B2B",
+   "idx": [
+    4073
+   ],
+   "jp": "でも　あいつらの残党が{br}報復に来ないかな{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3B49",
+   "idx": [
+    4074
+   ],
+   "jp": "それは大丈夫よ{br}私の揚った写真は{br}賭博組織全員が写ってるわ{next}{end}",
+   "en": "",
+   "max": 49,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3B7A",
+   "idx": [
+    4075
+   ],
+   "jp": "それに　あいつら今日のレースに{br}すべての資金を投入して{br}スカンピンになっちゃったから{next}{end}",
+   "en": "",
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3BB0",
+   "idx": [
+    4076
+   ],
+   "jp": "もう　悪いことはできないわ{br}いい気味よ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3BCB",
+   "idx": [
+    4077
+   ],
+   "jp": "そうならそうと{br}オレにも教えといてくれたら良かったのに{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3BED",
+   "idx": [
+    4078
+   ],
+   "jp": "敵を欺くには　まず味方からってね{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3C05",
+   "idx": [
+    4079
+   ],
+   "jp": "とにかく　ありがとう　助かったよ{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3C1A",
+   "idx": [
+    4080
+   ],
+   "jp": "レイコさん　ありがとうございました{br}親父に言って{br}調査料は弾んでもらいます{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3C4C",
+   "idx": [
+    4081
+   ],
+   "jp": "いやあねえ{br}そんなのいいのよ{br}今回はサービス!{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3548",
+   "idx": [
+    4082
+   ],
+   "jp": "きたな{next}{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3C6B",
+   "idx": [
+    4083
+   ],
+   "jp": "ゲッ　めずらしい{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3C77",
+   "idx": [
+    4084
+   ],
+   "jp": "{hero}君のお友達から{br}お金とる訳ないじゃないの{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3C97",
+   "idx": [
+    4085
+   ],
+   "jp": "でも　それじゃボクの気持ちが済みません{br}どうか払わせてください{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3CBF",
+   "idx": [
+    4086
+   ],
+   "jp": "いいから　いいから{br}レイコさんも　そう言ってんだ{br}こんなこと2度とないぞ　大雨降るかも{next}{end}",
+   "en": "",
+   "max": 54,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3CF5",
+   "idx": [
+    4087
+   ],
+   "jp": "そうか?{br}じゃあ　お言葉に甘えて{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3D0D",
+   "idx": [
+    4088
+   ],
+   "jp": "どうもありがとうございました{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3D1F",
+   "idx": [
+    4089
+   ],
+   "jp": "いや{dashL}{dashR}{br}やれやれだね{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3D2F",
+   "idx": [
+    4090
+   ],
+   "jp": "でも　うまくいって良かったわ{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3D42",
+   "idx": [
+    4091
+   ],
+   "jp": "正直言って　あなたから{br}この計画を聞いたときには{br}うまくいくか　不安だったのよ{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3D77",
+   "idx": [
+    4092
+   ],
+   "jp": "まあ　結果オーライってやつさ{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3D8B",
+   "idx": [
+    4093
+   ],
+   "jp": "今回は　本当によくやってくれたわ{br}これ　少ないけど取っといて{br}ボーナスよ{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3DBB",
+   "idx": [
+    4094
+   ],
+   "jp": "ボーナス?{br}なんで?{br}大輔の親父からは金とんなかったのに{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3DE2",
+   "idx": [
+    4095
+   ],
+   "jp": "いいのよ{br}今回のあなたの働きはすごかったわ{br}だから　ごほうびよ{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3E0A",
+   "idx": [
+    4096
+   ],
+   "jp": "そう?{br}そんなに言うならもらうけど・・・{br}あとで返せって言っても知らないよ{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3E39",
+   "idx": [
+    4097
+   ],
+   "jp": "そんなこと言う訳ないわ{br}たった　100万ぽっち{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3E58",
+   "idx": [
+    4098
+   ],
+   "jp": "ひゃ　ひゃくまん!{br}そんなに　くれるの?{next}レイコさんって　気前いいなあ{br}どうもありがとう{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0F3E8D",
+   "idx": [
+    4099
+   ],
+   "jp": "どういたしまして{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

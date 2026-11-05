@@ -1,0 +1,1105 @@
+{
+ "file": "m3100",
+ "segments": [
+  {
+   "id": "0E68BA",
+   "idx": [
+    3100
+   ],
+   "jp": "やったわ!{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E68C3",
+   "idx": [
+    3101
+   ],
+   "jp": "ふう　ギリギリだ{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E68CF",
+   "idx": [
+    3102
+   ],
+   "jp": "レイコさん　ここは?{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E68DD",
+   "idx": [
+    3103
+   ],
+   "jp": "輸入物の保管倉庫よ{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E68F1",
+   "idx": [
+    3104
+   ],
+   "jp": "輸入って{br}たしか　親父さんの彫刻{br}輸出されるんだろ{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6918",
+   "idx": [
+    3105
+   ],
+   "jp": "あったわ{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6920",
+   "idx": [
+    3106
+   ],
+   "jp": "{hero}君　これを車に積んで{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6933",
+   "idx": [
+    3107
+   ],
+   "jp": "レイコさん{br}彫刻を見るだけだろ{br}これじゃ話が違う{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6956",
+   "idx": [
+    3108
+   ],
+   "jp": "いいから積んで!{br}訳は後で話すわ　早くして!!{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6977",
+   "idx": [
+    3109
+   ],
+   "jp": "わっ　誰か来た!{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6985",
+   "idx": [
+    3110
+   ],
+   "jp": "早く車に乗って{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6993",
+   "idx": [
+    3111
+   ],
+   "jp": "で　でも{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E699B",
+   "idx": [
+    3112
+   ],
+   "jp": "いいから早く!{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E69A7",
+   "idx": [
+    3113
+   ],
+   "jp": "レイコ　やっぱり貴様か{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E69B8",
+   "idx": [
+    3114
+   ],
+   "jp": "観念したらどうなの　山田!{br}あんたが刑事の立場を利用して{br}悪事をはたらいているのはお見通しよ{next}{end}",
+   "en": "",
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E69FA",
+   "idx": [
+    3115
+   ],
+   "jp": "めいどのみやげに教えてやろう{page}レイコ　お前の思った通りだ{br}絵のわくや銅像の中に麻薬を入れ{br}密輸していたのよ{page}重要絵画には　麻薬捜査犬も{br}手を出せないからな{br}日本に持ち込むのは簡単だったよ{next}{end}",
+   "en": "",
+   "max": 133,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6A7F",
+   "idx": [
+    3116
+   ],
+   "jp": "てめえ　刑事だろ　汚ねえぞ!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6A94",
+   "idx": [
+    3117
+   ],
+   "jp": "よけいなことを感づかなければ{br}長生きできたものを{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6AB4",
+   "idx": [
+    3118
+   ],
+   "jp": "ムダなことをするな{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6AC1",
+   "idx": [
+    3119
+   ],
+   "jp": "うう・・・{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6ACA",
+   "idx": [
+    3120
+   ],
+   "jp": "なんだ　こいつ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6AD5",
+   "idx": [
+    3121
+   ],
+   "jp": "跳弾よ{br}この車のウインドウは防弾ガラスなの{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6AF4",
+   "idx": [
+    3122
+   ],
+   "jp": "そうか　ウインドウで跳ね返った弾が{br}自分に当たったのか{br}ざまみろ　いい気味だ{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6B28",
+   "idx": [
+    3123
+   ],
+   "jp": "ぐぐ{br}このままで済むと思うなよ・・・{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6B41",
+   "idx": [
+    3124
+   ],
+   "jp": "へっ　バカ野郎{br}強がり言ってんじゃねえ{br}その体で　何ができる{page}あっ　おまわりさんだ{br}おーい　ここだよー{next}{end}",
+   "en": "",
+   "max": 65,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6B82",
+   "idx": [
+    3125
+   ],
+   "jp": "こ　こいつらにやられた・・・{br}こいつらが麻薬密輸の犯人だ{br}ピストルで俺を撃ちやがった{next}{end}",
+   "en": "",
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6BBA",
+   "idx": [
+    3126
+   ],
+   "jp": "こ　この野郎!{br}なに　ウソ言ってんだ!!{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6BD6",
+   "idx": [
+    3127
+   ],
+   "jp": "早く　こいつらを逮捕しろ!{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6BEA",
+   "idx": [
+    3128
+   ],
+   "jp": "残念だったわね{br}あんたがここでしゃべったことは{br}すべてテープに録音してあるわ{page}十分すぎる　証拠になるわね{next}{end}",
+   "en": "",
+   "max": 67,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6C2D",
+   "idx": [
+    3129
+   ],
+   "jp": "やったぜ!　レイコさん!{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6C3D",
+   "idx": [
+    3130
+   ],
+   "jp": "レイコさん{br}こりゃいったいどういうことだよ!{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6C58",
+   "idx": [
+    3131
+   ],
+   "jp": "ごめんなさい{br}あなたを　だますつもりはなかったのよ{page}でも　そうでもしないと{br}{hero}君{br}協力してくれなかったでしょ{next}{end}",
+   "en": "",
+   "max": 66,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6C9A",
+   "idx": [
+    3132
+   ],
+   "jp": "当たり前だよ{br}ピストルで撃たれるとわかってたら{br}絶対協力なんかしなかったぜ{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6CCC",
+   "idx": [
+    3133
+   ],
+   "jp": "まあ　そうおこんないで{br}ちゃんとお礼はするわ{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6CE8",
+   "idx": [
+    3134
+   ],
+   "jp": "お礼といえば・・・{br}レイコさん　あの約束おぼえてる?{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D0A",
+   "idx": [
+    3135
+   ],
+   "jp": "約束って?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D15",
+   "idx": [
+    3136
+   ],
+   "jp": "とぼけんなよ{br}キスしてくれるって言っただろ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D30",
+   "idx": [
+    3137
+   ],
+   "jp": "わかってるわよ{br}ハイ{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D3F",
+   "idx": [
+    3138
+   ],
+   "jp": "あっ　投げキッス{br}きったねえ!!{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D55",
+   "idx": [
+    3139
+   ],
+   "jp": "はい　赤沢です{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D62",
+   "idx": [
+    3140
+   ],
+   "jp": "{hero}君?{br}私　レイコよ{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D74",
+   "idx": [
+    3141
+   ],
+   "jp": "あっ　レイコさん{br}どうしたの{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6D87",
+   "idx": [
+    3142
+   ],
+   "jp": "ちょっと　{hero}君に{br}会いたいなと思って{br}これからヒマ?{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6DAB",
+   "idx": [
+    3143
+   ],
+   "jp": "うん　ヒマだけど・・・{br}ひょっとして　デートのおさそい?{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6DCC",
+   "idx": [
+    3144
+   ],
+   "jp": "まさか{br}そんな訳ないでしょ{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6DDF",
+   "idx": [
+    3145
+   ],
+   "jp": "まさかって　あんた{br}人をさんざん利用しといて{br}そりゃないんじゃ・・・ブツブツ{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6E0E",
+   "idx": [
+    3146
+   ],
+   "jp": "何ブツブツ言ってんのよ{next}ちょっと話があるの{br}2丁目のグレースマンションまで{br}来てくれる?　206号室よ{next}とにかく早く来てね{br}待ってるから{next}{end}",
+   "en": "",
+   "max": 88,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6E66",
+   "idx": [
+    3147
+   ],
+   "jp": "しょうがねえな{br}とりあえず行ってやるか{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6E7F",
+   "idx": [
+    3148
+   ],
+   "jp": "ようこそ{br}高木探偵事務所へ{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6E98",
+   "idx": [
+    3149
+   ],
+   "jp": "高木探偵事務所?{br}なんだ　そりゃ{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6EB4",
+   "idx": [
+    3150
+   ],
+   "jp": "ここは私のオフィスなの{br}私がここの社長　高木令子よ{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6EDA",
+   "idx": [
+    3151
+   ],
+   "jp": "じゃ　じゃあ{br}探偵なの?{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6EED",
+   "idx": [
+    3152
+   ],
+   "jp": "だましてゴメンね{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6EF9",
+   "idx": [
+    3153
+   ],
+   "jp": "くっそう　じゃあ{br}あの輸入業をやってるって話も・・・{next}{end}",
+   "en": "",
+   "max": 35,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6F1C",
+   "idx": [
+    3154
+   ],
+   "jp": "ゴメンね{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6F24",
+   "idx": [
+    3155
+   ],
+   "jp": "じゃ　じゃあ　彫刻家の・・・{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6F39",
+   "idx": [
+    3156
+   ],
+   "jp": "ゴメンナサイ{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6F43",
+   "idx": [
+    3157
+   ],
+   "jp": "く　くそう{br}でも美人だから許す!{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6F5B",
+   "idx": [
+    3158
+   ],
+   "jp": "あなたのおかげで{br}以前から目をつけていた刑事の山田を{br}つかまえることができたわ{page}その報酬で　私は事務所を{br}持つことができたの{next}{end}",
+   "en": "",
+   "max": 84,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6FAF",
+   "idx": [
+    3159
+   ],
+   "jp": "なんだよ!{br}オレを金もうけの道具に{br}使いやがったのか!!{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6FD5",
+   "idx": [
+    3160
+   ],
+   "jp": "ゴメンね{next}{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6FDD",
+   "idx": [
+    3161
+   ],
+   "jp": "くっそう!{br}美人だから許す!!{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E6FF4",
+   "idx": [
+    3162
+   ],
+   "jp": "これは　あなたへの謝礼よ{br}受け取って{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E700F",
+   "idx": [
+    3163
+   ],
+   "jp": "さ　札束!{br}いくらあるの　これ{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7025",
+   "idx": [
+    3164
+   ],
+   "jp": "100万よ{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E702F",
+   "idx": [
+    3165
+   ],
+   "jp": "ひゃ　ひゃく・・・{br}いいの?{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7042",
+   "idx": [
+    3166
+   ],
+   "jp": "ええ　当然の権利よ{br}もうけは折半{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E705D",
+   "idx": [
+    3167
+   ],
+   "jp": "これで　許してくれるかしら{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E706F",
+   "idx": [
+    3168
+   ],
+   "jp": "許すも　許さないも{br}もう　美人じゃなくても許す!{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7091",
+   "idx": [
+    3169
+   ],
+   "jp": "そう　良かった{br}それでね{br}実は話というのは　これからなのよ{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E70B7",
+   "idx": [
+    3170
+   ],
+   "jp": "なんだい?{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E70C0",
+   "idx": [
+    3171
+   ],
+   "jp": "{hero}君{br}私のところでバイトしない?{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E70D8",
+   "idx": [
+    3172
+   ],
+   "jp": "バイトって・・・{br}探偵の?{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E70EC",
+   "idx": [
+    3173
+   ],
+   "jp": "そうよ{br}あなたは探偵の素貢があるわ{page}頭もいいし　運動神経もいい{br}そして何より度胸があるわ{next}{end}",
+   "en": "",
+   "max": 63,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E712B",
+   "idx": [
+    3174
+   ],
+   "jp": "ルックスは?{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7135",
+   "idx": [
+    3175
+   ],
+   "jp": "私　あなたみたいな人を探してたの{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E714C",
+   "idx": [
+    3176
+   ],
+   "jp": "あの　ルックス・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E715A",
+   "idx": [
+    3177
+   ],
+   "jp": "どう?　やってくれるかしら{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E716B",
+   "idx": [
+    3178
+   ],
+   "jp": "・・・ルックス{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7176",
+   "idx": [
+    3179
+   ],
+   "jp": "やってくれるわよね{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7183",
+   "idx": [
+    3180
+   ],
+   "jp": "わかったよ　チクショウ!{br}やるよ　やってやるよ{br}ったく　無視しやがって{next}{end}",
+   "en": "",
+   "max": 43,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E71AE",
+   "idx": [
+    3181
+   ],
+   "jp": "ありがとう{br}そう言ってくれると思ってたわ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E71C9",
+   "idx": [
+    3182
+   ],
+   "jp": "そのかわり　バイト代は高いぜ{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E71DD",
+   "idx": [
+    3183
+   ],
+   "jp": "もちろんよ　アガリは折半{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E71EF",
+   "idx": [
+    3184
+   ],
+   "jp": "で?{br}具体的には何やるんだい?{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7207",
+   "idx": [
+    3185
+   ],
+   "jp": "まあ　基本的には{br}身辺調査とか　人探しとかなんだけど{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E722F",
+   "idx": [
+    3186
+   ],
+   "jp": "殺人事件の推理なんかないの?{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7247",
+   "idx": [
+    3187
+   ],
+   "jp": "そんなの今は　めったに無いわ{br}警票が動くときは{br}探偵は手を出さないことになっているの{next}{end}",
+   "en": "",
+   "max": 57,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7280",
+   "idx": [
+    3188
+   ],
+   "jp": "じゃあ　美人タレントの警護とかは?{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7299",
+   "idx": [
+    3189
+   ],
+   "jp": "あのね{br}マンガの読みすぎよ　あなた{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E72B0",
+   "idx": [
+    3190
+   ],
+   "jp": "なんだよ　つまんねえな{br}何かこう　スカッとするようなやつはないの?{next}{end}",
+   "en": "",
+   "max": 39,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E72D7",
+   "idx": [
+    3191
+   ],
+   "jp": "うーん　そうね{br}あなたには{br}まだ無理だと思うんだけど・・・{next}{end}",
+   "en": "",
+   "max": 38,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E72FD",
+   "idx": [
+    3192
+   ],
+   "jp": "な　なんだよ{br}もったいぶらずに言えよ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7315",
+   "idx": [
+    3193
+   ],
+   "jp": "金成町ってあるでしょ{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7326",
+   "idx": [
+    3194
+   ],
+   "jp": "あの金持ちの{br}お屋敷が　たくさんあるとこかい?{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7346",
+   "idx": [
+    3195
+   ],
+   "jp": "ええ{br}あそこに最近ドロボウが出没するのよ{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7363",
+   "idx": [
+    3196
+   ],
+   "jp": "へえ　でもそれって警票の仕事だろ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E737B",
+   "idx": [
+    3197
+   ],
+   "jp": "ところがそのドロボウちょっと変わってて{br}毎日のように出没するのに{br}1回も捕まったことが無いのよ{page}だから警票には任せておけないってんで{br}地元のお金持ちが賞金を{br}かけたってわけ{next}{end}",
+   "en": "",
+   "max": 112,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E73EB",
+   "idx": [
+    3198
+   ],
+   "jp": "ふーん{br}あの辺　金持ちが多いからなあ{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0E7406",
+   "idx": [
+    3199
+   ],
+   "jp": "ところで　そのドロボウ{br}何が変わってんだい?{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

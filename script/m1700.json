@@ -1,0 +1,1095 @@
+{
+ "file": "m1700",
+ "segments": [
+  {
+   "id": "0C216A",
+   "idx": [
+    1700
+   ],
+   "jp": "大地の剣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2173",
+   "idx": [
+    1701
+   ],
+   "jp": "龍神の剣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C217C",
+   "idx": [
+    1702
+   ],
+   "jp": "クリシュナの剣{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2186",
+   "idx": [
+    1703
+   ],
+   "jp": "ディヤウスの剣{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2190",
+   "idx": [
+    1704
+   ],
+   "jp": "ガンガーダラの剣{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C219B",
+   "idx": [
+    1705
+   ],
+   "jp": "シヴァの剣{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21A3",
+   "idx": [
+    1706
+   ],
+   "jp": "ラストソード{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21AB",
+   "idx": [
+    1707
+   ],
+   "jp": "ビッグバン{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21B2",
+   "idx": [
+    1708
+   ],
+   "jp": "究極の剣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21BB",
+   "idx": [
+    1709
+   ],
+   "jp": "ブラフマーの懐刀{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21C7",
+   "idx": [
+    1710
+   ],
+   "jp": "忍者の懐刀{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21D2",
+   "idx": [
+    1711
+   ],
+   "jp": "インドラの懐刀{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21DD",
+   "idx": [
+    1712
+   ],
+   "jp": "滅妖刀{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21E5",
+   "idx": [
+    1713
+   ],
+   "jp": "斬妖刀{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21ED",
+   "idx": [
+    1714
+   ],
+   "jp": "エクスカリバー{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21F6",
+   "idx": [
+    1715
+   ],
+   "jp": "魂の刀{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C21FD",
+   "idx": [
+    1716
+   ],
+   "jp": "ルロウニの刀{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2206",
+   "idx": [
+    1717
+   ],
+   "jp": "シーザーの刀{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C220F",
+   "idx": [
+    1718
+   ],
+   "jp": "ガイアソード{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2217",
+   "idx": [
+    1719
+   ],
+   "jp": "ナタラージャの刀{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2222",
+   "idx": [
+    1720
+   ],
+   "jp": "パシュパティの刀{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C222D",
+   "idx": [
+    1721
+   ],
+   "jp": "モノポール{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2234",
+   "idx": [
+    1722
+   ],
+   "jp": "究極の刀{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C223D",
+   "idx": [
+    1723
+   ],
+   "jp": "武闘の爪{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2246",
+   "idx": [
+    1724
+   ],
+   "jp": "裂妖の爪{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C224F",
+   "idx": [
+    1725
+   ],
+   "jp": "ガルダの爪{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2257",
+   "idx": [
+    1726
+   ],
+   "jp": "ガンダルヴァの爪{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2262",
+   "idx": [
+    1727
+   ],
+   "jp": "シャンカラの爪{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C226C",
+   "idx": [
+    1728
+   ],
+   "jp": "究極の爪{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2275",
+   "idx": [
+    1729
+   ],
+   "jp": "初めの盾{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C227D",
+   "idx": [
+    1730
+   ],
+   "jp": "風水の盾{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2286",
+   "idx": [
+    1731
+   ],
+   "jp": "大地の盾{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C228F",
+   "idx": [
+    1732
+   ],
+   "jp": "封魔の盾{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2298",
+   "idx": [
+    1733
+   ],
+   "jp": "クリシュナの盾{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22A2",
+   "idx": [
+    1734
+   ],
+   "jp": "ディヤウスの盾{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22AC",
+   "idx": [
+    1735
+   ],
+   "jp": "インドラの盾{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22B5",
+   "idx": [
+    1736
+   ],
+   "jp": "シヴァの盾{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22BD",
+   "idx": [
+    1737
+   ],
+   "jp": "ラストシールド{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22C6",
+   "idx": [
+    1738
+   ],
+   "jp": "究極の盾{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22CF",
+   "idx": [
+    1739
+   ],
+   "jp": "プーシャンの指輪{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22DB",
+   "idx": [
+    1740
+   ],
+   "jp": "シヴァの指輪{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22E5",
+   "idx": [
+    1741
+   ],
+   "jp": "ヴィシュヌの指輪{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22F1",
+   "idx": [
+    1742
+   ],
+   "jp": "初めの衣{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C22F9",
+   "idx": [
+    1743
+   ],
+   "jp": "武闘着{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2301",
+   "idx": [
+    1744
+   ],
+   "jp": "風水の衣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C230A",
+   "idx": [
+    1745
+   ],
+   "jp": "みんなの防護服{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2316",
+   "idx": [
+    1746
+   ],
+   "jp": "メタルビキニ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C231E",
+   "idx": [
+    1747
+   ],
+   "jp": "封魔の装束{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2329",
+   "idx": [
+    1748
+   ],
+   "jp": "ラクシュミーの衣{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2334",
+   "idx": [
+    1749
+   ],
+   "jp": "シノビの衣{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C233C",
+   "idx": [
+    1750
+   ],
+   "jp": "ヴァルナの衣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2345",
+   "idx": [
+    1751
+   ],
+   "jp": "サックの装束{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C234F",
+   "idx": [
+    1752
+   ],
+   "jp": "ガイアスーツ{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2357",
+   "idx": [
+    1753
+   ],
+   "jp": "インドラの衣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2360",
+   "idx": [
+    1754
+   ],
+   "jp": "サティーの衣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2369",
+   "idx": [
+    1755
+   ],
+   "jp": "究極の衣{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2372",
+   "idx": [
+    1756
+   ],
+   "jp": "ヴィシュヌの衣{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C237C",
+   "idx": [
+    1757
+   ],
+   "jp": "初めの鎧{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2384",
+   "idx": [
+    1758
+   ],
+   "jp": "軽い鎧{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C238B",
+   "idx": [
+    1759
+   ],
+   "jp": "銅の盾{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2392",
+   "idx": [
+    1760
+   ],
+   "jp": "鋼鉄の鎧{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C239B",
+   "idx": [
+    1761
+   ],
+   "jp": "大地の鎧{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23A4",
+   "idx": [
+    1762
+   ],
+   "jp": "風水の鎧{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23AD",
+   "idx": [
+    1763
+   ],
+   "jp": "封魔の鎧{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23B6",
+   "idx": [
+    1764
+   ],
+   "jp": "爆炎の鎧{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23BF",
+   "idx": [
+    1765
+   ],
+   "jp": "クリシュナの鎧{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23C9",
+   "idx": [
+    1766
+   ],
+   "jp": "ヴァラーハの鎧{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23D3",
+   "idx": [
+    1767
+   ],
+   "jp": "インドラの鎧{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23DC",
+   "idx": [
+    1768
+   ],
+   "jp": "ガネーシャの鎧{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23E6",
+   "idx": [
+    1769
+   ],
+   "jp": "シヴァの鎧{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23EE",
+   "idx": [
+    1770
+   ],
+   "jp": "ラストアーマー{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23F7",
+   "idx": [
+    1771
+   ],
+   "jp": "初めの兜{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C23FF",
+   "idx": [
+    1772
+   ],
+   "jp": "軽い兜{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2406",
+   "idx": [
+    1773
+   ],
+   "jp": "大地の兜{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C240F",
+   "idx": [
+    1774
+   ],
+   "jp": "封魔の兜{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2418",
+   "idx": [
+    1775
+   ],
+   "jp": "クリシュナの兜{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2422",
+   "idx": [
+    1776
+   ],
+   "jp": "インドラの兜{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C242B",
+   "idx": [
+    1777
+   ],
+   "jp": "シヴァの兜{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2433",
+   "idx": [
+    1778
+   ],
+   "jp": "究極の兜{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C243C",
+   "idx": [
+    1779
+   ],
+   "jp": "ブラフマーの兜{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2446",
+   "idx": [
+    1780
+   ],
+   "jp": "初めの帽子{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2450",
+   "idx": [
+    1781
+   ],
+   "jp": "みんなの帽子{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C245A",
+   "idx": [
+    1782
+   ],
+   "jp": "武闘帽{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2462",
+   "idx": [
+    1783
+   ],
+   "jp": "封魔の頭巾{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C246D",
+   "idx": [
+    1784
+   ],
+   "jp": "ソーマの帽子{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2477",
+   "idx": [
+    1785
+   ],
+   "jp": "ミトラの帽子{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2481",
+   "idx": [
+    1786
+   ],
+   "jp": "ガイアヘルム{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2489",
+   "idx": [
+    1787
+   ],
+   "jp": "インドラの帽子{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2494",
+   "idx": [
+    1788
+   ],
+   "jp": "サティーの帽子{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C249F",
+   "idx": [
+    1789
+   ],
+   "jp": "ラストヘルム{end}",
+   "en": "",
+   "max": 8,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24A7",
+   "idx": [
+    1790
+   ],
+   "jp": "銅の鎧{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C24AE",
+   "idx": [
+    1791
+   ],
+   "jp": "銅の兜{end}",
+   "en": "",
+   "max": 7,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C286E",
+   "idx": [
+    1792,
+    1793
+   ],
+   "jp": "手に入れたすべての鍵が束になっています{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C2887",
+   "idx": [
+    1794
+   ],
+   "jp": "レース中　LRボタンを同時に押すと{br}ジェットエンジンで走り出します{end}",
+   "en": "",
+   "max": 42,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C28B1",
+   "idx": [
+    1795
+   ],
+   "jp": "部屋の音楽が変わります{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C28C3",
+   "idx": [
+    1796
+   ],
+   "jp": "部屋の音楽が変わります{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C28D5",
+   "idx": [
+    1797
+   ],
+   "jp": "部屋の音楽が変わります{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C28E7",
+   "idx": [
+    1798
+   ],
+   "jp": "部屋の音楽が変わります{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0C28F9",
+   "idx": [
+    1799
+   ],
+   "jp": "レース中の音楽が止まり　エンジン音だけになります{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}

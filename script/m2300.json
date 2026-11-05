@@ -1,0 +1,1105 @@
+{
+ "file": "m2300",
+ "segments": [
+  {
+   "id": "0EC1E1",
+   "idx": [
+    2300
+   ],
+   "jp": "・・・・そうか　良かった{br}・・・良かった{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EC1FC",
+   "idx": [
+    2301
+   ],
+   "jp": "赤沢さん　ありがとうございます{br}何とお礼を言っていいか・・・{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EC224",
+   "idx": [
+    2302
+   ],
+   "jp": "いいってことよ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB6E8",
+   "idx": [
+    2303
+   ],
+   "jp": "まこと{br}お前・・・{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EC22F",
+   "idx": [
+    2304
+   ],
+   "jp": "でもレイコさん　こんな短時間で{br}一体どうやって・・・{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EC253",
+   "idx": [
+    2305
+   ],
+   "jp": "フフ{br}ひみつ♡{br}でも　間に合って良かったわ{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EC271",
+   "idx": [
+    2306
+   ],
+   "jp": "決勝がんばりなさいよ{br}負けたら承知しないからね{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EC292",
+   "idx": [
+    2307
+   ],
+   "jp": "まかしとけ!{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB6F7",
+   "idx": [
+    2308
+   ],
+   "jp": "・・・・・・・・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB705",
+   "idx": [
+    2309
+   ],
+   "jp": "おい　何とか言ったらどうだ!{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB719",
+   "idx": [
+    2310
+   ],
+   "jp": "すいません　赤沢さん{br}どうか今日のレース{br}何も言わずに　決勝で負けてください{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB74E",
+   "idx": [
+    2311
+   ],
+   "jp": "おい{br}そりゃ　どういうことだ!?{br}このオレに八百長やれって言ってんのか{next}{end}",
+   "en": "",
+   "max": 45,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB77B",
+   "idx": [
+    2312
+   ],
+   "jp": "まこと!{br}訳を説明しろ!!{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB790",
+   "idx": [
+    2313
+   ],
+   "jp": "お願いします　赤沢さん{br}負けてください{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB7AC",
+   "idx": [
+    2314
+   ],
+   "jp": "お願いします・・・{br}うっうっうっ{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB5EB",
+   "idx": [
+    2315
+   ],
+   "jp": "出番かい?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB7C2",
+   "idx": [
+    2316
+   ],
+   "jp": "まこと　お前・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB7D0",
+   "idx": [
+    2317
+   ],
+   "jp": "・・・・・・・・・・{br}オレは負ける訳にはいかない{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB7EF",
+   "idx": [
+    2318
+   ],
+   "jp": "赤沢さん・・・{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB7FC",
+   "idx": [
+    2319
+   ],
+   "jp": "まこと{br}お前　以前オレを{br}尊敬してるって言ったよな{next}{end}",
+   "en": "",
+   "max": 37,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB821",
+   "idx": [
+    2320
+   ],
+   "jp": "はい・・・{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB82A",
+   "idx": [
+    2321
+   ],
+   "jp": "もし　オレが今日の決勝で{br}訳も聞かずに　お前のいいなりになって{br}負けたとする{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB85E",
+   "idx": [
+    2322
+   ],
+   "jp": "今日の為に　チューンと練習を重ね{br}全力で向かってくる対戦相手との{br}勝負で八百長やって負けるんだ{next}{end}",
+   "en": "",
+   "max": 72,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB8A6",
+   "idx": [
+    2323
+   ],
+   "jp": "お前は　そんな男を尊敬できるか?{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB8BE",
+   "idx": [
+    2324
+   ],
+   "jp": "お前は　オレがそんな男だと{br}思ってたのか!?{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB8DC",
+   "idx": [
+    2325
+   ],
+   "jp": "そうじゃありません{br}でも・・・{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB5F6",
+   "idx": [
+    2326
+   ],
+   "jp": "それが{br}コースの整備に手間どってしまって{br}決勝レースは3時間後になるそうです{next}{end}",
+   "en": "",
+   "max": 53,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB8F0",
+   "idx": [
+    2327
+   ],
+   "jp": "悪いけど{br}オレは　そんな男じゃない{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB908",
+   "idx": [
+    2328
+   ],
+   "jp": "う{dashL}{dashM}{dashR}{br}どうすりゃいいんだ{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB91B",
+   "idx": [
+    2329
+   ],
+   "jp": "訳を話せよ{br}八百長やるのはイヤだけど{br}お前のためなら一肌脱ぐぜ{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB949",
+   "idx": [
+    2330
+   ],
+   "jp": "赤沢さん・・・{next}{end}",
+   "en": "",
+   "max": 13,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB956",
+   "idx": [
+    2331
+   ],
+   "jp": "妹が誘拐されたんです{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB967",
+   "idx": [
+    2332
+   ],
+   "jp": "な　何だって!{next}{end}",
+   "en": "",
+   "max": 12,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB973",
+   "idx": [
+    2333
+   ],
+   "jp": "今日のレースで赤沢さんが負けないと{br}妹をひどい目に合わせるって・・・{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB9A2",
+   "idx": [
+    2334
+   ],
+   "jp": "おい　そりゃどういうことだ{br}順を追って説明しろ{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB9C2",
+   "idx": [
+    2335
+   ],
+   "jp": "ボク　妹と2人で住んでるんです{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB9D8",
+   "idx": [
+    2336
+   ],
+   "jp": "妹は　いつも10時前には{br}帰って来るんですけど{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB62B",
+   "idx": [
+    2337
+   ],
+   "jp": "3時間後?{br}そりゃまた　随分かかるんだなあ{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB9F9",
+   "idx": [
+    2338
+   ],
+   "jp": "昨日は12時近くになっても{br}帰って来なかったんです{next}{end}",
+   "en": "",
+   "max": 36,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBA1D",
+   "idx": [
+    2339
+   ],
+   "jp": "あんまり遅いんで　心配してたら{br}男がやってきて{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBA3D",
+   "idx": [
+    2340
+   ],
+   "jp": "やって来て?{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBA48",
+   "idx": [
+    2341
+   ],
+   "jp": "お前の妹を誘拐したって言って{br}妹のカバンを持ってきたんです{next}{end}",
+   "en": "",
+   "max": 41,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBA71",
+   "idx": [
+    2342
+   ],
+   "jp": "返して欲しかったら{br}今日のレースで　赤沢さんが{br}負けるように仕込めって{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBAA3",
+   "idx": [
+    2343
+   ],
+   "jp": "どういうことだ・・・{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBAB1",
+   "idx": [
+    2344
+   ],
+   "jp": "ボクには何がなんだか　さっぱり・・・{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBAC8",
+   "idx": [
+    2345
+   ],
+   "jp": "赤沢さん　お願いします{br}決勝で負けてください{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBAE9",
+   "idx": [
+    2346
+   ],
+   "jp": "すっごく　おっかない奴なんです{br}言う通りにしなかったら{br}妹は　ひどい目に合わされてしまう{next}{end}",
+   "en": "",
+   "max": 56,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBB21",
+   "idx": [
+    2347
+   ],
+   "jp": "その男に見おぼえは無いのか?{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB64A",
+   "idx": [
+    2348
+   ],
+   "jp": "ええ{br}なにぶん　できたてのコースなもんですから{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBB36",
+   "idx": [
+    2349
+   ],
+   "jp": "ありません{br}ただ　頬に10センチ位のキズがある{br}おそろしい目をした奴でした{next}{end}",
+   "en": "",
+   "max": 47,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBB65",
+   "idx": [
+    2350
+   ],
+   "jp": "お願いします　赤沢さん!{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBB78",
+   "idx": [
+    2351
+   ],
+   "jp": "わかった　安心しろ{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBB87",
+   "idx": [
+    2352
+   ],
+   "jp": "じゃあ　負けてくれるんですね{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBB9A",
+   "idx": [
+    2353
+   ],
+   "jp": "最悪の場合な{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBBA8",
+   "idx": [
+    2354
+   ],
+   "jp": "と言うと?{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBBB2",
+   "idx": [
+    2355
+   ],
+   "jp": "決勝まで　あと2時間半ある{br}その間　悪あがきしてやるぜ!{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBBDA",
+   "idx": [
+    2356
+   ],
+   "jp": "素直に奴のいうことを聞いた方が・・・{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBBF5",
+   "idx": [
+    2357
+   ],
+   "jp": "オレが決勝で負けたら{br}絶対に妹が帰って来るって{br}保証はあるのか?{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBC25",
+   "idx": [
+    2358
+   ],
+   "jp": "あいつは　そう言ってました{br}赤沢さんが負けたら{br}妹の無事は約束するって{next}{end}",
+   "en": "",
+   "max": 50,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB666",
+   "idx": [
+    2359
+   ],
+   "jp": "まあ　仕方ない{br}決勝まで　ゆっくり休むとするか{next}{end}",
+   "en": "",
+   "max": 33,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBC57",
+   "idx": [
+    2360
+   ],
+   "jp": "誘拐するような奴の言うことを{br}信じるのか?{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBC76",
+   "idx": [
+    2361
+   ],
+   "jp": "それは・・・{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBC80",
+   "idx": [
+    2362
+   ],
+   "jp": "まあ　オレにまかしとけ{br}悪いようにはしない{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBC9B",
+   "idx": [
+    2363
+   ],
+   "jp": "はい・・・{next}{end}",
+   "en": "",
+   "max": 9,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBCA4",
+   "idx": [
+    2364
+   ],
+   "jp": "はい　高木探偵事務所です{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBCBB",
+   "idx": [
+    2365
+   ],
+   "jp": "レイコさん?{br}オレ　{hero}{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBCCC",
+   "idx": [
+    2366
+   ],
+   "jp": "{hero}君?{br}あなた　今日レースの日でしょ{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBCE8",
+   "idx": [
+    2367
+   ],
+   "jp": "そうなんだけど{br}ちょっと困ったことになってね{next}{end}",
+   "en": "",
+   "max": 28,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD04",
+   "idx": [
+    2368
+   ],
+   "jp": "どうしたの?{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD0E",
+   "idx": [
+    2369
+   ],
+   "jp": "実は　オレの知り合いの妹が{br}誘拐されたんだ{next}{end}",
+   "en": "",
+   "max": 32,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB687",
+   "idx": [
+    2370
+   ],
+   "jp": "申し訳ありません{next}{end}",
+   "en": "",
+   "max": 14,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD2E",
+   "idx": [
+    2371
+   ],
+   "jp": "なんですって{br}目的は何なの?{next}{end}",
+   "en": "",
+   "max": 22,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD44",
+   "idx": [
+    2372
+   ],
+   "jp": "オレが今日のレースで負けることなんだ{next}{end}",
+   "en": "",
+   "max": 25,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD5D",
+   "idx": [
+    2373
+   ],
+   "jp": "どういうことよ{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD68",
+   "idx": [
+    2374
+   ],
+   "jp": "どういうもこういうも{br}オレがレースで負けたら{br}妹を無事に帰すっていてるらしいんだ{next}{end}",
+   "en": "",
+   "max": 51,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBD9B",
+   "idx": [
+    2375
+   ],
+   "jp": "犯人は　わかってるの?{next}{end}",
+   "en": "",
+   "max": 17,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBDAC",
+   "idx": [
+    2376
+   ],
+   "jp": "いや　見当もつかない{next}{end}",
+   "en": "",
+   "max": 16,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBDBC",
+   "idx": [
+    2377
+   ],
+   "jp": "ただ　わかってるのは{br}頬に10センチ位のキズがある{br}おそろしい目をした奴ってことだけなんだ{next}{end}",
+   "en": "",
+   "max": 55,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBDF3",
+   "idx": [
+    2378
+   ],
+   "jp": "頬に10センチ位のキズ?{br}・・・・・・・・・・{next}{end}",
+   "en": "",
+   "max": 30,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE11",
+   "idx": [
+    2379
+   ],
+   "jp": "レイコさん?{next}{end}",
+   "en": "",
+   "max": 10,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE1B",
+   "idx": [
+    2380
+   ],
+   "jp": "その男の特徴を詳しく聞かせて{next}{end}",
+   "en": "",
+   "max": 23,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB695",
+   "idx": [
+    2381
+   ],
+   "jp": "あと3時間もあるのか・・・{next}{end}",
+   "en": "",
+   "max": 19,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE32",
+   "idx": [
+    2382
+   ],
+   "jp": "じゃあ　まことにかわるよ{br}誘拐されたコの兄貴なんだ{next}{end}",
+   "en": "",
+   "max": 34,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE54",
+   "idx": [
+    2383
+   ],
+   "jp": "お電話かわりました{next}{end}",
+   "en": "",
+   "max": 15,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE63",
+   "idx": [
+    2384
+   ],
+   "jp": "はい　そうです{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE6E",
+   "idx": [
+    2385
+   ],
+   "jp": "身長は・・・{br}かなり高かったと思います{br}180センチ位は　あったみたいです{next}{end}",
+   "en": "",
+   "max": 48,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBE9E",
+   "idx": [
+    2386
+   ],
+   "jp": "ええ　ヤセ型で　スーツ姿でした{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBEB3",
+   "idx": [
+    2387
+   ],
+   "jp": "黒っぽい・・・{br}そう　ネクタイはしてません{next}{end}",
+   "en": "",
+   "max": 27,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBECE",
+   "idx": [
+    2388
+   ],
+   "jp": "指輪ですか{br}ちょっと　わかりません{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBEE6",
+   "idx": [
+    2389
+   ],
+   "jp": "はい　そうです{next}{end}",
+   "en": "",
+   "max": 11,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBEF1",
+   "idx": [
+    2390
+   ],
+   "jp": "わかりました{br}じゃあ　かわります{next}{end}",
+   "en": "",
+   "max": 21,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBF06",
+   "idx": [
+    2391
+   ],
+   "jp": "赤沢さん{br}かわってくれって{next}{end}",
+   "en": "",
+   "max": 20,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EB6A8",
+   "idx": [
+    2392
+   ],
+   "jp": "ボケッとしてても　しょうがない{br}車でも見てくるか{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBF1A",
+   "idx": [
+    2393
+   ],
+   "jp": "もしもし　レイコさん?{br}時間が無いんだ{br}あと2時間半で決勝が始まっちまう!{next}{end}",
+   "en": "",
+   "max": 52,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBF4E",
+   "idx": [
+    2394
+   ],
+   "jp": "わかったわ{br}まこと君の妹さんのことはまかせて{br}私の方で調査してみるわ{next}{end}",
+   "en": "",
+   "max": 46,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBF7C",
+   "idx": [
+    2395
+   ],
+   "jp": "調査ったって{br}特徴　聞いただけで{br}一体どうやって・・・{next}{end}",
+   "en": "",
+   "max": 40,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBFA4",
+   "idx": [
+    2396
+   ],
+   "jp": "私はプロよ{br}プロにはプロなりのやり方があるの{next}{end}",
+   "en": "",
+   "max": 29,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBFC1",
+   "idx": [
+    2397
+   ],
+   "jp": "オレ達は　どうすりゃいい?{next}{end}",
+   "en": "",
+   "max": 18,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBFD3",
+   "idx": [
+    2398
+   ],
+   "jp": "とにかく待ってなさい{br}何かあったら連絡するわ{next}{end}",
+   "en": "",
+   "max": 31,
+   "notes": "",
+   "status": "new"
+  },
+  {
+   "id": "0EBFF2",
+   "idx": [
+    2399
+   ],
+   "jp": "わかった{br}うまくいくように祈ってるよ{next}{end}",
+   "en": "",
+   "max": 24,
+   "notes": "",
+   "status": "new"
+  }
+ ]
+}
