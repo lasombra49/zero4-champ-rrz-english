@@ -689,10 +689,10 @@
     2763
    ],
    "jp": "どの台で打とうかな{end}",
-   "en": "",
+   "en": "Which machine should I play?{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE982",
@@ -700,10 +700,10 @@
     2764
    ],
    "jp": "{clear16}{clear}帰ろっかな{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "{clear16}{clear}Maybe I'll head home.{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE9A4",
@@ -711,10 +711,10 @@
     2765
    ],
    "jp": "残った玉は交換所に{br}預けとこう{next}{end}",
-   "en": "",
+   "en": "I'll leave the balls I have left{br}at the prize counter.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE9BE",
@@ -722,10 +722,10 @@
     2766
    ],
    "jp": "{clear16}{clear}ありがとうございました{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Thank you very much.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE9D1",
@@ -733,10 +733,10 @@
     2767
    ],
    "jp": "お手持ちの玉が10万個以上{br}になりますと　打ち止めとなり{br}すべて貯玉させて{br}いただくことになっております{br}申しわけございません{next}{end}",
-   "en": "",
+   "en": "Once you have 100,000 balls or more,{br}the machine is closed, and all{br}your balls go into savings.{p}We're very sorry.{next}{end}",
    "max": 83,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEA24",
@@ -744,10 +744,10 @@
     2768
    ],
    "jp": "{clear16}{clear}ではお預かりいたします{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}We'll hold them for you, then.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEA38",
@@ -755,10 +755,10 @@
     2769
    ],
    "jp": "{clear16}{clear}ほかにご用はございますか{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "{clear16}{clear}Is there anything else?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEA61",
@@ -766,10 +766,10 @@
     2770
    ],
    "jp": "{clear16}{clear}どの景品に交換しますか?{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Which prize would you like?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEA79",
@@ -777,10 +777,10 @@
     2771
    ],
    "jp": "ほかに交換するものは{br}ございますか?{next}{end}",
-   "en": "",
+   "en": "Is there anything else you'd{br}like to exchange?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEA92",
@@ -788,10 +788,10 @@
     2772
    ],
    "jp": "玉がたりないみたいです{next}{end}",
-   "en": "",
+   "en": "It looks like you don't have{br}enough balls.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAA2",
@@ -799,10 +799,10 @@
     2773
    ],
    "jp": "いらっしゃいませ{next}{end}",
-   "en": "",
+   "en": "Welcome!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAAE",
@@ -810,10 +810,10 @@
     2774
    ],
    "jp": "ありがとうございます{next}{end}",
-   "en": "",
+   "en": "Thank you very much!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD69C",

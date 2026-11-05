@@ -813,10 +813,10 @@
     376
    ],
    "jp": "{nowait}{col24}{num}　　　　　　　　　　時間　　分{br}{br}{end}",
-   "en": "",
+   "en": "{nowait}{col24}{num}{x:80}hr{x:120}min{br}{br}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB6F",
@@ -824,10 +824,10 @@
     377
    ],
    "jp": "{nowait}{col24}{num}　　　　　　空　　き{br}{br}{end}",
-   "en": "",
+   "en": "{nowait}{col24}{num}{x:48}Empty{br}{br}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB86",
@@ -835,10 +835,10 @@
     378
    ],
    "jp": "{nowait}{col24}　　　　　セーブ　　　ロード{end}",
-   "en": "",
+   "en": "{nowait}{col24}{x:40}Save{x:88}Load{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB9A",
@@ -846,10 +846,10 @@
     379
    ],
    "jp": "ファイル{num}にセーブします{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Save to File {num}?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEBBD",
@@ -857,10 +857,10 @@
     380
    ],
    "jp": "ファイル{num}をロードします{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Load File {num}?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEBE0",
@@ -868,10 +868,10 @@
     381
    ],
    "jp": "{clear}そのファイルには何もセーブされていません{next}{end}",
-   "en": "",
+   "en": "{clear}Nothing is saved in that file.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF32A",

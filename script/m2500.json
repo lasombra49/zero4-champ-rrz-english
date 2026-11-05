@@ -392,10 +392,10 @@
     2535
    ],
    "jp": "{clear16}{nowait}{col24}出かける{br}車を見る{br}ゼロヨンレース{br}道具{br}セーブ・ロード{end}",
-   "en": "",
+   "en": "{clear16}{nowait}{col24}Go Out{br}Look at Car{br}Drag Race{br}Items{br}Save/Load{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE8CE",
@@ -403,10 +403,10 @@
     2536
    ],
    "jp": "{clear16}{nowait}{col24}出かける{br}車を見る{br}ゼロヨンレース{br}地図を見る{br}道具{br}セーブ・ロード{end}",
-   "en": "",
+   "en": "{clear16}{nowait}{col24}Go Out{br}Look at Car{br}Drag Race{br}Map{br}Items{br}Save/Load{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE905",
@@ -414,10 +414,10 @@
     2537
    ],
    "jp": "{clear16}{nowait}{col24}Wチャンス!{br}ルミナスロード{br}パーフェクト7{br}景品交換所{br}店を出る{end}",
-   "en": "",
+   "en": "{clear16}{nowait}{col24}W Chance!{br}Luminous Rd{br}Perfect 7{br}Prizes{br}Leave{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE939",
@@ -425,10 +425,10 @@
     2538
    ],
    "jp": "{clear16}{nowait}{col24}景品に交換{br}貯玉する{br}説明を聞く{br}{num32}コ{end}",
-   "en": "",
+   "en": "{clear16}{nowait}{col24}Get Prizes{br}Save Balls{br}Explain{br}{num32}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE961",
@@ -436,10 +436,10 @@
     2539
    ],
    "jp": "{k102}{end}",
-   "en": "",
+   "en": "{k102}{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEBFB",
@@ -447,10 +447,10 @@
     2540
    ],
    "jp": "{clear16}{end}",
-   "en": "",
+   "en": "{clear16}{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB22",
@@ -458,10 +458,10 @@
     2541
    ],
    "jp": "{col24}サーキット{br}{end}",
-   "en": "",
+   "en": "{col24}Circuit{br}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB2D",
@@ -469,10 +469,10 @@
     2542
    ],
    "jp": "{col24}草レース{br}{end}",
-   "en": "",
+   "en": "{col24}Street Race{br}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB38",
@@ -480,10 +480,10 @@
     2543
    ],
    "jp": "{col24}ウエット練習{br}{end}",
-   "en": "",
+   "en": "{col24}Wet Laps{br}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB46",
@@ -491,10 +491,10 @@
     2544
    ],
    "jp": "{col24}アイス練習{end}",
-   "en": "",
+   "en": "{col24}Ice Laps{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEBFF",
@@ -502,10 +502,10 @@
     2546
    ],
    "jp": "{clear}{end}",
-   "en": "",
+   "en": "{clear}{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C14CE",

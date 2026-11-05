@@ -700,10 +700,10 @@
     3463
    ],
    "jp": "へっ　ざまあみろ{next}{end}",
-   "en": "",
+   "en": "Heh, serves him right.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE6B6",
@@ -711,10 +711,10 @@
     3464
    ],
    "jp": "誰が何の為に{br}チャンプの調査をしてるのか知らねえが{br}これであいつの評判は落ちるに違いない{next}{end}",
-   "en": "",
+   "en": "I don't know who's investigating{br}the Champ or why, but this oughta{br}knock his reputation down a peg.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE6F2",
@@ -722,10 +722,10 @@
     3465
    ],
    "jp": "いずれ佳代さんの耳にも入るだろうけど{br}あんな男とは早く別れた方がいいからな{next}{end}",
-   "en": "",
+   "en": "Kayo will hear about it sooner or{br}later, but the sooner she dumps a guy{br}like that, the better.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE724",
@@ -733,10 +733,10 @@
     3466
    ],
    "jp": "最初は　つらい思いをするだろうけど{br}このままチャンプにだまされてるよりはいい{br}彼女のためだ・・・{next}{end}",
-   "en": "",
+   "en": "It'll hurt at first, but it beats{br}letting the Champ fool her.{br}It's for her own good...{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE75F",
@@ -744,10 +744,10 @@
     3467
    ],
    "jp": "佳代さんには　チャンプなんかより{br}もっといい男が　ふさわしい{br}例えば　このオレのような{next}{end}",
-   "en": "",
+   "en": "Kayo deserves a much better man{br}than the Champ. Somebody like,{br}say... me.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE794",
@@ -755,10 +755,10 @@
     3468
    ],
    "jp": "チャンプと別れた後は{br}このオレが　なぐさめてやろう{br}うん　それがいい{next}{end}",
-   "en": "",
+   "en": "After she dumps the Champ,{br}I'll be there to comfort her.{br}Yeah, that's the plan.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE7BE",
@@ -766,10 +766,10 @@
     3469
    ],
    "jp": "それは　いいとして{br}何でチャンプは練馬オートなんかに{br}用があったんだろう?{next}{end}",
-   "en": "",
+   "en": "That aside, what business{br}did the Champ have at{br}Nerima Auto?{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE7ED",
@@ -777,10 +777,10 @@
     3470
    ],
    "jp": "じじいと親しそうにしてたところを見ると{br}かなり以前からの知り合いだな{next}{end}",
-   "en": "",
+   "en": "The way he and the old geezer{br}were chummy, they must go{br}way back.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE81A",
@@ -788,10 +788,10 @@
     3471
    ],
    "jp": "チャンプはチューンも{br}すべて自分で　やっているっていうし・・・{next}{end}",
-   "en": "",
+   "en": "And they say the Champ does{br}all his own tuning, too...{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDF0C",
@@ -810,10 +810,10 @@
     3473
    ],
    "jp": "う{dashL}{dashR}ん　わからねえ・・・{next}{end}",
-   "en": "",
+   "en": "Hmmm... I don't get it...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE851",
@@ -821,10 +821,10 @@
     3474
    ],
    "jp": "誰か　このへんのことに{br}詳しい奴は　いないかな{next}{end}",
-   "en": "",
+   "en": "Isn't there somebody who knows{br}all about this stuff?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDF1C",

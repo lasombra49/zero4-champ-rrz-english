@@ -550,10 +550,10 @@
     668
    ],
    "jp": "{col24}ディーラー{br}{end}",
-   "en": "",
+   "en": "{col24}Dealer{br}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAC7",
@@ -561,10 +561,10 @@
     669
    ],
    "jp": "{col24}練馬オート{br}{end}",
-   "en": "",
+   "en": "{col24}Nerima Auto{br}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAD4",
@@ -572,10 +572,10 @@
     670
    ],
    "jp": "{col24}オートマックス{br}{end}",
-   "en": "",
+   "en": "{col24}Automax{br}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAE1",
@@ -583,10 +583,10 @@
     671
    ],
    "jp": "{col24}レイコの事務所{br}{end}",
-   "en": "",
+   "en": "{col24}Reiko's{br}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAF1",
@@ -594,10 +594,10 @@
     672
    ],
    "jp": "{col24}ゲームセンター{br}{end}",
-   "en": "",
+   "en": "{col24}Arcade{br}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEAFE",
@@ -605,10 +605,10 @@
     673
    ],
    "jp": "{col24}大惨寺{br}{end}",
-   "en": "",
+   "en": "{col24}Daisanji{br}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB0A",
@@ -616,10 +616,10 @@
     674
    ],
    "jp": "{col24}パチンコ屋{br}{end}",
-   "en": "",
+   "en": "{col24}Pachinko{br}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEB16",
@@ -627,10 +627,10 @@
     675
    ],
    "jp": "{col24}藤春商会{end}",
-   "en": "",
+   "en": "{col24}Fujiharu{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1564",

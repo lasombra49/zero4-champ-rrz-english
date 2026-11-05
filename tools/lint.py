@@ -33,7 +33,7 @@ def problems(seg, rules):
     out = []
     if JAPANESE.search(en):
         out.append(f"Japanese left: {JAPANESE.findall(en)[:5]}")
-    if re.search(r"\{k[0-9A-F]{3}\}", en):
+    if re.search(r"\{k(?!102\})[0-9A-F]{3}\}", en):      # k102: a circled mark, not kanji (docs/re/text.md)
         out.append("kanji placeholder {kNNN} in English")
     if kept(jp) != kept(en):
         out.append(f"control codes differ: jp {kept(jp)} en {kept(en)}")

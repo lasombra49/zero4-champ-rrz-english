@@ -733,10 +733,10 @@
     4168
    ],
    "jp": "これは車のコンピューターを改良して{br}180kmで働くリミッターを{br}解除するものだよ{next}{end}",
-   "en": "",
+   "en": "This reworks the car's computer{br}to remove the speed limiter{br}that kicks in at 180 km/h.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF06B",
@@ -744,10 +744,10 @@
     4169
    ],
    "jp": "車体にいろいろなエアロパーツを取り付けて{br}空気抵抗を少なくするんだ{br}特に高速域で効果を発揮するよ{next}{end}",
-   "en": "",
+   "en": "We fit all kinds of aero parts{br}on the body to cut drag.{br}It works best at high speed.{next}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF0B2",
@@ -755,10 +755,10 @@
     4170
    ],
    "jp": "車を軽くするのは　パワーを上げるのと{br}同じくらい効果があるんだ{br}ゼロヨンには不可欠なチューンだね{next}{end}",
-   "en": "",
+   "en": "Making a car lighter works just as{br}well as adding power. For Zero-Yon,{br}it's a must-have tune.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF0F1",
@@ -766,10 +766,10 @@
     4171
    ],
    "jp": "オーバーサイズのピストンを入れて{br}一度に燃やすガソリンの量を増やすんだ{br}チューンの要と言っていいね{next}{end}",
-   "en": "",
+   "en": "We put in oversize pistons so it{br}burns more gas at a time. You{br}could call it the heart of tuning.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF130",
@@ -777,10 +777,10 @@
     4172
    ],
    "jp": "CPUチューンをしとかんと{br}180kmでリミッターがきいて{br}それ以上スピードをだすことはできんぞ{next}{end}",
-   "en": "",
+   "en": "Without an ECU tune, the limiter{br}kicks in at 180 km/h and you{br}can't go any faster.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF168",
@@ -788,10 +788,10 @@
     4173
    ],
    "jp": "車速が上がれば上がるほど{br}空気抵抗は大きくなる{br}それを減らすのじゃ{next}{end}",
-   "en": "",
+   "en": "The faster a car goes, the more{br}drag it gets. This cuts it down.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF199",
@@ -799,10 +799,10 @@
     4174
    ],
    "jp": "エンジンをバラして組み直すことにより{br}本来のパワーを100%引き出すのじゃ{br}高回転までスムーズに回るようになるぞ{next}{end}",
-   "en": "",
+   "en": "Strip the engine down and rebuild{br}it to get 100% of its power. It'll{br}rev smooth right up to the top.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF1E1",
@@ -810,10 +810,10 @@
     4175
    ],
    "jp": "いくらパワーを上げても{br}車が重ければ速く走ることはできん{br}もっとも効果的なチューンの1つじゃ{next}{end}",
-   "en": "",
+   "en": "No matter how much power you add,{br}a heavy car won't go fast. One of{br}the most effective tunes there is.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF21D",
@@ -821,10 +821,10 @@
     4176
    ],
    "jp": "シリンダーを大きく広げることによって{br}排気量をアップさせるのじゃ{br}全域においてパワーが上がるぞ{next}{end}",
-   "en": "",
+   "en": "Bore out the cylinders to raise{br}the displacement. You get more{br}power across the whole range.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF25A",
@@ -832,10 +832,10 @@
     4177
    ],
    "jp": "電子制御によりホイルスピンを{br}起こさないようにするシステムじゃ{br}腕を磨きたいのなら使わんことじゃな{next}{end}",
-   "en": "",
+   "en": "Electronics keep your wheels from{br}spinning. If you want to improve{br}your skills, don't use it.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF299",
@@ -843,10 +843,10 @@
     4178
    ],
    "jp": "どの車をチューンするんだい?{end}",
-   "en": "",
+   "en": "Which car do you want tuned?{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF2AA",
@@ -854,10 +854,10 @@
     4179
    ],
    "jp": "そのチューンはもうやってあるよ{next}{end}",
-   "en": "",
+   "en": "That tune's already been done.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF2BD",
@@ -865,10 +865,10 @@
     4180
    ],
    "jp": "このチューンをするのかい?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Do you want this tune?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF2E2",
@@ -876,10 +876,10 @@
     4181
    ],
    "jp": "どの車をチューンするんだ?{end}",
-   "en": "",
+   "en": "Which car am I tuning?{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF2F2",
@@ -887,10 +887,10 @@
     4182
    ],
    "jp": "そのチューンはもうやってあるわい{next}{end}",
-   "en": "",
+   "en": "That tune's already done.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF306",
@@ -898,10 +898,10 @@
     4183
    ],
    "jp": "このチューンをするのか?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "You want this tune?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF391",

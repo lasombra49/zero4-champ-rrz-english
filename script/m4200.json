@@ -172,10 +172,10 @@
     4215
    ],
    "jp": "ひまだなぁ・・・{br}部屋の模様替えでもするか{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "I'm bored...{br}Maybe I'll redecorate my room.{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5611",

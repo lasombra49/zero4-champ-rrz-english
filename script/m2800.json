@@ -40,10 +40,10 @@
     2803
    ],
    "jp": "これはスモールターボだ{br}パワーの出方がスムーズで{br}低速域のパワーが上がるよ{next}{end}",
-   "en": "",
+   "en": "This is a Small Turbo.{br}Smooth power delivery, and it{br}boosts power at low speed.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEC34",
@@ -51,10 +51,10 @@
     2804
    ],
    "jp": "このミドルターボをつけると{br}かなりパワーが上がるよ{br}主に中速域で実力を発揮するね{next}{end}",
-   "en": "",
+   "en": "Put on this Medium Turbo and{br}you'll get a good power boost.{br}It shines mostly at mid speed.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEC6B",
@@ -62,10 +62,10 @@
     2805
    ],
    "jp": "これはビッグターボだよ{br}高速域のパワーといったら{br}全パーツの中で1番だね{next}{end}",
-   "en": "",
+   "en": "This is a Big Turbo. For power{br}at high speed, it's the best{br}of all the parts.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEC9B",
@@ -73,10 +73,10 @@
     2806
    ],
    "jp": "スーパーチャージャーをつけると{br}特に中低域のパワーと{br}ピックアップが良くなるね{next}{end}",
-   "en": "",
+   "en": "A Supercharger improves power{br}and pickup, especially in the{br}low and mid range.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EECCD",
@@ -84,10 +84,10 @@
     2807
    ],
    "jp": "これはハイパーチャージャーだよ{br}パワーはものすごいし{br}タイムラグもないんだ{next}{end}",
-   "en": "",
+   "en": "This is a Hypercharger.{br}Tremendous power, and{br}no lag at all.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EECF8",
@@ -95,10 +95,10 @@
     2808
    ],
    "jp": "インタークーラーをつけると{br}ターボやチャージャー類の効果が{br}2倍になるんだ{next}{end}",
-   "en": "",
+   "en": "An Intercooler doubles the{br}effect of turbos and chargers.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EED27",
@@ -106,10 +106,10 @@
     2809
    ],
    "jp": "場合によっては{br}この4速MTを使った方が{br}かえっていいときもあるよ{next}{end}",
-   "en": "",
+   "en": "Sometimes you're actually{br}better off using this{br}4-speed manual.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EED53",
@@ -117,10 +117,10 @@
     2810
    ],
    "jp": "ギヤチェンジが得意な人だったら{br}この6速MTを使うと{br}高タイムが期待できるよ{next}{end}",
-   "en": "",
+   "en": "If you're good at gear changes,{br}this 6-speed manual can get{br}you great times.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EED87",
@@ -128,10 +128,10 @@
     2811
    ],
    "jp": "5速のオートマチックだよ{br}上に押すだけでギヤチェンジできるんだ{br}すぐれもんでしょ{next}{end}",
-   "en": "",
+   "en": "A 5-speed automatic. Just push{br}up to change gears.{br}Pretty slick, huh?{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEDB8",
@@ -139,10 +139,10 @@
     2812
    ],
    "jp": "乾いた路面では圧倒的な{br}グリップ力を発揮するよ{br}パワーアップしたらつけなきゃね{next}{end}",
-   "en": "",
+   "en": "Unbeatable grip on dry roads.{br}Once you've boosted your power,{br}you've gotta have these.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEDEE",
@@ -150,10 +150,10 @@
     2813
    ],
    "jp": "スモールターボじゃ{br}低速域のパワーが上がるが{br}補助的なものと考えた方がよい{next}{end}",
-   "en": "",
+   "en": "A Small Turbo boosts low-speed{br}power, but think of it as just{br}a little extra help.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEE22",
@@ -161,10 +161,10 @@
     2814
    ],
    "jp": "ミドルターボじゃ{br}かなりパワーは上がるが{br}中速域しか使えん{next}{end}",
-   "en": "",
+   "en": "A Medium Turbo gives you a good{br}deal more power, but only in{br}the mid range.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEE4A",
@@ -172,10 +172,10 @@
     2815
    ],
    "jp": "ビッグターボじゃ{br}パワーは1番あるが{br}高速域のみのピーキーな特性じゃ{next}{end}",
-   "en": "",
+   "en": "A Big Turbo has the most power,{br}but it's peaky, all at the{br}high end.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEE78",
@@ -183,10 +183,10 @@
     2816
    ],
    "jp": "スーパーチャージャーは{br}特に中低速のパワーのみを{br}強化したいときに使うと良い{next}{end}",
-   "en": "",
+   "en": "Use a Supercharger when you{br}want more power in just the{br}low and mid range.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEEAC",
@@ -194,10 +194,10 @@
     2817
    ],
    "jp": "こいつは中低速のパワーはすごいが{br}高回転が苦手なのじゃ{br}ウエットやアイスで使うと良い{next}{end}",
-   "en": "",
+   "en": "This one's got huge low and mid{br}power, but hates high revs.{br}Good on wet or ice.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEEE6",
@@ -205,10 +205,10 @@
     2818
    ],
    "jp": "インタークーラーをつけないと{br}ターボやチャージャー類の効果が{br}半分になってしまうぞ{next}{end}",
-   "en": "",
+   "en": "Without an Intercooler, your{br}turbos and chargers only work{br}half as well.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEF1A",
@@ -216,10 +216,10 @@
     2819
    ],
    "jp": "本当にいいタイムを出したいんなら{br}こんなパーツは使わんことじゃ{next}{end}",
-   "en": "",
+   "en": "If you really want good times,{br}don't use a part like this.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEF42",
@@ -227,10 +227,10 @@
     2820
    ],
    "jp": "ギヤチェンジがヘタクソな奴は{br}こいつを使うと{br}かえってタイムが落ちるぞ{next}{end}",
-   "en": "",
+   "en": "If you're lousy at changing{br}gears, this'll only make your{br}times worse.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEF6E",
@@ -238,10 +238,10 @@
     2821
    ],
    "jp": "オートマはマニュアルに比べて{br}ギヤチェンジに時間がかかる{br}ゼロヨンには向いとらん{next}{end}",
-   "en": "",
+   "en": "An automatic shifts slower{br}than a manual. It's no good{br}for Zero-Yon.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEFA0",
@@ -249,10 +249,10 @@
     2822
    ],
    "jp": "乾いた路面のみで{br}グリップ力を発揮するのじゃ{br}その他では使っちゃいかん{next}{end}",
-   "en": "",
+   "en": "These only grip on dry roads.{br}Don't use 'em anywhere else.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEFD1",
@@ -260,10 +260,10 @@
     2823
    ],
    "jp": "道路が濡れた状況のときは{br}こいつをはくと良い{br}そのために作られとるからな{next}{end}",
-   "en": "",
+   "en": "When the road is wet, put these{br}on. That's what they're made for.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF002",
@@ -271,10 +271,10 @@
     2824
    ],
    "jp": "凍結した道路や雪道では{br}こいつをはいてないと{br}まともに走ることはできんだろうな{next}{end}",
-   "en": "",
+   "en": "On frozen roads or snow, you can{br}hardly drive at all without{br}these on.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9752",
@@ -711,10 +711,10 @@
     2865
    ],
    "jp": "ドライ{end}",
-   "en": "",
+   "en": "Dry{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE970",
@@ -722,10 +722,10 @@
     2866
    ],
    "jp": "アイス{end}",
-   "en": "",
+   "en": "Ice{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE96A",
@@ -733,10 +733,10 @@
     2867
    ],
    "jp": "ウェット{end}",
-   "en": "",
+   "en": "Wet{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED790",
