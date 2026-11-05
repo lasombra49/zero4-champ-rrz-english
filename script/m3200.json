@@ -7,10 +7,10 @@
     3200
    ],
    "jp": "姿が見えないのよ{next}{end}",
-   "en": "",
+   "en": "He's invisible.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7431",
@@ -18,10 +18,10 @@
     3201
    ],
    "jp": "ぶっ{br}そんな訳　ねーじゃん{next}{end}",
-   "en": "",
+   "en": "Pfft!{br}No way!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7444",
@@ -29,10 +29,10 @@
     3202
    ],
    "jp": "信じられないけど本当なのよ{br}張り込んでる警官のまっただ中で{br}堂ヵと　盗みをはたらくの{next}{end}",
-   "en": "",
+   "en": "It's hard to believe, but it's true.{br}They steal brazenly, right in the{br}middle of cops on a stakeout.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E747E",
@@ -40,10 +40,10 @@
     3203
    ],
    "jp": "奴ら　姿が見えないのをいいことに{br}音だって　たて放題よ{br}警察からはステルスって呼ばれてるわ{next}{end}",
-   "en": "",
+   "en": "Since they're invisible, they make{br}all the noise they want. The police{br}call them the Stealth.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E74BA",
@@ -51,10 +51,10 @@
     3204
    ],
    "jp": "奴らって{br}何で複数いるってわかるんだい?{next}{end}",
-   "en": "",
+   "en": "\"They\"? How do you know{br}there's more than one?{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E74D7",
@@ -62,10 +62,10 @@
     3205
    ],
    "jp": "いろんな種類の指紋や足あとが{br}発見されているもの{br}人間のものとは思えないものもあるわ{next}{end}",
-   "en": "",
+   "en": "All kinds of fingerprints and{br}footprints have turned up. Some{br}don't even look human.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7511",
@@ -73,10 +73,10 @@
     3206
    ],
    "jp": "姿の見えないドロボウか・・・{br}おもしろそうだな{next}{end}",
-   "en": "",
+   "en": "An invisible burglar, huh...{br}Sounds interesting.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E752F",
@@ -84,10 +84,10 @@
     3207
    ],
    "jp": "あなたなら　どうやって捕まえる?{next}{end}",
-   "en": "",
+   "en": "How would you catch them?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7544",
@@ -95,10 +95,10 @@
     3208
    ],
    "jp": "・・・・・音だな{br}奴ら　音はたて放題って言ったよな{br}だったら　そこを逆手にとってやる{next}{end}",
-   "en": "",
+   "en": "..... By sound. You said they make{br}all the noise they want. So I'll{br}turn that against them.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E757C",
@@ -106,10 +106,10 @@
     3209
    ],
    "jp": "合格よ　さすがね{br}この事件　私がやろうと思ってたけど{br}あなたなら　いけそうね{next}{end}",
-   "en": "",
+   "en": "You pass. Not bad at all.{br}I was going to take this case myself,{br}but I think you can handle it.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E75AE",
@@ -117,10 +117,10 @@
     3210
    ],
    "jp": "オレも　そう思うぜ{next}{end}",
-   "en": "",
+   "en": "I think so too.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E75BC",
@@ -128,10 +128,10 @@
     3211
    ],
    "jp": "奴ら　窓ガラスとかも　け破って{br}建物に出入りするから{br}その音を手がかりに推理するのよ{page}それから　驚くと姿を現すことがあるわ{br}だから　近づいていきなり飛びかかれば{br}捕まえることはできると思うの{next}{end}",
-   "en": "",
+   "en": "They go in and out of buildings,{br}kicking out windows and such, so use{br}the sounds to figure out where they are.{page}And sometimes they show themselves{br}when startled. So if you sneak up and{br}pounce, you should be able to catch them.{next}{end}",
    "max": 122,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7636",
@@ -139,10 +139,10 @@
     3212
    ],
    "jp": "ふむふむ{next}{end}",
-   "en": "",
+   "en": "Uh-huh...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E763E",
@@ -150,10 +150,10 @@
     3213
    ],
    "jp": "いい?　すべての音をしっかり覚えるのよ{br}そうしないと捕まえることはできないわ{br}詳しくは取説を読んで{next}{end}",
-   "en": "",
+   "en": "Listen. Memorize every sound.{br}Otherwise you'll never catch them.{br}For details, read the manual.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E767C",
@@ -161,10 +161,10 @@
     3214
    ],
    "jp": "わかった　うまくやるよ{next}{end}",
-   "en": "",
+   "en": "Got it. Leave it to me.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E768B",
@@ -172,10 +172,10 @@
     3215
    ],
    "jp": "バイト代は　はずむけど{br}ステルスを捕まえたときだけよ{br}完全歩合制だからね{next}{end}",
-   "en": "",
+   "en": "The pay is good, but only{br}when you catch a Stealth.{br}It's strictly commission.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E76BC",
@@ -183,10 +183,10 @@
     3216
    ],
    "jp": "OK{next}{end}",
-   "en": "",
+   "en": "OK.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E76C2",
@@ -194,10 +194,10 @@
     3217
    ],
    "jp": "じゃあ　この次からもよろしく{br}いつでもいいわ　ヒマなとき来て{next}{end}",
-   "en": "",
+   "en": "Then I'm counting on you from now on.{br}Come by whenever you're free.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E76E7",
@@ -205,10 +205,10 @@
     3218
    ],
    "jp": "わかった{next}{end}",
-   "en": "",
+   "en": "Got it.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED923",

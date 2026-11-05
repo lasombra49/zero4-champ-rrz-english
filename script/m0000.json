@@ -139,10 +139,10 @@
     12
    ],
    "jp": "こんちは{next}{end}",
-   "en": "",
+   "en": "Hi there.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E76F7",
@@ -150,10 +150,10 @@
     13
    ],
    "jp": "おお　{hero}かい{br}よく来たね{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}Good of you to come.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E770A",
@@ -161,10 +161,10 @@
     14
    ],
    "jp": "よく来たね・・じゃねえよ{br}昼間っから{br}イチャイチャしやがって・・・{next}{end}",
-   "en": "",
+   "en": "\"Good of you to come,\" my foot.{br}Making goo-goo eyes at each other{br}in broad daylight...{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7734",
@@ -172,10 +172,10 @@
     15
    ],
    "jp": "べ　別にイチャイチャなど　しとらん{next}{end}",
-   "en": "",
+   "en": "W-we are NOT making goo-goo eyes.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E774A",
@@ -183,10 +183,10 @@
     16
    ],
    "jp": "まあ　よいではないか{br}1人もんには　目の毒かもしれないがの{br}ほっほっほ{next}{end}",
-   "en": "",
+   "en": "Now, now, no harm done.{br}A bit much for a single fellow{br}to look at, perhaps. Ho ho ho.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7776",
@@ -194,10 +194,10 @@
     17
    ],
    "jp": "はいはい・・{br}じゃま者は消えるよ{next}{end}",
-   "en": "",
+   "en": "Yeah, yeah...{br}I know when I'm not wanted.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E778D",
@@ -205,10 +205,10 @@
     18
    ],
    "jp": "何か用があったんじゃないのか?{next}{end}",
-   "en": "",
+   "en": "Didn't you come here for something?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E77A2",
@@ -216,10 +216,10 @@
     19
    ],
    "jp": "別に・・{br}じゃあな{br}体に　気ぃつけてな{next}{end}",
-   "en": "",
+   "en": "Not really...{br}See ya.{br}Take care of yourselves.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E77BE",
@@ -227,10 +227,10 @@
     20
    ],
    "jp": "ただいま{next}{end}",
-   "en": "",
+   "en": "I'm back.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E77C6",
@@ -238,10 +238,10 @@
     21
    ],
    "jp": "おお　{hero}{br}何か忘れ物か?{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}Forget something?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E77DB",
@@ -249,10 +249,10 @@
     22
    ],
    "jp": "帰ってきたんだよ{next}{end}",
-   "en": "",
+   "en": "I'm BACK. From down there.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E77E8",
@@ -260,10 +260,10 @@
     23
    ],
    "jp": "言ったろ{br}向こうと　こっちじゃ{br}時間の流れが違うって・・・{next}{end}",
-   "en": "",
+   "en": "I told you, didn't I?{br}Time runs differently{br}down there and up here...{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7811",
@@ -271,10 +271,10 @@
     24
    ],
    "jp": "おお{br}そうじゃった　そうじゃった{next}{end}",
-   "en": "",
+   "en": "Oh, so you did,{br}so you did.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7826",
@@ -282,10 +282,10 @@
     25
    ],
    "jp": "ま　無事に帰ってきてなによりじゃ{next}{end}",
-   "en": "",
+   "en": "Well, I'm just glad you're{br}back safe and sound.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E783D",
@@ -293,10 +293,10 @@
     26
    ],
    "jp": "つかれたじゃろう{br}今日は帰ってゆっくり休め{next}{end}",
-   "en": "",
+   "en": "You must be tired.{br}Go on home and get some rest.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E785B",
@@ -304,10 +304,10 @@
     27
    ],
    "jp": "・・また　じゃま者扱いかよ{br}いいよ　帰るよ・・じゃあな{next}{end}",
-   "en": "",
+   "en": "...Getting the brush-off again?{br}Fine, I'm going... See ya.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E787E",
@@ -315,10 +315,10 @@
     28
    ],
    "jp": "・・ったく{br}あんたら　いいカップルだよ{next}{end}",
-   "en": "",
+   "en": "...Geez.{br}You two make a cute couple.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D54",

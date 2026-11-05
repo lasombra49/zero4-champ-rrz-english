@@ -942,10 +942,10 @@
     3185
    ],
    "jp": "まあ　基本的には{br}身辺調査とか　人探しとかなんだけど{next}{end}",
-   "en": "",
+   "en": "Mostly background checks{br}and finding missing people.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E722F",
@@ -953,10 +953,10 @@
     3186
    ],
    "jp": "殺人事件の推理なんかないの?{next}{end}",
-   "en": "",
+   "en": "No murder mysteries to solve?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7247",
@@ -964,10 +964,10 @@
     3187
    ],
    "jp": "そんなの今は　めったに無いわ{br}警察が動くときは{br}探偵は手を出さないことになっているの{next}{end}",
-   "en": "",
+   "en": "Those hardly ever come up these days.{br}When the police are on a case,{br}detectives stay out of it.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7280",
@@ -975,10 +975,10 @@
     3188
    ],
    "jp": "じゃあ　美人タレントの警護とかは?{next}{end}",
-   "en": "",
+   "en": "Then how about bodyguarding{br}some gorgeous TV star?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7299",
@@ -986,10 +986,10 @@
     3189
    ],
    "jp": "あのね{br}マンガの読みすぎよ　あなた{next}{end}",
-   "en": "",
+   "en": "Honestly.{br}You read too many comics.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E72B0",
@@ -997,10 +997,10 @@
     3190
    ],
    "jp": "なんだよ　つまんねえな{br}何かこう　スカッとするようなやつはないの?{next}{end}",
-   "en": "",
+   "en": "Aw, that's boring. Don't you have{br}anything a little more exciting?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E72D7",
@@ -1008,10 +1008,10 @@
     3191
    ],
    "jp": "うーん　そうね{br}あなたには{br}まだ無理だと思うんだけど・・・{next}{end}",
-   "en": "",
+   "en": "Hmm, let's see...{br}I don't think you're ready{br}for it yet, though...{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E72FD",
@@ -1019,10 +1019,10 @@
     3192
    ],
    "jp": "な　なんだよ{br}もったいぶらずに言えよ{next}{end}",
-   "en": "",
+   "en": "Wh-what?{br}Quit stalling and tell me.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7315",
@@ -1030,10 +1030,10 @@
     3193
    ],
    "jp": "金成町ってあるでしょ{next}{end}",
-   "en": "",
+   "en": "You know Kanenari, right?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7326",
@@ -1041,10 +1041,10 @@
     3194
    ],
    "jp": "あの金持ちの{br}お屋敷が　たくさんあるとこかい?{next}{end}",
-   "en": "",
+   "en": "The part of town with all{br}those rich people's mansions?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7346",
@@ -1052,10 +1052,10 @@
     3195
    ],
    "jp": "ええ{br}あそこに最近ドロボウが出没するのよ{next}{end}",
-   "en": "",
+   "en": "Yes. A burglar's been{br}showing up there lately.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7363",
@@ -1063,10 +1063,10 @@
     3196
    ],
    "jp": "へえ　でもそれって警察の仕事だろ{next}{end}",
-   "en": "",
+   "en": "Huh. But isn't that a job{br}for the police?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E737B",
@@ -1074,10 +1074,10 @@
     3197
    ],
    "jp": "ところがそのドロボウちょっと変わってて{br}毎日のように出没するのに{br}1回も捕まったことが無いのよ{page}だから警察には任せておけないってんで{br}地元のお金持ちが賞金を{br}かけたってわけ{next}{end}",
-   "en": "",
+   "en": "Except this burglar's a little odd.{br}He strikes almost every day, and{br}he's never been caught once.{page}So the rich folks there decided they{br}couldn't leave it to the police,{br}and put up a reward.{next}{end}",
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E73EB",
@@ -1085,10 +1085,10 @@
     3198
    ],
    "jp": "ふーん{br}あの辺　金持ちが多いからなあ{next}{end}",
-   "en": "",
+   "en": "Huh. Lots of rich people{br}around there, all right.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7406",
@@ -1096,10 +1096,10 @@
     3199
    ],
    "jp": "ところで　そのドロボウ{br}何が変わってんだい?{next}{end}",
-   "en": "",
+   "en": "So what's odd about this burglar?{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
