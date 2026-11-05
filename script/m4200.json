@@ -359,10 +359,10 @@
     4232
    ],
    "jp": "「ふう・・まあ　こんなもんか・・・」{wait}{br24}一息つくと　俺は再び{br24}最悪の状況ってやつのシミュレートを始めた{wait}{br24}ここで　こーなって　あーなって{br24}囲まれて　仲間は全滅・・さらに　こーなって・・・{wait}{br24}・・・・・・よし!!　2回目　行くぞ!!{page}{end}",
-   "en": "",
+   "en": "\"Whew... Well, that'll do...\"{wait}{br}Catching my breath, I started simulating the worst-case scenario again.{wait}{br}Here this happens, then that, then I'm surrounded, my team's wiped out... and then this...{wait}{br}......All right!! Run two, here I go!!{page}{end}",
    "max": 144,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6DCA",
@@ -370,10 +370,10 @@
     4233
    ],
    "jp": "・・しゃべる気力もないほど　疲れた・・・{wait}{br24}敗色濃厚なシミュレーションをするのは{br24}本当に嫌なものだ・・が　あと1回・・あと1回だ{wait}{br24}・・・・・・よし!!　3回目ラスト　行くぞ!!{page}{end}",
-   "en": "",
+   "en": "...So tired I can't even talk...{wait}{br}Running simulations where you're losing really is awful... but one more... just one more.{wait}{br}......All right!! Run three, the last, here I go!!{page}{end}",
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6E3B",
@@ -381,10 +381,10 @@
     4234
    ],
    "jp": "「ああ・・終わった・・ふ{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}う・・・」{br24}とにかく　やれるだけのことはやった・・・{wait}{br24}後は　自分の実力と・・そして運を信じるだけだ{page}{end}",
-   "en": "",
+   "en": "\"Ahh... It's over... Whewwwww...\"{br}Anyway, I did all I could...{wait}{br}All that's left is to trust my skill... and my luck.{page}{end}",
    "max": 85,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6E90",
@@ -392,10 +392,10 @@
     4235
    ],
    "jp": "今回の作戦は　チームを組まず　俺が単独で{br24}奴らの基地に　潜入することになっている{wait}{br24}もちろん　バックアップの部隊は　約20人もいるし{br24}俺が奴らの指揮系統を混乱させて合図を出せば{br24}正規軍の大部隊が　押し寄せることになっている{wait}{br24}・・俺は　最低限の装備をリュックに{br24}詰め込み　現地人の格好をすると{br24}南米アマゾンのジャングルへと足を踏み入れた・・・{page}{end}",
-   "en": "",
+   "en": "This time, no team. I'm to infiltrate their base alone.{wait} Of course, there's a backup unit of about twenty men, and once I throw their chain of command into chaos and give the signal, a big force of regular troops will come pouring in.{wait}{p}...I stuffed the bare minimum of gear into a backpack, dressed like a local, and set foot in the Amazon jungle of South America...{page}{end}",
    "max": 238,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6F7E",
@@ -513,10 +513,10 @@
     4246
    ],
    "jp": "3日後　俺はアメリカへと　旅立った{page}潜入の基本は　とにかくバレないことと・・{br24}そして　バレたら　確実に逃げ切ることだ{wait}{br24}バレないためには　事前の綿密な調査と{br24}その内容すべてを覚え込む記憶力・・そして度胸{wait}{br24}逃げ切るためには体力・格闘力・決断力{br24}方向感覚・目と耳の良さ・・そして運転技術だ{wait}{br24}1度　行ったことがあるという利点を加味しても{br24}10年のブランクは長い・・俺はひたすら特訓した{page}{end}",
-   "en": "",
+   "en": "Three days later, I left for America.{page}The basics of infiltration: above all, don't get caught... and if you do get caught, get away clean.{wait} Not getting caught takes careful research beforehand, the memory to learn every bit of it... and nerve.{wait} Getting away takes stamina, fighting skill, decisiveness, a sense of direction, sharp eyes and ears...{p}and driving skill.{wait} Even counting the edge of having been there once, ten years off is a long time... I trained relentlessly.{page}{end}",
    "max": 266,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6BE1",
@@ -524,10 +524,10 @@
     4247
    ],
    "jp": "1ヶ月に渡る特訓の最後の仕上げとして{br24}俺はアイスコースでのゼロヨンに挑戦した{wait}{br24}アイスコースには最高の運転技術が必要だからだ{wait}{br24}本当は全長5kmくらいが　すべてアイスコースの{br24}サーキットでもあればベストなのだが{br24}まあそんなものは　あるわけがない・・・{page}とにかく　このコースで3回タイムを計って{br24}自分の運転技術の参考にしよう・・{wait}{br24}やはり　自分の実力は　正確に知っておきたい{wait}{br24}俺は　頭の中で　実際に　最高の運転技術が{br24}必要な状況を　シミュレートした・・{wait}{br24}あまり気分のいいものではない{wait}{br24}・・・・・よし!!　1回目　行くぞ!!{page}{end}",
-   "en": "",
+   "en": "As the final touch to a month of training, I took on Zero-Yon on an ice course.{wait}{br}Because an ice course demands the very best driving.{wait}{br}Ideally I'd have a circuit five kilometers long, all of it ice, but, well, nothing like that exists...{page}Anyway, I'll time three runs on this course to gauge my driving.{wait} I want to know exactly where my skills stand.{wait} In my head, I simulated the real situations that would call for the very best driving...{wait} Not a pleasant feeling.{wait} .....All right!! Run one, here I go!!{page}{end}",
    "max": 345,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D652B",

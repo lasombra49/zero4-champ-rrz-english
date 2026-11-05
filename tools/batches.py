@@ -69,7 +69,7 @@ def choice_x(jp):
     for line in jp.split("{br}"):
         if "{nowait}" not in line and "{col" not in line:
             continue
-        body = re.sub(r"\{[a-z0-9]+\}", "", line)
+        body = re.sub(r"\{[A-Za-z0-9]+\}", "", line)
         x, labels, cur, start = 0, [], "", None
         for ch in body:
             if ch == "　":
