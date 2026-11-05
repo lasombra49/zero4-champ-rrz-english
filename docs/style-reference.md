@@ -43,9 +43,7 @@ Read before translating any batch. Binding spellings are in `glossary.md`; this 
   (土下座, "get down on your knees") → Zero-Yon license → classes up to A → loses, learns about VHT → finds a
   tuner (Mayumi) → the real Champ returns. Missing the title in time gives the bad ending: Akazawa becomes a
   mechanic (整備士), which the script sets up early (014675 ff.).
-- RR-Z (for later): six months on, Akazawa loses the title, Reiko Takagi (高木令子, private eye, "Reiko-san" →
-  "Reiko"), Gan-san of Nerima Auto (練馬オート), Automax (オートマックス), Super EFI, the funny car (ファニーカー),
-  dry/wet/ice courses, 日本一決定戦 (the national championship), Mudo returns at 大惨寺.
+- RR-Z: see the RR-Z section below and `docs/synopsis.md` (plot, reveals, RPG, mini stories).
 
 ## Setting (Yokohama, as the script names it)
 - The city is Yokohama in all but name. Real places keep their real names: Motomachi (元町), Chinatown (中華街),
@@ -76,6 +74,56 @@ Read before translating any batch. Binding spellings are in `glossary.md`; this 
 | Akane (RPG) | Kyoto dialect (～どす, うち), ninja descent | soft, formal-old-fashioned ("if you please"), not Southern US |
 | Mudo (RPG) | samurai/monk speech (せっしゃ, ～ゆえ, ～じゃ) | stiff, archaic-lite ("I am called Mudo"), no "thee/thou" |
 | Silver Ball Pops (銀玉おやじ, RPG) | pachinko-mad salaryman, slot-machine attacks | sad-sack dad, pachinko jargon (Fever, jackpot) |
+
+## RR-Z: era, cast and voice (from the 2026-11-05 read; plot in `docs/synopsis.md`)
+- Setting: about six months after RR, so late 1994 to 1995; the cartridge shipped November 1995. Same
+  Yokohama-in-all-but-name (Chinatown, the wharf), plus a Kamakura trip (area code 0467, Dankazura). The hero has
+  moved out to a flat an hour from home, no longer studying: Aki calls him a プー太郎 (a layabout, "bum").
+- Period English moves to 1995, still pre-internet: cell phones (携帯電話), pagers-era answering machines (留守電),
+  "Hello Dial" (NTT's directory service: "information" / "directory assistance"), CCD camera, bug. "My bad" is
+  still out (terms.json).
+- Pop-culture jokes to keep as jokes (name the real thing in English where a 1995 reader would know it, otherwise
+  swap for an equivalent and note it): Street Fighter II "Shoryuken!", Lupin III "Fu-u-ujiko-cha-a-an!",
+  Sailor Moon "In the name of the Moon, I'll punish you!", ドッキリカメラ (a hidden-camera prank show: "Candid
+  Camera"), トイレの花子さん (Hanako of the toilet, a school ghost; used as a distraction at the gate and in a
+  mini-story title), 浦島太郎 (Urashima Taro / "Rip Van Winkle"), ギルガメ (Gilgamesh Night, a late-night
+  adult TV show), ジョイナー (Florence Griffith Joyner), セO (Senna, censored in the source: keep the censoring,
+  "Se**a"), the Kansai manzai tsukkomi どこがやねん (0F1F8C, the text itself names it as a Kansai comic's line), the
+  plug "For details, play Zero4 Champ RR!" (0F21D6).
+- Running gags: "God, thank you!" (神様ありがとう) escalating; Reiko's flat chest (ペチャパイ) and her "Sorry"
+  (ゴメンね) refrain in the reveal; "Fine, you're pretty, so I forgive you!" escalating to "even if you weren't
+  pretty"; Fujiharu's owner repeating "phony" (インチキ臭い) after the hero says it once; the Five Dark Generals
+  who are never five; Gan-san's fist.
+
+| Character | JP voice | English voice |
+|---|---|---|
+| Hero ({hero} Akazawa) | as RR, more swagger after the title; self-mocking daydreams (なーんて言われちゃったりして), あたぼうよ, うっしゃ, ちえっ | as RR. Matures through the story: from "Leave me alone" to holding Daisuke back; keep that arc |
+| Mayumi Matsunaga | few lines: cold exit, warm return | "You've let me down. Goodbye." / "You've changed." Last line a stretched "I lo-o-ove you!" |
+| Reiko Takagi (高木令子, "Reiko-san") | sweet ingenue act (ハイ・・・, レイコはずかしい) dropped for brisk, sly, mercenary pro (アガリは折半, ～わよ) | two registers: breathy fake-shy, then a quick, wry 90s TV detective. Money-minded, fond of him underneath |
+| The Champ | calm, decent, few words; お互いがんばろうぜ | sportsmanlike, plain; the moral voice ("Anyone who bets a girl..."); 22 years old |
+| Kayo (佳代), the Champ's girlfriend | kind, few lines | gentle |
+| Daisuke Fujiwara | now the hero's best friend; teasing, lectures on technique, お前 | buddy who needles and coaches; the pep talk before the final is the one place he shouts |
+| Gan-san (Nerima Auto) | old man: ～じゃ, ワシ, 貴様, バカモン, 声がでかいのは生まれつきじゃ | gruff, loud, short-fused old-timer ("Blockhead!"); secretly soft. Like RR's old tuner row, light touch |
+| Makoto | polite fan, ～っす / ～っすよお when relaxed | earnest, eager kid ("Everybody knows that!") |
+| Automax clerk | chummy, frank (ここだけの話さあ) | friendly salesman |
+| Fujiharu & Co. owner | sulky, grudge-holding (インチキ臭くて悪かったな) | deadpan grump repeating "phony" |
+| Aiko / the wet-course prize girl | gushing fans (キャー) | bubbly, then cruelly frank (the "height / school / money" list) |
+| Yayoi Fujiwara | お兄さま, ～ですわ, refined | sheltered rich girl ("Brother dear") |
+| Daisaku Fujiwara | dignified chairman; begging under threat | formal, then desperate; the hero's impersonation of him is a bit hammy |
+| The scarred fixer and gang | smooth-menacing ～ですよ, then crude (マッポ, 臭いメシ) | soft-spoken mob heavy; thugs as RR's toughs |
+| Tomie (barber, RR) | named only | |
+| Zero-Yon office / race staff | polite service Japanese | polite clerk ("Zero-Yon office", as RR) |
+| Sayuri (RPG, Mudo's master) | old woman: ワシ, ～じゃ, ふぉっふぉっ, 阿弥陀様の御加護 | sharp, teasing old granny; tender in the letter; flustered about Sasuke |
+| Sasuke / Sack (RPG ninja) | 拙者, ござる, 御免, 助太刀いたす | old-fashioned ninja, archaic-lite like Mudo's row; no "thee/thou" |
+| Mudo (RPG) | as RR: samurai/monk (ワシ, ～のだ, お師匠様) | as RR, stiff; deferential to Sayuri |
+| Silver Ball Pops | RR-Z: Kansai (でんな, もうかりまっか, ワイ, ～したってや) | sad-sack pachinko dad with a broad "fast-talking hustler" accent; same English device as other Kansai speakers |
+| Farmia folk (RPG) | rural だ/だべ/オラ | country folk ("ain't", "reckon"), light; not Southern caricature |
+| Merchant, gem dealer (RPG) | Kansai merchant (～でんな, わて, まいどおおきに, ホンマ) | the Kansai device; salesman patter |
+| Absolute, sages, Roman, priests | noble / sage speech | plain fantasy-RPG English of the period |
+| Bakuzan / Ahriman (katakana broken speech) | カタカナ with ・ between syllables | broken capitals with dots/pauses ("YOU... ARE... IN... THE WAY") |
+| Tomo-chan (mini story) | baby talk, third person (トモちゃん), ～なの, プンプン | ditzy, refers to herself as "Tomo-chan" |
+| Miyoko Toyoda (mini story) | 1995 kogal speech (系, みたいなー, ちょー, って感じ?) | Valley-girl-ish "like, totally" register (1995-safe: "like", "totally", "so not") |
+| Lisa (mini story) | imperious party girl | bossy, cutting; narrator seethes in asides |
 
 ## Names and address (decisions D1, D2)
 - Western order, given name first: "{c05} Akazawa", "Aki Akazawa", "Daisuke Fujiwara", "Mayumi Matsunaga".

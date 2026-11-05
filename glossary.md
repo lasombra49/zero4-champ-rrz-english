@@ -89,5 +89,97 @@ Binding for every batch (and for RR-Z later). Voice and world notes: `docs/style
 | 整備士 | mechanic | | |
 | 携帯電話 | cell phone | in the game's own 1994 RPG | |
 
+## RR-Z additions (2026-11-05, from the full script read; rows marked (?) wait on the user, docs/status.md)
+The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
+
+### People
+| JP | EN | notes | Avoid |
+|---|---|---|---|
+| 高木令子 / レイコ / レイコさん / レーコさん | Reiko Takagi / Reiko | private eye, Aki's university senior | Reiko-san |
+| まこと | Makoto | the hero's young fan | |
+| さだ子 | Sadako | Makoto's sister (kidnapped) | |
+| 佳代 / かよさん | Kayo | the Champ's girlfriend | |
+| 愛子 | Aiko | fan who dumps him | |
+| やよい | Yayoi | Daisuke's younger sister | |
+| ガンさん / おやじ / じじい | Gan (?) | Nerima Auto's owner; "Gan-san" is how everyone names him. D1 drops -san: "Gan"; or keep "Old Man Gan" when the hero is rude (じじい = "old man", "geezer") | |
+| 床屋のとみえ | Tomie the barber | RR: "Tomie at the barbershop" | |
+| 山田 | Yamada | corrupt detective | |
+| 金田 | Kaneda | the loan shark in Reiko's made-up story; also 金田成男 Nario Kaneda, victim in "Alibi" | |
+| 白井 / 高田 / 関 / 伊東 | Shirai / Takada / Seki / Ito | racers the fixers want beaten | |
+| 店長 | the manager | game-center boss | |
+| 勇者良一 | Ryoichi the Hero | crank answering-machine message | |
+| トモちゃん | Tomo-chan (?) | answering machine, and the mini-story heroine; she says her own name: keep "Tomo-chan" as a self-name? | |
+| さゆり / ばあさん / ばあちゃん / お師匠様 | Sayuri / Granny / Master | Mudo's master (RPG) | |
+| サスケ / サック | Sasuke / Sack (?) | ninja; "Sack" is his alias in the other world | |
+| リューサ | Ryusa | Farmia's oldest woman | |
+| 絶対者 / 第21代絶対者 ライデン・リーダー | the Absolute / Raiden Leader, 21st Absolute (?) | | |
+| 闇の五将 | the Five Dark Generals | | |
+| ランドルフ / アイルトン | Randolph / Ayrton | Symboli Rudolf / Ayrton Symboli | |
+| ブライアン | Brian | Narita Brian | |
+| ライアン / ブルボン | Ryan / Bourbon | priests of Religion (Mejiro Ryan / Mihono Bourbon) | |
+| ライス教授 / クリーク教授 | Professor Rice / Professor Creek | Rice Shower / Super Creek | |
+| ハイ・セイコウ / 大僧正 | Hai Seiko / the High Priest | Haiseiko | |
+| オグーリ・ローマン / ローマン | Oguri Roman / Roman | resistance leader, the fifth General | |
+| 大長老 | the Grand Elder | Ancia | |
+| 三賢者 / 北・西・南の賢者 | the Three Sages / the North, West, South Sage | | |
+| バクザーン / バクジー | Bakuzan / Bakuji | yoma brothers | |
+| 破壊神アーリマン | Ahriman, God of Destruction | | |
+| ブリトラ | Vritra | boss yoma | |
+| 秘石商 / ストーンマスター | the gem dealer / Stone Master | | |
+| ヤス | Yasu | as RR; hero of the ギャンブルの鬼 minigame | |
+
+### Places and organisations
+| JP | EN | notes |
+|---|---|---|
+| 練馬オート | Nerima Auto | Gan's shop |
+| オートマックス | Automax | parts store |
+| 藤春商会 | Fujiharu & Co. | Super EFI shop |
+| 高木探偵事務所 | Takagi Detective Agency | |
+| グレースマンション 206号室 | Grace Mansion, room 206 | |
+| 喫茶店「KIKI」 | KIKI (café) | |
+| ゲーセン / ゲームセンター | the arcade / game center | |
+| ディーラー | the dealer | |
+| 金成町 | Kanenari | rich district (pun: 金成り "rolling in money") |
+| 鎌倉 / ダンカズラ | Kamakura / Dankazura | 段葛, real avenue in Kamakura |
+| ゼロヨン事務局 | Zero-Yon office | as RR |
+| ゼロヨン委員会 | Zero-Yon Committee | |
+| 日本一決定戦 | the Japan title match | as RR |
+| ドライ / ウエット / アイスコース | dry / wet / ice course | |
+| 大惨寺 | Daisanji (?) | Mudo's temple; pun on 大惨 "great disaster" (vs. real -ji temples) |
+| 大惨寺の洞窟 | the Daisanji Cave | B1-B17 |
+| ファーミア / レリジオン / アンシア / ユニバス | Farmia / Religion (?) / Ancia / Unibus | the four towns |
+| 絶対者の塔 | the Tower of the Absolute | |
+| 時空の扉 / 時空の狭間 | the Gate of Time / the Rift in Time (?) | |
+| 絶壁の洞窟 / 砂漠の洞窟 / 謎の洞窟 / ノーザン山 / イーストウッド / 僧院遺跡 | Cliff Cave / Desert Cave / Mystery Cave / Mt. Northern / Eastwood / Monastery Ruins | |
+| 妖術学校 | the School of Sorcery | |
+
+### Items / terms
+| JP | EN | notes |
+|---|---|---|
+| スーパーEFI | Super EFI | EFI = electronic fuel injection (the game spells it "Electric") |
+| ファニーカー | funny car | |
+| レインタイヤ / スタッドレスタイヤ | rain tires / studless tires | |
+| TCS | TCS | traction control |
+| 温度計 | thermometer | |
+| 吸気系 | intake | |
+| 八百長 | fixed race / throw the race | |
+| 賭博 / 賭け / 大穴 | gambling, betting / bet / long shot | |
+| 草レース場 | the street-race spot | |
+| 妖魔 | yoma (?) | or "demons"; 妖怪変化やちみもうりょう = "spooks and goblins" |
+| 妖魔の眼 | the Eye of the Yoma (?) | |
+| 邪気 | miasma | |
+| ギル / ギルガメ | gil / Gilgame | jar of gil; keep the TV-show pun in a note |
+| 魔除け / 時空の魔除け | charm / time charm | |
+| 免許皆伝の書 | Scroll of Mastery | lets a character become a Ninja |
+| 秘伝の書 / 古びた書物 | the Secret Book / an old book | |
+| 超爆弾 / 超破魔の火薬 | Super Bomb / super demon-bane powder | |
+| 戦士 / 武術家 / 僧侶 / 妖術師 / 侍 / 忍者 | Warrior / Martial Artist / Priest / Sorcerer / Samurai / Ninja | |
+| 失神 | DOWN / knocked out | as RR (D11) |
+| 銀の/金の/プラチナの/ダイヤのさかずき | Silver / Gold / Platinum / Diamond Cup | |
+| 演歌CD / 不幸のCD / 中華CD / パチンコCD / サイレントCD | Enka CD / Misery CD / Chinese CD / Pachinko CD / Silent CD | room-music items |
+| Wチャンス! / ルミナスロード / パーフェクト7 | W Chance! / Luminous Road / Perfect 7 | pachinko machines |
+| 貯玉 / 景品交換所 / 打ち止め | ball savings / prize counter / machine closed (cap reached) | |
+| 半荘 | hanchan (half game) | mahjong |
+
 ## Decisions from earlier batches
 - (none yet)

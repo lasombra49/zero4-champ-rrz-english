@@ -27,6 +27,7 @@ base. Tools in `tools/` were copied from it and still target RR until each is po
 ## Paths
 - Text: `script/*.json` (one file per table; jp/en/max/list). Tables: `tbl/`. Engine: `asm/main.asm`. RE notes: `docs/re/`.
 - Glossary: `glossary.md`. Voice, era, series canon, terminology: `docs/style-reference.md` (binding, carried over from RR).
+  Plot, reveals, RPG and mini stories: `docs/synopsis.md` (on every translator brief's read list).
   Decisions: `docs/decisions.md` (RR's D1-D20 carry over; RR-Z rulings start at D21).
 
 ## Rulings
