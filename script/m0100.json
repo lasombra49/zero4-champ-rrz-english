@@ -970,10 +970,10 @@
     197
    ],
    "jp": "攻撃{end}",
-   "en": "",
+   "en": "Attack{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24BB",
@@ -981,10 +981,10 @@
     198
    ],
    "jp": "逃げる{end}",
-   "en": "",
+   "en": "Run{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24C1",
@@ -992,10 +992,10 @@
     199
    ],
    "jp": "道具{end}",
-   "en": "",
+   "en": "Items{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

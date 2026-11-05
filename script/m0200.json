@@ -7,10 +7,10 @@
     200
    ],
    "jp": "烈火の術{end}",
-   "en": "",
+   "en": "Blaze{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24D0",
@@ -18,10 +18,10 @@
     201
    ],
    "jp": "爆炎の術{end}",
-   "en": "",
+   "en": "Inferno{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24D9",
@@ -29,10 +29,10 @@
     202
    ],
    "jp": "縛氷の術{end}",
-   "en": "",
+   "en": "Freeze{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24E2",
@@ -40,10 +40,10 @@
     203
    ],
    "jp": "氷塊の術{end}",
-   "en": "",
+   "en": "Glacier{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24EB",
@@ -51,10 +51,10 @@
     204
    ],
    "jp": "烈風の術{end}",
-   "en": "",
+   "en": "Gale{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24F4",
@@ -62,10 +62,10 @@
     205
    ],
    "jp": "爆嵐の術{end}",
-   "en": "",
+   "en": "Tempest{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24FD",
@@ -73,10 +73,10 @@
     206
    ],
    "jp": "滅光の術{end}",
-   "en": "",
+   "en": "Ray{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2506",
@@ -84,10 +84,10 @@
     207
    ],
    "jp": "光神の術{end}",
-   "en": "",
+   "en": "Halo{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C250F",
@@ -95,10 +95,10 @@
     208
    ],
    "jp": "雷撃の術{end}",
-   "en": "",
+   "en": "Thunder{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2518",
@@ -106,10 +106,10 @@
     209
    ],
    "jp": "極雷の術{end}",
-   "en": "",
+   "en": "Megavolt{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2521",
@@ -117,10 +117,10 @@
     210
    ],
    "jp": "睡魔の術{end}",
-   "en": "",
+   "en": "Sleep{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C252A",
@@ -128,10 +128,10 @@
     211
    ],
    "jp": "不覚の術{end}",
-   "en": "",
+   "en": "Daze{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2533",
@@ -139,10 +139,10 @@
     212
    ],
    "jp": "黄泉の術{end}",
-   "en": "",
+   "en": "Hades{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C253C",
@@ -150,10 +150,10 @@
     213
    ],
    "jp": "増強の術{end}",
-   "en": "",
+   "en": "Power{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2545",
@@ -161,10 +161,10 @@
     214
    ],
    "jp": "防御の術{end}",
-   "en": "",
+   "en": "Guard{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C254E",
@@ -172,10 +172,10 @@
     215
    ],
    "jp": "幻惑の術{end}",
-   "en": "",
+   "en": "Illusion{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2557",
@@ -183,10 +183,10 @@
     216
    ],
    "jp": "脱力の術{end}",
-   "en": "",
+   "en": "Weaken{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2560",
@@ -194,10 +194,10 @@
     217
    ],
    "jp": "小回復術{end}",
-   "en": "",
+   "en": "Heal 1{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C256A",
@@ -205,10 +205,10 @@
     218
    ],
    "jp": "中回復術{end}",
-   "en": "",
+   "en": "Heal 2{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2574",
@@ -216,10 +216,10 @@
     219
    ],
    "jp": "全回復術{end}",
-   "en": "",
+   "en": "Full Heal{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C257E",
@@ -227,10 +227,10 @@
     220
    ],
    "jp": "治癒の術{end}",
-   "en": "",
+   "en": "Cure{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2587",
@@ -238,10 +238,10 @@
     221
    ],
    "jp": "復活の術{end}",
-   "en": "",
+   "en": "Revive{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2590",
@@ -249,10 +249,10 @@
     222
    ],
    "jp": "防壁の術{end}",
-   "en": "",
+   "en": "Barrier{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2599",
@@ -260,10 +260,10 @@
     223
    ],
    "jp": "分身の術{end}",
-   "en": "",
+   "en": "Doppel{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25A2",
@@ -271,10 +271,10 @@
     224
    ],
    "jp": "瞬殺の術{end}",
-   "en": "",
+   "en": "Deathblow{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25AB",
@@ -282,10 +282,10 @@
     225
    ],
    "jp": "水とんの術{end}",
-   "en": "",
+   "en": "Water Veil{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25B4",
@@ -293,10 +293,10 @@
     226
    ],
    "jp": "火とんの術{end}",
-   "en": "",
+   "en": "Fire Veil{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25BD",
@@ -304,10 +304,10 @@
     227
    ],
    "jp": "自爆の術{end}",
-   "en": "",
+   "en": "Self-Destruct{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25C6",
@@ -315,10 +315,10 @@
     228
    ],
    "jp": "極限の術{end}",
-   "en": "",
+   "en": "Limit{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25CF",
@@ -326,10 +326,10 @@
     229
    ],
    "jp": "変わり身{end}",
-   "en": "",
+   "en": "Decoy{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25D7",
@@ -337,10 +337,10 @@
     230
    ],
    "jp": "百烈拳{end}",
-   "en": "",
+   "en": "100 Fists{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25DF",
@@ -348,10 +348,10 @@
     231
    ],
    "jp": "超百烈拳{end}",
-   "en": "",
+   "en": "Super Fists{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25E9",
@@ -359,10 +359,10 @@
     232
    ],
    "jp": "超居合斬{end}",
-   "en": "",
+   "en": "Super Iai{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25F3",
@@ -370,10 +370,10 @@
     233
    ],
    "jp": "居合斬{end}",
-   "en": "",
+   "en": "Iai Slash{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C25FB",
@@ -386,10 +386,10 @@
     239
    ],
    "jp": "おりゃっ!!{end}",
-   "en": "",
+   "en": "Hyaaah!!{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2603",
@@ -397,10 +397,10 @@
     240
    ],
    "jp": "回復の薬{end}",
-   "en": "",
+   "en": "Potion{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C260C",
@@ -408,10 +408,10 @@
     241
    ],
    "jp": "長寿の薬{end}",
-   "en": "",
+   "en": "Life Pills{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2615",
@@ -419,10 +419,10 @@
     242
    ],
    "jp": "奇跡の薬{end}",
-   "en": "",
+   "en": "Miracle Drug{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C261E",
@@ -430,10 +430,10 @@
     243
    ],
    "jp": "魔法の小ビン{end}",
-   "en": "",
+   "en": "Magic Vial S{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2629",
@@ -441,10 +441,10 @@
     244
    ],
    "jp": "魔法の大ビン{end}",
-   "en": "",
+   "en": "Magic Vial L{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2634",
@@ -452,10 +452,10 @@
     245
    ],
    "jp": "エリクサー{end}",
-   "en": "",
+   "en": "Elixir{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C263B",
@@ -463,10 +463,10 @@
     246
    ],
    "jp": "治療の薬{end}",
-   "en": "",
+   "en": "Remedy{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2644",
@@ -474,10 +474,10 @@
     247
    ],
    "jp": "爆弾攻撃{end}",
-   "en": "",
+   "en": "Bomb Attack{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C264E",
@@ -485,10 +485,10 @@
     248
    ],
    "jp": "烈火の術{end}",
-   "en": "",
+   "en": "Blaze{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2657",
@@ -496,10 +496,10 @@
     249
    ],
    "jp": "爆炎の術{end}",
-   "en": "",
+   "en": "Inferno{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2660",
@@ -507,10 +507,10 @@
     250
    ],
    "jp": "縛氷の術{end}",
-   "en": "",
+   "en": "Freeze{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2669",
@@ -518,10 +518,10 @@
     251
    ],
    "jp": "氷塊の術{end}",
-   "en": "",
+   "en": "Glacier{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2672",
@@ -529,10 +529,10 @@
     252
    ],
    "jp": "烈風の術{end}",
-   "en": "",
+   "en": "Gale{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C267B",
@@ -540,10 +540,10 @@
     253
    ],
    "jp": "爆嵐の術{end}",
-   "en": "",
+   "en": "Tempest{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2684",
@@ -551,10 +551,10 @@
     254
    ],
    "jp": "滅光の術{end}",
-   "en": "",
+   "en": "Ray{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C268D",
@@ -562,10 +562,10 @@
     255
    ],
    "jp": "光神の術{end}",
-   "en": "",
+   "en": "Halo{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2696",
@@ -573,10 +573,10 @@
     256
    ],
    "jp": "雷撃の術{end}",
-   "en": "",
+   "en": "Thunder{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C269F",
@@ -584,10 +584,10 @@
     257
    ],
    "jp": "極雷の術{end}",
-   "en": "",
+   "en": "Megavolt{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26A8",
@@ -613,10 +613,10 @@
     276
    ],
    "jp": "術{end}",
-   "en": "",
+   "en": "Arts{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26AC",
@@ -624,10 +624,10 @@
     277
    ],
    "jp": "火を吐いた{end}",
-   "en": "",
+   "en": "Fire Breath{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26B5",
@@ -635,10 +635,10 @@
     278
    ],
    "jp": "凍気を吐いた{end}",
-   "en": "",
+   "en": "Ice Breath{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26C0",
@@ -646,10 +646,10 @@
     279
    ],
    "jp": "ごおおーっ{end}",
-   "en": "",
+   "en": "Roooar!{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26C7",
@@ -657,10 +657,10 @@
     280
    ],
    "jp": "見えない糸{end}",
-   "en": "",
+   "en": "Unseen Thread{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26D0",
@@ -668,10 +668,10 @@
     281
    ],
    "jp": "くしゃみ{end}",
-   "en": "",
+   "en": "Sneeze{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26D6",
@@ -679,10 +679,10 @@
     282
    ],
    "jp": "はくしょん{end}",
-   "en": "",
+   "en": "Achoo!{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26DD",
@@ -690,10 +690,10 @@
     283
    ],
    "jp": "動けない{end}",
-   "en": "",
+   "en": "Can't Move{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26E4",
@@ -701,10 +701,10 @@
     284
    ],
    "jp": "水龍召還{end}",
-   "en": "",
+   "en": "Water Dragon{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26EE",
@@ -712,10 +712,10 @@
     285
    ],
    "jp": "凍気を発した{end}",
-   "en": "",
+   "en": "Freezing Air{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C26F9",
@@ -723,10 +723,10 @@
     286
    ],
    "jp": "ローリングアタック{end}",
-   "en": "",
+   "en": "Rolling Attack{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2704",
@@ -734,10 +734,10 @@
     287
    ],
    "jp": "雷を呼んだ{end}",
-   "en": "",
+   "en": "Lightning{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C270D",
@@ -745,10 +745,10 @@
     288
    ],
    "jp": "雷神の怒り{end}",
-   "en": "",
+   "en": "Thunder Wrath{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2717",
@@ -756,10 +756,10 @@
     289
    ],
    "jp": "泥攻撃{end}",
-   "en": "",
+   "en": "Mud Attack{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C271F",
@@ -767,10 +767,10 @@
     290
    ],
    "jp": "炎を吐いた{end}",
-   "en": "",
+   "en": "Flame Breath{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2728",
@@ -778,10 +778,10 @@
     291
    ],
    "jp": "なまけている{end}",
-   "en": "",
+   "en": "Slacking Off{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2730",
@@ -789,10 +789,10 @@
     292
    ],
    "jp": "幸せそうだ{end}",
-   "en": "",
+   "en": "Looks Happy{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2738",
@@ -800,10 +800,10 @@
     293
    ],
    "jp": "あくび{end}",
-   "en": "",
+   "en": "Yawn{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C273D",
@@ -811,10 +811,10 @@
     294
    ],
    "jp": "すごい連続攻撃{end}",
-   "en": "",
+   "en": "Combo Attack{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C274A",
@@ -822,10 +822,10 @@
     295
    ],
    "jp": "凍気集中{end}",
-   "en": "",
+   "en": "Ice Focus{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2754",

@@ -865,10 +865,10 @@
     1778
    ],
    "jp": "究極の兜{end}",
-   "en": "",
+   "en": "Ultima Helm{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C243C",
@@ -876,10 +876,10 @@
     1779
    ],
    "jp": "ブラフマーの兜{end}",
-   "en": "",
+   "en": "Brahma Helm{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2446",
@@ -887,10 +887,10 @@
     1780
    ],
    "jp": "初めの帽子{end}",
-   "en": "",
+   "en": "Starter Hat{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2450",
@@ -898,10 +898,10 @@
     1781
    ],
    "jp": "みんなの帽子{end}",
-   "en": "",
+   "en": "Safety Hat{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C245A",
@@ -909,10 +909,10 @@
     1782
    ],
    "jp": "武闘帽{end}",
-   "en": "",
+   "en": "Battle Cap{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2462",
@@ -920,10 +920,10 @@
     1783
    ],
    "jp": "封魔の頭巾{end}",
-   "en": "",
+   "en": "Seal Hood{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C246D",
@@ -931,10 +931,10 @@
     1784
    ],
    "jp": "ソーマの帽子{end}",
-   "en": "",
+   "en": "Soma Hat{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2477",
@@ -942,10 +942,10 @@
     1785
    ],
    "jp": "ミトラの帽子{end}",
-   "en": "",
+   "en": "Mitra Hat{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2481",
@@ -953,10 +953,10 @@
     1786
    ],
    "jp": "ガイアヘルム{end}",
-   "en": "",
+   "en": "Gaia Helm{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2489",
@@ -964,10 +964,10 @@
     1787
    ],
    "jp": "インドラの帽子{end}",
-   "en": "",
+   "en": "Indra Hat{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2494",
@@ -975,10 +975,10 @@
     1788
    ],
    "jp": "サティーの帽子{end}",
-   "en": "",
+   "en": "Sati Hat{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C249F",
@@ -986,10 +986,10 @@
     1789
    ],
    "jp": "ラストヘルム{end}",
-   "en": "",
+   "en": "Last Helm{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24A7",
@@ -997,10 +997,10 @@
     1790
    ],
    "jp": "銅の鎧{end}",
-   "en": "",
+   "en": "Copper Armor{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24AE",
@@ -1008,10 +1008,10 @@
     1791
    ],
    "jp": "銅の兜{end}",
-   "en": "",
+   "en": "Copper Helm{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C286E",
