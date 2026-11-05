@@ -95,10 +95,10 @@
     508
    ],
    "jp": "今はまだ挑戦できない{next}{end}",
-   "en": "",
+   "en": "I can't challenge him yet.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF563",
@@ -425,10 +425,10 @@
     538
    ],
    "jp": "なんとも　りっぱな書斎だな{br}オレの部屋の3倍はあるぞ・・・{br}なんだか無性に腹立たしいのはなぜっ?{next}{end}",
-   "en": "",
+   "en": "Some fancy study...{br}It's three times the size of my room...{br}Why does that make me so mad?{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7EE9",
@@ -436,10 +436,10 @@
     539
    ],
    "jp": "親父さんは　どこへ行ったんだ?{next}{end}",
-   "en": "",
+   "en": "So where did your dad go?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7EFF",
@@ -447,10 +447,10 @@
     540
    ],
    "jp": "わからないな・・・{br}おい　やよい　心当たりはないか?{next}{end}",
-   "en": "",
+   "en": "No idea...{br}Hey, Yayoi. Any idea where he went?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7F20",
@@ -458,10 +458,10 @@
     541
    ],
    "jp": "私にも　わかりません{br}お兄さま{next}{end}",
-   "en": "",
+   "en": "I don't know either,{br}Brother dear.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7F36",
@@ -469,10 +469,10 @@
     542
    ],
    "jp": "そうか・・・{next}{end}",
-   "en": "",
+   "en": "I see...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7F40",
@@ -480,10 +480,10 @@
     543
    ],
    "jp": "親父さんが　最近よく行く場所とか{br}なにか　心当たりはないのか?{next}{end}",
-   "en": "",
+   "en": "Any places your dad's been{br}going a lot lately?{br}Any ideas at all?{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7F6D",
@@ -491,10 +491,10 @@
     544
    ],
    "jp": "うーん　わからないな・・・{next}{end}",
-   "en": "",
+   "en": "Hmm... No idea...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7F7E",
@@ -502,10 +502,10 @@
     545
    ],
    "jp": "親父さんの　趣味はなんだ?{next}{end}",
-   "en": "",
+   "en": "What are your dad's hobbies?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7F93",
@@ -513,10 +513,10 @@
     546
    ],
    "jp": "最近は　趣味も仕事もゼロヨンだ{next}{end}",
-   "en": "",
+   "en": "These days, his hobby and his work{br}are both Zero-Yon.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7FAC",
@@ -524,10 +524,10 @@
     547
    ],
    "jp": "親父さんの　会社には聞いてみたか?{next}{end}",
-   "en": "",
+   "en": "Did you try asking at his company?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7FC6",
@@ -535,10 +535,10 @@
     548
    ],
    "jp": "電話したが　解らなかった{next}{end}",
-   "en": "",
+   "en": "I called, but they didn't know.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7FD9",
@@ -546,10 +546,10 @@
     549
    ],
    "jp": "親父さんの・・・{next}{end}",
-   "en": "",
+   "en": "About your dad...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7FE7",
@@ -557,10 +557,10 @@
     550
    ],
    "jp": "何を聞かれても　解らないものは{br}解らないんだ!{next}{end}",
-   "en": "",
+   "en": "No matter what you ask,{br}I don't know what I don't know!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8007",
@@ -568,10 +568,10 @@
     551
    ],
    "jp": "親父さんの・・・{next}{end}",
-   "en": "",
+   "en": "About your dad...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8015",
@@ -579,10 +579,10 @@
     552
    ],
    "jp": "何を聞かれても　解らないものは{br}解らないんだ!{next}{end}",
-   "en": "",
+   "en": "No matter what you ask,{br}I don't know what I don't know!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8035",
@@ -590,10 +590,10 @@
     553
    ],
    "jp": "それで　やよいさんの3サイズは?{next}{end}",
-   "en": "",
+   "en": "So what are Yayoi's measurements?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8049",
@@ -601,10 +601,10 @@
     554
    ],
    "jp": "ああ{br}上から　86・・・{br}って　なんの関係があるんだよ!{next}{end}",
-   "en": "",
+   "en": "Oh, from the top, 86...{br}Hey, what's THAT got to do with anything?!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E806E",
@@ -612,10 +612,10 @@
     555
    ],
    "jp": "いやその・・・{next}{end}",
-   "en": "",
+   "en": "Well, uh...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8079",
@@ -623,10 +623,10 @@
     556
    ],
    "jp": "ところで　お兄さま{br}どうして　私の3サイズをご存じですの?{next}{end}",
-   "en": "",
+   "en": "By the way, Brother dear, how{br}do you know my measurements?{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E809E",
@@ -634,10 +634,10 @@
     557
    ],
    "jp": "で　結局　やよいさんの3サイズは?{next}{end}",
-   "en": "",
+   "en": "So, about Yayoi's measurements?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E80B5",
@@ -645,10 +645,10 @@
     558
    ],
    "jp": "だっー!から　なんの関係が{br}あるんだよ!{next}{end}",
-   "en": "",
+   "en": "Gaaah! Like I said, what's that{br}got to do with anything?!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E80D0",
@@ -656,10 +656,10 @@
     559
    ],
    "jp": "いやその・・・{next}{end}",
-   "en": "",
+   "en": "Well, uh...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E80DB",
@@ -667,10 +667,10 @@
     560
    ],
    "jp": "で　結局　やよいさんの3サイズは?{next}{end}",
-   "en": "",
+   "en": "So, about Yayoi's measurements?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E80F2",
@@ -678,10 +678,10 @@
     561
    ],
    "jp": "だっー!から　なんの関係が{br}あるんだよ!{next}{end}",
-   "en": "",
+   "en": "Gaaah! Like I said, what's that{br}got to do with anything?!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E810D",
@@ -689,10 +689,10 @@
     562
    ],
    "jp": "いやその・・・{next}{end}",
-   "en": "",
+   "en": "Well, uh...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8118",
@@ -700,10 +700,10 @@
     563
    ],
    "jp": "で　結局　やよいさんの3サイズは?{next}{end}",
-   "en": "",
+   "en": "So, about Yayoi's measurements?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E812F",
@@ -711,10 +711,10 @@
     564
    ],
    "jp": "だっー!から　なんの関係が{br}あるんだよ!{next}{end}",
-   "en": "",
+   "en": "Gaaah! Like I said, what's that{br}got to do with anything?!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E814A",
@@ -722,10 +722,10 @@
     565
    ],
    "jp": "いやその・・・{next}{end}",
-   "en": "",
+   "en": "Well, uh...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8155",
@@ -733,10 +733,10 @@
     566
    ],
    "jp": "で　ところで　やよいさん{br}やよいさんの3サイズは?{next}{end}",
-   "en": "",
+   "en": "So, um, Yayoi.{br}What are YOUR measurements?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8173",
@@ -744,10 +744,10 @@
     567
    ],
    "jp": "はい{br}上から86・58・83・・・{br}あっ・・・{next}{end}",
-   "en": "",
+   "en": "Oh, from the top, 86, 58, 83...{br}Oh...!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8191",
@@ -755,10 +755,10 @@
     568
    ],
    "jp": "だっー!から　なんの関係が{br}あるのよ!{next}{end}",
-   "en": "",
+   "en": "Gaaah! Like I said, what's that{br}got to do with anything?!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E81AB",
@@ -766,10 +766,10 @@
     569
    ],
    "jp": "いやその・・・{next}{end}",
-   "en": "",
+   "en": "Well, uh...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E81B6",
@@ -777,10 +777,10 @@
     570
    ],
    "jp": "親父さんの・・・{next}{end}",
-   "en": "",
+   "en": "About your dad...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E81C4",
@@ -788,10 +788,10 @@
     571
    ],
    "jp": "何を聞かれても　解らないものは{br}解らないんだ!{next}{end}",
-   "en": "",
+   "en": "No matter what you ask,{br}I don't know what I don't know!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8204",
@@ -799,10 +799,10 @@
     572
    ],
    "jp": "車関係の本ばかりだ{br}親父さんは　ここじゃあんまり{br}仕事はしていなかったのかな?{next}{end}",
-   "en": "",
+   "en": "Nothing but car books. I guess your{br}dad didn't do much work in here.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8239",
@@ -810,10 +810,10 @@
     573
    ],
    "jp": "こ・これは・・・{br}夢にまで見た本場アメリカの・・{next}無修正・・・{br}もらっていいっ?{next}{end}",
-   "en": "",
+   "en": "Wh-whoa, this is... the real thing,{br}straight from America...{next}Uncensored...{br}Can I have it?{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E827B",
@@ -821,10 +821,10 @@
     574
    ],
    "jp": "勝手にしろっ!!{next}{end}",
-   "en": "",
+   "en": "Do whatever you want!!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8289",
@@ -832,10 +832,10 @@
     575
    ],
    "jp": "りっぱな机だな{br}マホガニーってやつかな?{next}{end}",
-   "en": "",
+   "en": "Fancy desk.{br}Is that what they call mahogany?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E82A3",
@@ -843,10 +843,10 @@
     576
    ],
    "jp": "整理された机だ{br}上には・・・名刺とメモと・・・{next}{end}",
-   "en": "",
+   "en": "A tidy desk.{br}On top... business cards, notes...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E82C5",
@@ -854,10 +854,10 @@
     577
    ],
    "jp": "名刺だ!!{br}なに　なに・・藤原大作・・・・{br}なんだ　親父さんの名刺か{next}{end}",
-   "en": "",
+   "en": "Business cards!!{br}Let's see... Daisaku Fujiwara...{br}Oh. Just your dad's card.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E82F7",
@@ -865,10 +865,10 @@
     578
    ],
    "jp": "これは・・・FCモータース・・{br}代表　藤原大作・・・・{br}なんだ　また親父さんの名刺か{next}{end}",
-   "en": "",
+   "en": "This one... FC Motors...{br}President, Daisaku Fujiwara...{br}Oh. Your dad's card again.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8331",
@@ -876,10 +876,10 @@
     579
    ],
    "jp": "これは・・・ビーフ100%{br}ネコドッテリアバーガー{next}代表　藤原大作・・・・{br}なんだ　これも親父さんの名刺か{next}{end}",
-   "en": "",
+   "en": "This one... 100% Beef,{br}Neko-Doteria Burger.{next}President, Daisaku Fujiwara...{br}Oh. Your dad's card too.{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8377",
@@ -887,10 +887,10 @@
     580
    ],
    "jp": "あれも　これも・・・{br}みーんな　親父さんの名刺じゃないか・・{next}{end}",
-   "en": "",
+   "en": "This one, that one...{br}They're ALL your dad's cards...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E839E",
@@ -898,10 +898,10 @@
     581
    ],
    "jp": "親父が　代表の会社だけでも{br}50社は　下らないからな・・・{next}{end}",
-   "en": "",
+   "en": "My dad's the president of at least{br}50 companies, you know...{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E83C8",
@@ -909,10 +909,10 @@
     582
    ],
    "jp": "どしぇーっ!!{next}{end}",
-   "en": "",
+   "en": "Holy cow!!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E83D3",
@@ -920,10 +920,10 @@
     583
    ],
    "jp": "破られてる・・・{next}{end}",
-   "en": "",
+   "en": "A page torn off...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E83E0",
@@ -931,10 +931,10 @@
     584
    ],
    "jp": "ここは　探偵のお約束・・・{br}エンピツで　軽くこすれば・・・{br}",
-   "en": "",
+   "en": "Time for the classic detective trick...{br}Rub it lightly with a pencil, and...{br}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8405",
@@ -942,10 +942,10 @@
     585
    ],
    "jp": "21:00　鎌倉・・・後は読めないな{next}{end}",
-   "en": "",
+   "en": "21:00 Kamakura... I can't read{br}the rest.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E841F",
@@ -953,10 +953,10 @@
     586
    ],
    "jp": "たしか　親父さんは出かける前に{br}どこかに電話をしていたって言ったよな{next}{end}",
-   "en": "",
+   "en": "You said your dad called somebody{br}before he went out, right?{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E844D",
@@ -964,10 +964,10 @@
     587
    ],
    "jp": "あれっ　ランプがついてない!{br}親父は　家にいるときも{br}いつも　留守電は入れっぱなしなのに・・・{next}{end}",
-   "en": "",
+   "en": "Huh? The light's not on! My dad{br}always leaves the answering machine{br}on, even when he's home...{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8489",
@@ -975,10 +975,10 @@
     588
    ],
    "jp": "よしっ　留守電を聞いてみよう{next}{end}",
-   "en": "",
+   "en": "All right, let's play the messages.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E849F",
@@ -986,10 +986,10 @@
     589
    ],
    "jp": "勇者良一だ!{br}ボクは今から　炎のダンジョンへ{next}探索の旅にでる!{br}ついては　お金を貸して・・・{next}{end}",
-   "en": "",
+   "en": "This is Ryoichi the Hero! I'm off{br}to explore the Dungeon of Fire!{next}So I need to borrow some money...{next}{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E84DF",
@@ -997,10 +997,10 @@
     590
    ],
    "jp": "誰だ?{br}いったい誰なんだ?!{next}{end}",
-   "en": "",
+   "en": "Who is THAT?{br}Who the heck is he?!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E84F4",
@@ -1008,10 +1008,10 @@
     591
    ],
    "jp": "さぁ・・・{next}{end}",
-   "en": "",
+   "en": "Beats me...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E84FD",
@@ -1019,10 +1019,10 @@
     592
    ],
    "jp": "さて　次のメッセージは?{next}{end}",
-   "en": "",
+   "en": "Okay, next message?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E850E",
@@ -1030,10 +1030,10 @@
     593
    ],
    "jp": "私　トモちゃん!{br}せっかく電話したのに・・・{br}ちょっと　イジイジ・・・{next}でも今　トモちゃん　ネムネム{br}明日　電話ちょうだいねっ{next}{end}",
-   "en": "",
+   "en": "It's me, Tomo-chan!{br}I called and you weren't there...{br}Tomo-chan's sulking...{next}But Tomo-chan's sleepy-weepy now.{br}Call me tomorrow, okay?{next}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E855D",
@@ -1041,10 +1041,10 @@
     594
    ],
    "jp": "・・・親父さん　なんか{br}悩みでもあったんじゃないか?{next}{end}",
-   "en": "",
+   "en": "...Was your dad maybe{br}worried about something?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E857F",
@@ -1052,10 +1052,10 @@
     595
    ],
    "jp": "あったんだろう　実際{next}{end}",
-   "en": "",
+   "en": "Looks like he was, all right.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E858F",
@@ -1063,10 +1063,10 @@
     596
    ],
    "jp": "はっはっはっ　そうか!{br}・・・って笑い事じゃ無いよな{next}{end}",
-   "en": "",
+   "en": "Ha ha ha, I guess so!{br}...Wait, this is no laughing matter.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E85B1",
@@ -1074,10 +1074,10 @@
     597
    ],
    "jp": "さて　次のメッセージは?{next}{end}",
-   "en": "",
+   "en": "Okay, next message?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E85C2",
@@ -1085,10 +1085,10 @@
     598
    ],
    "jp": "私だ・・・{br}21時に時間変更だ・・・{br}ガシャッ!!!{next}{end}",
-   "en": "",
+   "en": "It's me...{br}The time's changed to 21:00...{br}CLICK!!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E85E8",
@@ -1096,10 +1096,10 @@
     599
    ],
    "jp": "留守電はここまでだっ・・・{next}{end}",
-   "en": "",
+   "en": "That's the end of the messages...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

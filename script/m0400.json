@@ -524,10 +524,10 @@
     447
    ],
    "jp": "へっへっへ{br}言いがかりだってよ{next}{end}",
-   "en": "",
+   "en": "Heh heh heh.{br}\"Crazy accusations,\" he says.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E78FC",
@@ -546,10 +546,10 @@
     449
    ],
    "jp": "こちとら　すべて調査済みよ{br}てめえがチカンで{br}女装マニアだってことをな{next}{end}",
-   "en": "",
+   "en": "We checked you out, pal. We know{br}all about it: you're a groper{br}and you like dressing up as a girl.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C0F",
@@ -557,10 +557,10 @@
     450
    ],
    "jp": "ゲッ{br}な　なんであいつらが・・・{next}{end}",
-   "en": "",
+   "en": "Gack!{br}H-how do THEY know that...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C24",
@@ -568,10 +568,10 @@
     451
    ],
    "jp": "いいかげんにしろ!!{next}{end}",
-   "en": "",
+   "en": "That's ENOUGH!!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C32",
@@ -579,10 +579,10 @@
     452
    ],
    "jp": "チャンプ無理だ!{br}相手が多すぎる{next}{end}",
-   "en": "",
+   "en": "Champ, you can't!{br}There's too many of 'em!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C4C",
@@ -590,10 +590,10 @@
     453
    ],
    "jp": "つええ・・・{next}{end}",
-   "en": "",
+   "en": "He's tough...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C56",
@@ -601,10 +601,10 @@
     454
    ],
    "jp": "やあ　赤沢君じゃないか{br}アイスコース優勝おめでとう{next}{end}",
-   "en": "",
+   "en": "Oh, hey, Akazawa.{br}Congratulations on winning{br}the ice course.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C79",
@@ -612,10 +612,10 @@
     455
    ],
    "jp": "あ　あの　あいつら{next}{end}",
-   "en": "",
+   "en": "Uh, um, those guys...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7C86",
@@ -623,10 +623,10 @@
     456
    ],
    "jp": "ああ　なんか知らないけど{br}人を変態あつかいして{br}からんできたんだ{next}{end}",
-   "en": "",
+   "en": "Yeah. I don't know what it was about,{br}but they came at me calling me{br}some kind of pervert.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7CB0",
@@ -634,10 +634,10 @@
     457
    ],
    "jp": "バラされたくなかったら{br}レースで負けろ　とか言って{next}{end}",
-   "en": "",
+   "en": "Saying stuff like, \"If you don't{br}want it spread around, lose{br}your next race.\"{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7CD0",
@@ -645,10 +645,10 @@
     458
    ],
    "jp": "え?{br}そりゃ　いったい・・・{next}{end}",
-   "en": "",
+   "en": "Huh?{br}What's that all about...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E790C",
@@ -667,10 +667,10 @@
     460
    ],
    "jp": "オレも訳がわかんないよ{next}{end}",
-   "en": "",
+   "en": "Beats me.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7CF3",
@@ -678,10 +678,10 @@
     461
    ],
    "jp": "とりあえず　このことはナイショな{br}暴力ざた起こしたことがバレたら{br}厄介だから{next}{end}",
-   "en": "",
+   "en": "Anyway, keep this between us.{br}If it gets out that I got into{br}a brawl, it'll be a headache.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7D24",
@@ -689,10 +689,10 @@
     462
    ],
    "jp": "そりゃもう{next}{end}",
-   "en": "",
+   "en": "Sure thing.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7D2D",
@@ -700,10 +700,10 @@
     463
    ],
    "jp": "じゃあ　日本一決定戦で会おう{next}{end}",
-   "en": "",
+   "en": "Well, see you at the{br}Japan title match.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7D46",
@@ -711,10 +711,10 @@
     464
    ],
    "jp": "どういうことだ　一体・・・{next}{end}",
-   "en": "",
+   "en": "What the heck is going on...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7D59",
@@ -722,10 +722,10 @@
     465
    ],
    "jp": "チャンプがチカンだってことは{br}オレがレイコさんに報告した内容だ{br}他に誰も知るハズはない{next}{end}",
-   "en": "",
+   "en": "The stuff about the Champ being{br}a groper is what I put in my{br}report to Reiko. Nobody else knows it.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7D91",
@@ -733,10 +733,10 @@
     466
    ],
    "jp": "レイコさんにチャンプの調査を依頼した{br}誰かが　あいつらに教えたとしか・・・{next}{end}",
-   "en": "",
+   "en": "Somebody who hired Reiko to check{br}out the Champ must've told them...{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7DC1",
@@ -744,10 +744,10 @@
     467
    ],
    "jp": "それとも　あいつらが依頼主{next}{end}",
-   "en": "",
+   "en": "Or maybe those guys ARE the client.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7DD5",
@@ -755,10 +755,10 @@
     468
    ],
    "jp": "いや　そんなハズはない{br}レイコさんは破格の依頼料を{br}もらったって言ってた{next}{end}",
-   "en": "",
+   "en": "No, that can't be. Reiko said{br}she got a huge fee.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7E05",
@@ -766,10 +766,10 @@
     469
    ],
    "jp": "あいつら{br}そんなに金持ってなさそうだし・・・{next}{end}",
-   "en": "",
+   "en": "Those guys don't look like{br}they've got that kind of money...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E791D",
@@ -788,10 +788,10 @@
     471
    ],
    "jp": "う{dashL}{dashR}ん　わからん{next}{end}",
-   "en": "",
+   "en": "Hmm... I don't get it.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7E2F",
@@ -799,10 +799,10 @@
     472
    ],
    "jp": "でも八百長やらせようとしてたってのは{br}気になるな{br}まことの妹のこともあるし・・・{next}{end}",
-   "en": "",
+   "en": "But them trying to get him to{br}throw a race really bugs me.{br}There's Makoto's sister, too...{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7E62",
@@ -810,10 +810,10 @@
     473
    ],
    "jp": "こりゃ　調査が必要だな{br}チャンプへの挑戦は　しばらくおあずけだ{next}{end}",
-   "en": "",
+   "en": "This needs looking into.{br}Challenging the Champ will{br}have to wait a while.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7940",

@@ -106,10 +106,10 @@
     4509
    ],
    "jp": "もっと聞きますか?{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Ask more?{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

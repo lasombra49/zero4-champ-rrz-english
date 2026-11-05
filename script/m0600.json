@@ -7,10 +7,10 @@
     600
    ],
    "jp": "そうだっ!リダイヤルすれば{br}親父さんが最後にかけたところに{br}つながるぞっ!!{next}{end}",
-   "en": "",
+   "en": "I know! If I hit redial, it'll{br}call the last number your dad{br}dialed!!{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E862C",
@@ -73,10 +73,10 @@
     606
    ],
    "jp": "........{next}{end}",
-   "en": "",
+   "en": "........{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C66AB",
