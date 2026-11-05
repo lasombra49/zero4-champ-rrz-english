@@ -843,10 +843,10 @@
     4276
    ],
    "jp": "「よし!!　まずは1回戦突破だっ!!{br24}　伊集院さん・・見ててくれたかな・・?」{wait}{br24}晃が喜んでるころ　静香は特別席で観戦していた{wait}{br24}「へえ・・彼って本当に速いんだ・・{wait}{br24}　1・2・・あと4つ勝てば優勝か{br24}　本当に勝つのかな?　でも勝ったらすごいよね」{page}{end}",
-   "en": "",
+   "en": "\"All right!! First round cleared!! Ijuin... I wonder if she saw me...?\"{wait}{br}While Akira celebrated, Shizuka watched from a special seat.{wait}{br}\"Wow... he really is fast...{wait} One, two... four more wins and he's the champion. Will he really win? It'd be amazing if he did.\"{page}{end}",
    "max": 164,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D958B",
@@ -854,10 +854,10 @@
     4277
    ],
    "jp": "「うんうん　調子いいぞ!!　愛の力は偉大だあね{br24}　でも問題は次の準ヵ決勝・・ランキング2位の{br24}　松本さんとの対戦だな」{wait}{br24}晃も少しは考えながら走っているらしい{page}{end}",
-   "en": "",
+   "en": "\"Yeah, yeah, I'm on a roll!! The power of love is something else! But the problem is the next one, the semifinal... against Matsumoto, ranked No. 2.\"{wait}{br}It seems Akira does do a little thinking as he drives.{page}{end}",
    "max": 108,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D95F7",
@@ -865,10 +865,10 @@
     4278
    ],
    "jp": "「よおーし　行ける!!　行けるぞ!!{br24}　2位の松本さんに勝ったんだから5位の森さんにゃ{br24}　勝てんだろ・・え?　森さん負けたの?{br24}　石井?　誰それ・・速いの?　マジ・・・?」{wait}{br24}晃　ちょっとピンチである・・・{page}{end}",
-   "en": "",
+   "en": "\"All riiight, I can do it!! I can do it!! I beat No. 2 Matsumoto, so I can beat No. 5 Mori... Huh? Mori lost? Ishii? Who's that... Is he fast? Seriously...?\"{wait}{br}Akira's in a bit of a pinch...{page}{end}",
    "max": 128,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9677",
@@ -876,10 +876,10 @@
     4279
    ],
    "jp": "「っしゃあ!!!!　決勝はやっぱりチャンプとか・・・{br24}　さすがだな・・がしかし!!　負けるわけにはいかねえ{br24}　静香が　オレを侍ってるぜっ!!」{wait}{br24}おいおい・・もう　静香呼ばわりかい{br24}しかも　それじゃ「サムライってる」だよ・・・{wait}{br24}そのころ静香は・・{br24}「っくしゅん・・・」{br24}当然のようにくしゃみをしていた{page}{end}",
-   "en": "",
+   "en": "\"Yeeesss!!!! So the final's against the Champ after all... Figures... But!! I can't lose. Shizuka's weighting for me!!\"{wait}{br}Hey, hey... calling her \"Shizuka\" already? And that's \"waiting,\" not \"weighting\"...{wait}{br}Meanwhile, Shizuka was...{br}\"Achoo...\"{br}sneezing, naturally.{page}{end}",
    "max": 177,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9728",
@@ -887,10 +887,10 @@
     4280
    ],
    "jp": "「ががあ{dashL}{dashM}{dashR}ん・・ま　負けてしまったあ・・・」{br24}晃は呆然としていた{wait}{br24}「あーあ・・負けちゃった　期待してたのになあ{br24}　口だけかあ・・残念・・・」{br24}静香も席を立つ{wait}{br24}しかし期待されていたらしいぞ　こりゃ脈ありだ!!{wait}{br24}がんばれ晃!!　再挑戦だ!!{page}{end}",
-   "en": "",
+   "en": "\"Ugh... I-I lost...\"{br}Akira was stunned.{wait}{br}\"Aww... he lost. And I had my hopes up. All talk... Too bad...\" Shizuka got up from her seat, too.{wait}{br}But it seems she did have her hopes up. There's a chance here!!{wait}{br}Go for it, Akira!! Try again!!{page}{end}",
    "max": 157,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D97C5",
@@ -898,10 +898,10 @@
     4281
    ],
    "jp": "「よおし・・勝った!!　勝ったぞ静香!!{br24}　迎えに行くから　そこで侍ってろよ!!」{br24}だから　それじゃ「サムライってる」だってば{wait}{br24}{end}",
-   "en": "",
+   "en": "\"All riiight... I won!! I won, Shizuka!! I'm coming to get you, so stay right there and keep weighting!!\"{br}Like I said, that's \"waiting\"...{wait}{br24}{end}",
    "max": 78,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9813",
@@ -909,10 +909,10 @@
     4282
    ],
    "jp": "・・ともかく2人はつきあい始めた{wait}{br24}ある日　彼女が言った{br24}「ねえ晃　いつまでも・・いつまでも{br24}　私のことが　世界でいちばん好き?」{wait}{br24}高飛車ではない　甘えるような優しい口調だ{page}晃は答えた{br24}「もちろん・・いつまでも世界でいちばん君が好きだよ」{wait}{br24}しかし彼は言葉の意味なんかよりも{br24}静香が彼だけに見せる　甘えた態度に酔っていた{wait}{br24}同級生ども　こんな静香を見たことあるまい・・?{wait}{br24}しかし彼女が晃だけに見せるのは　それだけじゃなかった{wait}{br24}「じゃあ・・それを証明してみせて」{wait}{br24}げげっっ・・・・・・{page}{end}",
-   "en": "",
+   "en": "...Anyway, the two started going out.{wait}{br}One day she said, \"Hey, Akira, will you always... always love me more than anything in the world?\"{wait}{br}Not haughty. Sweet and coaxing.{page}Akira answered, \"Of course... I'll always love you more than anything in the world.\"{wait} But more than the meaning of the words, he was drunk on the sweetness Shizuka showed only him.{wait} Those classmates of his had never seen Shizuka like this, had they...?{wait} But that wasn't all she showed only Akira.{wait} \"Then... prove it.\"{wait} Uh-oh......{page}{end}",
    "max": 317,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8E6B",
@@ -1063,10 +1063,10 @@
     4296
    ],
    "jp": "僕はぬれた路面に立っていた{wait}{br24}正面から　とんでもないスピードで車がつっこんでくる{br24}足がふるえる・・このまま死ぬかも・・・{wait}{br24}と思った瞬間に　車が　僕の横をすり抜けていく{wait}{br24}ズブぬれになった僕の後ろで　大きなブレーキ音{wait}{br24}・・先輩の乗る　真っ赤なGTOは{br24}ゆっくりと戻ってきて　僕の真横でピタリと止まった{page}「せ　先輩・・どうでした?」{br24}僕は震える声で言った{wait}{br24}「ああ　成功だ・・しかし　ドライバーの俺も怖いけど{br24}　待ってる　お前はもっと怖そうだな・・・」{br24}先輩は笑いながら言った{wait}{br24}僕も笑い返したが　その笑顔は{br24}きっと　ひきつっていたに　違いない・・・{page}{end}",
-   "en": "",
+   "en": "I was standing on the wet road.{wait} A car came charging at me head-on at an insane speed. My legs shook... I might die right here...{wait} And the instant I thought so, the car slipped past me.{wait} Behind me, soaked to the skin, a loud screech of brakes.{wait}{p}...My senior's bright red GTO came slowly back and stopped dead right beside me.{page}\"H-how was that?\" I asked in a shaky voice.{wait}{br}\"Yeah, it worked... But as scared as I am driving, you look even more scared just standing there...,\" he said, laughing.{wait}{br}I laughed back, but I'm sure my smile was a stiff one...{page}{end}",
    "max": 351,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9AAF",
@@ -1074,10 +1074,10 @@
     4297
    ],
    "jp": "僕が　このスタントマンという仕事を始めて　もう1年{wait}{br24}これが僕にとって　初めての大仕事だ{wait}{br24}「大雨の中　400m先の暗闇で　突然{br24}　車のライトが光る・・そして　主人公に向かって{br24}　猛スピードで走ってくる大型のスポーツカー・・{wait}{br24}　ぶつかる!!　と思った瞬間に　ギャップをひろって{br24}　横転・・から立ち直って　そのまま車は走り去る」{wait}{br24}口で言うのは簡単だが　やるとなると大変だ{page}なにしろ　小さなギャップで　車を横転させ{br24}なおかつ　一回転して　立ち直させるためには{br24}260km/h以上のスピードが必要なのだ{wait}{br24}しかも　ぬれた路面で　助走は　わずか400m{wait}{br24}まあ　僕は　ただ立っているだけなのだが・・{wait}{br24}先輩は　このスタントのために猛練習を重ね{br24}僕が立つ予定の400mライン上を{br24}確実に260km/h以上で通過できるようになった{page}そして今日　ついに人・・つまり{br24}僕が立った状態での練習をやって　それも成功した{wait}{br24}もちろん一回転させるのは　ぶっつけ本番だが{br24}理論上は必ず成功するはずだと{br24}えらい数学者の先生が言っていた{wait}{br24}あとは本番を待つのみだ!!{page}{end}",
-   "en": "",
+   "en": "It's been a year since I started work as a stuntman.{wait} This is my first big job.{wait} \"In pouring rain, 400 meters ahead in the dark, headlights suddenly flash... and a big sports car comes tearing at the hero.{wait} Just when it's about to hit, it catches a bump, rolls over... rights itself, and drives off.\"{wait} Easy to say, but tough to do.{page}To roll a car on a small bump and still have it go all the way around and land on its wheels takes over 260 km/h.{wait} On a wet road, with a run-up of just 400 meters.{wait} Well, all I do is stand there...{wait} My senior trained hard for this stunt, until he could reliably pass the 400-meter line where I'd stand at over 260 km/h.{page}And today, at last, we practiced with a person... that is, me, standing there, and it worked.{wait}{br}Of course, the full roll will be done for real with no rehearsal, but a big-shot mathematician said that in theory it's sure to work.{wait}{br}All that's left is the real thing!!{page}{end}",
    "max": 615,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9D16",
@@ -1085,10 +1085,10 @@
     4298
    ],
    "jp": "本番当日{br24}僕は　ドラマの主人公の人の格好をして{br24}人工雨の降りしきる　指定位置に立った{wait}{br24}心臓がバクバク言っている・・怖くないわけがない{wait}{br24}でも・・先輩なら　きっと大丈夫だ{wait}{br24}監督からのキューが出て　先輩の乗る車が加速する{wait}{br24}・・と　僕の前を影がよぎった・・気がした{wait}{br24}次の瞬間　車はスピンしながら僕の横をすり抜けた{page}スピンした車は緩いカーブを描きながら止まった{wait}{br24}「先輩!!」{br24}僕は駆け寄った{wait}{br24}亀裂の入ったフロントガラスの中央で{br24}大きなカブト虫がつぶれていた{wait}{br24}「ちくしょう・・足　やられちまったよ」{br24}先輩は悔しそうな顔をしたが{br24}カブト虫に八つ当たりしたりはしなかった{page}{end}",
-   "en": "",
+   "en": "The day of the shoot. Dressed as the drama's hero, I stood on my mark in the pouring artificial rain.{wait} My heart was pounding... Of course I was scared.{wait} But... with my senior driving, it'll be fine.{wait} The director gave the cue, and my senior's car accelerated.{wait} ...Then a shadow flitted past in front of me... or so I thought.{wait}{p}The next instant, the car spun past me.{page}The spinning car traced a gentle curve and came to a stop.{wait}{br}\"Hey!!\" I ran over.{wait}{br}In the middle of the cracked windshield, a big rhinoceros beetle lay squashed.{wait}{br}\"Dammit... It got my leg,\" he said, looking bitter, but he didn't take it out on the beetle.{page}{end}",
    "max": 385,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9E97",
