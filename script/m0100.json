@@ -552,10 +552,10 @@
     4167
    ],
    "jp": "もう　部屋の荷物は全部積んだわ{next}{end}",
-   "en": "",
+   "en": "Okay, that's everything{br}from your room loaded up.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D0000",

@@ -414,10 +414,10 @@
     2738
    ],
    "jp": "サンキュー{br}じゃあ　オレ　もう行くわ{next}{end}",
-   "en": "",
+   "en": "Thanks.{br}Well, guess I'll get going.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF788",
@@ -425,10 +425,10 @@
     2739
    ],
    "jp": "元気でね・・・　うっ　うっ・・・{next}{end}",
-   "en": "",
+   "en": "Take care of yourself...{br}Sniff... sniff...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF79E",
@@ -436,10 +436,10 @@
     2740
    ],
    "jp": "おふくろ　何　泣いてんだよ{br}引っ越すったって　車で1時間だぜ{next}晩メシ食いに{br}ちょくちょく寄らしてもらうよ{next}{end}",
-   "en": "",
+   "en": "Mom, what're you crying for?{br}It's only an hour away by car.{next}I'll swing by for dinner{br}all the time, okay?{next}{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF7E3",
@@ -447,10 +447,10 @@
     2741
    ],
    "jp": "亜紀　オヤジによろしく言っといてくれ{next}{end}",
-   "en": "",
+   "en": "Aki, tell the old man I said bye.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF7FC",
@@ -458,10 +458,10 @@
     2742
    ],
    "jp": "あんたも　がんばんなさいよ{next}{end}",
-   "en": "",
+   "en": "Don't screw it up out there.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF80D",
@@ -469,10 +469,10 @@
     2743
    ],
    "jp": "おう!{next}{end}",
-   "en": "",
+   "en": "You got it!{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF814",
@@ -480,10 +480,10 @@
     2744
    ],
    "jp": "死ぬんじゃないよ{dashL}{dashR}っ!{next}{end}",
-   "en": "",
+   "en": "And don't you dare die on us!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF825",
@@ -491,10 +491,10 @@
     2745
    ],
    "jp": "ズルッ{next}{end}",
-   "en": "",
+   "en": "WHOA!{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF82C",
@@ -502,10 +502,10 @@
     2746
    ],
    "jp": "オレもとうとう一人暮らしか{br}心機一転　ガンバルぞ!{next}あれから半年かあ・・・{br}ロクなこと無かったもんなあ{next}{end}",
-   "en": "",
+   "en": "So I'm finally on my own...{br}Fresh start! Here I go!{next}Six months since then, huh...{br}Nothing's gone right since.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF870",
@@ -513,10 +513,10 @@
     2747
    ],
    "jp": "やった{dashL}{dashR}っ!{br}オレがチャンプだ{dashL}{dashR}っ!!{next}{end}",
-   "en": "",
+   "en": "I did it!!{br}I'm the Champ!!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF88A",
@@ -524,10 +524,10 @@
     2748
    ],
    "jp": "押さないで　押さないで{br}キスは順番で　させてあげるから{next}{end}",
-   "en": "",
+   "en": "No pushing, no pushing!{br}You'll all get a kiss. Form a line!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF8AE",
@@ -535,10 +535,10 @@
     2749
    ],
    "jp": "あなたには失望したわ{br}さよなら{next}{end}",
-   "en": "",
+   "en": "You've let me down.{br}Goodbye.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF8C4",
@@ -546,10 +546,10 @@
     2750
    ],
    "jp": "あっ　まゆみ!{br}ちょっと待てよ{next}まあ　いいか{br}そのうち戻ってくるだろ{br}女の子ならたくさんいるし・・・{next}{end}",
-   "en": "",
+   "en": "Hey, Mayumi!{br}Wait up!{next}Oh, well.{br}She'll come crawling back.{br}Plenty of other girls around...{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF902",
@@ -557,10 +557,10 @@
     2751
    ],
    "jp": "本日は　新チャンプ赤沢{hero}の{br}初の防衛戦です{next}画面手前がチャンプ赤沢{br}奥が挑戦者です{next}挑戦者は先代のチャンプ{br}今回　返り咲きをねらい{br}初の挑戦です{next}いやがうえにも緊張が高まります{br}さあ　いよいよスタートです!{next}{end}",
-   "en": "",
+   "en": "Today is the first title defense{br}for the new Champ,{br}{hero} Akazawa!{next}Near lane: Champ Akazawa.{br}Far lane: the challenger.{next}The challenger is the old Champ,{br}taking his first shot{br}at winning back his title.{next}The tension is through the roof!{br}And here... they... go!{next}{end}",
    "max": 150,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF998",
@@ -568,10 +568,10 @@
     2752
    ],
    "jp": "チャンプ赤沢　破れました!{br}新チャンプ誕生{dashL}{dashR}っ!!{next}{end}",
-   "en": "",
+   "en": "Champ Akazawa goes down!{br}We have a new Champ!!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF9BD",
@@ -579,10 +579,10 @@
     2753
    ],
    "jp": "キャ{dashL}{dashR}ッ!!{br}チャンプよ{dashL}{dashR}っ!!!{br}ステキ{dashL}{dashR}!!{next}{end}",
-   "en": "",
+   "en": "Kyaaa!!{br}It's the Champ!!!{br}He's so dreamy!!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF9DE",
@@ -590,10 +590,10 @@
     2754
    ],
    "jp": "あ　あのオレ・・・{next}{end}",
-   "en": "",
+   "en": "Uh, um, hey, it's me...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF9EB",
@@ -601,10 +601,10 @@
     2755
    ],
    "jp": "何よ　あんたに用は無いのよ!{br}このヘタクソ!!!{next}{end}",
-   "en": "",
+   "en": "What? Nobody wants YOU!{br}You lousy driver!!!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFA0B",
@@ -612,10 +612,10 @@
     2756
    ],
    "jp": "ヘ　ヘタクソ・・・{next}{end}",
-   "en": "",
+   "en": "L-lousy driver...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFA18",
@@ -623,10 +623,10 @@
     2757
    ],
    "jp": "それからというもの{next}{end}",
-   "en": "",
+   "en": "And after that...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFA25",
@@ -634,10 +634,10 @@
     2758
    ],
    "jp": "あんなことや{next}{end}",
-   "en": "",
+   "en": "this happened...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFA2F",
@@ -645,10 +645,10 @@
     2759
    ],
    "jp": "あんなことまで・・・{next}{end}",
-   "en": "",
+   "en": "and even this happened...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFA3D",
@@ -656,10 +656,10 @@
     2760
    ],
    "jp": "ありゃきっと　家の方角が悪かったに{br}違いない　引っ越しさえすれば{br}きっと大丈夫だ{next}またチャンプに返り咲いて{br}女の子にモテモテになってやる!{next}{end}",
-   "en": "",
+   "en": "It's gotta be that house.{br}It faced an unlucky direction.{br}Once I move, my luck'll turn.{next}I'll be the Champ again{br}and have girls all over me!{next}{end}",
    "max": 91,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D82",
