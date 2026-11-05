@@ -514,10 +514,10 @@
     3247
    ],
    "jp": "翌日　芦ノ湖を走り{br24}彼女のところに　再戦を申し込みに行った{page}{end}",
-   "en": "",
+   "en": "The next day, I ran around Lake Ashi and went to ask her for a rematch.{page}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D54D1",
@@ -525,10 +525,10 @@
     3248
    ],
    "jp": "東京に帰ると　アルバイトをし{br24}ゼロワンを　チューンした{wait}{br24}ギアチェンジの練習も　毎日やった{page}{end}",
-   "en": "",
+   "en": "Back in Tokyo, I worked part-time and tuned the Zero1.{wait}{br}I practiced shifting every day, too.{page}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D550C",
@@ -536,10 +536,10 @@
     3249
    ],
    "jp": "そして　勝負の日{page}{end}",
-   "en": "",
+   "en": "And the day of the race.{page}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D551B",
@@ -547,10 +547,10 @@
     3250
    ],
    "jp": "一瞬早く　ボクのゼロワンがゴールラインを通過した{br24}ボクは彼女に勝つことができたのだ{wait}{br24}彼女は　ため息まじりに言った{br24}「あなたには　負けたわ・・・{br24}　約束は守るわ　何なりと言ってちょうだい」{page}{br24}「ボクと・・・{wait}{br24}　僕と結婚してください」{page}{end}",
-   "en": "",
+   "en": "My Zero1 crossed the finish line a split second sooner.{br}I'd finally beaten her.{wait}{br}She sighed and said, \"You win... I'll keep my promise. Ask me anything.\"{page}{br}\"Will you...{wait}{br}Will you marry me?\"{page}{end}",
    "max": 151,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D55B2",
@@ -558,10 +558,10 @@
     3251
    ],
    "jp": "その後　ボクは大学を卒業し{br24}公認会計士の　試験に合格した{wait}{br24}今　ボクの家のガレージには{br24}ピカピカに研かれたゼロワンが{br24}2台停まっている{page}{end}",
-   "en": "",
+   "en": "After that, I graduated from college and passed the CPA exam.{wait}{br}Today, in my garage, sit two gleaming, polished Zero1s.{page}{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDF9E",

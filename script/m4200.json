@@ -183,10 +183,10 @@
     4216
    ],
    "jp": "{nowait}　　　　激走トモちゃん{end}",
-   "en": "",
+   "en": "{nowait}{x:0}Tomo-chan Full Throttle{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5622",
@@ -194,10 +194,10 @@
     4217
    ],
    "jp": "{nowait}　　　　楽南島物語{end}",
-   "en": "",
+   "en": "{nowait}{x:0}The Rakunan Island Story{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5634",
@@ -205,10 +205,10 @@
     4218
    ],
    "jp": "{nowait}　　コーナリングの魔術師{end}",
-   "en": "",
+   "en": "{nowait}{x:7}The Cornering Wizard{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5647",
@@ -216,10 +216,10 @@
     4219
    ],
    "jp": "{nowait}　　　　　　アリバイ{end}",
-   "en": "",
+   "en": "{nowait}{x:54}Alibi{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5655",
@@ -227,10 +227,10 @@
     4220
    ],
    "jp": "{nowait}世界でいちばん君が好き!!{end}",
-   "en": "",
+   "en": "{nowait}{x:0}I Love You Most in the World!!{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D566A",
@@ -238,10 +238,10 @@
     4221
    ],
    "jp": "{nowait}　　　　いろいろな人生{end}",
-   "en": "",
+   "en": "{nowait}{x:26}So Many Lives{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D567B",
@@ -249,10 +249,10 @@
     4222
    ],
    "jp": "{nowait}　　　走れ!アッシー君{end}",
-   "en": "",
+   "en": "{nowait}{x:10}Run, Chauffeur Boy!{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D568C",
