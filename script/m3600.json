@@ -62,10 +62,10 @@
     3605
    ],
    "jp": "オレの対戦相手だ{next}{end}",
-   "en": "",
+   "en": "My opponent.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0065",
@@ -84,10 +84,10 @@
     3607
    ],
    "jp": "チャンプが負けると得をする奴は{br}チャンプの対戦相手だから{next}{end}",
-   "en": "",
+   "en": "If the Champ loses, the one who{br}gains is the Champ's opponent.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0479",
@@ -95,10 +95,10 @@
     3608
    ],
    "jp": "チャンプへの挑戦権を持ってる奴・・・{next}{end}",
-   "en": "",
+   "en": "The guy with the right to{br}challenge the Champ...{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0494",
@@ -106,10 +106,10 @@
     3609
    ],
    "jp": "オ　オレじゃないか{next}{end}",
-   "en": "",
+   "en": "Th-that's me!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F04A1",
@@ -117,10 +117,10 @@
     3610
    ],
    "jp": "そうか　オレが犯人だったのか!{next}{end}",
-   "en": "",
+   "en": "So I was the culprit all along!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F04B6",
@@ -128,10 +128,10 @@
     3611
    ],
    "jp": "んなわきゃ　ねえな{next}{end}",
-   "en": "",
+   "en": "Yeah, right. As if.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F04C3",
@@ -139,10 +139,10 @@
     3612
    ],
    "jp": "レーコさ{dashL}{dashR}ん{br}わかりましぇ{dashL}{dashR}ん{next}{end}",
-   "en": "",
+   "en": "Reikooo...{br}I don't geeet it...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F04D9",
@@ -150,10 +150,10 @@
     3613
    ],
    "jp": "もっと良く考えてみなさい{br}何かあるんじゃないの?{next}{end}",
-   "en": "",
+   "en": "Think harder.{br}Isn't there something?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F04F9",
@@ -161,10 +161,10 @@
     3614
    ],
    "jp": "う{dashL}{dashM}{dashR}ん{br}金でも賭けている奴　いるのかなあ{next}{end}",
-   "en": "",
+   "en": "Hmmm...{br}Maybe somebody's betting money?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0517",
@@ -172,10 +172,10 @@
     3615
    ],
    "jp": "待てよ{br}たしか　女の子にからんでた奴らが{br}金をかけて賭博やってるって・・・{next}{end}",
-   "en": "",
+   "en": "Wait a sec.{br}Those guys bugging that girl said{br}something about betting money...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0549",
@@ -183,10 +183,10 @@
     3616
    ],
    "jp": "ちょっと　それ本当なの!?{next}{end}",
-   "en": "",
+   "en": "Hold on, is that true?!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0074",
@@ -205,10 +205,10 @@
     3618
    ],
    "jp": "うん　この間2人組の男にからまれてる{br}女の子を助けたんだ{next}{end}",
-   "en": "",
+   "en": "Yeah. The other day I helped a girl{br}who was being hassled by two guys.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0584",
@@ -216,10 +216,10 @@
     3619
    ],
    "jp": "その男達が　そんなこと言ってた{br}ゼロヨンやってる奴らは{br}裏で金かけて賭博やってるって{next}{end}",
-   "en": "",
+   "en": "And those guys said the Zero-Yon{br}racers were gambling money on{br}the side, behind the scenes.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F05BC",
@@ -227,10 +227,10 @@
     3620
    ],
    "jp": "少し見えてきたわね{next}{end}",
-   "en": "",
+   "en": "Now it's starting to make sense.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F05CB",
@@ -238,10 +238,10 @@
     3621
    ],
    "jp": "ゼロヨンで賭博が{br}行われているとすると{br}自分の賭けていた方を勝たす必要がある{next}{end}",
-   "en": "",
+   "en": "If there's gambling on Zero-Yon,{br}they'd need the side they bet{br}on to win.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0601",
@@ -249,10 +249,10 @@
     3622
    ],
    "jp": "だから　対戦相手をおどして{br}負けるように仕込んだって訳ね{next}{end}",
-   "en": "",
+   "en": "So they threatened the opponent{br}and set him up to lose.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F062A",
@@ -260,10 +260,10 @@
     3623
    ],
    "jp": "じゃあ　奴ら{br}オレとチャンプの日本一決定戦は{br}オレの方に賭けたって訳だな{next}{end}",
-   "en": "",
+   "en": "So for the Japan title match{br}between me and the Champ, those{br}guys bet on me, huh?{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F065E",
@@ -271,10 +271,10 @@
     3624
    ],
    "jp": "けっこう　見る目あるじゃん{next}{end}",
-   "en": "",
+   "en": "They know talent when they see it.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0671",
@@ -282,10 +282,10 @@
     3625
    ],
    "jp": "何言ってんのよ{br}ギャンブルで　もうけるには{br}大穴を当てるのが一番よ{next}{end}",
-   "en": "",
+   "en": "What are you talking about?{br}The best way to make money{br}gambling is to hit a long shot.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F069F",
@@ -293,10 +293,10 @@
     3626
    ],
    "jp": "つまり　あんたは大穴ってわけ{br}誰も勝つと思ってない方が勝つから{br}大もうけできるのよ{next}{end}",
-   "en": "",
+   "en": "In other words, you're the long{br}shot. When the one nobody expects{br}to win wins, you make a killing.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F06D6",
@@ -304,10 +304,10 @@
     3627
    ],
    "jp": "と　いうことは・・・{next}{end}",
-   "en": "",
+   "en": "Which means...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F00AA",
@@ -326,10 +326,10 @@
     3629
    ],
    "jp": "みんなチャンプが{br}勝つと思ってるってことよ{br}私もチャンプに賭けとこうかしら{next}{end}",
-   "en": "",
+   "en": "Everybody thinks the Champ{br}will win. Maybe I'll put my{br}money on the Champ, too.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0713",
@@ -337,10 +337,10 @@
     3630
    ],
    "jp": "ムムムムム{br}なんか　すっげームカついてきた{next}{end}",
-   "en": "",
+   "en": "Grrrrrr...{br}Now I'm really getting steamed.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F072D",
@@ -348,10 +348,10 @@
     3631
    ],
    "jp": "でも　おかしいぜ{next}{end}",
-   "en": "",
+   "en": "But something's not right.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0739",
@@ -359,10 +359,10 @@
     3632
    ],
    "jp": "何が?{next}{end}",
-   "en": "",
+   "en": "What?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0741",
@@ -370,10 +370,10 @@
     3633
    ],
    "jp": "だって　ゼロヨンのレースは{br}トーナメント制だよ{br}当日に組合わせが発表されるんだ{next}{end}",
-   "en": "",
+   "en": "Zero-Yon races are tournaments,{br}see? The matchups are only{br}announced on the day.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0775",
@@ -381,10 +381,10 @@
     3634
    ],
    "jp": "前もって賭けとくことは不可能だよ{next}{end}",
-   "en": "",
+   "en": "There's no way to bet ahead of time.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F078E",
@@ -392,10 +392,10 @@
     3635
    ],
    "jp": "・・・・・・・・・・そうねえ{next}{end}",
-   "en": "",
+   "en": "..........I see.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F07A0",
@@ -403,10 +403,10 @@
     3636
    ],
    "jp": "この間　まこと君の妹さんが{br}誘拐された日があったわよねえ{next}{end}",
-   "en": "",
+   "en": "The other day, there was the day{br}Makoto's sister was kidnapped,{br}wasn't there?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F07C7",
@@ -414,10 +414,10 @@
     3637
    ],
    "jp": "ああ{next}{end}",
-   "en": "",
+   "en": "Yeah.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F07CD",
@@ -425,10 +425,10 @@
     3638
    ],
    "jp": "あのとき　決勝のレースまで{br}ずいぶんと間があったわね{br}あれどうしてなの?{next}{end}",
-   "en": "",
+   "en": "That time, there was a pretty{br}long wait before the final race.{br}Why was that?{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F00C6",
@@ -447,10 +447,10 @@
     3640
    ],
    "jp": "ああ{br}なんかアイスコースの整備に{br}手間取ってたらしいけど・・・{next}{end}",
-   "en": "",
+   "en": "Well, I heard they were having{br}trouble getting the ice course{br}ready...{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0824",
@@ -458,10 +458,10 @@
     3641
    ],
    "jp": "その間に　まこと君が{br}あなたの車に細工しようとしたんでしょ{next}{end}",
-   "en": "",
+   "en": "And while you waited, Makoto{br}tried to tamper with your car,{br}right?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F084B",
@@ -469,10 +469,10 @@
     3642
    ],
    "jp": "うん{next}{end}",
-   "en": "",
+   "en": "Yeah.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0851",
@@ -480,10 +480,10 @@
     3643
    ],
    "jp": "それって　怪しくない?{next}{end}",
-   "en": "",
+   "en": "Doesn't that seem fishy?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0861",
@@ -491,10 +491,10 @@
     3644
    ],
    "jp": "何が?{next}{end}",
-   "en": "",
+   "en": "What?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0869",
@@ -502,10 +502,10 @@
     3645
    ],
    "jp": "だって　あなたが決勝で負けるように{br}細工する為に{br}レースが遅らされたみたいじゃない{next}{end}",
-   "en": "",
+   "en": "Well, it's like the race was{br}held up just so they could rig{br}your car to lose the final.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F089F",
@@ -513,10 +513,10 @@
     3646
    ],
    "jp": "そういえば　そうだな・・・{br}偶然じゃないの?{next}{end}",
-   "en": "",
+   "en": "Come to think of it, it is...{br}But maybe it's a coincidence?{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F08BC",
@@ -524,10 +524,10 @@
     3647
    ],
    "jp": "いいえ　偶然じゃないわ{br}話ができ過ぎてるもの{next}{end}",
-   "en": "",
+   "en": "No, it's no coincidence.{br}It's all too convenient.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F08DB",
@@ -535,10 +535,10 @@
     3648
    ],
    "jp": "あなたの車に細工する時間を{br}かせぐ為に　レースが遅らされたのよ{next}{end}",
-   "en": "",
+   "en": "They held up the race to buy{br}time to tamper with your car.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0906",
@@ -546,10 +546,10 @@
     3649
    ],
    "jp": "無理だ{br}そんなこと　できっこねえ{next}{end}",
-   "en": "",
+   "en": "No way.{br}Nobody could pull that off.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F00E7",
@@ -568,10 +568,10 @@
     3651
    ],
    "jp": "できるわ{br}主催者側がグルだったら{next}{end}",
-   "en": "",
+   "en": "They could.{br}If the organizers were in on it.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0936",
@@ -579,10 +579,10 @@
     3652
    ],
    "jp": "ゼロヨンレースの主催者って誰なの?{next}{end}",
-   "en": "",
+   "en": "Who organizes the Zero-Yon races?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F094F",
@@ -590,10 +590,10 @@
     3653
    ],
    "jp": "えっ?{br}しっ　知らねえ・・・{next}{end}",
-   "en": "",
+   "en": "Huh?{br}I-I dunno...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0963",
@@ -601,10 +601,10 @@
     3654
    ],
    "jp": "まあ　そんなの調べればすぐわかるわ{next}{end}",
-   "en": "",
+   "en": "Well, that's easy enough to find out.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0979",
@@ -612,10 +612,10 @@
     3655
    ],
    "jp": "オ　オレちょっと用事を思い出したから{br}サイナラ{next}{end}",
-   "en": "",
+   "en": "Oh, uh, I just remembered I've{br}got something to do. Bye-bye!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0999",
@@ -623,10 +623,10 @@
     3656
    ],
    "jp": "ゼロヨンレースの主催者といえば{br}藤原コンツェルン・・・{br}大輔の親父の会社だ{next}{end}",
-   "en": "",
+   "en": "The Zero-Yon race organizer...{br}That's the Fujiwara Group...{br}Daisuke's old man's company.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F09CF",
@@ -634,10 +634,10 @@
     3657
    ],
    "jp": "まさか　大輔の親父が・・・{next}{end}",
-   "en": "",
+   "en": "Don't tell me Daisuke's dad...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F09E4",
@@ -645,10 +645,10 @@
     3658
    ],
    "jp": "うーん　どうしよう{br}大輔に話した方が　いいかなあ{next}{end}",
-   "en": "",
+   "en": "Hmm, what should I do?{br}Maybe I'd better tell Daisuke...{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A05",
@@ -656,10 +656,10 @@
     3659
    ],
    "jp": "はい　赤沢です{next}{end}",
-   "en": "",
+   "en": "Hello, Akazawa here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A12",
@@ -667,10 +667,10 @@
     3660
    ],
    "jp": "大輔だけど{next}{end}",
-   "en": "",
+   "en": "It's Daisuke.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F00F7",
@@ -689,10 +689,10 @@
     3662
    ],
    "jp": "だ　大輔っ!{next}{end}",
-   "en": "",
+   "en": "D-Daisuke!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A29",
@@ -700,10 +700,10 @@
     3663
    ],
    "jp": "なに驚いてんだ?{next}{end}",
-   "en": "",
+   "en": "What are you so jumpy about?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A36",
@@ -711,10 +711,10 @@
     3664
    ],
    "jp": "い　いや別に・・・{next}{end}",
-   "en": "",
+   "en": "N-nothing...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A44",
@@ -722,10 +722,10 @@
     3665
    ],
    "jp": "ちょっと　相談があるんだ{br}悪いけど　これからうちに{br}来てくれないか?{next}{end}",
-   "en": "",
+   "en": "There's something I want to talk{br}about. Sorry, but could you{br}come over to my place now?{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A70",
@@ -733,10 +733,10 @@
     3666
    ],
    "jp": "大輔・・・{br}お前の・・・{next}{end}",
-   "en": "",
+   "en": "Daisuke...{br}Your...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A84",
@@ -744,10 +744,10 @@
     3667
    ],
    "jp": "実は　親父の事なんだ{next}{end}",
-   "en": "",
+   "en": "It's about my father.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A96",
@@ -755,10 +755,10 @@
     3668
    ],
    "jp": "・・・・・わかった　すぐ行くよ{next}{end}",
-   "en": "",
+   "en": ".....Okay. I'll be right over.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0AAA",
@@ -766,10 +766,10 @@
     3669
    ],
    "jp": "悪いな{next}{end}",
-   "en": "",
+   "en": "Thanks.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0AB2",
@@ -777,10 +777,10 @@
     3670
    ],
    "jp": "大輔・・・{next}{end}",
-   "en": "",
+   "en": "Daisuke...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0ABD",
@@ -788,10 +788,10 @@
     3671
    ],
    "jp": "あい変わらず　でけえ家だな・・・{next}{end}",
-   "en": "",
+   "en": "Still a huge house, as always...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F10BE",

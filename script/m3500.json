@@ -161,10 +161,10 @@
     3519
    ],
    "jp": "よお　{hero}{br}よく来てくれたな{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{br}Thanks for coming.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0AE7",
@@ -172,10 +172,10 @@
     3520
    ],
    "jp": "どうしたんだ　急に{next}{end}",
-   "en": "",
+   "en": "What's going on, all of a sudden?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0AF5",
@@ -183,10 +183,10 @@
     3521
    ],
    "jp": "ああ　ちょっとな{next}{end}",
-   "en": "",
+   "en": "Yeah, well...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B01",
@@ -194,10 +194,10 @@
     3522
    ],
    "jp": "親父さんの事だって?{next}{end}",
-   "en": "",
+   "en": "Something about your dad?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B12",
@@ -205,10 +205,10 @@
     3523
    ],
    "jp": "・・・・・実は{next}{end}",
-   "en": "",
+   "en": ".....The thing is...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B1E",
@@ -216,10 +216,10 @@
     3524
    ],
    "jp": "賭博のことか{next}{end}",
-   "en": "",
+   "en": "Is it about the gambling?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B2A",
@@ -227,10 +227,10 @@
     3525
    ],
    "jp": "知ってたのか{next}{end}",
-   "en": "",
+   "en": "So you knew.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B35",
@@ -238,10 +238,10 @@
     3526
    ],
    "jp": "知ってるって程じゃないけどな{next}{end}",
-   "en": "",
+   "en": "I wouldn't say I know much.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B49",
@@ -249,10 +249,10 @@
     3527
    ],
    "jp": "実は　あるウワサを聞いてな{next}{end}",
-   "en": "",
+   "en": "Actually, I heard a rumor.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0117",
@@ -271,10 +271,10 @@
     3529
    ],
    "jp": "ウワサ?{next}{end}",
-   "en": "",
+   "en": "A rumor?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B64",
@@ -282,10 +282,10 @@
     3530
    ],
    "jp": "ゼロヨンレースの主催者側も{br}グルになって　ゼロヨンで{br}賭博をやってるっていうんだ{next}{end}",
-   "en": "",
+   "en": "That the Zero-Yon race organizers{br}are in on it too, and running{br}gambling on Zero-Yon.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B98",
@@ -293,10 +293,10 @@
     3531
    ],
    "jp": "そうなのか?{next}{end}",
-   "en": "",
+   "en": "Is that true?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0BA2",
@@ -304,10 +304,10 @@
     3532
    ],
    "jp": "そんなことはないハズなんだが・・・{next}{end}",
-   "en": "",
+   "en": "It shouldn't be...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0BB7",
@@ -315,10 +315,10 @@
     3533
    ],
    "jp": "お前が知らないだけじゃないのか{next}{end}",
-   "en": "",
+   "en": "Maybe you just don't know about it.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0BCC",
@@ -326,10 +326,10 @@
     3534
    ],
    "jp": "親父は賭博とかギャンブルとか{br}そのたぐいが　大嫌いなんだ{br}だから　やるわけ無いと思うんだが・・・{next}{end}",
-   "en": "",
+   "en": "My father hates betting, gambling,{br}anything like that. So I don't{br}think he'd ever do it...{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0C0A",
@@ -337,10 +337,10 @@
     3535
    ],
    "jp": "でも　何かしらの形で{br}加担してるんじゃないのか{next}{end}",
-   "en": "",
+   "en": "But maybe he's mixed up in it{br}somehow?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0C2A",
@@ -348,10 +348,10 @@
     3536
    ],
    "jp": "なんだよ{br}そんなに親父を悪者にしたいのか!?{next}{end}",
-   "en": "",
+   "en": "What?{br}You really want my father to be{br}the bad guy that bad?!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0C49",
@@ -359,10 +359,10 @@
     3537
    ],
    "jp": "いや　そういう訳じゃないんだが・・・{next}{end}",
-   "en": "",
+   "en": "No, that's not what I mean...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0C60",
@@ -370,10 +370,10 @@
     3538
    ],
    "jp": "知ってることがあったら言えよ{next}{end}",
-   "en": "",
+   "en": "If you know something, tell me.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F013C",
@@ -392,10 +392,10 @@
     3540
    ],
    "jp": "わかったよ{br}オレの知ってることは全部話そう{next}{end}",
-   "en": "",
+   "en": "All right.{br}I'll tell you everything I know.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0C92",
@@ -403,10 +403,10 @@
     3541
    ],
    "jp": "・・・・・そんなことがあったのか{br}お前や　チャンプにまで・・・{next}{end}",
-   "en": "",
+   "en": ".....So that happened.{br}Even to you and the Champ...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0CB7",
@@ -414,10 +414,10 @@
     3542
    ],
    "jp": "組織ぐるみで賭博をやっているのは{br}まず　間違いないだろう{next}{end}",
-   "en": "",
+   "en": "There's no doubt about it. It's an{br}organized gambling operation.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0CDE",
@@ -425,10 +425,10 @@
     3543
    ],
    "jp": "トーナメントの組み合わせを{br}前もって知っていたり{br}コース整備の時間を変えたりするんだ{next}{end}",
-   "en": "",
+   "en": "They knew the tournament matchups{br}ahead of time, and they changed{br}the course maintenance schedule.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D17",
@@ -436,10 +436,10 @@
     3544
    ],
    "jp": "主催者側が加担してるとしか{br}考えられない{next}{end}",
-   "en": "",
+   "en": "The organizers have to be{br}in on it. There's no other way.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D37",
@@ -447,10 +447,10 @@
     3545
    ],
    "jp": "う{dashL}{dashR}ん　おかしいなあ・・・{next}{end}",
-   "en": "",
+   "en": "Hmmm... That's strange...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D49",
@@ -458,10 +458,10 @@
     3546
    ],
    "jp": "じゃあ　お前はどうして{br}そんなウワサ話が気になったんだ?{next}{end}",
-   "en": "",
+   "en": "So why did that rumor{br}get you worried, anyway?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D6D",
@@ -469,10 +469,10 @@
     3547
    ],
    "jp": "オレだって　信じたくなかったさ{br}ただ　やよいが・・・{next}{end}",
-   "en": "",
+   "en": "I didn't want to believe it either.{br}It's just that Yayoi...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D8D",
@@ -480,10 +480,10 @@
     3548
    ],
    "jp": "やよい?{next}{end}",
-   "en": "",
+   "en": "Yayoi?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D95",
@@ -491,10 +491,10 @@
     3549
    ],
    "jp": "ああ　妹だ{next}{end}",
-   "en": "",
+   "en": "Yeah, my sister.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0149",
