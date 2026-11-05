@@ -44,8 +44,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      pilot"). Tools: `tools/batches.py split|export|merge|status` (work/tl/: NAME.src.tsv with box and choice
      label positions, NAME.terms.md, NAME.tsv = id<TAB>English), `tools/fix.py` (checks), `tools/textfit.py`
      (build wraps paragraphs to each segment's box; `{p}` page break; `{x:N}` places choice labels).
-     Done: pilot + main01-main07 (654 / 2631 main-story segments; through Aki's story about Reiko,
-     0E52DD). Authoring: write {page} where the Japanese has {page} (lint compares codes), {p} for a new
+     Done: pilot + main01-main17 (1554 / 2631 main-story segments; through asking Makoto about
+     Nerima Auto, 0EC331). Kanji fixes found while translating: 45C 察 (was 票), 50A 質 (was 貢). Authoring: write {page} where the Japanese has {page} (lint compares codes), {p} for a new
      page break, {x:N} from the export's [choices] hint. To check in visual QA: Gan-san's 0E3E8B showed the
      hero's portrait in one warp capture (compare with the original). Next: main08 onward in order, then a
      review pass per the skill, then the RPG (measure its windows first) and the mini stories (word-wrap
