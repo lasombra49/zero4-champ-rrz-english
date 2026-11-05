@@ -612,10 +612,10 @@
     2055
    ],
    "jp": "あら　いらっしゃい{br}麻雀しに来たんでしょ?{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Oh, hello there.{br}Here for some mahjong?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAB52",
@@ -623,10 +623,10 @@
     2056
    ],
    "jp": "がんばってね{next}{end}",
-   "en": "",
+   "en": "Good luck.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAB5C",
@@ -634,10 +634,10 @@
     2057
    ],
    "jp": "お金が　たりないみたいよ{next}{end}",
-   "en": "",
+   "en": "Looks like you're short on cash.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAB6D",
@@ -645,10 +645,10 @@
     2058
    ],
    "jp": "おつかれさま{br}もう　半荘やっていく?{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Good game.{br}Another hanchan?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAB98",
@@ -656,10 +656,10 @@
     2059
    ],
    "jp": "また来てね{next}{end}",
-   "en": "",
+   "en": "Come again.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EABA2",
@@ -667,10 +667,10 @@
     2060
    ],
    "jp": "いらっしゃいませ{next}お客さん　うちの店　初めてね{next}{end}",
-   "en": "",
+   "en": "Welcome!{next}First time here, isn't it?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAD7F",
@@ -678,10 +678,10 @@
     2061
    ],
    "jp": "これで　今までの合計は{br}{snum}00点になったわ{next}{end}",
-   "en": "",
+   "en": "That brings your total{br}to {snum}00 points.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EACFC",
@@ -689,10 +689,10 @@
     2062
    ],
    "jp": "ええ　その通りよ{br}でも負けた分もカウントされるので{br}そう簡単にはいかないわよ{next}{end}",
-   "en": "",
+   "en": "That's right. But your losses{br}count too, so it won't be easy.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAD2D",
@@ -700,10 +700,10 @@
     2063
    ],
    "jp": "へえ　おもしろそうだなあ{next}{end}",
-   "en": "",
+   "en": "Huh. Sounds like fun.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAD3D",
@@ -711,10 +711,10 @@
     2064
    ],
    "jp": "さっそく今日から　おやりになりますか?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Would you like to start today?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EABC1",
@@ -722,10 +722,10 @@
     2065
    ],
    "jp": "うん{br}近くに越してきたばかりなんだ{next}{end}",
-   "en": "",
+   "en": "Yeah.{br}I just moved in nearby.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EABD9",
@@ -733,10 +733,10 @@
     2066
    ],
    "jp": "それはそれは{br}これからも　よろしくね♡{next}{end}",
-   "en": "",
+   "en": "Well, well.{br}I hope we'll see a lot of you!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EABF1",
@@ -744,10 +744,10 @@
     2067
    ],
    "jp": "ここは　フリーでも打たしてくれるの?{next}{end}",
-   "en": "",
+   "en": "Can I join a game on my own here?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAC08",
@@ -755,10 +755,10 @@
     2068
    ],
    "jp": "ええ　もちろんよ{br}じゃあ簡単に　当店のシステムを{br}説明させていただくわね{next}{end}",
-   "en": "",
+   "en": "Of course you can.{br}Let me explain how our{br}parlor works.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAC38",
@@ -766,10 +766,10 @@
     2069
    ],
    "jp": "当店は　半荘1回200円で{br}楽しんでいただけるの{next}{end}",
-   "en": "",
+   "en": "Here, it's 200 yen per hanchan.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAC5C",
@@ -777,10 +777,10 @@
     2070
    ],
    "jp": "そして　勝ち分が10万点を越えると{br}すばらしい景品を{br}プレゼントさせていただくわ{next}{end}",
-   "en": "",
+   "en": "And once your winnings pass{br}100,000 points, you get a{br}wonderful prize.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAC91",
@@ -788,10 +788,10 @@
     2071
    ],
    "jp": "お客さんの勝ち分は毎回カウントして{br}おきますから　いつ来ても{br}その続きからやることができます{next}{end}",
-   "en": "",
+   "en": "We keep track of your winnings{br}every time, so whenever you come,{br}you can pick up where you left off.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EACCC",
@@ -799,10 +799,10 @@
     2072
    ],
    "jp": "じゃあさ　何日かけても{br}10万点を超えたら{br}景品が　もらえるってこと?{next}{end}",
-   "en": "",
+   "en": "So even if it takes days, once{br}I pass 100,000 points, I get{br}the prize?{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAD6A",
@@ -810,10 +810,10 @@
     2073
    ],
    "jp": "今日のトータルは{snum}00点よ{next}{end}",
-   "en": "",
+   "en": "Today's total: {snum}00 points.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAD9E",
@@ -821,10 +821,10 @@
     2074
    ],
    "jp": "お客さんの勝ち分が{br}10万点を超えたわね{next}{end}",
-   "en": "",
+   "en": "Your winnings have passed{br}100,000 points.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EADBD",
@@ -832,10 +832,10 @@
     2075
    ],
    "jp": "おめでとう♡{br}はい　景品の銀のさかずきよ{next}{end}",
-   "en": "",
+   "en": "Congratulations!{br}Here's your prize: a Silver Cup.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EADD9",
@@ -843,10 +843,10 @@
     2076
    ],
    "jp": "やった!{br}ありがとう{next}{end}",
-   "en": "",
+   "en": "All right!{br}Thanks!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC007",

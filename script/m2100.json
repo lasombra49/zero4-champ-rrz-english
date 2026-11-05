@@ -634,10 +634,10 @@
     2157
    ],
    "jp": "よしっ　チャンプに挑戦だっ!!{next}{end}",
-   "en": "",
+   "en": "All right! Time to challenge{br}the Champ!!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EADFD",
@@ -645,10 +645,10 @@
     2158
    ],
    "jp": "はい　ゼロヨン事務局です{next}{end}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAE10",
@@ -656,10 +656,10 @@
     2159
    ],
    "jp": "赤沢ですけど{br}チャンプに挑戦したいんですが{next}{end}",
-   "en": "",
+   "en": "It's Akazawa. I'd like to{br}challenge the Champ.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAE2E",
@@ -667,10 +667,10 @@
     2160
    ],
    "jp": "日本一決定戦ですね{br}かしこまりました{br}セッティングしておきます{next}{end}",
-   "en": "",
+   "en": "For the Japan title match.{br}Very good. We'll set it up.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAE59",
@@ -678,10 +678,10 @@
     2161
    ],
    "jp": "とは　言うものの{br}このオレがチャンプに勝てるんだろうか{next}{end}",
-   "en": "",
+   "en": "Still... Can I really beat{br}the Champ?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAE7B",
@@ -689,10 +689,10 @@
     2162
    ],
    "jp": "オレの車は　チャンプの知り合いの{br}ガンさんがチューンしたものだし・・・{next}{end}",
-   "en": "",
+   "en": "My car was tuned by Gan-san,{br}a friend of the Champ's...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAFCC",
@@ -810,10 +810,10 @@
     2173
    ],
    "jp": "ガンさんが最高のチューンを{br}してくれてるのは間違いない{br}パワーも最高に出てる　信頼性もある{next}{end}",
-   "en": "",
+   "en": "There's no question Gan-san gave{br}me the best tune there is. Max{br}power, and reliable too.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB0C1",
@@ -931,10 +931,10 @@
     2184
    ],
    "jp": "でも　なぜ　チャンプのライバルである{br}オレの車を・・・{next}{end}",
-   "en": "",
+   "en": "But why would he tune MY car,{br}the Champ's rival...{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB25E",
@@ -1019,10 +1019,10 @@
     2192
    ],
    "jp": "う{dashL}{dashR}ん　わかんねえ・・・{next}{end}",
-   "en": "",
+   "en": "Hmm... I don't get it...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAF15",
@@ -1030,10 +1030,10 @@
     2193
    ],
    "jp": "え{dashL}{dashR}い{br}ウダウダ言ってても始まんねえ!{br}当たって砕けるのみよ!!{next}{end}",
-   "en": "",
+   "en": "Aw, forget it! Moping won't{br}get me anywhere! Go for broke,{br}that's all!!{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAF40",
@@ -1041,10 +1041,10 @@
     2194
    ],
    "jp": "キ　キンチョーするなあ{br}この観客がすべて{br}オレとチャンプの戦いを見に来てるのか{next}{end}",
-   "en": "",
+   "en": "M-man, I'm nervous. This whole{br}crowd came to see me take{br}on the Champ...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAF72",
@@ -1052,10 +1052,10 @@
     2195
    ],
    "jp": "なに硬くなってんだよ{br}お前らしくもない{next}{end}",
-   "en": "",
+   "en": "Why so tense?{br}That's not like you.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAF8C",
@@ -1063,10 +1063,10 @@
     2196
    ],
    "jp": "だ　だってよお{next}{end}",
-   "en": "",
+   "en": "W-well, I mean...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAF97",
@@ -1074,10 +1074,10 @@
     2197
    ],
    "jp": "大丈夫だよ　心配すんなって{br}お前は　オレの運転する{br}ファニーカーに勝ったんだ{next}{end}",
-   "en": "",
+   "en": "You'll be fine, don't worry.{br}You beat my funny car,{br}with me driving.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB344",

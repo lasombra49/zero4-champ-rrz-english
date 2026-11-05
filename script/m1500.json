@@ -7,10 +7,10 @@
     1500
    ],
    "jp": "ああ　それがいい{next}{end}",
-   "en": "",
+   "en": "Yeah, good idea.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA6AE",
@@ -18,10 +18,10 @@
     1501
    ],
    "jp": "う{dashL}{dashR}ん{br}クラッチをつないだ後　アクセル・・・{next}{end}",
-   "en": "",
+   "en": "Hmm...{br}Clutch out first, then gas...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA6CB",
@@ -29,10 +29,10 @@
     1502
    ],
    "jp": "慣れないうちは　3速くらいで{br}スタートした方が　いいかもな{next}{end}",
-   "en": "",
+   "en": "Until you get used to it, maybe{br}start in third gear or so.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA6F0",
@@ -40,10 +40,10 @@
     1503
    ],
    "jp": "とにかく絶対に{br}ホイルスピンさせちゃダメだ{next}{end}",
-   "en": "",
+   "en": "Whatever you do, don't let{br}the wheels spin.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA70C",
@@ -51,10 +51,10 @@
     1504
    ],
    "jp": "それから　お前{br}セッティングが合ってないみたいだぞ{br}ちゃんと調整したのか?{next}{end}",
-   "en": "",
+   "en": "And your setup looks off.{br}Did you adjust it properly?{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA73B",
@@ -62,10 +62,10 @@
     1505
    ],
    "jp": "いちおうな{next}{end}",
-   "en": "",
+   "en": "Sort of.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA744",
@@ -73,10 +73,10 @@
     1506
    ],
    "jp": "いちおうって{br}ちゃんと　吸気系の調整は{br}やったんだろ{next}{end}",
-   "en": "",
+   "en": "\"Sort of\"? You did adjust{br}the intake, right?{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA769",
@@ -84,10 +84,10 @@
     1507
    ],
    "jp": "い　いや・・・{next}{end}",
-   "en": "",
+   "en": "W-well...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA951",
@@ -95,10 +95,10 @@
     1508
    ],
    "jp": "やった!　勝ったぞ!{next}{end}",
-   "en": "",
+   "en": "All right! I won!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA960",
@@ -106,10 +106,10 @@
     1509
    ],
    "jp": "まあまあのタイムだな{next}{end}",
-   "en": "",
+   "en": "Not a bad time.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAA94",
@@ -117,10 +117,10 @@
     1510
    ],
    "jp": "お前も　練習したくなったら来るといい{br}とにかく　がんばれよ{next}{end}",
-   "en": "",
+   "en": "Come by if you feel like practicing.{br}Anyway, good luck.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAABA",
@@ -128,10 +128,10 @@
     1511
    ],
    "jp": "ああ　じゃあまたな{next}{end}",
-   "en": "",
+   "en": "Yeah. See ya.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA96E",
@@ -139,10 +139,10 @@
     1512
    ],
    "jp": "負けおしみ言いやがって{next}{end}",
-   "en": "",
+   "en": "Sore loser.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA97F",
@@ -150,10 +150,10 @@
     1513
    ],
    "jp": "負けおしみじゃないんだ{br}実は昨日アイスコースの予選をかねて{br}一般公開したんだ{next}{end}",
-   "en": "",
+   "en": "I'm not being a sore loser. We{br}opened the ice course to the public{br}yesterday, as a qualifier.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA9B5",
@@ -161,10 +161,10 @@
     1514
    ],
    "jp": "そのときの　タイムをみるかぎり{br}お前の　今出したタイムじゃ{br}かなりきついぜ{next}{end}",
-   "en": "",
+   "en": "Judging by the times then,{br}the time you just ran won't{br}cut it.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA9E3",
@@ -172,10 +172,10 @@
     1515
    ],
    "jp": "そうなのか?{next}{end}",
-   "en": "",
+   "en": "Really?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA9ED",
@@ -183,10 +183,10 @@
     1516
    ],
    "jp": "ああ{br}チャンプは走ってないから{br}なんとも言えないが{next}{end}",
-   "en": "",
+   "en": "Yeah. The Champ didn't run,{br}so I can't say for sure.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAA0E",
@@ -194,10 +194,10 @@
     1517
    ],
    "jp": "アメリカでも　NO1になったくらいだ{br}そうとう速いにちがいない{next}{end}",
-   "en": "",
+   "en": "But he was No. 1 in the States.{br}He's got to be really fast.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAA33",
@@ -205,10 +205,10 @@
     1518
    ],
    "jp": "だろうな{br}で　アイスコースの開催は決まったのか{next}{end}",
-   "en": "",
+   "en": "I bet. So, is there a date{br}for the ice course races?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAA52",
@@ -216,10 +216,10 @@
     1519
    ],
    "jp": "ああ　来週から始まることになった{br}それに合わせて　アイスコース自体{br}一般にも自由に使えるようになる{next}{end}",
-   "en": "",
+   "en": "Yeah, they start next week. And the{br}ice course itself will be open{br}to the public from then, too.{next}{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAAC7",
@@ -227,10 +227,10 @@
     1520
    ],
    "jp": "今日は帰るわ{next}{end}",
-   "en": "",
+   "en": "I'm heading home today.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAAD4",
@@ -238,10 +238,10 @@
     1521
    ],
    "jp": "そうか{br}まあ　無理にとは言わないが・・・{next}{end}",
-   "en": "",
+   "en": "Okay. I won't force you...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAAF0",
@@ -249,10 +249,10 @@
     1522
    ],
    "jp": "でも　もうすぐアイスコースが{br}開催されるんだ{br}のんびりしてられないぞ{next}{end}",
-   "en": "",
+   "en": "But the ice course races start soon.{br}You can't take it easy.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAB1A",
@@ -260,10 +260,10 @@
     1523
    ],
    "jp": "わかってる{next}{end}",
-   "en": "",
+   "en": "I know.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD3D1",

@@ -777,10 +777,10 @@
     1470
    ],
    "jp": "ん{dashL}{dashR}{br}あんまり自信ねえ{next}{end}",
-   "en": "",
+   "en": "Hmm...{br}Not real sure.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA54A",
@@ -788,10 +788,10 @@
     1471
    ],
    "jp": "まあ　とりあえず走ってみろよ{br}相手するぜ{next}{end}",
-   "en": "",
+   "en": "Well, just give it a run.{br}I'll race you.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA566",
@@ -799,10 +799,10 @@
     1472
    ],
    "jp": "おっ　来たな{next}{end}",
-   "en": "",
+   "en": "Oh, you're here.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA571",
@@ -810,10 +810,10 @@
     1473
    ],
    "jp": "今日は負けねえからな{next}{end}",
-   "en": "",
+   "en": "I'm not losing today.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA582",
@@ -821,10 +821,10 @@
     1474
    ],
    "jp": "あいかわらず　口だけはたっしゃだな{next}{end}",
-   "en": "",
+   "en": "All talk, as usual.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA598",
@@ -832,10 +832,10 @@
     1475
    ],
    "jp": "口だけかどうか　見せてやるぜ!{next}{end}",
-   "en": "",
+   "en": "I'll show you who's all talk!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA5AD",
@@ -843,10 +843,10 @@
     1476
    ],
    "jp": "よし　こんなもんだろ{next}{end}",
-   "en": "",
+   "en": "Okay, that should do it.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA5BB",
@@ -854,10 +854,10 @@
     1477
    ],
    "jp": "準備OKだ{next}{end}",
-   "en": "",
+   "en": "All set.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA5C6",
@@ -865,10 +865,10 @@
     1478
    ],
    "jp": "じゃあ　勝負だ{next}{end}",
-   "en": "",
+   "en": "Then let's race.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA5D3",
@@ -876,10 +876,10 @@
     1479
    ],
    "jp": "ダメだ　ダメだ{br}ちっともなってねえぞ{next}{end}",
-   "en": "",
+   "en": "No good, no good.{br}That was hopeless.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA5EA",
@@ -887,10 +887,10 @@
     1480
    ],
    "jp": "くそう!{br}こんなハズじゃないんだが・・・{next}{end}",
-   "en": "",
+   "en": "Dammit!{br}This isn't how it's supposed to go...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA603",
@@ -898,10 +898,10 @@
     1481
    ],
    "jp": "しょうがねえな{br}もう1回やるか?{br}{nowait}　　　　　やる　　　　やらない{end}",
-   "en": "",
+   "en": "Oh, brother.{br}Wanna go again?{br}{nowait}{x:40}Race{x:88}Pass{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA62A",
@@ -909,10 +909,10 @@
     1482
    ],
    "jp": "ハッハッハ{br}さすがのお前も　アイスコースじゃ{br}かたなしだな{next}{end}",
-   "en": "",
+   "en": "Ha ha ha!{br}Even you are helpless{br}on the ice course!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA64E",
@@ -920,10 +920,10 @@
     1483
    ],
    "jp": "くそう　何だよこりゃ{br}ツルツル滑って　全く前に進まねえ{next}{end}",
-   "en": "",
+   "en": "Dammit, what is this?{br}It's so slick I'm not going{br}anywhere!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA774",
@@ -931,10 +931,10 @@
     1484
    ],
    "jp": "やってないのか!{next}{end}",
-   "en": "",
+   "en": "You didn't?!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA780",
@@ -942,10 +942,10 @@
     1485
    ],
    "jp": "お前　なに考えてんだよ{br}吸気系のセッティングしないで{br}アイスコースを走れる訳ないだろ{next}{end}",
-   "en": "",
+   "en": "What were you thinking? There's{br}no way you can run the ice course{br}without setting up the intake!{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA7B7",
@@ -953,10 +953,10 @@
     1486
    ],
    "jp": "そうなのか?{next}{end}",
-   "en": "",
+   "en": "There isn't?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA7C1",
@@ -964,10 +964,10 @@
     1487
    ],
    "jp": "ダメだこりゃ{next}{end}",
-   "en": "",
+   "en": "Hopeless.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA7CB",
@@ -975,10 +975,10 @@
     1488
    ],
    "jp": "いいか?アイスコースってのはな{br}気温が低いだろ{next}{end}",
-   "en": "",
+   "en": "Listen. The ice course is cold,{br}right?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA7EA",
@@ -986,10 +986,10 @@
     1489
    ],
    "jp": "だから　他のコースとは違う{br}セッティングが必要なんだよ{next}{end}",
-   "en": "",
+   "en": "So it needs a different setup{br}from the other courses.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA80E",
@@ -997,10 +997,10 @@
     1490
    ],
    "jp": "と言うと?{next}{end}",
-   "en": "",
+   "en": "Meaning?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA818",
@@ -1008,10 +1008,10 @@
     1491
    ],
    "jp": "吸気系を　温度に合わせて{br}セッティングするんだよ{next}{end}",
-   "en": "",
+   "en": "You set up the intake to match{br}the temperature.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA83B",
@@ -1019,10 +1019,10 @@
     1492
    ],
    "jp": "今は5度だろ{br}だから他のコースより{br}気温が20度も低いんだよ{next}{end}",
-   "en": "",
+   "en": "It's 5 degrees out now. That's{br}20 degrees colder than the{br}other courses.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA866",
@@ -1030,10 +1030,10 @@
     1493
    ],
    "jp": "空気の充てん率が高いから{br}少し絞ったり　ガスの量を増やしたり{br}調整しなきゃダメだ{next}{end}",
-   "en": "",
+   "en": "The air's denser, so you've got{br}to adjust it: lean it out a bit,{br}add more fuel, and so on.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA673",
@@ -1041,10 +1041,10 @@
     1494
    ],
    "jp": "ホイルスピンのさせすぎだよ{br}スタートの時もアクセルあおっちゃダメだ{br}クラッチをつないだ後で　アクセルだ{next}{end}",
-   "en": "",
+   "en": "Too much wheelspin. Don't rev it{br}at the start, either. Let the{br}clutch out first, THEN gas it.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA89F",
@@ -1052,10 +1052,10 @@
     1495
    ],
    "jp": "そうか・・・{br}でも　オレにはそんな技術ないし・・・{next}{end}",
-   "en": "",
+   "en": "I see...{br}But I don't know how to do that...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA8BF",
@@ -1063,10 +1063,10 @@
     1496
    ],
    "jp": "自分で　できないとなると{br}誰かチューナーをやとって{br}サーキットに付いて来てもらうしかないな{next}{end}",
-   "en": "",
+   "en": "If you can't do it yourself, you'll{br}have to hire a tuner and bring{br}him to the circuit.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA8F7",
@@ -1074,10 +1074,10 @@
     1497
    ],
    "jp": "・・・・・そうか{next}{end}",
-   "en": "",
+   "en": "..... I see.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA903",
@@ -1085,10 +1085,10 @@
     1498
    ],
    "jp": "ガンさん　来てくれるかな・・・{next}{end}",
-   "en": "",
+   "en": "Would Gan-san come, I wonder...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA917",
@@ -1096,10 +1096,10 @@
     1499
    ],
    "jp": "とりあえず　今日は帰るわ{br}ちょっと　うちのチューナーに{br}相談してみるよ{next}{end}",
-   "en": "",
+   "en": "I'm heading home for today.{br}I'll talk it over with my tuner.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
