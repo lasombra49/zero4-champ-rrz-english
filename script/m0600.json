@@ -682,10 +682,10 @@
     680
    ],
    "jp": "隆男{sp4}　　美代子　こ　これはまさかっ!?{br24}美代子　そぅー{br24}隆男{sp4}　　ついにやったのか?{page}隆男{sp4}　　・・・うおぉぉぉぉぉっ!!!{br24}　　　　　{sp4}こ　これはまさに　神の味噌汁っ!!!{br24}　　　　　{sp4}超絶まったりとした舌触り{br24}　　　　　{sp4}激烈なコク{br24}　　　　　{sp4}それでいて猛然としつこくない{br24}　　　　　{sp4}この味は・・・{br24}　　　　　{sp4}神のみぞ知る　って感じ?　みたいなー{br24}美代子　隆男さん・・・{page}{end}",
-   "en": "",
+   "en": "Takao{x:44}Miyoko, c-could this be...?!{br}Miyoko{x:44}Uh-huh!{br}Takao{x:44}You finally did it?{page}Takao{x:44}...Whoaaaaaaa!!!{br}{x:44}This is miso soup fit for a god!!!{br}{x:44}Ultra-smooth on the tongue,{br}{x:44}wildly rich flavor,{br}{x:44}yet not the least bit heavy.{br}{x:44}This taste is...{br}{x:44}divine, like? Or something?{br}Miyoko{x:44}Takao...{page}{end}",
    "max": 247,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1902",
@@ -693,10 +693,10 @@
     681
    ],
    "jp": "隆男{sp4}　　何だこの味噌汁はー!{br24}美代子　きゃー{br24}隆男{sp4}　　・・・なんて事する訳無いじゃないか{br24}　　　　　{sp4}お隣のヤスさんじゃあるまいし{br24}　　　　　{sp4}ははは　充分おいしいよっ{br24}美代子　みゅー　ごめんなさーい{br24}　　　　　{sp4}今度は時速300kmでお味噌溶かすからー{page}{end}",
-   "en": "",
+   "en": "Takao{x:44}What is this miso soup?!{br}Miyoko{x:44}Eeek!{br}Takao{x:44}...Like I'd ever flip the table.{br}{x:44}I'm not Yasu next door.{br}{x:44}Hahaha, it tastes fine!{br}Miyoko{x:44}Mew, I'm sooo sorry!{br}{x:44}Next time I'll do it at 300 km/h!{page}{end}",
    "max": 171,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D19AD",
@@ -704,10 +704,10 @@
     682
    ],
    "jp": "わたし　豊田美代子　22歳ぃ{br24}いとしのダーリン系の旦那様と結婚して{br24}まだ1ヶ月{br24}ちょーいい感じー{br24}{br24}今日はー　ゼロヨンで今後の運勢{br24}占おうかなー{page}{end}",
-   "en": "",
+   "en": "I'm Miyoko Toyoda, 22. I married my darling-type husband only a month ago. Things are, like, totally great.{br}{br}Today I think I'll, like, tell my fortune with Zero-Yon?{page}{end}",
    "max": 103,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1A14",
@@ -715,10 +715,10 @@
     683
    ],
    "jp": "超ラッキーな運気{br24}何をしても大成功!{br24}何にでも思い切ってチャレンジして吉{br24}{br24}ラブラブ運　♡♡♡♡♡{br24}マネー運　　¥¥¥¥¥{page}{end}",
-   "en": "",
+   "en": "Super-lucky stars! Whatever you do is a big hit! Boldly take on anything for good luck.{br}{br}Love{x:52}♡♡♡♡♡{br}Money{x:52}¥¥¥¥¥{page}{end}",
    "max": 83,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1A67",
@@ -726,10 +726,10 @@
     684
    ],
    "jp": "やる気が充満し　何事も発展する兆し{br24}ステキな出会いが期待できる時でもある{br24}気を引き締めていっそう吉{br24}{br24}ラブラブ運　♡♡♡♡♡{br24}マネー運　　¥¥¥¥¥{page}{end}",
-   "en": "",
+   "en": "Bursting with drive, everything grows. A time to expect a lovely meeting, too. Stay sharp for even better luck.{br}{br}Love{x:52}♡♡♡♡♡{br}Money{x:52}¥¥¥¥¥{page}{end}",
    "max": 102,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1D6B",
@@ -737,10 +737,10 @@
     685
    ],
    "jp": "あまり気分が冴えないかも{br24}のんびり過ごそう{br24}ミスをしないよう余裕と落ちつきが吉運{br24}{br24}ラブラブ運　♡♡{br24}マネー運　　¥¥{page}{end}",
-   "en": "",
+   "en": "You may feel a bit down. Take it easy. Leave room and stay calm to avoid mistakes.{br}{br}Love{x:52}♡♡{br}Money{x:52}¥¥{page}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1DBA",
@@ -803,10 +803,10 @@
     691
    ],
    "jp": "出会い運あり{br24}落ち着いた関係がうまくいく暗示{br24}結果を焦らず情熱をセーブして吉{br24}{br24}ラブラブ運　♡♡♡♡{br24}マネー運　　¥¥{page}{end}",
-   "en": "",
+   "en": "A meeting is in the stars. Calm relationships go well. Don't rush things. Save your passion for luck.{br}{br}Love{x:52}♡♡♡♡{br}Money{x:52}¥¥{page}{end}",
    "max": 85,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1B22",
@@ -814,10 +814,10 @@
     692
    ],
    "jp": "レジャー　遊びに吉　もちろん恋愛も吉{br24}ステキな出会いが期待できそう{br24}ただし遊びすぎる傾向に注意{br24}{br24}ラブラブ運　♡♡♡♡{br24}マネー運　　¥¥{page}{end}",
-   "en": "",
+   "en": "Good for leisure and play, and love, of course. A lovely meeting may be ahead. But watch out for playing too much.{br}{br}Love{x:52}♡♡♡♡{br}Money{x:52}¥¥{page}{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1B7F",
@@ -825,10 +825,10 @@
     693
    ],
    "jp": "全般的に良好ですが　対人関係は慎重に{br24}近日中に予期せぬ収入の予感{br24}{br24}ラブラブ運　♡♡♡{br24}マネー運　　¥¥¥¥{page}{end}",
-   "en": "",
+   "en": "Good all around, but be careful with people. An unexpected windfall may come soon.{br}{br}Love{x:52}♡♡♡{br}Money{x:52}¥¥¥¥{page}{end}",
    "max": 84,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1BD3",
@@ -836,10 +836,10 @@
     694
    ],
    "jp": "仕事の交渉や取り引きが吉{br24}以前にやり残したことが後悔を招きそう{br24}できることは早くすませて{br24}{br24}ラブラブ運　♡♡{br24}マネー運　　¥¥¥{page}{end}",
-   "en": "",
+   "en": "Good for business talks and deals. Things left undone may bring regrets. Finish what you can, quickly.{br}{br}Love{x:52}♡♡{br}Money{x:52}¥¥¥{page}{end}",
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1C2C",
@@ -847,10 +847,10 @@
     695
    ],
    "jp": "終わりよければ全て良しな運気{br24}何事も思い切った行動が幸運の鍵{br24}{br24}ラブラブ運　♡♡♡{br24}マネー運　　¥¥¥{page}{end}",
-   "en": "",
+   "en": "All's well that ends well. Bold action is the key to good fortune.{br}{br}Love{x:52}♡♡♡{br}Money{x:52}¥¥¥{page}{end}",
    "max": 75,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1C77",
@@ -858,10 +858,10 @@
     696
    ],
    "jp": "しばらく続いたノロノロ運気からも{br24}次第に脱却の予感{br24}焦りは禁物　落ちつきがO{br24}{br24}ラブラブ運　♡♡♡{br24}マネー運　　¥¥¥{page}{end}",
-   "en": "",
+   "en": "You'll soon shake off the long slow spell. Don't rush. Keep calm for luck.{br}{br}Love{x:52}♡♡♡{br}Money{x:52}¥¥¥{page}{end}",
    "max": 83,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1CCA",
@@ -869,10 +869,10 @@
     697
    ],
    "jp": "恋のチャンス大{br24}活動範囲を広げよう{br24}よく理解し合う努力が大切{br24}{br24}ラブラブ運　♡♡♡{br24}マネー運　　¥¥{page}{end}",
-   "en": "",
+   "en": "Big chance for love! Widen your horizons. Making the effort to understand each other matters.{br}{br}Love{x:52}♡♡♡{br}Money{x:52}¥¥{page}{end}",
    "max": 75,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1D15",
@@ -880,10 +880,10 @@
     698
    ],
    "jp": "人との交流が広がる暗示{br24}実力以上の役割を押しつけられやすい時期なので{br24}注意を{br24}{br24}ラブラブ運　♡♡♡{br24}マネー運　　¥¥{page}{end}",
-   "en": "",
+   "en": "Your circle is set to grow. Beware: it's a time when you'll be handed more than you can handle.{br}{br}Love{x:52}♡♡♡{br}Money{x:52}¥¥{page}{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E01AF",
