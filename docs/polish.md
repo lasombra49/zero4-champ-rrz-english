@@ -56,3 +56,14 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0E87D9 - Gan-san gruffer: "{hero}. That was a fine run, kid."
 - [ ] 0E88EB - Gan-san: "I never could stand cocky kids, you know."
 - [ ] 0E8744 - "all shook up" Elvis-era; "too happy to think straight"
+- [ ] 0E8173 - Yayoi's はい: "Yes. From the top, 86, 58, 83... Oh...!"
+- [ ] 0E7FE7 0E8015 0E81C4 - "I can't tell you what I don't know!"
+- [ ] 0E7CB0 - "next" added (harmless)
+- [ ] 0E850E - "sleepy-weepy" rhyme added (fits Tomo-chan; optional)
+- [ ] 0E9C62 - 臭い gag: "Welcome. It's a phony-looking shop."
+- [ ] 0E9CB6 - system line: "You can't carry any more."
+- [ ] 0E9F7D - "How so?"
+- [ ] 0EA157 0EA3A0 - Gan-san gruffer: "Oh, {hero}. What do you want today?"
+- [ ] 0EA3E4 - "He's rattled."
+- [ ] 0EA4A4 - "I'm never going back to that shop!"
+- [ ] 0E9E12 - "That old guy's kinda hard to deal with..." (optional)
