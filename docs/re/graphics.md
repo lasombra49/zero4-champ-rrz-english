@@ -1,0 +1,63 @@
+# Graphics and graphics text (Zero4 Champ RR-Z, J)
+
+Nothing of RR's graphics code carries over byte for byte, but the codecs are relatives of RR's. Two tables hold almost
+every graphic; both codecs are decoded and tested (`tests/test_gfx.py`, full roundtrips `tools/lz.py test`,
+`tools/gfx2.py test`).
+
+## System 1: table $C5:0000 + LZ ($81:8CDE) — `tools/lz.py`
+- Table at file 0x050000: 6-byte entries `ptr lo hi bank, 00, VRAM word >> 8, flag`, 126 of them (to the first entry
+  whose bank is below $C0). Flag 01 = tiles (4bpp or 2bpp), 10 / 20 / 05 = other uploads (many 2bpp text sets carry
+  flag 10 or 20), 00 / 7F = not LZ (15 entries; stored raw or another format, not yet looked at).
+- LZ stream: 16-bit flag words, LSB first; the next word is read right after the 16th bit is used (before that bit's
+  payload). 1 = literal; 0 0 bb = short match, length bb + 2, offset byte (back 1-256); 0 1 = long match, word
+  lo/hi: distance 8192 - ((hi >> 3) << 8 | lo), length (hi & 7) + 2 or, if 0, a byte n (0 = end, 1 = no-op, else n + 1).
+  Entry points $81:8CD6 (to $7E), $81:8CDA (to $7F), $81:8CDE (bank in $05); source pointer [$00], dest ($03).
+  Decoded sizes match what Mesen logged (`tools/lua/lzlog.lua`).
+- Uploads go WRAM $7F:0000 -> VRAM by DMA at $81:8DBC.
+
+## System 2: table $D4:0000 ($80:F636) — `tools/gfx2.py`
+- Table at file 0x140000: 6-byte entries `src lo hi bank, dst lo hi bank`, index = X & 0x7FF; 1413 entries (none
+  from 1413 on decodes; 159 of the 1413 are zero). Called from the event VM in bank $E1 (picture opcode reads
+  index -> $E1:5AF6 -> JSL $80:F636) and elsewhere.
+- Destination bank 0 = VRAM byte address (decoded into a WRAM buffer at $EE:$EC, then uploaded); $7E/$7F = WRAM
+  (pictures: tiles at $7F:0000 / 4000 / 8000, maps at $7F:C000 / C020 / C040; palettes to $7E:2000-23FF);
+  $01-$7D = the system-1 LZ codec ($80:F945; bank 01-0F VRAM via buffer table $80:F927, 10 = $7F, else $7E).
+- Block by first byte b0: $FF stored (u16 length); >= $80 LZSS (u16 op count, 8-op groups under a flag byte, 1 =
+  literal, 0 = match lo/hi: distance (lo | (hi & 15) << 8) + 1, length (hi >> 4) + 2 or a byte + 18; the copy is
+  MVN, A = length - 1); < $80 tile codec = RR's codec generalized (tile size by b0 & 15: 16 / 32 / 64 bytes; mode
+  stream offset in the header; modes zero / mask / mask + row XOR / raw or mask + running XOR). Details in the
+  `tools/gfx2.py` docstring. Counts: 679 LZSS, 296 stored, 187 LZ, 92 tile.
+
+## Other sources
+- **8x16 font as BG tiles**: the file select / name entry module (bank $84) copies 256 glyphs of the 1-byte font
+  ($CF:EF10) into VRAM $2000 as 2bpp tiles by CPU writes ($84:E0C9), before the title menu opens. Its screens are
+  tilemaps built from layout tables in bank $84 (around $84:E084: entries of glyph code + x/y). Not text-VM text.
+- The text VM draws into a WRAM bitmap $7F:E400 uploaded by DMA ($D0:7588); see `docs/re/text.md`.
+
+## Probes (tools/lua/)
+`lzlog.lua` (system-1 decompressions), `dmalog.lua` (DMA from banks $00-$3F and $80-$BF; the skill's probe misses
+$80+), `vramwr.lua` (CPU writes to $2118/9), `vmlog.lua` (text VM pointers), `glyphlog.lua` (direct glyph draws).
+Static sweep sheets: `tools/re/gfxsheet.py OUT [--system c5|d4] [--fmt snes2|snes4] [--only i,j] [--cols 16]`.
+
+## Survey: tile-drawn Japanese (phase 1; in progress)
+
+Status: the tour so far covers boot -> title -> file select -> name entry -> opening; the system-1 static sweep is
+read (4bpp and 2bpp); the system-2 sweep (58 pages) is not read yet. "Screen" is a guess until reached in a tour.
+
+| # | Element | Source | Screen (seen / guess) | Notes |
+|---|---|---|---|---|
+| G1 | ファイル1-3, 空き, 時間, 最初から, file prompt + はい/いいえ, sound test (TR ON, MUSIC, SE) | sys1 #86 $C25F40 (2bpp, VRAM $6000) | File select (seen) | "SELECT FILE", STORY / VS / MINISTORY already English (same block + #85) |
+| G2 | Name-entry keyboard: kana grid, ◀ ▶ 削 終 | 8x16 font tiles (bank $84 module), layout tables in bank $84 | Name entry (seen) | Kanji 削 / 終 / 空 / 最初 are not in the 8x16 font: source still to find |
+| G3 | Mahjong yaku names (国士無双, 純正...), 流局, 設定 | sys1 #36 $C6EEF3, #40 $C33B44 (2bpp) | Mahjong minigame (guess) | |
+| G4 | テンパイ (large lettering) | sys1 #37 $C548C4 | Mahjong (guess) | |
+| G5 | ポン チー カン ロン ツモ buttons | sys1 #39 $C53F34 | Mahjong (guess) | |
+| G6 | Small 2bpp font: digits, kana, kanji (王 国 美 光 町 入 日 城 正 次 中...) | sys1 #30 $C6755E | ? | A font: text drawn from it is a string table to find |
+| G7 | 連勝 / 優勝 / 無念 result banners with character art | sys1 #70-#73 $C79DAE $C7A9DE $C7B08E $C7B6AE | Minigame results (guess) | |
+| G8 | Race HUD set: 最高速, 連勝, ラップ, ミッション, ドライバー... | sys1 #74 $C24A50 (2bpp) | Race / record screens (guess) | |
+| G9 | Tuning / shop labels (スピード, ギア, エンジン, 軽量化...) beside English TUNE / PARTS / km/h | sys1 #105 $C85F5B (4bpp) | Shop / tuning (guess) | |
+| G10 | Japanese menu words under PUSH START BUTTON | sys1 #53 $C47130 (2bpp) | A minigame title (guess) | |
+| G11 | Labels in scene art (街, 伝説, チャン...) | sys1 #54 $C70000 (4bpp) | ? | |
+| G12 | Stylized text strip | sys1 #51 $C45D60 (4bpp) | ? | |
+| G13 | Line of Japanese under a corridor scene | sys1 #58 $C73908 | ? | |
+| G14 | 2bpp Japanese text sets | sys1 #80 $C82B17, #82 $C82F67, #87 $C26620 | Loaded at boot / title (#80, #82) | |
+| G15 | Dense 2bpp kanji set | sys1 #102 $C06BB0 | ? | Possibly a font |
