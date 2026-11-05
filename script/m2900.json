@@ -139,10 +139,10 @@
     2912
    ],
    "jp": "うーん{br}あんな美人が　そんな訳ないか{page}でも　用心に越したことはない{br}注意して電話しよう{next}{end}",
-   "en": "",
+   "en": "Nah... No way a babe like that{br}would pull something like that.{page}Still, better safe than sorry.{br}I'll be careful when I call.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E477F",
@@ -183,10 +183,10 @@
     2916
    ],
    "jp": "そんでもって　さらに{br}あなたになら　ア・ゲ・ル{next}{end}",
-   "en": "",
+   "en": "And on top of that...{br}\"For you, I'll give it all up...\"{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E47E2",
@@ -194,10 +194,10 @@
     2917
    ],
    "jp": "とかなんとか　もう{br}うお{dashL}{dashR}っ!!　たまんねえ!!!{br}しょーりゅーけんっっ!!!!{page}はあっ　はあっ{next}{end}",
-   "en": "",
+   "en": "Or something like that!{br}Woohoo!! I can't stand it!!!{br}SHORYUKEN!!!!{page}Huff... huff...{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E481A",
@@ -205,10 +205,10 @@
     2918
    ],
    "jp": "いかん　いかん{br}こんな事やってる場合じゃない{br}早く電話しよう{next}{end}",
-   "en": "",
+   "en": "No, no. This is no time for this.{br}I'd better hurry up and call.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4844",
@@ -216,10 +216,10 @@
     2919
    ],
    "jp": "・・・・・・・・・・{br}まてよ{page}今までのケースだと　こういう場合{br}だいたい期待を裏切られる{br}ことになるんだよな・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{br}Wait a sec...{page}Every time something like this{br}happens, it never turns out{br}like I hope.....{next}{end}",
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E488E",
@@ -227,10 +227,10 @@
     2920
    ],
    "jp": "きっと今回も何か裏があるに違いない{br}保険の勧誘か　何かのセールス・・・{br}まさか宗教ってことは　ないよなあ{next}{end}",
-   "en": "",
+   "en": "There's gotta be a catch this time,{br}too. Insurance, or some sales{br}pitch... It's not a cult, is it?{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4910",
@@ -238,10 +238,10 @@
     2921
    ],
    "jp": "あの　もしもし{br}赤沢と申しますが・・・{next}{end}",
-   "en": "",
+   "en": "Um, hello?{br}This is Akazawa...{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E492B",
@@ -249,10 +249,10 @@
     2922
    ],
    "jp": "えっ　赤沢さんですか!{br}うれしい{br}本当に電話くれるなんて・・・{next}{end}",
-   "en": "",
+   "en": "Oh, Akazawa!{br}I'm so happy! You really{br}called me...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4956",
@@ -260,10 +260,10 @@
     2923
    ],
    "jp": "あの　あなたは・・・?{next}{end}",
-   "en": "",
+   "en": "Um, and you are...?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4965",
@@ -271,10 +271,10 @@
     2924
    ],
    "jp": "あっ　ごめんなさい{br}私　ゲームセンターでお会いした者です{br}「レイコ」って　いいます{next}{end}",
-   "en": "",
+   "en": "Oh, I'm sorry. We met at{br}the game center. My name{br}is Reiko.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4997",
@@ -282,10 +282,10 @@
     2925
    ],
    "jp": "オレに何か・・・{br}言っとくけどオレ　何も買わないし{br}保険にも　宗教にも入らないよ{next}{end}",
-   "en": "",
+   "en": "What do you want from me...{br}Just so you know, I'm not buying{br}anything. No insurance, no cults.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E49CE",
@@ -293,10 +293,10 @@
     2926
    ],
    "jp": "えっ?{br}何のことですか?{next}{end}",
-   "en": "",
+   "en": "Huh?{br}What do you mean?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E49E0",
@@ -304,10 +304,10 @@
     2927
    ],
    "jp": "い　いや　違ったらいいんだけど{next}{end}",
-   "en": "",
+   "en": "W-well, if I'm wrong, never mind.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E49F4",
@@ -315,10 +315,10 @@
     2928
    ],
    "jp": "あのー　私・・・{next}{end}",
-   "en": "",
+   "en": "Um... I...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A01",
@@ -326,10 +326,10 @@
     2929
    ],
    "jp": "えっと　その・・・{next}{end}",
-   "en": "",
+   "en": "Well, you see...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A0E",
@@ -337,10 +337,10 @@
     2930
    ],
    "jp": "オレには　すべてわかってるよ{br}君はオレを　ゲーセンで見つけて{br}一目ぼれしたんだろ{next}{end}",
-   "en": "",
+   "en": "I know all about it. You saw me{br}at the arcade and fell for me{br}at first sight, right?{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A40",
@@ -348,10 +348,10 @@
     2931
    ],
    "jp": "ハイ・・・{next}{end}",
-   "en": "",
+   "en": "Yes...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A49",
@@ -359,10 +359,10 @@
     2932
    ],
    "jp": "なんちゃって{br}そんな訳ねーか{next}{end}",
-   "en": "",
+   "en": "Just kidding.{br}Like THAT'd ever happen.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A5D",
@@ -370,10 +370,10 @@
     2933
    ],
    "jp": "・・・・・・・・・・えっ?{page}い　いま　なんて・・・{next}{end}",
-   "en": "",
+   "en": ".......... Huh?{page}Wh-what did you just say...{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A7B",
@@ -381,10 +381,10 @@
     2934
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4A89",
@@ -392,10 +392,10 @@
     2935
    ],
    "jp": "た　たしか「ハイ」って・・・{br}言ったよね{next}{end}",
-   "en": "",
+   "en": "Y-you said \"yes\"...{br}right?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4AA3",
@@ -403,10 +403,10 @@
     2936
    ],
    "jp": "ハイ・・・{next}{end}",
-   "en": "",
+   "en": "Yes...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4AAC",
@@ -414,10 +414,10 @@
     2937
    ],
    "jp": "と　いうことは・・・{next}{end}",
-   "en": "",
+   "en": "S-so that means...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4ABA",
@@ -425,10 +425,10 @@
     2938
    ],
    "jp": "・・・・・・・・・・(考え中){page}・・・・・・・・・・(想像中){next}{end}",
-   "en": "",
+   "en": ".......... (thinking){page}.......... (imagining){next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4AE3",
@@ -436,10 +436,10 @@
     2939
    ],
    "jp": "・・・・・・・・・・(シミュレーション){page}えへっ　えへ　えへ　えへ{next}{end}",
-   "en": "",
+   "en": ".......... (simulating){page}Heh heh heh heh...{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4B09",
@@ -447,10 +447,10 @@
     2940
    ],
    "jp": "どうしたんですか?{next}{end}",
-   "en": "",
+   "en": "What's wrong?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4B16",
@@ -458,10 +458,10 @@
     2941
    ],
    "jp": "い　いや　あの{page}じ　実は　ボクも同じなんです{br}あなたを　一目見たときから・・・{next}{end}",
-   "en": "",
+   "en": "N-nothing, it's just...{page}A-actually, it's the same for me.{br}From the moment I saw you...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4B48",
@@ -469,10 +469,10 @@
     2942
    ],
    "jp": "うれしい・・・{next}{end}",
-   "en": "",
+   "en": "I'm so happy...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4B53",
@@ -480,10 +480,10 @@
     2943
    ],
    "jp": "さっそくですが{br}会って　話をしませんか?{br}明日・・・{next}{end}",
-   "en": "",
+   "en": "So, um, how about we meet{br}and talk? Tomorrow...?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4B77",
@@ -491,10 +491,10 @@
     2944
    ],
    "jp": "ハイ・・・{next}{end}",
-   "en": "",
+   "en": "Yes...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4B80",
@@ -502,10 +502,10 @@
     2945
    ],
    "jp": "駅前の「KIKI」って　喫茶店{br}知ってます?{next}{end}",
-   "en": "",
+   "en": "You know the coffee shop{br}\"KIKI\" by the station?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4BA1",
@@ -513,10 +513,10 @@
     2946
    ],
    "jp": "ハイ　知ってます{next}{end}",
-   "en": "",
+   "en": "Yes, I know it.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4BAE",
@@ -524,10 +524,10 @@
     2947
    ],
    "jp": "じゃあ　11時にそこで{next}{end}",
-   "en": "",
+   "en": "Then let's meet there at 11.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4BBE",
@@ -535,10 +535,10 @@
     2948
    ],
    "jp": "ハイ　わかりました{next}{end}",
-   "en": "",
+   "en": "Okay. I'll be there.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4BCB",
@@ -546,10 +546,10 @@
     2949
    ],
    "jp": "それじゃ{next}{end}",
-   "en": "",
+   "en": "See you then.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4BD3",
@@ -557,10 +557,10 @@
     2950
    ],
    "jp": "ゆ　夢じゃなかろーか・・・{page}神様・・・{br}明日　レイコさんと会うまで{br}ハルマゲドンを起こさないでください{next}{end}",
-   "en": "",
+   "en": "I-is this a dream...?{page}God... Please don't let{br}Armageddon happen before{br}I meet Reiko tomorrow.{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4C14",
@@ -568,10 +568,10 @@
     2951
    ],
    "jp": "おお　なんと夜明けの長かったことよ{next}{end}",
-   "en": "",
+   "en": "Oh, what a long night that was.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4C2C",
@@ -579,10 +579,10 @@
     2952
    ],
    "jp": "ちょっと早いけど　行くか{br}最初が肝心だっていうしな{page}今度こそは　失敗しねえぞ{next}{end}",
-   "en": "",
+   "en": "It's a little early, but let's go.{br}They say first impressions{br}are everything.{page}I'm not blowing it this time.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4C62",
@@ -590,10 +590,10 @@
     2953
    ],
    "jp": "赤沢さん{next}{end}",
-   "en": "",
+   "en": "Akazawa!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4C6C",
@@ -601,10 +601,10 @@
     2954
    ],
    "jp": "レ　レイコさん!{br}もう来てたんですか{br}まだ　30分も前なのに{next}{end}",
-   "en": "",
+   "en": "R-Reiko!{br}You're here already?{br}It's still half an hour early!{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4C93",
@@ -612,10 +612,10 @@
     2955
    ],
    "jp": "お会いできると思ったら{br}待ちきれなくて・・・{br}早く来ちゃいました{next}{end}",
-   "en": "",
+   "en": "I couldn't wait to see you...{br}So I came early.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4CBE",
@@ -623,10 +623,10 @@
     2956
    ],
    "jp": "おおおお　神様ありがとう!{next}{end}",
-   "en": "",
+   "en": "Ohhhh, thank you, God!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4CD1",
@@ -634,10 +634,10 @@
     2957
    ],
    "jp": "こうして赤沢さんとお会いできるなんて{br}夢みたい{next}{end}",
-   "en": "",
+   "en": "Meeting you like this, Akazawa...{br}It's like a dream.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4CF1",
@@ -645,10 +645,10 @@
     2958
    ],
    "jp": "そ　そんな　オレの方こそ・・・{page}赤沢さん　なんて他人行儀だな{br}{hero}って呼んでください{next}{end}",
-   "en": "",
+   "en": "N-no way, I'm the one who...{page}Akazawa? That's so formal.{br}Just call me {hero}.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D29",
@@ -656,10 +656,10 @@
     2959
    ],
    "jp": "え{dashL}{dashR}っ　レイコはずかしい{next}{end}",
-   "en": "",
+   "en": "Ohhh, Reiko's too embarrassed!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D3A",
@@ -667,10 +667,10 @@
     2960
    ],
    "jp": "か　かわいいっ　神様ありがとう!!{next}{end}",
-   "en": "",
+   "en": "S-so cute! Thank you, God!!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D51",
@@ -678,10 +678,10 @@
     2961
    ],
    "jp": "さあ早く　呼んでみて{next}{end}",
-   "en": "",
+   "en": "Come on, try saying it.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D61",
@@ -689,10 +689,10 @@
     2962
    ],
    "jp": "・・・・・{hero}さん{next}{end}",
-   "en": "",
+   "en": "..... {hero}...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D6E",
@@ -700,10 +700,10 @@
     2963
    ],
    "jp": "なんだい?　レイコ{page}なんちって{next}{end}",
-   "en": "",
+   "en": "Yes, Reiko?{page}...Heh, I've always wanted{br}to say that.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D82",
@@ -711,10 +711,10 @@
     2964
    ],
    "jp": "キャ{dashL}{dashR}ッ　はずかしいっ{next}{end}",
-   "en": "",
+   "en": "Kyaaa! So embarrassing!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4D92",
@@ -722,10 +722,10 @@
     2965
    ],
    "jp": "うひょーっ!　神様ありがとう!!!{next}{end}",
-   "en": "",
+   "en": "Woohoo! Thank you, God!!!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4DA9",
@@ -733,10 +733,10 @@
     2966
    ],
    "jp": "これからどうしよう{next}{end}",
-   "en": "",
+   "en": "What should we do now?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4DB6",
@@ -744,10 +744,10 @@
     2967
    ],
    "jp": "どうします?{next}{end}",
-   "en": "",
+   "en": "What would you like to do?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4DC0",
@@ -755,10 +755,10 @@
     2968
    ],
    "jp": "お昼だし{br}中華街に　メシでも食いに行こうか{next}{end}",
-   "en": "",
+   "en": "It's lunchtime. Wanna go grab{br}a bite in Chinatown?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4DE0",
@@ -766,10 +766,10 @@
     2969
    ],
    "jp": "はい{next}{end}",
-   "en": "",
+   "en": "Okay.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4DE6",
@@ -777,10 +777,10 @@
     2970
    ],
    "jp": "よし　行こう{next}{end}",
-   "en": "",
+   "en": "All right, let's go.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4DF1",
@@ -788,10 +788,10 @@
     2971
    ],
    "jp": "中華街は　いつもにぎやかだねえ{next}{end}",
-   "en": "",
+   "en": "Chinatown's always so lively.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4E07",
@@ -799,10 +799,10 @@
     2972
    ],
    "jp": "そうですね{next}{end}",
-   "en": "",
+   "en": "It sure is.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4E10",
@@ -810,10 +810,10 @@
     2973
    ],
    "jp": "おっ　あの正面から歩いてくるのは{br}亜紀じゃねえか{page}ちょうどいい{br}あいつにレイコさんを自慢してやろう{next}{end}",
-   "en": "",
+   "en": "Whoa, the girl walking toward us...{br}isn't that Aki?{page}Perfect timing. I'll show off{br}Reiko to her.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4E4F",
@@ -821,10 +821,10 @@
     2974
    ],
    "jp": "いつもいつも　彼女もできないって{br}バカにされてるからな{next}{end}",
-   "en": "",
+   "en": "She's always making fun of me{br}for not having a girlfriend.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4E71",
@@ -832,10 +832,10 @@
     2975
    ],
    "jp": "よお亜紀　偶然だな{next}{end}",
-   "en": "",
+   "en": "Hey, Aki. Fancy meeting you here.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4E82",
@@ -843,10 +843,10 @@
     2976
    ],
    "jp": "あんたこんなところで何やってんのよ{next}{end}",
-   "en": "",
+   "en": "What are YOU doing here?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4E98",
@@ -854,10 +854,10 @@
     2977
    ],
    "jp": "見りゃわかるだろ　デートだよ{br}ほら　ここに素晴らしい・・・{next}{end}",
-   "en": "",
+   "en": "What's it look like? I'm on a date.{br}Look, here's my lovely...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4EBD",
@@ -865,10 +865,10 @@
     2978
    ],
    "jp": "あれ?{br}レイコさん　どこいっちゃったの!?{next}{end}",
-   "en": "",
+   "en": "Huh?{br}Reiko? Where'd she go?!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4ED7",
@@ -876,10 +876,10 @@
     2979
    ],
    "jp": "あんた　真っ昼間から{br}幻を見るようになったのね{br}かわいそうに・・・{next}{end}",
-   "en": "",
+   "en": "Seeing things in broad daylight{br}now, are we? You poor thing...{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4F03",
@@ -887,10 +887,10 @@
     2980
    ],
    "jp": "バカ　違うよ　今ここにいただろ{br}口元にホクロのある{br}色っぽい美人が・・・{page}レイコさーん!{next}{end}",
-   "en": "",
+   "en": "No, you idiot! She was just here!{br}A sexy babe with a beauty mark{br}by her mouth...{page}Reikooo!{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4F3D",
@@ -898,10 +898,10 @@
     2981
    ],
    "jp": "ホクロ?　色っぽい?{page}・・・・・・・・・・{br}あんたそれ本当なの!?{next}{end}",
-   "en": "",
+   "en": "A beauty mark? Sexy?{page}..........{br}Are you serious?!{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4F67",
@@ -909,10 +909,10 @@
     2982
    ],
    "jp": "本当だよ{br}オレに一目惚れしたって・・・{next}{end}",
-   "en": "",
+   "en": "Yeah, I'm serious.{br}She fell for me at first sight...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4F84",
@@ -920,10 +920,10 @@
     2983
    ],
    "jp": "そのレイコって彼女{br}アンティークの時計してなかった?{page}金色で　太めの男物よ{next}{end}",
-   "en": "",
+   "en": "This Reiko... was she wearing{br}an antique watch?{page}Gold, chunky, a man's watch.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4FB8",
@@ -931,10 +931,10 @@
     2984
    ],
    "jp": "ああ　そんなのつけてたけど{br}何で知ってるんだ?{next}{end}",
-   "en": "",
+   "en": "Yeah, she was wearing one{br}like that. How'd you know?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4FD6",
@@ -942,10 +942,10 @@
     2985
    ],
    "jp": "たぶん彼女　高木レイコよ{next}{end}",
-   "en": "",
+   "en": "I bet she's Reiko Takagi.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4FEA",
@@ -953,10 +953,10 @@
     2986
    ],
    "jp": "えっ　どういうことだ?{br}何で亜紀が知ってんだよ{next}{end}",
-   "en": "",
+   "en": "Huh? What do you mean?{br}How do YOU know her?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E500A",
@@ -964,10 +964,10 @@
     2987
    ],
    "jp": "・・・ちょっと気になることがあったの{page}あのね　この間　彼女{br}私の学校にやってきたのよ{br}そして私に話しかけてきたわ{page}彼女　私の大学の先輩なの{br}私が2年になったときに卒業したから{br}3コ上かな{page}彼女　美人でしょ{br}すごく目立ってたから{br}学校でも有名だったわ{next}{end}",
-   "en": "",
+   "en": "...Something's been bugging me.{page}See, the other day, she came to{br}my school and started talking{br}to me.{page}She was my senior at college.{br}She graduated when I was a{br}sophomore, so she's 3 years older.{page}She's gorgeous, right? She really{br}stood out, so everybody at school{br}knew who she was.{next}{end}",
    "max": 168,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E50B2",
@@ -975,10 +975,10 @@
     2988
    ],
    "jp": "なんで　その卒業した先輩が{br}大学にやってきて　亜紀と話すんだよ{next}{end}",
-   "en": "",
+   "en": "Why would some girl who already{br}graduated go back to your college{br}to talk to you?{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E50DF",
@@ -986,10 +986,10 @@
     2989
    ],
    "jp": "それが不思議なのよ{br}あんたのこと　いろいろ聞いて{br}帰っていったの{next}{end}",
-   "en": "",
+   "en": "That's what's weird. She asked{br}all kinds of things about you,{br}then left.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E510A",
@@ -997,10 +997,10 @@
     2990
    ],
    "jp": "オレのことを・・・?{next}{end}",
-   "en": "",
+   "en": "About me...?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5118",
@@ -1008,10 +1008,10 @@
     2991
    ],
    "jp": "あれは　1週間くらい前のことだったわ{br}私は学校のベンチで本を読んでたの{br}・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "It was about a week ago.{br}I was reading on a bench at school.{br}..........{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5154",
@@ -1019,10 +1019,10 @@
     2992
    ],
    "jp": "あなた　赤沢さんね{next}{end}",
-   "en": "",
+   "en": "You're Aki Akazawa, aren't you?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5163",
@@ -1030,10 +1030,10 @@
     2993
    ],
    "jp": "はい　そうですけど{next}{end}",
-   "en": "",
+   "en": "Yes, that's right.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5170",
@@ -1041,10 +1041,10 @@
     2994
    ],
    "jp": "ちょっと　あなたに聞きたいことがあるの{page}あなた　ゼロヨンやってる{br}弟さんがいるわよね{next}{end}",
-   "en": "",
+   "en": "There's something I'd like to ask you.{page}You have a younger brother{br}who races Zero-Yon, don't you?{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E51A2",
@@ -1052,10 +1052,10 @@
     2995
    ],
    "jp": "ええ　いますけど　それが何か・・・{next}{end}",
-   "en": "",
+   "en": "Yes, I do. Why...?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E51B8",
@@ -1063,10 +1063,10 @@
     2996
    ],
    "jp": "私　ゼロヨンに興味があるんだけど{br}あれって400m走るんでしょ{br}弟さん　何秒くらいで走れるのかしら{next}{end}",
-   "en": "",
+   "en": "I'm interested in Zero-Yon. It's{br}400 meters, isn't it? How fast can{br}your brother run it?{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E51F7",
@@ -1074,10 +1074,10 @@
     2997
    ],
    "jp": "たしか・・・{br}9秒くらいだって言ってましたよ{next}{end}",
-   "en": "",
+   "en": "Let's see...{br}He said about 9 seconds.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5214",
@@ -1085,10 +1085,10 @@
     2998
    ],
    "jp": "9秒!{br}す　すごいじゃないの{next}{end}",
-   "en": "",
+   "en": "9 seconds!{br}Wh-why, that's amazing!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5228",
@@ -1096,10 +1096,10 @@
     2999
    ],
    "jp": "まあ　あれでも日本チャンプでしたから{next}{end}",
-   "en": "",
+   "en": "Well, he WAS the Champ of Japan,{br}believe it or not.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

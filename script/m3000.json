@@ -7,10 +7,10 @@
     3000
    ],
    "jp": "そう　大したものね{br}ところで　あなたの弟さん{br}今　学生?{next}{end}",
-   "en": "",
+   "en": "My, that's impressive.{br}By the way, your brother...{br}is he a student now?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5267",
@@ -18,10 +18,10 @@
     3001
    ],
    "jp": "いえ　今はゲームセンターで{br}バイトしながら　フラフラしてます{br}プー太郎って奴ですね{next}{end}",
-   "en": "",
+   "en": "No. He works part-time at an arcade{br}and just drifts around.{br}A bum, basically.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E529A",
@@ -29,10 +29,10 @@
     3002
    ],
    "jp": "へえ　ゲームセンターで・・・{br}もう　大学へは行かないのかしら{next}{end}",
-   "en": "",
+   "en": "At an arcade...{br}He's not going to college anymore?{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E52C0",
@@ -40,10 +40,10 @@
     3003
    ],
    "jp": "さあ　もう今さら{br}行かないんじゃないんですか{next}{end}",
-   "en": "",
+   "en": "I doubt it.{br}Not at this point.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E52DD",
@@ -51,10 +51,10 @@
     3004
    ],
    "jp": "そう　あなたは優秀なのに残念ね{next}{end}",
-   "en": "",
+   "en": "What a shame, when you're{br}such a good student.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E52F4",
