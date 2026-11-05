@@ -44,3 +44,15 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0E6ACA - "What's with this guy?"
 - [ ] 0E71C9 - "But my pay's gonna be steep."
 - [ ] 0E6DCC - "Of course not. Don't be silly." (optional)
+- [ ] 0E57B4 - "What I'm after? What do you mean? I just..."
+- [ ] 0E62FC - "I'm not gonna be a thief, you know."
+- [ ] 0E6853 - "Okay, we're up."
+- [ ] 0E6220 - "Then it's no good!" (optional)
+- [ ] 0E5681 - last page is a fragment; join (optional)
+- [ ] 0E75AE - "Yeah, I think so too."
+- [ ] 0E77DB - "I came back, that's all." (optional; sets up next line)
+- [ ] 0E76F7 - "Oh, {hero}. Glad you dropped by." (hero quotes it next; keep consistent)
+- [ ] 0E86D9 - "It's not even 8 PM yet."
+- [ ] 0E87D9 - Gan-san gruffer: "{hero}. That was a fine run, kid."
+- [ ] 0E88EB - Gan-san: "I never could stand cocky kids, you know."
+- [ ] 0E8744 - "all shook up" Elvis-era; "too happy to think straight"
