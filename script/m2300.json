@@ -7,10 +7,10 @@
     2300
    ],
    "jp": "・・・・そうか　良かった{br}・・・良かった{next}{end}",
-   "en": "",
+   "en": ".... Thank goodness.{br}... Thank goodness.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC1FC",
@@ -18,10 +18,10 @@
     2301
    ],
    "jp": "赤沢さん　ありがとうございます{br}何とお礼を言っていいか・・・{next}{end}",
-   "en": "",
+   "en": "Akazawa, thank you. I don't know{br}how to thank you...{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC224",
@@ -29,10 +29,10 @@
     2302
    ],
    "jp": "いいってことよ{next}{end}",
-   "en": "",
+   "en": "Don't mention it.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB6E8",
@@ -51,10 +51,10 @@
     2304
    ],
    "jp": "でもレイコさん　こんな短時間で{br}一体どうやって・・・{next}{end}",
-   "en": "",
+   "en": "But Reiko, how did you do it{br}in so little time...{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC253",
@@ -62,10 +62,10 @@
     2305
    ],
    "jp": "フフ{br}ひみつ♡{br}でも　間に合って良かったわ{next}{end}",
-   "en": "",
+   "en": "Hee hee.{br}It's a secret.{br}But I'm glad I made it in time.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC271",
@@ -73,10 +73,10 @@
     2306
    ],
    "jp": "決勝がんばりなさいよ{br}負けたら承知しないからね{next}{end}",
-   "en": "",
+   "en": "Win that final.{br}If you lose, you'll answer to me.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC292",
@@ -84,10 +84,10 @@
     2307
    ],
    "jp": "まかしとけ!{next}{end}",
-   "en": "",
+   "en": "Leave it to me!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB6F7",
@@ -436,10 +436,10 @@
     2339
    ],
    "jp": "あんまり遅いんで　心配してたら{br}男がやってきて{next}{end}",
-   "en": "",
+   "en": "She was so late, I got worried.{br}Then a man showed up.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBA3D",
@@ -447,10 +447,10 @@
     2340
    ],
    "jp": "やって来て?{next}{end}",
-   "en": "",
+   "en": "Showed up?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBA48",
@@ -458,10 +458,10 @@
     2341
    ],
    "jp": "お前の妹を誘拐したって言って{br}妹のカバンを持ってきたんです{next}{end}",
-   "en": "",
+   "en": "He said he'd kidnapped my sister,{br}and he had her bag with him.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBA71",
@@ -469,10 +469,10 @@
     2342
    ],
    "jp": "返して欲しかったら{br}今日のレースで　赤沢さんが{br}負けるように仕込めって{next}{end}",
-   "en": "",
+   "en": "He said if I wanted her back,{br}I had to make sure you lost{br}today's race.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBAA3",
@@ -480,10 +480,10 @@
     2343
    ],
    "jp": "どういうことだ・・・{next}{end}",
-   "en": "",
+   "en": "What's going on...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBAB1",
@@ -491,10 +491,10 @@
     2344
    ],
    "jp": "ボクには何がなんだか　さっぱり・・・{next}{end}",
-   "en": "",
+   "en": "I don't understand any of it...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBAC8",
@@ -502,10 +502,10 @@
     2345
    ],
    "jp": "赤沢さん　お願いします{br}決勝で負けてください{next}{end}",
-   "en": "",
+   "en": "Please, Akazawa.{br}Please lose the final.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBAE9",
@@ -513,10 +513,10 @@
     2346
    ],
    "jp": "すっごく　おっかない奴なんです{br}言う通りにしなかったら{br}妹は　ひどい目に合わされてしまう{next}{end}",
-   "en": "",
+   "en": "He's really scary. If I don't do{br}what he says, they'll do{br}terrible things to my sister.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBB21",
@@ -524,10 +524,10 @@
     2347
    ],
    "jp": "その男に見おぼえは無いのか?{next}{end}",
-   "en": "",
+   "en": "You didn't recognize the guy?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB64A",
@@ -546,10 +546,10 @@
     2349
    ],
    "jp": "ありません{br}ただ　頬に10センチ位のキズがある{br}おそろしい目をした奴でした{next}{end}",
-   "en": "",
+   "en": "No. But he had a scar about{br}10 centimeters long on his cheek,{br}and scary eyes.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBB65",
@@ -557,10 +557,10 @@
     2350
    ],
    "jp": "お願いします　赤沢さん!{next}{end}",
-   "en": "",
+   "en": "Please, Akazawa!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBB78",
@@ -568,10 +568,10 @@
     2351
    ],
    "jp": "わかった　安心しろ{next}{end}",
-   "en": "",
+   "en": "Okay. Don't worry.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBB87",
@@ -579,10 +579,10 @@
     2352
    ],
    "jp": "じゃあ　負けてくれるんですね{next}{end}",
-   "en": "",
+   "en": "So you'll lose for me?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBB9A",
@@ -590,10 +590,10 @@
     2353
    ],
    "jp": "最悪の場合な{next}{end}",
-   "en": "",
+   "en": "If it comes to that.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBBA8",
@@ -601,10 +601,10 @@
     2354
    ],
    "jp": "と言うと?{next}{end}",
-   "en": "",
+   "en": "Meaning?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBBB2",
@@ -612,10 +612,10 @@
     2355
    ],
    "jp": "決勝まで　あと2時間半ある{br}その間　悪あがきしてやるぜ!{next}{end}",
-   "en": "",
+   "en": "The final's in two and a half hours.{br}Till then, I'm gonna fight it{br}every way I can!{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBBDA",
@@ -623,10 +623,10 @@
     2356
    ],
    "jp": "素直に奴のいうことを聞いた方が・・・{next}{end}",
-   "en": "",
+   "en": "But it'd be safer to just do{br}what he says...{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBBF5",
@@ -634,10 +634,10 @@
     2357
    ],
    "jp": "オレが決勝で負けたら{br}絶対に妹が帰って来るって{br}保証はあるのか?{next}{end}",
-   "en": "",
+   "en": "If I lose the final, is there any{br}guarantee your sister comes home?{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBC25",
@@ -645,10 +645,10 @@
     2358
    ],
    "jp": "あいつは　そう言ってました{br}赤沢さんが負けたら{br}妹の無事は約束するって{next}{end}",
-   "en": "",
+   "en": "That's what he said. He promised{br}she'd be safe if you lost.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB666",
@@ -667,10 +667,10 @@
     2360
    ],
    "jp": "誘拐するような奴の言うことを{br}信じるのか?{next}{end}",
-   "en": "",
+   "en": "You'd trust the word of a guy{br}who kidnaps people?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBC76",
@@ -678,10 +678,10 @@
     2361
    ],
    "jp": "それは・・・{next}{end}",
-   "en": "",
+   "en": "Well...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBC80",
@@ -689,10 +689,10 @@
     2362
    ],
    "jp": "まあ　オレにまかしとけ{br}悪いようにはしない{next}{end}",
-   "en": "",
+   "en": "Just leave it to me.{br}It'll be all right.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBC9B",
@@ -700,10 +700,10 @@
     2363
    ],
    "jp": "はい・・・{next}{end}",
-   "en": "",
+   "en": "Okay...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBCA4",
@@ -711,10 +711,10 @@
     2364
    ],
    "jp": "はい　高木探偵事務所です{next}{end}",
-   "en": "",
+   "en": "Takagi Detective Agency.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBCBB",
@@ -722,10 +722,10 @@
     2365
    ],
    "jp": "レイコさん?{br}オレ　{hero}{next}{end}",
-   "en": "",
+   "en": "Reiko?{br}It's me, {hero}.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBCCC",
@@ -733,10 +733,10 @@
     2366
    ],
    "jp": "{hero}君?{br}あなた　今日レースの日でしょ{next}{end}",
-   "en": "",
+   "en": "{hero}?{br}Isn't today your race day?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBCE8",
@@ -744,10 +744,10 @@
     2367
    ],
    "jp": "そうなんだけど{br}ちょっと困ったことになってね{next}{end}",
-   "en": "",
+   "en": "It is, but I've run into{br}some trouble.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD04",
@@ -755,10 +755,10 @@
     2368
    ],
    "jp": "どうしたの?{next}{end}",
-   "en": "",
+   "en": "What's wrong?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD0E",
@@ -766,10 +766,10 @@
     2369
    ],
    "jp": "実は　オレの知り合いの妹が{br}誘拐されたんだ{next}{end}",
-   "en": "",
+   "en": "A friend of mine's sister{br}was kidnapped.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB687",
@@ -788,10 +788,10 @@
     2371
    ],
    "jp": "なんですって{br}目的は何なの?{next}{end}",
-   "en": "",
+   "en": "What?{br}What do they want?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD44",
@@ -799,10 +799,10 @@
     2372
    ],
    "jp": "オレが今日のレースで負けることなんだ{next}{end}",
-   "en": "",
+   "en": "For me to lose today's race.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD5D",
@@ -810,10 +810,10 @@
     2373
    ],
    "jp": "どういうことよ{next}{end}",
-   "en": "",
+   "en": "What do you mean?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD68",
@@ -821,10 +821,10 @@
     2374
    ],
    "jp": "どういうもこういうも{br}オレがレースで負けたら{br}妹を無事に帰すっていてるらしいんだ{next}{end}",
-   "en": "",
+   "en": "Just what I said. If I lose the race,{br}they'll send his sister home safe,{br}supposedly.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD9B",
@@ -832,10 +832,10 @@
     2375
    ],
    "jp": "犯人は　わかってるの?{next}{end}",
-   "en": "",
+   "en": "Do you know who did it?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBDAC",
@@ -843,10 +843,10 @@
     2376
    ],
    "jp": "いや　見当もつかない{next}{end}",
-   "en": "",
+   "en": "No, not a clue.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBDBC",
@@ -854,10 +854,10 @@
     2377
    ],
    "jp": "ただ　わかってるのは{br}頬に10センチ位のキズがある{br}おそろしい目をした奴ってことだけなんだ{next}{end}",
-   "en": "",
+   "en": "All we know is he's got a scar{br}about 10 centimeters long on his{br}cheek, and scary eyes.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBDF3",
@@ -865,10 +865,10 @@
     2378
    ],
    "jp": "頬に10センチ位のキズ?{br}・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "A 10-centimeter scar on his cheek?{br}..........{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE11",
@@ -876,10 +876,10 @@
     2379
    ],
    "jp": "レイコさん?{next}{end}",
-   "en": "",
+   "en": "Reiko?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE1B",
@@ -887,10 +887,10 @@
     2380
    ],
    "jp": "その男の特徴を詳しく聞かせて{next}{end}",
-   "en": "",
+   "en": "Tell me more about this man.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB695",
@@ -909,10 +909,10 @@
     2382
    ],
    "jp": "じゃあ　まことにかわるよ{br}誘拐されたコの兄貴なんだ{next}{end}",
-   "en": "",
+   "en": "Then I'll put Makoto on. He's the{br}brother of the girl who was taken.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE54",
@@ -920,10 +920,10 @@
     2383
    ],
    "jp": "お電話かわりました{next}{end}",
-   "en": "",
+   "en": "Hello?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE63",
@@ -931,10 +931,10 @@
     2384
    ],
    "jp": "はい　そうです{next}{end}",
-   "en": "",
+   "en": "Yes, that's right.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE6E",
@@ -942,10 +942,10 @@
     2385
    ],
    "jp": "身長は・・・{br}かなり高かったと思います{br}180センチ位は　あったみたいです{next}{end}",
-   "en": "",
+   "en": "His height... He was pretty tall.{br}About 180 centimeters, I think.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE9E",
@@ -953,10 +953,10 @@
     2386
    ],
    "jp": "ええ　ヤセ型で　スーツ姿でした{next}{end}",
-   "en": "",
+   "en": "Yes, thin, and wearing a suit.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBEB3",
@@ -964,10 +964,10 @@
     2387
    ],
    "jp": "黒っぽい・・・{br}そう　ネクタイはしてません{next}{end}",
-   "en": "",
+   "en": "A dark one...{br}Right, no tie.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBECE",
@@ -975,10 +975,10 @@
     2388
    ],
    "jp": "指輪ですか{br}ちょっと　わかりません{next}{end}",
-   "en": "",
+   "en": "A ring?{br}I'm not sure.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBEE6",
@@ -986,10 +986,10 @@
     2389
    ],
    "jp": "はい　そうです{next}{end}",
-   "en": "",
+   "en": "Yes, that's right.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBEF1",
@@ -997,10 +997,10 @@
     2390
    ],
    "jp": "わかりました{br}じゃあ　かわります{next}{end}",
-   "en": "",
+   "en": "Okay.{br}I'll put him back on.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBF06",
@@ -1008,10 +1008,10 @@
     2391
    ],
    "jp": "赤沢さん{br}かわってくれって{next}{end}",
-   "en": "",
+   "en": "Akazawa,{br}she wants to talk to you.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB6A8",
@@ -1030,10 +1030,10 @@
     2393
    ],
    "jp": "もしもし　レイコさん?{br}時間が無いんだ{br}あと2時間半で決勝が始まっちまう!{next}{end}",
-   "en": "",
+   "en": "Hello, Reiko? We don't have much{br}time. The final starts in two{br}and a half hours!{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBF4E",
@@ -1041,10 +1041,10 @@
     2394
    ],
    "jp": "わかったわ{br}まこと君の妹さんのことはまかせて{br}私の方で調査してみるわ{next}{end}",
-   "en": "",
+   "en": "I understand. Leave Makoto's{br}sister to me. I'll look into it.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBF7C",
@@ -1052,10 +1052,10 @@
     2395
    ],
    "jp": "調査ったって{br}特徴　聞いただけで{br}一体どうやって・・・{next}{end}",
-   "en": "",
+   "en": "Look into it? How, with nothing{br}but a description?{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBFA4",
@@ -1063,10 +1063,10 @@
     2396
    ],
    "jp": "私はプロよ{br}プロにはプロなりのやり方があるの{next}{end}",
-   "en": "",
+   "en": "I'm a pro.{br}Pros have their own ways.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBFC1",
@@ -1074,10 +1074,10 @@
     2397
    ],
    "jp": "オレ達は　どうすりゃいい?{next}{end}",
-   "en": "",
+   "en": "What should we do?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBFD3",
@@ -1085,10 +1085,10 @@
     2398
    ],
    "jp": "とにかく待ってなさい{br}何かあったら連絡するわ{next}{end}",
-   "en": "",
+   "en": "Just wait.{br}I'll call if anything comes up.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBFF2",
@@ -1096,10 +1096,10 @@
     2399
    ],
    "jp": "わかった{br}うまくいくように祈ってるよ{next}{end}",
-   "en": "",
+   "en": "Okay.{br}I'm praying it works out.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

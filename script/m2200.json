@@ -909,10 +909,10 @@
     2282
    ],
    "jp": "もし　決勝のレースの時間までに{br}妹さんが見つからないときは{br}負けてやるからさ{next}{end}",
-   "en": "",
+   "en": "And if your sister isn't found{br}by the time the final starts,{br}I'll lose. I promise.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC087",
@@ -920,10 +920,10 @@
     2283
    ],
    "jp": "赤沢さん・・・{br}ありがとうございます{next}{end}",
-   "en": "",
+   "en": "Akazawa...{br}Thank you.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC0A0",
@@ -931,10 +931,10 @@
     2284
    ],
    "jp": "今オレ達にできることは待つことだけだ{br}とりあえず　ピットに戻ってよう{next}{end}",
-   "en": "",
+   "en": "All we can do now is wait.{br}Let's head back to the pits.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC0CB",
@@ -942,10 +942,10 @@
     2285
    ],
    "jp": "そろそろ決勝の時間だな・・・{next}{end}",
-   "en": "",
+   "en": "It's almost time for the final...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC0E1",
@@ -953,10 +953,10 @@
     2286
    ],
    "jp": "赤沢さん{br}コースの準備が整いました{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa, the course is ready.{br}Please take your place at the{br}starting line.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC10D",
@@ -964,10 +964,10 @@
     2287
    ],
    "jp": "間に合わなかったか・・・{next}{end}",
-   "en": "",
+   "en": "Too late, huh...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC11F",
@@ -975,10 +975,10 @@
     2288
    ],
    "jp": "はい　赤沢です{next}{end}",
-   "en": "",
+   "en": "Hello, Akazawa here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC12C",
@@ -986,10 +986,10 @@
     2289
    ],
    "jp": "レイコよ{br}間に合ったかしら{next}{end}",
-   "en": "",
+   "en": "It's Reiko.{br}Did I make it in time?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC140",
@@ -997,10 +997,10 @@
     2290
    ],
    "jp": "と言うと?{next}{end}",
-   "en": "",
+   "en": "Meaning?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC14A",
@@ -1008,10 +1008,10 @@
     2291
    ],
    "jp": "妹さんを保護したわ{next}{end}",
-   "en": "",
+   "en": "I've got his sister. She's safe.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB6D5",
@@ -1030,10 +1030,10 @@
     2293
    ],
    "jp": "やった!{next}{end}",
-   "en": "",
+   "en": "All right!{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC162",
@@ -1041,10 +1041,10 @@
     2294
    ],
    "jp": "おい　まこと!{br}やったぞ{br}妹さんは無事だったぞ!!{next}{end}",
-   "en": "",
+   "en": "Hey, Makoto!{br}We did it!{br}Your sister's safe!!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC184",
@@ -1052,10 +1052,10 @@
     2295
    ],
    "jp": "本当ですか!?{next}{end}",
-   "en": "",
+   "en": "Really?!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC191",
@@ -1063,10 +1063,10 @@
     2296
    ],
    "jp": "レイコさん{br}間一髪だったよ{br}妹さんはそこにいるのかい?{next}{end}",
-   "en": "",
+   "en": "Reiko, that was close!{br}Is his sister there with you?{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC1B6",
@@ -1074,10 +1074,10 @@
     2297
    ],
    "jp": "ええ　かわりましょうか{next}{end}",
-   "en": "",
+   "en": "Yes. Shall I put her on?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC1C5",
@@ -1085,10 +1085,10 @@
     2298
    ],
    "jp": "おいまこと　ほら!{next}{end}",
-   "en": "",
+   "en": "Here, Makoto!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC1D2",
@@ -1096,10 +1096,10 @@
     2299
    ],
    "jp": "もしもし　さだ子か?{next}{end}",
-   "en": "",
+   "en": "Hello? Sadako?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

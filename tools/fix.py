@@ -50,6 +50,7 @@ def check(sid, jp, en, tab, adv):
         errs.append(f"splices {SPLICE.findall(jp)} != {SPLICE.findall(en)}")
     jt, et = TAIL.search(jp), TAIL.search(en)
     jt, et = jt.group(0) if jt else "", et.group(0) if et else ""
+    jt, et = SPLICE.sub("", jt), SPLICE.sub("", et)          # a trailing {hero} is text, not an ending
     if not et.endswith(jt[-12:] if jt.endswith("{next}{end}") else jt) and jt:
         errs.append(f"ending {et!r} should end like the Japanese {jt!r}")
     import textfit                       # the build wraps to the box; only an unbreakable run can fail

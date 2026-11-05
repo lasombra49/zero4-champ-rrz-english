@@ -7,10 +7,10 @@
     2400
    ],
    "jp": "赤沢さん・・・{next}{end}",
-   "en": "",
+   "en": "Akazawa...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC017",
@@ -18,10 +18,10 @@
     2401
    ],
    "jp": "元気出せよ　まこと{br}あのレイコさんって人はな{br}すっごい人なんだぜ　安心しろって{next}{end}",
-   "en": "",
+   "en": "Chin up, Makoto. That Reiko is{br}really something. You can relax.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC04B",
@@ -29,10 +29,10 @@
     2402
    ],
    "jp": "はい・・・{next}{end}",
-   "en": "",
+   "en": "Okay...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC29C",
@@ -40,10 +40,10 @@
     2403
    ],
    "jp": "あら　{hero}じゃない{br}レースに来たのね{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}Here to race?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC2B4",
@@ -51,10 +51,10 @@
     2404
    ],
    "jp": "いや　今日は違うんだ{br}ちょっと聞きたいことがあってね{br}まこといるかな{next}{end}",
-   "en": "",
+   "en": "Not today. I just wanted to ask{br}somebody something. Is Makoto here?{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC3D4",
@@ -172,10 +172,10 @@
     2415
    ],
    "jp": "いるわよ{br}ちょっと待ってね{next}{end}",
-   "en": "",
+   "en": "Yeah.{br}Hang on a sec.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC54E",
@@ -293,10 +293,10 @@
     2426
    ],
    "jp": "赤沢さん{br}何かご用ですか?{next}{end}",
-   "en": "",
+   "en": "Akazawa!{br}Can I help you?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC6AF",
@@ -414,10 +414,10 @@
     2437
    ],
    "jp": "いや　ちょっと聞きたいことがあってな{next}{end}",
-   "en": "",
+   "en": "Yeah, there's something{br}I wanted to ask you.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC7F4",
@@ -535,10 +535,10 @@
     2448
    ],
    "jp": "なんなりと聞いてください{next}{end}",
-   "en": "",
+   "en": "Ask me anything.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC331",
@@ -546,10 +546,10 @@
     2449
    ],
    "jp": "あのな　お前は知らないと思うけど{br}うちのそばに練馬オートってのがあるんだ{next}{end}",
-   "en": "",
+   "en": "See, you probably don't know it,{br}but there's this place near me{br}called Nerima Auto.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC35F",
