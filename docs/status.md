@@ -30,10 +30,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Debug tool (2026-11-05): event VM decoded (`docs/re/events.md`); `tools/re/evdis.py` walks the scripts
     (2708 of 2812 message opcodes, 227 entry labels); `tools/debug/warp.py` + `warp.lua` (no ROM patch):
     ch00-ch18, m00-m14, s_EFxxxx scenes, friendly names (`tools/debug/names.json`), segment ids, `--fine` with
-    the flag solver (enters at the real entry with the story flags the path needs). Sweep of all scenes:
-    `work/sweep1.txt` (results below). Asar 1.91 built from source into `tools/asar/` (not in git).
+    the flag solver (enters at the real entry with the story flags the path needs). Sweep (2026-11-05): all
+    215 entries reach their scene from a cold boot (the 2 chapter-18 scenes after the ch18 fix; chapter homes
+    with mash 0); contact sheets in work/qa/warp/<name>/ (not in git; `warp.py sweep` regenerates, ~1.5 h). Asar 1.91 built from source into `tools/asar/` (not in git).
 - **Next:**
-  1. Phase 2 gaps: review the sweep sheets for wrong pictures / crashes; skip or auto-finish minigames on a
+  1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
+     `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
      (own engine: floors, towns, battles); shops / races / pachinko / mahjong / Stealth / Factory / Borderline
      screens (entries exist as scenes: add routes); VS / card modes; credits. Survey items: confirm each graphics

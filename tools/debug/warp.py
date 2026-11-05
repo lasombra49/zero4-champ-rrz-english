@@ -133,6 +133,8 @@ def run(name, t, rom=ORIG, frames=None, mash=40, out=None, state_out=None, extra
         subprocess.run(cmd + list(extra), env=ENV, capture_output=True, text=True)
         log = Path(out) / "log.txt"
         return log.exists() and "warp: mini" in log.read_text(errors="replace"), out, []
+    if not e["label"] and name.startswith("ch") and e["ch"] != 0:
+        mash = 0      # mashing A on a chapter home picks menu items (one leads back to the title)
     cmd = EMU + [str(rom), "--out", str(out), "--route", str(ROUTE), "--mash", str(mash),
                  "--frames", str(frames or (BOOT + (3000 if e["label"] else 1400))), "--shot-every", "300",
                  "--sheet", "--script", str(LUA), "--var", f"CH={e['ch']}"]
