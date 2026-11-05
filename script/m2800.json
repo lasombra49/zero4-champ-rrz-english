@@ -931,10 +931,10 @@
     2885
    ],
    "jp": "雨が降っていたこともあり{br24}私は　うまく加速することができませんでした{wait}{br24}136号線に入り　10分程走ると{br24}狩野川に　ぶつかりました{wait}{br24}ここは三さ路に　なっているので{br24}念の為　彼女に聞いてみました{br24}「左に行くけど　それでいいですか?」{page}何の返事もありません{wait}{br24}私はきっと　うなずいているのだろうと思い{br24}左折しました{wait}{br24}さらに5分程進むと　修善寺町に入りました{wait}{br24}「修善寺に入りましたよ」{br24}私は一応　彼女に教えました{wait}{br24}今度こそは　何かしらの反応があるのではないかと{br24}期待したのですが　車内は静まりかえったままです{page}「ウ・・・ウ・・・ウウ」{wait}{br24}どこからか　犬がいかくするときに発する{br24}うなり声が　聞こえてきました{wait}{br24}私は　不審に思い　車を路肩に止め{br24}後ろを振り返り　リアシートを見ました{wait}{br24}すると　さっきの女性はうつむき　全身を震わせ{br24}ハァハァと　大きく息をしているではないですか{page}私が「どうしたんです　大丈夫ですか?」と言うと{br24}彼女は顔を上げ　こっちを見ました{wait}{br24}彼女の目は　つり上がり　眉間には深いしわが刻まれ{br24}口は大きく開かれています{wait}{br24}私は　その恐ろしい形相を見ると{br24}思わず　大きな悲鳴をあげてしまいました{br24}「ぎゃああああ!　助けてくれええ!!」{page}私は車を　急発進させました{page}{end}",
-   "en": "",
+   "en": "Perhaps because of the rain, I couldn't accelerate well.{wait}{br}After about ten minutes on Route 136, I came to the Kano River.{wait}{br}It's a three-way junction, so just in case, I asked her, \"I'm going left. Is that all right?\"{page}No answer.{wait} Assuming she must be nodding, I turned left.{wait} About five minutes on, we entered the town of Shuzenji.{wait} \"We're in Shuzenji now,\" I told her, just in case.{wait} I hoped for some reaction this time, but the car stayed silent.{page}\"Grrr... grrr... grrrr.\"{wait}{br}From somewhere came a growl, like a dog's warning.{wait}{br}Puzzled, I pulled over, turned around and looked at the back seat.{wait}{br}And there was the woman, head bowed, her whole body trembling, panting heavily.{page}When I said, \"What's wrong? Are you all right?\" she raised her head and looked at me.{wait} Her eyes slanted up, deep furrows were carved in her brow, and her mouth gaped wide.{wait} At the sight of that dreadful face, I let out a great scream. \"Aaaaagh! Help meee!!\"{page}I sped off with a lurch.{page}{end}",
    "max": 700,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D3296",
@@ -942,10 +942,10 @@
     2886
    ],
    "jp": "私は　自分でも信じられない程{br24}すばやく　ギアチェンジをしました{wait}{br24}しかし　私が逃げ出したい相手は{br24}この車に乗っているのです{wait}{br24}私は恐る恐る　後ろを振り返りました{page}すると　驚いたことに{br24}リアシートには　誰もいなかったのです{wait}{br24}ただ　シートの上が　ぐっしょりと濡れていました{wait}{br24}私は車を止め　しばし放心状態になりました{page}しばらくすると　後ろの方から{br24}女のすすり泣くような声が聞こえてきました{wait}{br24}私は　飛び上がって驚き　車を降りようとしました{wait}{br24}すると　リアシートの方から{br24}「待ってくんろ」という声が　聞こえるとともに{br24}白い服の女が出てきました{page}女は　こう言いました{wait}{br24}「オラ　せいいっぱい我慢したんだけんども{br24}　オメが　乱暴な運転すっから　もれちまっただ」{wait}{br24}女は　東北弁のような言葉で　そう言うと{br24}「はんずかしい」と言って　顔を手でおおいました{page}リアシートが濡れていたのは　この女のオシッコでした{br24}女は　あまりの恥ずかしさに{br24}運転席の後ろに　かくれていたのです{wait}{br24}私は　言いました{wait}{br24}「てめえ!　人の車でションベンもらしてんじゃねえ!!」{page}{end}",
-   "en": "",
+   "en": "I shifted gears faster than I would have believed possible.{wait}{br}But the one I wanted to escape was riding in this very car.{wait}{br}Fearfully, I looked back.{page}And to my astonishment, there was no one in the back seat.{wait}{br}Only the seat was soaking wet.{wait}{br}I stopped the car and sat there, stunned.{page}After a while, I heard something like a woman sobbing from behind.{wait}{br}I jumped in fright and tried to get out of the car.{wait}{br}Then a voice from the back seat said, \"Wait up, now,\" and a woman in white came out.{page}This is what the woman said.{wait}{br}\"I held it in long as I could, mister, but you drove so rough, I done wet myself.\"{wait}{br}She said it in a thick country accent, then covered her face with her hands. \"I'm so ashamed.\"{page}The back seat was wet with this woman's pee. She'd been so embarrassed she hid behind the driver's seat.{wait}{br}I said:{wait}{br}\"You! Don't go peeing in my car!!\"{page}{end}",
    "max": 585,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D34DF",
@@ -953,10 +953,10 @@
     2887
    ],
    "jp": "私は手が震え{br24}うまくギアチェンジすることが　できませんでした{wait}{br24}しかし　速く走っても仕方ないのです{br24}私が逃げだしたい相手は　この車の中にいるのですから{wait}{br24}私は恐る恐る　後ろを振り返りました{wait}{br24}すると　驚いたことに{br24}リアシートには　誰もいなかったのです{wait}{br24}ただ　シートの上が　ぐっしょりと濡れていました{page}私は　前方に民家の明かりを見つけると{br24}近くに車を停め　つまずきながら{br24}人気のある方へ　走って行きました{wait}{br24}その家は　お通夜の最中でした{br24}いやな予感がしました{page}私は　弔問客の後ろから　祭壇をのぞき見ました{wait}{br24}そこには　さっきまで　私の車のリアシートに{br24}座っていた女性の写真が　あったのです{wait}{br24}私は　へたへたと　その場に座り込んでしまいました{page}後で聞いた話ですが{br24}その女性は　高校2年生で{br24}先日　土肥の海水浴場で{br24}行方不明になったそうです{wait}{br24}ずっと　捜索を続けていたのですが{br24}結局　遺体は見つからず{br24}今日の通夜をむかえた　ということです{page}私が　ご両親に　さっきの出来事を話しますと{br24}二人は　涙を流し{br24}「娘を　連れて帰ってくれて{br24}　どうもありがとうございます」と　礼を言いました{wait}{br24}私は　お焼香をして　その家を後にしました{page}私の車のリアシートには{br24}今でも　あのときのシミが残っています{page}{end}",
-   "en": "",
+   "en": "My hands were shaking, and I couldn't shift gears well.{wait} But there was no point driving fast. The one I wanted to escape was inside this car.{wait} Fearfully, I looked back.{wait} And to my astonishment, there was no one in the back seat.{wait} Only the seat was soaking wet.{page}Spotting the lights of a house ahead, I stopped nearby and ran, stumbling, toward the people.{wait}{br}The house was in the middle of a wake. I had a bad feeling.{page}From behind the mourners, I peeked at the altar.{wait}{br}There was a photograph of the woman who had been sitting in my back seat until moments before.{wait}{br}I sank to the floor where I stood.{page}I heard later that she was a second-year high school student who had gone missing at Toi beach the other day.{wait}{br}They had searched and searched, but her body was never found, and tonight was her wake.{page}When I told her parents what had just happened, they wept and thanked me. \"Thank you so much for bringing our daughter home.\"{wait}{br}I offered incense and left the house.{page}The stain from that night is still on my back seat.{page}{end}",
    "max": 705,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D37A0",
@@ -964,10 +964,10 @@
     2888
    ],
    "jp": "私達は　雨が段ヵと強くなる中{br24}結構なスピードで　136号線を北上しました{wait}{br24}136号線は　川沿いの道なので{br24}コーナーは　そんなに　きつくありません{wait}{br24}私は　だまったまま　運転に集中しました{page}10分程走り　大仁の駅を過ぎると{br24}リアシートの女性は　左に曲がるように言いました{wait}{br24}私は　右折して熱海方面に向かいたかったのですが{br24}別に急ぐ必要もないので{br24}言う通りにすることにしました{page}5キロ程走ると　道路わきに{br24}自動販売機があったので　私はリアシートの女性に{br24}「何か　飲み物でも買ってきましょう」{br24}と言って　車を止めました{wait}{br24}すると　リアシートの女性は{br24}「止めないで!　早く走って!!」{br24}と　大きな声で叫びました{page}私は驚き　あわてて車を走らせました{page}{end}",
-   "en": "",
+   "en": "As the rain grew heavier, we headed north on Route 136 at a good clip.{wait}{br}Route 136 follows the river, so the corners aren't very tight.{wait}{br}I said nothing and concentrated on driving.{page}After about ten minutes, past Ohito station, the woman in the back told me to turn left.{wait}{br}I had wanted to turn right toward Atami, but I was in no hurry, so I did as she said.{page}After about 5 km, there was a vending machine by the road, so I said to her, \"Let me buy us something to drink,\" and stopped.{wait}{br}Then the woman in the back seat shouted, \"Don't stop! Hurry, drive!!\"{page}Startled, I hastily drove on.{page}{end}",
    "max": 424,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D3948",
@@ -975,10 +975,10 @@
     2889
    ],
    "jp": "私は　雨の中　猛スピードで走り続けました{br24}しばらくすると　前方に江浦湾が見えてきました{wait}{br24}私は道が下ってきたこともあり{br24}軽くブレーキを踏みました{wait}{br24}ところが　ブレーキには何の感触もなく{br24}やすやすと　床まで踏みつけることができました{page}「ブレーキが　効かない!」{br24}私は叫び　後ろを振り返りました{wait}{br24}すると　驚いたことに{br24}今まで座っていた女性は消え{br24}リアシートは　ぐっしょりと濡れていました{page}私は　パニックになり　スカスカのブレーキペダルを{br24}何度も何度も　踏み続けました{wait}{br24}しかし　車は止まるどころか{br24}下り坂を　加速しながら走って行きます{br24}私は　乗り上げられそうな場所を探しましたが{br24}適当な場所はありません{page}途中　カーブミラーがあり{br24}私はそれに映った自分の車を見て　がく然としました{wait}{br24}私の車の上に　先程の白い服の女が{br24}覆いかぶさるように　しがみついているのです{wait}{br24}「ケケケケケケケ」{br24}女は　耳まで裂けた口を大きく開けて{br24}高らかに　笑っています{page}私は　すべてをあきらめ{br24}暗い夜の海に　吸い込まれていきました{page}{end}",
-   "en": "",
+   "en": "I kept driving through the rain at high speed. After a while, Enoura Bay came into view ahead.{wait}{br}The road was heading downhill, so I touched the brakes.{wait}{br}But the brakes had no feel at all, and the pedal went easily to the floor.{page}\"The brakes don't work!\" I cried, and looked back.{wait}{br}And to my astonishment, the woman was gone, and the back seat was soaking wet.{page}In a panic, I stamped on the empty brake pedal again and again.{wait}{br}But the car only picked up speed down the hill. I looked for somewhere to run up onto, but there was nowhere.{page}Partway down was a curve mirror, and the sight of my car in it left me aghast.{wait}{br}The woman in white was clinging to the top of my car, draped over it.{wait}{br}\"Hee hee hee hee hee hee hee.\"{br}Her mouth split open to her ears, she was cackling.{page}Giving up all hope, I was swallowed by the dark night sea.{page}{end}",
    "max": 577,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D3B89",
@@ -986,10 +986,10 @@
     2890
    ],
    "jp": "私は　車を走らせましたが　雨は降り続いています{br24}そんなにスピードは　出せません{wait}{br24}前方に江浦湾が見えてきました{br24}私は道が下ってきたこともあり{br24}軽くブレーキを踏みました{wait}{br24}ところが　ブレーキには何の感触もなく{br24}やすやすと　床まで踏みつけることができました{page}「ブレーキが　効かない!」{br24}私は叫び　後ろを振り返りました{wait}{br24}すると　驚いたことに{br24}今まで座っていた女性は消え{br24}リアシートは　ぐっしょりと濡れていました{page}私は　必死に車を止めようとしました{wait}{br24}3速　2速と　シフトダウンし{br24}エンジンブレーキを使いつつ　サイドブレーキを{br24}1ノッチずつ　慎重に引いていきました{wait}{br24}1速にギアを落とし　サイドブレーキを力いっぱい引くと{br24}車は停止しました{page}その直後　10メートルほど前方で{br24}がけ崩れが　おきたのです{wait}{br24}道は完全に埋まり{br24}その土砂は　海にまで流れていきました{page}私は　身の縮む思いがしました{wait}{br24}あとちょっと　車を止めるのが遅れていたら{br24}確実に　巻き込まれていたでしょう{wait}{br24}不思議なことに　車のブレーキは{br24}何の異状もなく　もと通りに直っていました{page}これが　私の身におこった　奇妙な体験です{br24}私は　今でも　あのときのことが忘れられません{page}{end}",
-   "en": "",
+   "en": "I drove on, but the rain kept falling. I couldn't go very fast.{wait}{br}Enoura Bay came into view ahead. The road was heading downhill, so I touched the brakes.{wait}{br}But the brakes had no feel at all, and the pedal went easily to the floor.{page}\"The brakes don't work!\" I cried, and looked back.{wait}{br}And to my astonishment, the woman was gone, and the back seat was soaking wet.{page}I fought desperately to stop the car.{wait}{br}I shifted down to third, then second, using engine braking, and carefully pulled the handbrake one notch at a time.{wait}{br}When I dropped into first and hauled on the handbrake with all my might, the car stopped.{page}Right after that, about ten meters ahead, the cliff came down.{wait}{br}The road was completely buried, and the earth poured all the way into the sea.{page}I shuddered.{wait}{br}If I'd stopped the car a moment later, I'd surely have been caught in it.{wait}{br}Strangely, the brakes were back to normal, with nothing wrong at all.{page}That is the strange thing that happened to me. Even now, I can't forget that night.{page}{end}",
    "max": 647,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E44A7",
