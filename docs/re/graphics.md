@@ -41,8 +41,11 @@ Static sweep sheets: `tools/re/gfxsheet.py OUT [--system c5|d4] [--fmt snes2|sne
 
 ## Survey: tile-drawn Japanese (phase 1; in progress)
 
-Status: the tour so far covers boot -> title -> file select -> name entry -> opening; the system-1 static sweep is
-read (4bpp and 2bpp); the system-2 sweep (58 pages) is not read yet. "Screen" is a guess until reached in a tour.
+Status: the tour so far covers boot -> title -> file select -> name entry -> opening. Static sweeps read: system 1
+(all blocks, 4bpp and 2bpp) and system 2 (every distinct non-palette block, zoom 1; scene pictures are 8bpp and
+were only skimmed: check them in tour shots). Not yet looked at: the 15 non-LZ system-1 entries, the 64 KB $7F:0000
+blocks of system 2 (probably mode-7 / race data). "Screen" is a guess until reached in a tour (needs the phase-2
+debug tool for most screens). Block numbers: "sys1 #n" = `tools/lz.py list` index, "sys2 #n" = `tools/gfx2.py list`.
 
 | # | Element | Source | Screen (seen / guess) | Notes |
 |---|---|---|---|---|
@@ -61,3 +64,9 @@ read (4bpp and 2bpp); the system-2 sweep (58 pages) is not read yet. "Screen" is
 | G13 | Line of Japanese under a corridor scene | sys1 #58 $C73908 | ? | |
 | G14 | 2bpp Japanese text sets | sys1 #80 $C82B17, #82 $C82F67, #87 $C26620 | Loaded at boot / title (#80, #82) | |
 | G15 | Dense 2bpp kanji set | sys1 #102 $C06BB0 | ? | Possibly a font |
+| G16 | Small 8x8 font: symbols, A-Z, a-z, katakana, 前 | sys2 #0 $D49F6C (tile codec, 4bpp, VRAM $3000) | ? (HUD) | A font: its strings are a table to find |
+| G17 | Race / VS UI: Japanese labels (対戦...) beside English car names (CELICA, MR2, SUPRA, NSX...) | sys2 #77 $EAB6FF (LZSS, VRAM $0000) | VS mode (guess) | Car-name plates alone (sys2 #653 $EC0000) are English |
+| G18 | Shop / tuning UI: katakana label row, English PARTS | sys2 #665 $DFBA27 (LZSS, VRAM $3000) | Shop (guess) | Compare G9 (sys1 #105) |
+| G19 | レース開始 banner (stylized) | sys2 #1304 $D70000 (LZSS, to $7F:0000) | Race start (guess) | |
+| G20 | Small 2bpp 8x8 font: kana, kanji, A-Z, digits | sys2 #670 $EAE81E (LZSS, VRAM $2000) | ? | A font |
+| G21 | Scene pictures (story backgrounds, 8bpp) | sys2, ~90 blocks to $7E:8000 | Story scenes | Opening shows only English signage (TOYOTA, SUBARU, NISSAN): check the rest in tour shots |

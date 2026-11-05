@@ -86,14 +86,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
     ap.add_argument("--system", default="c5", choices=["c5", "d4"], help="c5 = $C5:0000 table, d4 = $D4:0000")
-    ap.add_argument("--fmt", default="snes4", choices=["snes4", "snes2"])
+    ap.add_argument("--fmt", default="snes4", choices=["snes4", "snes2", "snes8"])
     ap.add_argument("--cols", type=int, default=32)
     ap.add_argument("--zoom", type=int, default=2)
     ap.add_argument("--per-page", type=int, default=1100, help="max pixel height of a page before zoom")
     ap.add_argument("--only", default="", help="comma-separated table indices to render (default all)")
     a = ap.parse_args()
     only = {int(x) for x in a.only.split(",") if x}
-    bpp = 4 if a.fmt == "snes4" else 2
+    bpp = {"snes2": 2, "snes4": 4, "snes8": 8}[a.fmt]
     d = lz.ROM.read_bytes()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
