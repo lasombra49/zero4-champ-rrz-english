@@ -625,10 +625,10 @@
     1688
    ],
    "jp": "インドラの斧{end}",
-   "en": "",
+   "en": "Indra Axe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C210E",
@@ -636,10 +636,10 @@
     1689
    ],
    "jp": "バイラヴァの斧{end}",
-   "en": "",
+   "en": "Bhairava Axe{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2118",
@@ -647,10 +647,10 @@
     1690
    ],
    "jp": "初めの杖{end}",
-   "en": "",
+   "en": "Starter Staff{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2120",
@@ -658,10 +658,10 @@
     1691
    ],
    "jp": "銀の杖{end}",
-   "en": "",
+   "en": "Silver Staff{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2127",
@@ -669,10 +669,10 @@
     1692
    ],
    "jp": "風水の杖{end}",
-   "en": "",
+   "en": "Fengshui Staff{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2130",
@@ -680,10 +680,10 @@
     1693
    ],
    "jp": "ヴァータの杖{end}",
-   "en": "",
+   "en": "Vata Staff{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2139",
@@ -691,10 +691,10 @@
     1694
    ],
    "jp": "アプサラスの杖{end}",
-   "en": "",
+   "en": "Apsaras Staff{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2143",
@@ -702,10 +702,10 @@
     1695
    ],
    "jp": "インドラの杖{end}",
-   "en": "",
+   "en": "Indra Staff{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C214C",
@@ -713,10 +713,10 @@
     1696
    ],
    "jp": "カーラの杖{end}",
-   "en": "",
+   "en": "Kala Staff{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2154",
@@ -724,10 +724,10 @@
     1697
    ],
    "jp": "初めの剣{end}",
-   "en": "",
+   "en": "Starter Sword{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C215C",
@@ -735,10 +735,10 @@
     1698
    ],
    "jp": "銅の剣{end}",
-   "en": "",
+   "en": "Copper Sword{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2163",
@@ -746,10 +746,10 @@
     1699
    ],
    "jp": "銀の剣{end}",
-   "en": "",
+   "en": "Silver Sword{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

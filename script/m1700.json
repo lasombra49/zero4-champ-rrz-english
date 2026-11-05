@@ -7,10 +7,10 @@
     1700
    ],
    "jp": "大地の剣{end}",
-   "en": "",
+   "en": "Earth Sword{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2173",
@@ -18,10 +18,10 @@
     1701
    ],
    "jp": "龍神の剣{end}",
-   "en": "",
+   "en": "Dragon Sword{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C217C",
@@ -29,10 +29,10 @@
     1702
    ],
    "jp": "クリシュナの剣{end}",
-   "en": "",
+   "en": "Krishna Sword{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2186",
@@ -40,10 +40,10 @@
     1703
    ],
    "jp": "ディヤウスの剣{end}",
-   "en": "",
+   "en": "Dyaus Sword{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2190",
@@ -51,10 +51,10 @@
     1704
    ],
    "jp": "ガンガーダラの剣{end}",
-   "en": "",
+   "en": "Gangadhara{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C219B",
@@ -62,10 +62,10 @@
     1705
    ],
    "jp": "シヴァの剣{end}",
-   "en": "",
+   "en": "Shiva Sword{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21A3",
@@ -73,10 +73,10 @@
     1706
    ],
    "jp": "ラストソード{end}",
-   "en": "",
+   "en": "Last Sword{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21AB",
@@ -84,10 +84,10 @@
     1707
    ],
    "jp": "ビッグバン{end}",
-   "en": "",
+   "en": "Big Bang{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21B2",
@@ -95,10 +95,10 @@
     1708
    ],
    "jp": "究極の剣{end}",
-   "en": "",
+   "en": "Ultima Sword{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21BB",
@@ -106,10 +106,10 @@
     1709
    ],
    "jp": "ブラフマーの懐刀{end}",
-   "en": "",
+   "en": "Brahma Dagger{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21C7",
@@ -117,10 +117,10 @@
     1710
    ],
    "jp": "忍者の懐刀{end}",
-   "en": "",
+   "en": "Ninja Dagger{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21D2",
@@ -128,10 +128,10 @@
     1711
    ],
    "jp": "インドラの懐刀{end}",
-   "en": "",
+   "en": "Indra Dagger{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21DD",
@@ -139,10 +139,10 @@
     1712
    ],
    "jp": "滅妖刀{end}",
-   "en": "",
+   "en": "Demonbane{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21E5",
@@ -150,10 +150,10 @@
     1713
    ],
    "jp": "斬妖刀{end}",
-   "en": "",
+   "en": "Demon Cleaver{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21ED",
@@ -161,10 +161,10 @@
     1714
    ],
    "jp": "エクスカリバー{end}",
-   "en": "",
+   "en": "Excalibur{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21F6",
@@ -172,10 +172,10 @@
     1715
    ],
    "jp": "魂の刀{end}",
-   "en": "",
+   "en": "Soul Blade{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C21FD",
@@ -183,10 +183,10 @@
     1716
    ],
    "jp": "ルロウニの刀{end}",
-   "en": "",
+   "en": "Rurouni Blade{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2206",
@@ -194,10 +194,10 @@
     1717
    ],
    "jp": "シーザーの刀{end}",
-   "en": "",
+   "en": "Caesar Blade{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C220F",
@@ -205,10 +205,10 @@
     1718
    ],
    "jp": "ガイアソード{end}",
-   "en": "",
+   "en": "Gaia Sword{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2217",
@@ -216,10 +216,10 @@
     1719
    ],
    "jp": "ナタラージャの刀{end}",
-   "en": "",
+   "en": "Nataraja Blade{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2222",
@@ -227,10 +227,10 @@
     1720
    ],
    "jp": "パシュパティの刀{end}",
-   "en": "",
+   "en": "Pashupati Blade{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C222D",
@@ -238,10 +238,10 @@
     1721
    ],
    "jp": "モノポール{end}",
-   "en": "",
+   "en": "Monopole{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2234",
@@ -249,10 +249,10 @@
     1722
    ],
    "jp": "究極の刀{end}",
-   "en": "",
+   "en": "Ultima Blade{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C223D",
@@ -260,10 +260,10 @@
     1723
    ],
    "jp": "武闘の爪{end}",
-   "en": "",
+   "en": "Battle Claw{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2246",
@@ -271,10 +271,10 @@
     1724
    ],
    "jp": "裂妖の爪{end}",
-   "en": "",
+   "en": "Rend Claw{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C224F",
@@ -282,10 +282,10 @@
     1725
    ],
    "jp": "ガルダの爪{end}",
-   "en": "",
+   "en": "Garuda Claw{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2257",
@@ -293,10 +293,10 @@
     1726
    ],
    "jp": "ガンダルヴァの爪{end}",
-   "en": "",
+   "en": "Gandharva Claw{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2262",
@@ -304,10 +304,10 @@
     1727
    ],
    "jp": "シャンカラの爪{end}",
-   "en": "",
+   "en": "Shankara Claw{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C226C",
@@ -315,10 +315,10 @@
     1728
    ],
    "jp": "究極の爪{end}",
-   "en": "",
+   "en": "Ultima Claw{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2275",
@@ -326,10 +326,10 @@
     1729
    ],
    "jp": "初めの盾{end}",
-   "en": "",
+   "en": "Starter Shield{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C227D",
@@ -337,10 +337,10 @@
     1730
    ],
    "jp": "風水の盾{end}",
-   "en": "",
+   "en": "Fengshui Shield{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2286",
@@ -348,10 +348,10 @@
     1731
    ],
    "jp": "大地の盾{end}",
-   "en": "",
+   "en": "Earth Shield{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C228F",
@@ -359,10 +359,10 @@
     1732
    ],
    "jp": "封魔の盾{end}",
-   "en": "",
+   "en": "Seal Shield{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2298",
@@ -370,10 +370,10 @@
     1733
    ],
    "jp": "クリシュナの盾{end}",
-   "en": "",
+   "en": "Krishna Shield{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22A2",
@@ -381,10 +381,10 @@
     1734
    ],
    "jp": "ディヤウスの盾{end}",
-   "en": "",
+   "en": "Dyaus Shield{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22AC",
@@ -392,10 +392,10 @@
     1735
    ],
    "jp": "インドラの盾{end}",
-   "en": "",
+   "en": "Indra Shield{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22B5",
@@ -403,10 +403,10 @@
     1736
    ],
    "jp": "シヴァの盾{end}",
-   "en": "",
+   "en": "Shiva Shield{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22BD",
@@ -414,10 +414,10 @@
     1737
    ],
    "jp": "ラストシールド{end}",
-   "en": "",
+   "en": "Last Shield{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22C6",
@@ -425,10 +425,10 @@
     1738
    ],
    "jp": "究極の盾{end}",
-   "en": "",
+   "en": "Ultima Shield{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22CF",
@@ -436,10 +436,10 @@
     1739
    ],
    "jp": "プーシャンの指輪{end}",
-   "en": "",
+   "en": "Pushan Ring{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22DB",
@@ -447,10 +447,10 @@
     1740
    ],
    "jp": "シヴァの指輪{end}",
-   "en": "",
+   "en": "Shiva Ring{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22E5",
@@ -458,10 +458,10 @@
     1741
    ],
    "jp": "ヴィシュヌの指輪{end}",
-   "en": "",
+   "en": "Vishnu Ring{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22F1",
@@ -469,10 +469,10 @@
     1742
    ],
    "jp": "初めの衣{end}",
-   "en": "",
+   "en": "Starter Robe{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C22F9",
@@ -480,10 +480,10 @@
     1743
    ],
    "jp": "武闘着{end}",
-   "en": "",
+   "en": "Gi{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2301",
@@ -491,10 +491,10 @@
     1744
    ],
    "jp": "風水の衣{end}",
-   "en": "",
+   "en": "Fengshui Robe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C230A",
@@ -502,10 +502,10 @@
     1745
    ],
    "jp": "みんなの防護服{end}",
-   "en": "",
+   "en": "Safety Suit{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2316",
@@ -513,10 +513,10 @@
     1746
    ],
    "jp": "メタルビキニ{end}",
-   "en": "",
+   "en": "Metal Bikini{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C231E",
@@ -524,10 +524,10 @@
     1747
    ],
    "jp": "封魔の装束{end}",
-   "en": "",
+   "en": "Seal Garb{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2329",
@@ -535,10 +535,10 @@
     1748
    ],
    "jp": "ラクシュミーの衣{end}",
-   "en": "",
+   "en": "Lakshmi Robe{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2334",
@@ -546,10 +546,10 @@
     1749
    ],
    "jp": "シノビの衣{end}",
-   "en": "",
+   "en": "Shinobi Robe{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C233C",
@@ -557,10 +557,10 @@
     1750
    ],
    "jp": "ヴァルナの衣{end}",
-   "en": "",
+   "en": "Varuna Robe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2345",
@@ -568,10 +568,10 @@
     1751
    ],
    "jp": "サックの装束{end}",
-   "en": "",
+   "en": "Sak's Garb{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C234F",
@@ -579,10 +579,10 @@
     1752
    ],
    "jp": "ガイアスーツ{end}",
-   "en": "",
+   "en": "Gaia Suit{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2357",
@@ -590,10 +590,10 @@
     1753
    ],
    "jp": "インドラの衣{end}",
-   "en": "",
+   "en": "Indra Robe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2360",
@@ -601,10 +601,10 @@
     1754
    ],
    "jp": "サティーの衣{end}",
-   "en": "",
+   "en": "Sati Robe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2369",
@@ -612,10 +612,10 @@
     1755
    ],
    "jp": "究極の衣{end}",
-   "en": "",
+   "en": "Ultima Robe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2372",
@@ -623,10 +623,10 @@
     1756
    ],
    "jp": "ヴィシュヌの衣{end}",
-   "en": "",
+   "en": "Vishnu Robe{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C237C",
@@ -634,10 +634,10 @@
     1757
    ],
    "jp": "初めの鎧{end}",
-   "en": "",
+   "en": "Starter Armor{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2384",
@@ -645,10 +645,10 @@
     1758
    ],
    "jp": "軽い鎧{end}",
-   "en": "",
+   "en": "Light Armor{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C238B",
@@ -656,10 +656,10 @@
     1759
    ],
    "jp": "銅の盾{end}",
-   "en": "",
+   "en": "Copper Shield{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2392",
@@ -667,10 +667,10 @@
     1760
    ],
    "jp": "鋼鉄の鎧{end}",
-   "en": "",
+   "en": "Steel Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C239B",
@@ -678,10 +678,10 @@
     1761
    ],
    "jp": "大地の鎧{end}",
-   "en": "",
+   "en": "Earth Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23A4",
@@ -689,10 +689,10 @@
     1762
    ],
    "jp": "風水の鎧{end}",
-   "en": "",
+   "en": "Fengshui Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23AD",
@@ -700,10 +700,10 @@
     1763
    ],
    "jp": "封魔の鎧{end}",
-   "en": "",
+   "en": "Seal Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23B6",
@@ -711,10 +711,10 @@
     1764
    ],
    "jp": "爆炎の鎧{end}",
-   "en": "",
+   "en": "Blast Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23BF",
@@ -722,10 +722,10 @@
     1765
    ],
    "jp": "クリシュナの鎧{end}",
-   "en": "",
+   "en": "Krishna Armor{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23C9",
@@ -733,10 +733,10 @@
     1766
    ],
    "jp": "ヴァラーハの鎧{end}",
-   "en": "",
+   "en": "Varaha Armor{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23D3",
@@ -744,10 +744,10 @@
     1767
    ],
    "jp": "インドラの鎧{end}",
-   "en": "",
+   "en": "Indra Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23DC",
@@ -755,10 +755,10 @@
     1768
    ],
    "jp": "ガネーシャの鎧{end}",
-   "en": "",
+   "en": "Ganesha Armor{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23E6",
@@ -766,10 +766,10 @@
     1769
    ],
    "jp": "シヴァの鎧{end}",
-   "en": "",
+   "en": "Shiva Armor{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23EE",
@@ -777,10 +777,10 @@
     1770
    ],
    "jp": "ラストアーマー{end}",
-   "en": "",
+   "en": "Last Armor{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23F7",
@@ -788,10 +788,10 @@
     1771
    ],
    "jp": "初めの兜{end}",
-   "en": "",
+   "en": "Starter Helm{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C23FF",
@@ -799,10 +799,10 @@
     1772
    ],
    "jp": "軽い兜{end}",
-   "en": "",
+   "en": "Light Helm{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2406",
@@ -810,10 +810,10 @@
     1773
    ],
    "jp": "大地の兜{end}",
-   "en": "",
+   "en": "Earth Helm{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C240F",
@@ -821,10 +821,10 @@
     1774
    ],
    "jp": "封魔の兜{end}",
-   "en": "",
+   "en": "Seal Helm{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2418",
@@ -832,10 +832,10 @@
     1775
    ],
    "jp": "クリシュナの兜{end}",
-   "en": "",
+   "en": "Krishna Helm{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2422",
@@ -843,10 +843,10 @@
     1776
    ],
    "jp": "インドラの兜{end}",
-   "en": "",
+   "en": "Indra Helm{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C242B",
@@ -854,10 +854,10 @@
     1777
    ],
    "jp": "シヴァの兜{end}",
-   "en": "",
+   "en": "Shiva Helm{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2433",
