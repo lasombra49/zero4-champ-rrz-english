@@ -623,10 +623,10 @@
     4356
    ],
    "jp": "へえ　これがウエットコースか{next}{end}",
-   "en": "",
+   "en": "Huh. So this is the wet course.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2EED",
@@ -634,10 +634,10 @@
     4357
    ],
    "jp": "よお　{hero}　{br}よく来たな{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{br}Glad you made it.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2EFF",
@@ -645,10 +645,10 @@
     4358
    ],
    "jp": "立派なサーキットだな{next}{end}",
-   "en": "",
+   "en": "Some circuit you got here.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2F0F",
@@ -656,10 +656,10 @@
     4359
    ],
    "jp": "まあね{next}{end}",
-   "en": "",
+   "en": "Not bad, huh?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2F16",
@@ -667,10 +667,10 @@
     4360
    ],
    "jp": "アイスコースはまだなのか?{next}{end}",
-   "en": "",
+   "en": "The ice course isn't ready yet?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2F27",
@@ -678,10 +678,10 @@
     4361
    ],
    "jp": "ああ　路面の冷却装置に{br}手こずっちまってるらしいんだ{br}当分先になる{next}だから　本レースの方も{br}先にウエットコースだけを{br}開始してしまうことにしたんだ{next}近ヵ　アイスコースができることも{br}発表するけどな{next}{end}",
-   "en": "",
+   "en": "Nope. They're having trouble with{br}the system that freezes the track.{br}It'll be a while.{next}So we decided to start running{br}races on just the wet course{br}for now.{next}We'll be announcing the ice course{br}soon, though.{next}{end}",
    "max": 127,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2FA6",
@@ -689,10 +689,10 @@
     4362
    ],
    "jp": "秘密にしとかなくていいのかよ{next}{end}",
-   "en": "",
+   "en": "You don't have to keep it secret?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2FBA",
@@ -700,10 +700,10 @@
     4363
    ],
    "jp": "アイスコースは　先に発表したって{br}何ともないだろ{next}道を凍らせて練習するわけにも{br}いかないだろうからな{next}あっ　それから{br}今日のお前の相手はオレがするぜ{next}{end}",
-   "en": "",
+   "en": "Announcing the ice course early{br}won't hurt anything.{next}Nobody can practice by freezing{br}a road, after all.{next}Oh, and one more thing.{br}I'll be your opponent today.{next}{end}",
    "max": 96,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E301A",
@@ -711,10 +711,10 @@
     4364
    ],
    "jp": "おい　本当かよ{br}おまえ　ゼロヨンやめたんじゃあ・・・{next}{end}",
-   "en": "",
+   "en": "Hey, for real?{br}I thought you quit Zero-Yon...{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E303B",
@@ -722,10 +722,10 @@
     4365
    ],
    "jp": "お前に負けて{br}チャンプになれる器じゃないってことが{br}身にしみて　わかったんだが{next}どうもサーキットに来ると{br}腕がウズウズしてな{br}へへっ{next}{end}",
-   "en": "",
+   "en": "Losing to you taught me the hard{br}way that I'm not Champ material.{next}But whenever I come out to the{br}circuit, I get the itch to race.{br}Heh heh.{next}{end}",
    "max": 81,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E308C",
@@ -733,10 +733,10 @@
     4366
    ],
    "jp": "そうか{br}久ヵに　いっしょに走れるんだな{next}{end}",
-   "en": "",
+   "en": "All right.{br}We get to race together again,{br}after all this time.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E30A6",
@@ -744,10 +744,10 @@
     4367
    ],
    "jp": "手かげんは無しだぜ{next}{end}",
-   "en": "",
+   "en": "No holding back.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E30B5",
@@ -755,10 +755,10 @@
     4368
    ],
    "jp": "当たりめえよ{br}現役のすごさを思い知らせてやる{next}{end}",
-   "en": "",
+   "en": "You know it.{br}I'll show you what a pro can do.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E30D5",
@@ -766,10 +766,10 @@
     4369
    ],
    "jp": "よお　{hero}　{br}今日は大丈夫だろうな{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{br}You're good to go today, right?{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E30F0",
@@ -777,10 +777,10 @@
     4370
    ],
    "jp": "たりめえよ{next}{end}",
-   "en": "",
+   "en": "You bet.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E30F9",
@@ -788,10 +788,10 @@
     4371
    ],
    "jp": "そうか{br}それを聞いて安心したよ{next}{end}",
-   "en": "",
+   "en": "Good.{br}That's a relief to hear.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3110",
@@ -799,10 +799,10 @@
     4372
    ],
    "jp": "まあ　こんなもんだろう{next}{end}",
-   "en": "",
+   "en": "Well, that'll do.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E311F",
@@ -810,10 +810,10 @@
     4373
    ],
    "jp": "準備は　いいぜ!{next}{end}",
-   "en": "",
+   "en": "I'm all set!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E312D",
@@ -821,10 +821,10 @@
     4374
    ],
    "jp": "よし　勝負だ!{next}{end}",
-   "en": "",
+   "en": "Okay, let's race!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E313A",
@@ -832,10 +832,10 @@
     4375
    ],
    "jp": "おい　どうしたんだよ{br}やる気あるのか!{next}{end}",
-   "en": "",
+   "en": "Hey, what's the matter?{br}Are you even trying?!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3153",
@@ -843,10 +843,10 @@
     4376
    ],
    "jp": "い　いや{br}ちょっとシフトミスしちまった・・・{next}{end}",
-   "en": "",
+   "en": "W-well...{br}I kinda missed a shift...{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E316E",
@@ -854,10 +854,10 @@
     4377
    ],
    "jp": "しょうがねえな{br}もう一回やるか?{br}{nowait}{col24}　　　　　やる　　　　　やらない{end}",
-   "en": "",
+   "en": "Oh, brother.{br}Wanna go again?{br}{nowait}{col24}{x:40}Race{x:96}Pass{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3199",
@@ -865,10 +865,10 @@
     4378
    ],
    "jp": "何やってんだよ!{br}オレに負けてどうするんだ{next}{end}",
-   "en": "",
+   "en": "What are you doing?!{br}How could you lose to ME?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E31B5",
@@ -876,10 +876,10 @@
     4379
    ],
    "jp": "お　おまえ　結構速いな{next}{end}",
-   "en": "",
+   "en": "Y-you're pretty fast...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E31C7",
@@ -887,10 +887,10 @@
     4380
    ],
    "jp": "ふざけるな!{br}まさか　手かげんしたのか!?{next}{end}",
-   "en": "",
+   "en": "Don't give me that!{br}Don't tell me you went easy on me!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E31E2",
@@ -898,10 +898,10 @@
     4381
    ],
    "jp": "い　いや　ほら{br}オレ　ウエットコース初めてだろ{br}だから様子を見たっていうか・・・{next}{end}",
-   "en": "",
+   "en": "N-no, see... It's my first{br}time on a wet course, right?{br}So I was just feeling it out...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3214",
@@ -909,10 +909,10 @@
     4382
    ],
    "jp": "・・・ならいいんだけど{next}{end}",
-   "en": "",
+   "en": "...If you say so.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3223",
@@ -920,10 +920,10 @@
     4383
    ],
    "jp": "・・・・ん!?{next}おい　お前{br}ちょっと車　見せろ!{next}{end}",
-   "en": "",
+   "en": "....Huh?!{next}Hey, you.{br}Let me see your car!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3244",
@@ -931,10 +931,10 @@
     4384
    ],
    "jp": "お前　バカじゃないの?{br}この車ドライ用だろ{br}そんなんで勝てるわけないじゃないかよ{next}あーあ　こんなタイヤはいちゃって・・・{br}これじゃあ　いいタイム出ないはずだよ{next}{end}",
-   "en": "",
+   "en": "Are you an idiot? This car's set up{br}for dry! You can't win with that!{next}Geez, look at these tires...{br}No wonder your times stink.{next}{end}",
    "max": 92,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E32A0",
@@ -942,10 +942,10 @@
     4385
    ],
    "jp": "おい　そりゃあ　どういうことだ!?{br}なんで　いいタイムが出ないんだよ{next}{end}",
-   "en": "",
+   "en": "Hey, what's that supposed to mean?!{br}Why would my times stink?{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E32C8",
@@ -953,10 +953,10 @@
     4386
    ],
    "jp": "お前それ　マジで言ってんのか?{next}{end}",
-   "en": "",
+   "en": "Are you serious?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E32DD",
@@ -964,10 +964,10 @@
     4387
    ],
    "jp": "しょうがねえなあ・・・{next}いいか　ゼロヨンってのはな{br}いかに路面にパワーを多く{br}伝えるかなんだよ{next}いくらエンジンにパワーがあっても{br}それが路面に伝わらなくちゃ{br}しょうがないだろ{next}{end}",
-   "en": "",
+   "en": "Oh, brother...{next}Listen. Zero-Yon is all about{br}how much power you can put{br}down to the road.{next}No matter how much power your{br}engine makes, it's useless if{br}it doesn't reach the road.{next}{end}",
    "max": 104,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3345",
@@ -975,10 +975,10 @@
     4388
    ],
    "jp": "そりゃそうだ{br}だから　グリップのいい{br}スリックタイヤをはくんだろ{next}{end}",
-   "en": "",
+   "en": "Well, sure.{br}That's why you run slicks,{br}for the grip.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E336B",
@@ -986,10 +986,10 @@
     4389
    ],
    "jp": "スリックタイヤのグリップがいいのは{br}ドライの路面だけだ{next}ウエットの路面にはレインタイヤを{br}はかなくちゃダメなんだよ{next}{end}",
-   "en": "",
+   "en": "Slicks only grip on a dry road.{next}On a wet road you've gotta{br}run rain tires.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E33AF",
@@ -997,10 +997,10 @@
     4390
    ],
    "jp": "レインタイヤって?{next}{end}",
-   "en": "",
+   "en": "Rain tires?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E33BC",
@@ -1008,10 +1008,10 @@
     4391
    ],
    "jp": "ぬれた路面で一番のグリップ力を{br}発揮するタイヤだよ{next}こんなことレースやってる奴なら{br}誰でも知ってるよ{next}あーあ　お前に負けてゼロヨンやめたのが{br}バカらしくなってきたな・・・{next}{end}",
-   "en": "",
+   "en": "Tires that get the best grip{br}on a wet surface.{next}Anybody who races knows that.{next}Geez. It makes me feel dumb{br}for quitting Zero-Yon after{br}losing to you...{next}{end}",
    "max": 106,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3426",
@@ -1019,10 +1019,10 @@
     4392
    ],
    "jp": "そうか　そんなのがあったのか・・・{next}{end}",
-   "en": "",
+   "en": "Huh. So there's such a thing...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E343B",
@@ -1030,10 +1030,10 @@
     4393
    ],
    "jp": "それだけじゃないぞ{next}ウエットコースは{br}路面のグリップ力が小さいから{br}きめ細やかなギアチェンジが必要なんだ{next}なるべくホイルスピンさせないように{br}細心の注意を払ってやらないと{br}いいタイムは期待できないぞ{next}チューンだって　ドライと同じじゃダメだ{br}パワーの出方がフラットじゃないと{br}ウエットコースじゃ　使いものにならない{next}{end}",
-   "en": "",
+   "en": "And that's not all.{next}A wet course has less grip, so you{br}need really careful gear changes.{next}If you don't watch out to keep{br}wheelspin to a minimum, you can{br}forget about good times.{next}And you can't tune it the same{br}as for dry, either. If the power{br}isn't flat, it's useless on wet.{next}{end}",
    "max": 187,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E34F6",
@@ -1041,10 +1041,10 @@
     4394
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3504",
@@ -1052,10 +1052,10 @@
     4395
    ],
    "jp": "そうか!　わかったぞ!!{br}だからオレ　あのとき勝てなかったんだ!{next}{end}",
-   "en": "",
+   "en": "That's it! Now I get it!!{br}That's why I couldn't win that time!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E352A",
@@ -1063,10 +1063,10 @@
     4396
    ],
    "jp": "なんだ?　どうした?{next}{end}",
-   "en": "",
+   "en": "What? What's up?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3538",
@@ -1074,10 +1074,10 @@
     4397
    ],
    "jp": "いや　いいんだ{br}そうとわかりゃあ　話は早い{br}さっそく　チューンしに行こう{next}{end}",
-   "en": "",
+   "en": "Never mind.{br}Now that I know, it's simple.{br}Time to go get tuned!{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3565",
@@ -1085,10 +1085,10 @@
     4398
    ],
    "jp": "やったぜ!{next}{end}",
-   "en": "",
+   "en": "All right!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E356E",
@@ -1096,10 +1096,10 @@
     4399
    ],
    "jp": "負けた　負けた{br}さすがだよ{br}そのタイムはオレには出せねえ{next}{end}",
-   "en": "",
+   "en": "You got me, you got me.{br}That's you, all right.{br}I can't run a time like that.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

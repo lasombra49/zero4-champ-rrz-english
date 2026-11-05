@@ -7,10 +7,10 @@
     4400
    ],
    "jp": "おまえだって　大したもんだよ{br}ゼロヨンやめたってのによ{next}もう一回始めたらどうだ{br}結構いい線いくぜ{next}{end}",
-   "en": "",
+   "en": "You're not so bad yourself, for{br}a guy who quit Zero-Yon.{next}Why not get back into it?{br}You'd do pretty well.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E35D1",
@@ -18,10 +18,10 @@
     4401
    ],
    "jp": "やめてくれよ{br}お前がいる限り{br}チャンプにはなれないじゃないか{next}{end}",
-   "en": "",
+   "en": "Forget it.{br}As long as you're around,{br}I'll never be the Champ.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E35F7",
@@ -29,10 +29,10 @@
     4402
    ],
    "jp": "まあな{next}{end}",
-   "en": "",
+   "en": "Guess not.{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E35FE",
@@ -40,10 +40,10 @@
     4403
    ],
    "jp": "ちえっ　偉そうに{next}{end}",
-   "en": "",
+   "en": "Tch. Big shot.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E360B",
@@ -51,10 +51,10 @@
     4404
    ],
    "jp": "それはそうと{br}明日から　このウエットコースは{br}レースのない日に限って{next}一般に自由に使用してもらうことに{br}なったんだ{br}お前も走りたくなったら来いよ{next}{end}",
-   "en": "",
+   "en": "Anyway. Starting tomorrow,{br}on days with no races,{next}the wet course will be open{br}for anyone to use.{br}Come by if you feel like a run.{next}{end}",
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3669",
@@ -62,10 +62,10 @@
     4405
    ],
    "jp": "そうか{br}ぬけがけも今日で{br}終わりってことだな{next}{end}",
-   "en": "",
+   "en": "I see. So my head start{br}ends today.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3688",
@@ -73,10 +73,10 @@
     4406
    ],
    "jp": "あっ　それから　今度ウエットコースの{br}完成祝賀会があるんだけど{br}お前どうする{next}{end}",
-   "en": "",
+   "en": "Oh, and there's a party for{br}the wet course opening soon.{br}You coming?{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E36BC",
@@ -84,10 +84,10 @@
     4407
    ],
    "jp": "オレはパス{br}どうせ　スーツかなんか{br}着てかなくちゃなんないんだろ{next}{end}",
-   "en": "",
+   "en": "I'll pass. I'd probably have{br}to wear a suit or something.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E36E3",
@@ -95,10 +95,10 @@
     4408
    ],
    "jp": "そう言うと思ったよ{br}本来なら　ランキングのトップ10には{br}来てもらいたかったんだが・・・{next}仕方ないな{br}適当な理由つけて{br}欠席にしとくよ{next}{end}",
-   "en": "",
+   "en": "I figured you'd say that. Really,{br}we wanted the whole top 10{br}to be there...{next}Oh, well. I'll make up{br}some excuse for you.{next}{end}",
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E373C",
@@ -106,10 +106,10 @@
     4409
    ],
    "jp": "わるいな{next}{end}",
-   "en": "",
+   "en": "Sorry about that.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3744",
@@ -117,10 +117,10 @@
     4410
    ],
    "jp": "気にするなよ{br}また　連絡するから{next}{end}",
-   "en": "",
+   "en": "Don't worry about it.{br}I'll be in touch.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E375C",
@@ -128,10 +128,10 @@
     4411
    ],
    "jp": "ああ　じゃあな{next}{end}",
-   "en": "",
+   "en": "Yeah. See ya.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3767",
@@ -139,10 +139,10 @@
     4412
    ],
    "jp": "ウエットコースは自由に{br}使用できるって　言ってたな{next}行ってみるか{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "He said anybody can use{br}the wet course now.{next}Wanna check it out?{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E37A5",
@@ -150,10 +150,10 @@
     4413
    ],
    "jp": "はい　赤沢です{next}{end}",
-   "en": "",
+   "en": "Hello, Akazawa here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E37B2",
@@ -161,10 +161,10 @@
     4414
    ],
    "jp": "オレだ　大輔だ{next}{end}",
-   "en": "",
+   "en": "It's me. Daisuke.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E37BF",
@@ -172,10 +172,10 @@
     4415
    ],
    "jp": "おお　どうした?{next}{end}",
-   "en": "",
+   "en": "Oh, hey. What's up?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E37CB",
@@ -183,10 +183,10 @@
     4416
    ],
    "jp": "昨日　例の祝賀会があったんだ{next}{end}",
-   "en": "",
+   "en": "We had that party yesterday.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E37E3",
@@ -194,10 +194,10 @@
     4417
    ],
    "jp": "どうだった?{br}盛り上がったかい{next}{end}",
-   "en": "",
+   "en": "How'd it go?{br}Was it a blast?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E37F9",
@@ -205,10 +205,10 @@
     4418
    ],
    "jp": "ああ　盛り上がるには{br}盛り上がったんだが・・・{next}{end}",
-   "en": "",
+   "en": "Well, it was a blast,{br}all right, but...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3819",
@@ -216,10 +216,10 @@
     4419
    ],
    "jp": "何だよ　はっきりしねえな{next}{end}",
-   "en": "",
+   "en": "What? Spit it out.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E382A",
@@ -227,10 +227,10 @@
     4420
    ],
    "jp": "昨日のプログラムの1つに{br}チャンプのウエットコース模範走行が{br}あったんだ{next}{end}",
-   "en": "",
+   "en": "One of yesterday's events was{br}an exhibition run on the wet{br}course by the Champ.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E385A",
@@ -238,10 +238,10 @@
     4421
    ],
    "jp": "それで{br}速かったのか?{next}{end}",
-   "en": "",
+   "en": "And?{br}Was he fast?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E386B",
@@ -249,10 +249,10 @@
     4422
    ],
    "jp": "速いなんてもんじゃない{br}お前の出したベストタイムを{br}3秒近く　縮めちまった{next}{end}",
-   "en": "",
+   "en": "Fast doesn't begin to cover it.{br}He beat your best time by{br}almost 3 seconds.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E389C",
@@ -260,10 +260,10 @@
     4423
    ],
    "jp": "何?　3秒だあ{br}計り間違いじゃないのか?{next}{end}",
-   "en": "",
+   "en": "What? 3 seconds?{br}Didn't somebody misread the clock?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E38BA",
@@ -271,10 +271,10 @@
     4424
    ],
    "jp": "オレも最初は　そう思ったさ{br}でも　計測した3人ともが{br}同じタイムだったんだ{next}{end}",
-   "en": "",
+   "en": "That's what I thought at first.{br}But all three timers got{br}the same time.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E38EC",
@@ -282,10 +282,10 @@
     4425
    ],
    "jp": "そ　そんな・・・{br}3秒なんて　縮められっこねえ{next}{end}",
-   "en": "",
+   "en": "N-no way...{br}Nobody can cut 3 seconds.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E390A",
@@ -293,10 +293,10 @@
     4426
    ],
    "jp": "チャンプは　すごいよ{br}あの人がアメリカに行って{br}全米No.1になったことはしってるよな{next}{end}",
-   "en": "",
+   "en": "The Champ is amazing. You know{br}he went to America and became{br}No. 1 in the States, right?{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E393F",
@@ -304,10 +304,10 @@
     4427
    ],
    "jp": "ああ　昔　おまえに聞いた{next}{end}",
-   "en": "",
+   "en": "Yeah. You told me a while back.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3951",
@@ -315,10 +315,10 @@
     4428
    ],
    "jp": "そのときにチャンプは{br}ドライ　ウエット　アイスの全てで{br}No.1　つまりチャンプになってたんだ{next}{end}",
-   "en": "",
+   "en": "Back then, the Champ was No. 1{br}on dry, wet and ice. Champ on{br}all three.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3987",
@@ -326,10 +326,10 @@
     4429
    ],
    "jp": "それじゃあ　完全制覇って訳か{next}{end}",
-   "en": "",
+   "en": "So he swept them all.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E399E",
@@ -337,10 +337,10 @@
     4430
    ],
    "jp": "ああ{br}しかも　そのとき決勝で{br}戦った相手は{next}アメリカ史上最強のチャンプと{br}いわれていた男だったんだ{next}{end}",
-   "en": "",
+   "en": "Yeah. And the guy he beat{br}in the finals back then{next}was called the greatest Champ{br}in American history.{next}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E39E1",
@@ -348,10 +348,10 @@
     4431
    ],
    "jp": "メチャメチャ　すげーじゃねーか{next}{end}",
-   "en": "",
+   "en": "That's freakin' incredible!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E39F4",
@@ -359,10 +359,10 @@
     4432
    ],
    "jp": "チャンプは　間違いなく世界一だ{br}いくらお前でも{br}チャンプに勝つのは無理かもしれない{next}{end}",
-   "en": "",
+   "en": "The Champ is the best in the world,{br}no question. Even you might not{br}be able to beat him.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3A2C",
@@ -370,10 +370,10 @@
     4433
    ],
    "jp": "そんなことねえよ{br}オレにだって　あと3秒くらい{br}縮められるぜ!{next}{end}",
-   "en": "",
+   "en": "No way!{br}I can cut 3 seconds,{br}no problem!{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3A53",
@@ -381,10 +381,10 @@
     4434
    ],
    "jp": "だといいけど・・・{next}{end}",
-   "en": "",
+   "en": "I hope so...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3A60",
@@ -392,10 +392,10 @@
     4435
    ],
    "jp": "よし　わかった{br}このオレが　ドライ　ウエット　アイス{br}全部まとめてブチ抜いてやる!{next}ウエットとアイスでも優勝して{br}チャンプに挑戦してやるぜ!!{next}{end}",
-   "en": "",
+   "en": "Okay, I get it. I'll blow 'em all{br}away, dry, wet and ice!{next}I'll win the wet and ice races too,{br}and then I'll take on the Champ!!{next}{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3AB6",
@@ -403,10 +403,10 @@
     4436
    ],
    "jp": "そうか　がんばれよ{br}それから・・・{next}{end}",
-   "en": "",
+   "en": "Okay, good luck.{br}And one more thing...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3ACC",
@@ -414,10 +414,10 @@
     4437
    ],
    "jp": "まだ何かあるのか?{next}{end}",
-   "en": "",
+   "en": "There's more?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3ADA",
@@ -425,10 +425,10 @@
     4438
    ],
    "jp": "今日ウエットコースの予選があったんだ{br}お前はシード選手だから{br}出る必要はないけど・・・{next}{end}",
-   "en": "",
+   "en": "The wet-course qualifiers were{br}today. You're seeded, so you{br}didn't have to race, but...{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3B15",

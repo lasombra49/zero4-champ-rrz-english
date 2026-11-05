@@ -18,10 +18,10 @@
     501
    ],
    "jp": "ああ　ついに完成したぜ{br}といっても　ウエットコースだけだけどな{next}で?　例の件　大丈夫なんだろ{next}{end}",
-   "en": "",
+   "en": "Yep, it's finally done.{br}Only the wet course, though.{next}So? We're still on for{br}what we talked about, right?{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2DDB",
@@ -29,10 +29,10 @@
     502
    ],
    "jp": "テストドライバーの話か{next}{end}",
-   "en": "",
+   "en": "The test driver thing?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2DEB",
@@ -40,10 +40,10 @@
     503
    ],
    "jp": "ああ{br}先に練習しとけば{br}本チャンじゃ　かなり有利だぜ{next}まあ　お前の実力だったら{br}いきなりウエットコースの{br}チャンプになるだろうな{next}{end}",
-   "en": "",
+   "en": "Yeah. Get some practice in first,{br}and you'll have a real edge{br}in the actual races.{next}With your skills, you'll probably{br}be the wet-course Champ{br}right out of the gate.{next}{end}",
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2E3D",
@@ -51,10 +51,10 @@
     504
    ],
    "jp": "チャ　チャンプにか!{next}{end}",
-   "en": "",
+   "en": "Ch-Champ?!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2E4B",
@@ -62,10 +62,10 @@
     505
    ],
    "jp": "だって　他に相手になる奴は{br}いないだろ{next}{end}",
-   "en": "",
+   "en": "Well, who else is gonna{br}give you any competition?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2E67",
@@ -73,10 +73,10 @@
     506
    ],
    "jp": "チャンプ・・・{br}なんて素敵な響きだ・・・{next}{end}",
-   "en": "",
+   "en": "Champ...{br}What a beautiful word...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2E83",
@@ -84,10 +84,10 @@
     507
    ],
    "jp": "引き受けてくれるな{br}じゃあ明日以降　好きなときに{br}サーキットに来てくれ{next}オレは毎日行ってるから{br}いつでも構わない{next}じゃあな　頼んだぞ{next}{end}",
-   "en": "",
+   "en": "So you'll do it. Then come by{br}the circuit any time from{br}tomorrow on.{next}I'm there every day,{br}so any time's fine.{next}See you. I'm counting on you.{next}{end}",
    "max": 88,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7E8C",
