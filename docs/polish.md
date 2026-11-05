@@ -128,3 +128,8 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0F32F6 - "Calm down?! Come on, man!" (optional)
 - [ ] 0F3130 - "I'll let you hear something nice!"
 - [ ] 0F2AE4 - "Like I'd ever do what you say, jerk!" (optional)
+
+## RPG (batch review 2026-11-05)
+- [ ] 0C1464 - Sayuri's voice from afar: old-timer flavour ("...in the demon world, lad.")
+- [ ] 0C1893 - "Delete {sub58}? Are you sure?" if it fits
+- [ ] 0C17BF - 失神 label "Down" vs "KO" (optional)
