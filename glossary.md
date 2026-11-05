@@ -127,6 +127,9 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | ブリトラ | Vritra | boss yoma | |
 | 秘石商 / ストーンマスター | the gem dealer / Stone Master | | |
 | ヤス | Yasu | as RR; hero of the ギャンブルの鬼 minigame | |
+| 速水保 / 保 | Tamotsu Hayami / Tamotsu | mini story "The Cornering Wizard" | |
+| 中島サトシ / 監督 | Satoshi Nakajima / Boss | his F3000 manager | |
+| ティエリー | Thierry | F1 team | |
 
 ### Places and organisations
 | JP | EN | notes |
