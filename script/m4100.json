@@ -282,10 +282,10 @@
     4125
    ],
    "jp": "「おやすみなさ{dashL}{dashR}い」{page}{end}",
-   "en": "",
+   "en": "\"Nighty-niiight.\"{page}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5E9C",
@@ -293,10 +293,10 @@
     4126
    ],
    "jp": "やったね　トモちゃん　1等賞!{br24}あれあれ?　みんなどうしたの　もしかしてバレちゃった?{wait}{br24}{end}",
-   "en": "",
+   "en": "Yay, Tomo-chan, first place!{br}Huh? What's wrong, everybody? Don't tell me I got caught?{wait}{br24}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5ED0",
@@ -304,10 +304,10 @@
     4127
    ],
    "jp": "ハハハ　まあいいじゃない{br24}今日は自習よ　かたいこと言いっこなし{page}この車?　いいでしょ　セリ坊っていうの{br24}トモちゃんの　お兄ちゃんのなんだけど{br24}ちょっと借りちゃった{page}セリ坊　よかったね　みんなが君のことほめてるよ{br24}カッコいいってさ{br24}トモちゃんは　かわいいと思うんだけどなあ{page}3時間目は国語　4時間目は社会{br24}あっという間に　今日の授業はおしまい{br24}だって土曜日なんだもん{page}さてセリ坊クン　おまっとさん{br24}いい子で待っててくれたかな?{br24}今からいいところに連れてってあげるね{page}ほんとは　より道しちゃいけないんだけど{br24}今日のトモちゃんは　ちょっぴり大胆{wait}{br24}「お母さん　ごめんなさい{br24}　今日はトモちゃん　悪い子です」{page}目的地は　家の近くのショッピングモール{br24}新しいお店が　できたんだ{page}帰り道でも　峠は1番{br24}こりゃ　ほんとにF1レーサーになるかも{wait}{br24}また後ろには　こわい顔のおじさんがいるけど{br24}トモちゃんには関係ないわ　シカトシカト{page}{end}",
-   "en": "",
+   "en": "Hahaha, oh, who cares? It's study hall today. No being stuffy.{page}This car? Cute, huh? It's called Seri-bo. It's Tomo-chan's big brother's, but I borrowed it a little.{page}Seri-bo, isn't that great? Everybody's praising you. They say you're cool. Tomo-chan thinks you're cute, though.{page}Third period is Japanese, fourth is social studies. School's over in no time. 'Cause it's Saturday!{page}Now, Mister Seri-bo, sorry to keep you waiting. Were you a good boy? Now I'll take you someplace nice.{page}I'm really not supposed to stop anywhere on the way home, but today Tomo-chan's a teeny bit daring.{wait}{br}\"Sorry, Mom. Today Tomo-chan is a bad girl.\"{page}Where to? The shopping mall near home. A new shop just opened there.{page}On the way back, first through the pass again. I might really become an F1 racer.{wait}{br}That scary-faced man is behind me again, but that's got nothing to do with Tomo-chan. Ignore, ignore.{page}{end}",
    "max": 496,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D60C0",
@@ -315,10 +315,10 @@
     4128
    ],
    "jp": "やっと　お店に到着{dashL}{dashR}っ!{br24}セリ坊　ちょっと待っててね{wait}{br24}トモちゃんの大好物の　うなぎクレープを買ってっと{br24}これ　ここにしか売ってないのよね{br24}どうしてかしら?　こんなにおいしいのに{page}「キャイ{dashL}{dashR}ン　このヘビさん　かわい{dashL}{dashR}ん」{br24}「わ{dashL}{dashR}っ　このクモさんも!」{wait}{br24}おうちの近くに　こんなステキなお店ができたなんて{br24}トモちゃん　ハッピー!{wait}{br24}{end}",
-   "en": "",
+   "en": "Finally, the shop!{br}Seri-bo, wait here a sec.{wait}{br}I'll buy Tomo-chan's favorite, an eel crepe. They only sell these here. How come? They're sooo yummy.{page}\"Eeek, this snakey is sooo cuuute!\"{br}\"Wooow, and this spidey too!\"{wait}{br}Such a wonderful shop opened right near my house! Tomo-chan's so happy!{wait}{br24}{end}",
    "max": 195,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6183",
@@ -326,10 +326,10 @@
     4129
    ],
    "jp": "いろいろ見ているうちに　もう6時になっちゃった{page}{end}",
-   "en": "",
+   "en": "While I was looking around, it got to be six o'clock.{page}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D61A0",
@@ -337,10 +337,10 @@
     4130
    ],
    "jp": "「あっ　イヤ{dashL}{dashR}ン{br24}　急に　おシッコしたくなっちゃった{dashL}{dashR}っ!!」{br24}トモちゃん　ピ{dashL}{dashR}ンチ{wait}{br24}「アッア{dashL}{dashR}ン{br24}　もれちゃう{dashL}{dashR}っ」{page}ここから　おうちまで約400m　幸いまっすぐよ{br24}「よーし　こうなったら!」{page}{end}",
-   "en": "",
+   "en": "\"Oh, nooo!{br}All of a sudden I really have to pee!\"{br}Tomo-chan's in a pinch!{wait}{br}\"Oh nooo, I can't hold it!\"{page}It's about 400 meters from here to home, and luckily it's a straight line.{br}\"Okay, here goes!\"{page}{end}",
    "max": 117,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6215",
@@ -348,10 +348,10 @@
     4131
    ],
    "jp": "「やった{dashL}{dashM}{dashR}っ!　トモちゃんが1番よ!」{br24}目標タイムには　1歩およばなかったけど{br24}クラスの中では　ダントツよ{page}{end}",
-   "en": "",
+   "en": "\"I did it! Tomo-chan's number one!\"{br}I just missed the target time, but I'm way ahead of everyone in class.{page}{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6257",
@@ -359,10 +359,10 @@
     4132
    ],
    "jp": "あ　あれ　どうしたの先生　こわい顔して{br24}みんなもどうしたのよ{wait}{br24}ずるいって?　どうして?{br24}もしかして　バレちゃった?{page}ヘヘヘッ　トモちゃん　バレリンコ{br24}こういうときには　いつもの手{wait}{br24}「イタタタタ　トモちゃん　おなかいたーいっ!」{page}という訳で保健室{br24}トモちゃんヤレヤレ{wait}{br24}今日は　みんなにヒンシュクを買っちゃったけど{br24}明日になれば　誰も覚えてないわ{wait}{br24}トモちゃん　この学校のそんなところが　だ{dashL}{dashR}い好き{page}今日は　いろんなことがあって　トモちゃん疲れちゃった{br24}お昼まで　ひと眠りしちゃいましょ{page}{end}",
-   "en": "",
+   "en": "Wh-what's wrong, sir? Why the scary face? And what's wrong with everybody?{wait}{br}Cheating? How come? Don't tell me I got caught?{page}Hee hee, Tomo-chan got busted. Time for the usual trick.{wait}{br}\"Ow ow ow! Tomo-chan's tummy hurts!\"{page}And so, off to the nurse's office. Phew, Tomo-chan.{wait}{br}Everybody's mad at me today, but by tomorrow nobody'll remember.{wait}{br}That's what Tomo-chan loooves about this school.{page}So much happened today, Tomo-chan's all tired out. I'll take a little nap till lunch.{page}{end}",
    "max": 289,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6378",
@@ -370,10 +370,10 @@
     4133
    ],
    "jp": "「おやすみなさ{dashL}{dashR}い」{page}{end}",
-   "en": "",
+   "en": "\"Nighty-niiight.\"{page}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6387",
@@ -381,10 +381,10 @@
     4134
    ],
    "jp": "「ふ{dashL}{dashM}{dashR}っ　間に合った」{br24}トモちゃん　スッキリ{wait}{br24}「お母さん　ただいま{dashL}{dashR}っ!」{page}{end}",
-   "en": "",
+   "en": "\"Phew, made it.\"{br}Tomo-chan feels much better.{wait}{br}\"Mom, I'm hooome!\"{page}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D63BA",
@@ -392,10 +392,10 @@
     4135
    ],
    "jp": "あっ　今日の晩ごはんは{br24}トモちゃんの大好きな　ハンバーグ{wait}{br24}もうトモちゃん　しあわせ{br24}「いっただきま{dashL}{dashR}す!」{page}おなかもいっぱいになったことだし　あとはもう寝るだけね{br24}今日もいろいろあったけど　ステキなステキな1日でした{wait}{br24}電気を消してっと{wait}{br24}{end}",
-   "en": "",
+   "en": "Oh, tonight's dinner is Tomo-chan's favorite, hamburger steak!{wait}{br}Tomo-chan's sooo happy.{br}\"Let's eat!\"{page}My tummy's full, so all that's left is bed. Lots happened today, too, but it was a lovely, lovely day.{wait}{br}Lights out...{wait}{br24}{end}",
    "max": 146,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D644C",
@@ -403,10 +403,10 @@
     4136
    ],
    "jp": "ふう　トモちゃん　おめめ　つぶつぶ{page}{end}",
-   "en": "",
+   "en": "Phew. Tomo-chan's eyes are getting heavy...{page}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6461",
