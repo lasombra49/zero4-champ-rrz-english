@@ -111,3 +111,7 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0F0BA2 - "That shouldn't be the case..."
 - [ ] 0F0C2A - "Do you want to make my father the villain that badly?!"
 - [ ] 0F078E - Reiko: "..........You're right."
+- [ ] 0F2634 - さっそく: "I've got a favor to ask you right off."
+- [ ] 0F2665 - "a racer named Shirai, ranked fourth, is entered."
+- [ ] 0F25ED - "There it is."
+- [ ] 0F24FD - "So you don't want to leave evidence..." (optional)
