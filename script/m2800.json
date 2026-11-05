@@ -876,10 +876,10 @@
     2880
    ],
    "jp": "それは　私が西伊豆に旅行へ行った帰りのことです{wait}{br24}私には家族がいないので　新しく買った車の{br24}慣らし運転をかねて{br24}1人気ままに　温泉めぐりをしていました{page}その日は　3つの温泉をハシゴし　夜も更けていました{wait}{br24}西伊豆バイパスに入ると　それまでの曲がりくねった{br24}道に比べ　舗装は新しくなり　コーナーも少なく{br24}快適に走れるようになりました{wait}{br24}しばらくして　船原トンネルに近づいたとき{br24}前方に白いものが見えました{page}それは　私の走っている車線の延長線上を{br24}ゆらゆらと　動いていました{wait}{br24}私は不審に思い　スピードをゆるめると{br24}目を凝らし　白い物体を見つめました{wait}{br24}女の人のようです{page}私は　徐行に近い状態で{br24}彼女の横を　通り抜けようとしました{br24}他に車は1台もいません{wait}{br24}彼女は　泣いているように見えました{br24}私は　放っておく訳にもいかず{br24}車を停めると　彼女に話しかけました{wait}{br24}「どうしました?」{page}彼女の顔は　長い髪でかくれ　表情は見えません{br24}しかし　まだ若いということは　わかります{wait}{br24}「何かお困りですか　お嬢さん」{wait}{br24}彼女は　私が中年を過ぎた年齢だということに{br24}気付いたのか　少し安心したようでした{page}「お宅までお送りしましょう　さあ　お乗りなさい」{wait}{br24}と言うと　彼女は　済まなそうにうなずき{br24}後ろのドアを開け　助手席の後ろに座りました{page}私が　車を発進させようとすると{br24}{end}",
-   "en": "",
+   "en": "It happened on my way home from a trip to West Izu.{wait}{br}Having no family, I had been touring the hot springs on my own, breaking in my new car as I went.{page}That day I had hopped between three hot springs, and the night was late.{wait}{br}Once on the West Izu Bypass, the paving was newer than the winding roads before, with fewer corners, and the driving was pleasant.{wait}{br}After a while, as I neared the Funabara Tunnel, I saw something white ahead.{page}It was drifting along, right in line with my lane.{wait}{br}Suspicious, I slowed and peered hard at the white shape.{wait}{br}It seemed to be a woman.{page}Barely crawling, I tried to pass beside her. There wasn't another car in sight.{wait}{br}She seemed to be crying. I could not just leave her, so I stopped the car and spoke to her.{wait}{br}\"What's wrong?\"{page}Her face was hidden by long hair, and I couldn't see her expression. But I could tell she was young.{wait}{br}\"Are you in some trouble, miss?\"{wait}{br}Perhaps noticing I was well past middle age, she seemed a little relieved.{page}\"Let me take you home. Come, get in.\"{wait}{br}At that, she nodded apologetically, opened the back door, and sat behind the passenger seat.{page}As I went to pull away,{br24}{end}",
    "max": 756,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2B7B",
@@ -887,10 +887,10 @@
     2881
    ],
    "jp": "後方から　数台の車の爆音が聞こえてきました{br24}ヘッドランプが近づいて来ます{wait}{br24}私は　変なことに巻き込まれたくなかったので{br24}とりあえず　逃げることにしました{page}{end}",
-   "en": "",
+   "en": "I heard the roar of several cars from behind. Headlights were coming closer.{wait}{br}Not wanting to get mixed up in anything strange, I decided to get away for now.{page}{end}",
    "max": 99,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2BDE",
@@ -898,10 +898,10 @@
     2882
    ],
    "jp": "私の車は　その車をふり切り{br24}船原トンネルに入っていきました{wait}{br24}そこで初めて　私はリアシートの女性に{br24}話しかけたのです{wait}{br24}「こっちの方向で　いいんですか?」{br24}リアシートの女性は　小さくうなずきました{page}「さっきの車　知り合いですか?」{br24}彼女は　それについては　何も答えませんでした{wait}{br24}私は　言いたくないこともあるのだろうと思い{br24}「道だけは　教えてくださいね」という言葉を最後に{br24}何も　しゃべらないことにしました{page}バックミラーを動かし{br24}彼女の顔が映らないように　調整すると{br24}だまって　運転に集中しました{page}{end}",
-   "en": "",
+   "en": "My car shook them off and entered the Funabara Tunnel.{wait}{br}Only then did I speak to the woman in the back seat.{wait}{br}\"Is this the right way?\"{br}The woman in the back seat gave a small nod.{page}\"Those cars back there, do you know them?\"{br}She said nothing to that.{wait}{br}Thinking there are things one would rather not say, I made \"Just tell me the way\" my last words and decided to keep quiet.{page}I moved the rearview mirror so her face wouldn't show in it, and silently concentrated on driving.{page}{end}",
    "max": 313,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2D17",
@@ -909,10 +909,10 @@
     2883
    ],
    "jp": "そのうち　雨が降りだし{br24}私は　ワイパーのスイッチを入れました{wait}{br24}料金所で　お金を払うと　彼女は突然{br24}「急いで」と　か細い声で言ったのです{wait}{br24}彼女が口にした　初めての言葉でした{br24}彼女の声は　か細いながらも危機せまるものがあり{br24}私は　だまって従うことにしました{page}{end}",
-   "en": "",
+   "en": "Before long, it began to rain, and I switched on the wipers.{wait}{br}When I paid at the tollgate, she suddenly said in a thin voice, \"Hurry.\"{wait}{br}They were the first words she'd spoken. Thin as her voice was, there was urgency in it, and I silently did as she said.{page}{end}",
    "max": 171,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2DC2",
@@ -920,10 +920,10 @@
     2884
    ],
    "jp": "その車は　私の前に出てブレーキをかけました{wait}{br24}私が　あわてて急ブレーキをかけると{br24}数台の車が　私の車の回りを　とり囲みました{wait}{br24}男が数人　車を降り　私の方へ歩いてきます{br24}私は　すばやくドアをロックしました{wait}{br24}すると　驚いたことに　リアシートに乗っていた女が{br24}ロックを解除し　男を車内に導いたのです{page}「じいさん　金めぐんでくんねえかなあ」{br24}男はドアを開け　車内をのぞき込んで言いました{wait}{br24}女は　さっきの表情とは裏腹に{br24}すごみをきかせています　そして{br24}「おとなしく　出すもん出せば{br24}　痛い思いしなくて済むんだよお」{br24}そう言って　眉間にしわを寄せました　グルだったのです{page}私は何も言わずに　ポケットの財布を渡しました{wait}{br24}男は　財布の中から　お札だけを抜き取ると{br24}残りをリアシートの上に投げ　ドアを閉めました{wait}{br24}彼らの車が　Uターンをして戻って行くのを見送ると{br24}私は　深いため息をつきました{wait}{br24}そして　半分雲のかかった{br24}青白い月を仰ぎ見るのでした{page}{end}",
-   "en": "",
+   "en": "The car pulled in front of me and braked.{wait}{br}When I hastily slammed on the brakes, several cars surrounded mine.{wait}{br}Several men got out and walked toward me. I quickly locked the doors.{wait}{br}Then, to my astonishment, the woman in the back seat unlocked them and let one of the men in.{page}\"Gramps, how about sparing us some cash?\" the man said, opening the door and peering in.{wait}{br}The woman, nothing like before, glared at me menacingly.{br}\"Hand over the goods quietly, and you won't get hurt,\" she said, knitting her brows. She was in on it.{page}Without a word, I handed over the wallet from my pocket.{wait} The man took only the bills, tossed the rest onto the back seat, and shut the door.{wait} I watched their cars make a U-turn and leave, and let out a deep sigh.{wait} Then I gazed up at the pale moon, half hidden by clouds.{page}{end}",
    "max": 536,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2FDA",

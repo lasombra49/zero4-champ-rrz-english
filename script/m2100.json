@@ -458,10 +458,10 @@
     2141
    ],
    "jp": "「ひ　ひいいい{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}っ!!!!」{br24}{end}",
-   "en": "",
+   "en": "\"Eeeeyaaaaah!!!!\"{br24}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D241B",
@@ -469,10 +469,10 @@
     2142
    ],
    "jp": "オレは　たまらず絶叫した{wait}{br24}チケットを　ひったくるように取り　ギヤを1速に入れた{br24}黒猫は　もうそこまで近づいている{br24}「ぜ　絶対　逃げ切ってやる!!」{page}{end}",
-   "en": "",
+   "en": "I couldn't help screaming.{wait}{br}I snatched the ticket and threw it into first. The black cat was almost on me.{br}\"I-I'm getting away if it kills me!!\"{page}{end}",
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1F7B",
@@ -535,10 +535,10 @@
     2148
    ],
    "jp": "「どうだっ!!!」{br24}今のスタートは絶妙だった{br24}あの黒猫も　いくら何でも追いつけまい{wait}{br24}恐る恐る　バックミラーを見ると{br24}そこには　黒猫が子猫をくわえて{br24}ピッタリと　後ろに張りついているではないか{page}{end}",
-   "en": "",
+   "en": "\"How's that!!!\"{br}That was a perfect start. Even that black cat couldn't catch me now.{wait}{br}I looked fearfully in the rearview mirror, and there it was: the black cat, kitten in its mouth, glued to my tail.{page}{end}",
    "max": 122,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D24F3",
@@ -546,10 +546,10 @@
     2149
    ],
    "jp": "「うわあああ{dashL}{dashM}{dashR}っ!!!{br24}　助けてくれえええ{dashL}{dashM}{dashR}っ!!!!!」{wait}{br24}オレは半狂乱になり　アクセルをさらに踏みこもうとした{br24}その時　黒猫はウインカーをつけ　車線変更した{wait}{br24}宅配便の車だったのだ{page}「・・・・・・・・・・」{wait}{br24}オレは放心状態になった{br24}そして　笑いと　怒りがこみ上げてきた{wait}{br24}「ハハ・・・　ハハハハ・・・・・{br24}　ハァ{dashL}{dashM}{dashR}ッハッハッハ!!{br24}　バカ野郎　まぎらわしい車に乗ってんじゃねえよ!」{br24}オレは心の底から　ため息をついた{page}「そうだよな　そんな訳ねえよな」と思ったとき{br24}オレの視界に黄色いものが飛びこんできた{wait}{br24}「ペ　ペリカンだ!!」{page}{end}",
-   "en": "",
+   "en": "\"Aaaaaaagh!!! Somebody heeelp meee!!!!!\"{wait}{br}Half crazed, I tried to floor it even harder. Just then, the black cat put on its turn signal and changed lanes.{wait}{br}It was a delivery truck. The kind with a black cat and kitten painted on the back.{page}\"...........\"{wait}{br}I just sat there, stunned. Then laughter and anger came welling up.{wait}{br}\"Ha ha... Hahahaha..... Ahahahahaha!! You idiot, don't drive around in such a confusing truck!\"{br}I let out a sigh from the bottom of my heart.{page}\"Right, of course it couldn't be,\" I thought, and just then something yellow leapt into view.{wait}{br}\"A p-pelican!!\"{page}{end}",
    "max": 333,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2640",
@@ -557,10 +557,10 @@
     2150
    ],
    "jp": "「ミ　ミスった!」{br24}オレは加速に失敗した{br24}きっと黒猫は　もう追いついていることだろう{wait}{br24}恐る恐る　バックミラーを見る{br24}そこには　あの黒猫が黄色く目を光らせながら{br24}映っていた{page}{end}",
-   "en": "",
+   "en": "\"I b-blew it!\"{br}I botched the acceleration. The black cat must have caught up by now.{wait}{br}I looked fearfully in the rearview mirror. There was the black cat, its eyes glowing yellow.{page}{end}",
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D26B1",
@@ -568,10 +568,10 @@
     2151
    ],
    "jp": "「ギャアアアア{dashL}{dashM}{dashM}{dashM}{dashR}ッ!!!」{br24}オレは絶叫し　両手で顔をおおった{wait}{br24}時速100キロもの　猛スピードで{br24}そんな事をすれば　どうなるかはわかっている{wait}{br24}しかし　オレには　そうするしかなかった{br24}あの　追いかけてくる黒猫から逃れるには{br24}それしか無かったのだ{page}オレの車は　一直線にガードレールへと向かっていった{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Gyaaaaaaah!!!\"{br}I screamed and covered my face with both hands.{wait}{br}I knew what would happen if I did that at 100 km/h.{wait}{br}But I had no choice. It was the only way to escape that black cat chasing me.{page}My car headed straight for the guardrail.{wait}{br24}{end}",
    "max": 186,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D276B",
@@ -579,10 +579,10 @@
     2152
    ],
    "jp": "激しいクラクション!{wait}{br24}オレが我に返り　車をたて直すわきを{br24}一台のトラックが　追い越していく{wait}{br24}不思議なことに　黒猫はいなくなっていた{br24}オレは　ぼうぜんとしたまま　東京へと走って行った{page}あれから1年が過ぎようとしている{br24}あれは　一体何だったのだろう?{wait}{br24}なぜ黒猫は　急にいなくなったのだろう?{wait}{br24}あの時　オレは本当に黒猫をひいたのか?{wait}{br24}今となっては　全てが謎のままだ{wait}{br24}黒猫は　今でもオレの心の中に住み{br24}不気味な声で　なき続ける・・・{page}{end}",
-   "en": "",
+   "en": "A blaring horn!{wait}{br}As I came to my senses and straightened out, a truck passed me.{wait}{br}Strangely, the black cat was gone. In a daze, I drove on to Tokyo.{page}Almost a year has passed since then. What on earth was that?{wait}{br}Why did the black cat suddenly vanish?{wait}{br}Did I really run over a black cat that night?{wait}{br}It's all still a mystery.{wait}{br}The black cat still lives in my heart, crying on and on in an eerie voice...{page}{end}",
    "max": 284,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF687",
