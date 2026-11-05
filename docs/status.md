@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1 (recon). Script text done; graphics codecs done; graphics-text survey started (rows G1-G21 in
-  `docs/re/graphics.md`). Most rows still need their screen confirmed, which needs the phase-2 debug tool.
+- **Phase:** 1 (recon). Script text done; graphics codecs done; static graphics-text survey done (rows G1-G24 in
+  `docs/re/graphics.md`); each row's screen gets confirmed with the phase-2 debug tool. Next: RR-Z story research.
 - **Done:**
   - Repo seeded from the RR translation (commit 5cae514 there): glossary, style reference, decisions D1-D20,
     subagent types and briefs. RR's game-specific tools moved to `tools/rr/` (reference only).
