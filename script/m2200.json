@@ -7,10 +7,10 @@
     2200
    ],
    "jp": "大入り満員だな{br}今日こそは　このオレが{br}観客の拍手かっさいを受けてやるぜ{next}{end}",
-   "en": "",
+   "en": "A packed house. Today, I'm the{br}one who's gonna get the cheers{br}from this crowd!{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB3AE",
@@ -18,10 +18,10 @@
     2201
    ],
    "jp": "よお{next}{end}",
-   "en": "",
+   "en": "Hey.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB3B4",
@@ -29,10 +29,10 @@
     2202
    ],
    "jp": "大輔か・・・{next}{end}",
-   "en": "",
+   "en": "Daisuke...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB3C0",
@@ -40,10 +40,10 @@
     2203
    ],
    "jp": "見てくれ　オレの走りを{br}真のゼロヨンチャンプは誰か{br}この観客全員に　わからせてやるぜ!{next}{end}",
-   "en": "",
+   "en": "Watch me drive. I'll show this{br}whole crowd who the real{br}Zero-Yon Champ is!{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB3F9",
@@ -51,10 +51,10 @@
     2204
    ],
    "jp": "その意気だ{br}今日こそは　いけそうだな{next}{end}",
-   "en": "",
+   "en": "That's the spirit.{br}I think today's your day.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB414",
@@ -62,10 +62,10 @@
     2205
    ],
    "jp": "ああ　安心して見てていいぜ{next}{end}",
-   "en": "",
+   "en": "Yeah. Just sit back and enjoy it.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB428",
@@ -73,10 +73,10 @@
     2206
    ],
    "jp": "じゃあ　オレは観客席で応援してるぜ{next}{end}",
-   "en": "",
+   "en": "I'll be cheering in the stands.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB442",
@@ -84,10 +84,10 @@
     2207
    ],
    "jp": "最初はアイスコースか・・・{br}セッティングを　うまくやらなきゃな{next}{end}",
-   "en": "",
+   "en": "The ice course first...{br}I'd better get the setup right.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB468",
@@ -95,10 +95,10 @@
     2208
    ],
    "jp": "やった!　この調子だ{br}アイスさえ勝てれば　こっちのもんだ!{next}{end}",
-   "en": "",
+   "en": "Yes! Keep it up!{br}If I can win on ice, I've got it{br}in the bag!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB48D",
@@ -106,10 +106,10 @@
     2209
    ],
    "jp": "次は　ウエットコースだったな{br}セッティングやり直さなきゃ{next}{end}",
-   "en": "",
+   "en": "The wet course is next.{br}I need to redo the setup.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB4B0",
@@ -117,10 +117,10 @@
     2210
    ],
    "jp": "赤沢さん　2回戦を始めます{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa, the second race{br}is about to begin. Please take{br}your place at the starting line.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB4D7",
@@ -128,10 +128,10 @@
     2211
    ],
    "jp": "よし　次も頑張るぞ!{next}{end}",
-   "en": "",
+   "en": "Okay, let's win this one too!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB4E8",
@@ -139,10 +139,10 @@
     2212
    ],
    "jp": "いける!　いけるぞ!{br}あとは　ドライコースだけだ!!{next}{end}",
-   "en": "",
+   "en": "I can do it! I can do it!{br}All that's left is the dry course!!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB507",
@@ -150,10 +150,10 @@
     2213
    ],
    "jp": "セッティングさえミスらなきゃ勝てるぞ!{next}{end}",
-   "en": "",
+   "en": "As long as I don't blow the setup,{br}I can win!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB51F",
@@ -161,10 +161,10 @@
     2214
    ],
    "jp": "赤沢さん　最終戦を始めます{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa, the final race is{br}about to begin. Please take your{br}place at the starting line.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB547",
@@ -172,10 +172,10 @@
     2215
    ],
    "jp": "うっしゃ!!{br}最後の戦いだ!{br}いくぜ!!!{next}{end}",
-   "en": "",
+   "en": "All right!!{br}This is the final battle!{br}Here I go!!!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB565",
@@ -183,10 +183,10 @@
     2216
    ],
    "jp": "ま　負けた・・・{next}{end}",
-   "en": "",
+   "en": "I l-lost...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB572",
@@ -194,10 +194,10 @@
     2217
    ],
    "jp": "{hero}・・・{br}残念だったな{next}{end}",
-   "en": "",
+   "en": "{hero}...{br}Tough break.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB585",
@@ -205,10 +205,10 @@
     2218
    ],
    "jp": "大輔か・・・{br}すまない{br}1人にしといてくれ{next}{end}",
-   "en": "",
+   "en": "Daisuke...{br}Sorry.{br}Just leave me alone.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB5A3",
@@ -216,10 +216,10 @@
     2219
    ],
    "jp": "わかった・・・{br}気を落とすなよ{br}まだ次がある{next}{end}",
-   "en": "",
+   "en": "Okay... Don't let it get you down.{br}There's always next time.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0C3C",
@@ -876,10 +876,10 @@
     2279
    ],
    "jp": "よーし　次は優勝だ{br}気合い入れていくぜ!{next}{end}",
-   "en": "",
+   "en": "All right, next I win the whole{br}thing! Let's go!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB5E1",
@@ -887,10 +887,10 @@
     2280
    ],
    "jp": "赤沢さん{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB6C7",
@@ -898,10 +898,10 @@
     2281
    ],
    "jp": "ん?{br}誰かいるぞ{next}{end}",
-   "en": "",
+   "en": "Huh?{br}Somebody's there.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC054",
@@ -1019,10 +1019,10 @@
     2292
    ],
    "jp": "きさま!{br}何やってんだ!!{next}{end}",
-   "en": "",
+   "en": "You!{br}What are you doing?!!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC15A",

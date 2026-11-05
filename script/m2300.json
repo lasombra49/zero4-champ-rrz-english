@@ -40,10 +40,10 @@
     2303
    ],
    "jp": "まこと{br}お前・・・{next}{end}",
-   "en": "",
+   "en": "Makoto...{br}You...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC22F",
@@ -95,10 +95,10 @@
     2308
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB705",
@@ -106,10 +106,10 @@
     2309
    ],
    "jp": "おい　何とか言ったらどうだ!{next}{end}",
-   "en": "",
+   "en": "Hey, say something!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB719",
@@ -117,10 +117,10 @@
     2310
    ],
    "jp": "すいません　赤沢さん{br}どうか今日のレース{br}何も言わずに　決勝で負けてください{next}{end}",
-   "en": "",
+   "en": "I'm sorry, Akazawa. Please,{br}without asking why, lose{br}the final today.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB74E",
@@ -128,10 +128,10 @@
     2311
    ],
    "jp": "おい{br}そりゃ　どういうことだ!?{br}このオレに八百長やれって言ってんのか{next}{end}",
-   "en": "",
+   "en": "Hey! What's that supposed to mean?!{br}You want me to throw the race?!{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB77B",
@@ -139,10 +139,10 @@
     2312
    ],
    "jp": "まこと!{br}訳を説明しろ!!{next}{end}",
-   "en": "",
+   "en": "Makoto!{br}Explain yourself!!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB790",
@@ -150,10 +150,10 @@
     2313
    ],
    "jp": "お願いします　赤沢さん{br}負けてください{next}{end}",
-   "en": "",
+   "en": "Please, Akazawa.{br}Please lose.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB7AC",
@@ -161,10 +161,10 @@
     2314
    ],
    "jp": "お願いします・・・{br}うっうっうっ{next}{end}",
-   "en": "",
+   "en": "Please...{br}Sob, sob...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB5EB",
@@ -172,10 +172,10 @@
     2315
    ],
    "jp": "出番かい?{next}{end}",
-   "en": "",
+   "en": "Am I up?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB7C2",
@@ -183,10 +183,10 @@
     2316
    ],
    "jp": "まこと　お前・・・{next}{end}",
-   "en": "",
+   "en": "Makoto, you...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB7D0",
@@ -194,10 +194,10 @@
     2317
    ],
    "jp": "・・・・・・・・・・{br}オレは負ける訳にはいかない{next}{end}",
-   "en": "",
+   "en": "..........{br}I can't lose.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB7EF",
@@ -205,10 +205,10 @@
     2318
    ],
    "jp": "赤沢さん・・・{next}{end}",
-   "en": "",
+   "en": "Akazawa...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB7FC",
@@ -216,10 +216,10 @@
     2319
    ],
    "jp": "まこと{br}お前　以前オレを{br}尊敬してるって言ったよな{next}{end}",
-   "en": "",
+   "en": "Makoto. You told me once{br}that you look up to me.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB821",
@@ -227,10 +227,10 @@
     2320
    ],
    "jp": "はい・・・{next}{end}",
-   "en": "",
+   "en": "Yes...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB82A",
@@ -238,10 +238,10 @@
     2321
    ],
    "jp": "もし　オレが今日の決勝で{br}訳も聞かずに　お前のいいなりになって{br}負けたとする{next}{end}",
-   "en": "",
+   "en": "Say I did what you asked in{br}the final today, without even{br}asking why, and lost.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB85E",
@@ -249,10 +249,10 @@
     2322
    ],
    "jp": "今日の為に　チューンと練習を重ね{br}全力で向かってくる対戦相手との{br}勝負で八百長やって負けるんだ{next}{end}",
-   "en": "",
+   "en": "Against a guy who tuned and practiced{br}for today and is giving it his all,{br}I'd be throwing the race.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB8A6",
@@ -260,10 +260,10 @@
     2323
    ],
    "jp": "お前は　そんな男を尊敬できるか?{next}{end}",
-   "en": "",
+   "en": "Could you look up to a guy like that?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB8BE",
@@ -271,10 +271,10 @@
     2324
    ],
    "jp": "お前は　オレがそんな男だと{br}思ってたのか!?{next}{end}",
-   "en": "",
+   "en": "Did you think I was that{br}kind of guy?!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB8DC",
@@ -282,10 +282,10 @@
     2325
    ],
    "jp": "そうじゃありません{br}でも・・・{next}{end}",
-   "en": "",
+   "en": "No, I didn't!{br}But...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB5F6",
@@ -293,10 +293,10 @@
     2326
    ],
    "jp": "それが{br}コースの整備に手間どってしまって{br}決勝レースは3時間後になるそうです{next}{end}",
-   "en": "",
+   "en": "Well, the course maintenance is{br}taking longer than planned. The final{br}will be in three hours, they say.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB8F0",
@@ -304,10 +304,10 @@
     2327
    ],
    "jp": "悪いけど{br}オレは　そんな男じゃない{next}{end}",
-   "en": "",
+   "en": "Sorry.{br}I'm not that kind of guy.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB908",
@@ -315,10 +315,10 @@
     2328
    ],
    "jp": "う{dashL}{dashM}{dashR}{br}どうすりゃいいんだ{next}{end}",
-   "en": "",
+   "en": "Ugh...{br}What do I do...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB91B",
@@ -326,10 +326,10 @@
     2329
    ],
    "jp": "訳を話せよ{br}八百長やるのはイヤだけど{br}お前のためなら一肌脱ぐぜ{next}{end}",
-   "en": "",
+   "en": "Tell me what's going on.{br}I won't throw a race, but for you,{br}I'll do whatever I can.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB949",
@@ -337,10 +337,10 @@
     2330
    ],
    "jp": "赤沢さん・・・{next}{end}",
-   "en": "",
+   "en": "Akazawa...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB956",
@@ -348,10 +348,10 @@
     2331
    ],
    "jp": "妹が誘拐されたんです{next}{end}",
-   "en": "",
+   "en": "My sister's been kidnapped.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB967",
@@ -359,10 +359,10 @@
     2332
    ],
    "jp": "な　何だって!{next}{end}",
-   "en": "",
+   "en": "Wh-what?!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB973",
@@ -370,10 +370,10 @@
     2333
    ],
    "jp": "今日のレースで赤沢さんが負けないと{br}妹をひどい目に合わせるって・・・{next}{end}",
-   "en": "",
+   "en": "If you don't lose today's race,{br}they said they'll hurt her...{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB9A2",
@@ -381,10 +381,10 @@
     2334
    ],
    "jp": "おい　そりゃどういうことだ{br}順を追って説明しろ{next}{end}",
-   "en": "",
+   "en": "Hey, what's going on?{br}Start from the beginning.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB9C2",
@@ -392,10 +392,10 @@
     2335
    ],
    "jp": "ボク　妹と2人で住んでるんです{next}{end}",
-   "en": "",
+   "en": "I live with my sister.{br}Just the two of us.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB9D8",
@@ -403,10 +403,10 @@
     2336
    ],
    "jp": "妹は　いつも10時前には{br}帰って来るんですけど{next}{end}",
-   "en": "",
+   "en": "She always gets home{br}before 10.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB62B",
@@ -414,10 +414,10 @@
     2337
    ],
    "jp": "3時間後?{br}そりゃまた　随分かかるんだなあ{next}{end}",
-   "en": "",
+   "en": "Three hours?{br}That's a long time.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB9F9",
@@ -425,10 +425,10 @@
     2338
    ],
    "jp": "昨日は12時近くになっても{br}帰って来なかったんです{next}{end}",
-   "en": "",
+   "en": "But last night, it was almost{br}midnight and she still wasn't home.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBA1D",
@@ -535,10 +535,10 @@
     2348
    ],
    "jp": "ええ{br}なにぶん　できたてのコースなもんですから{next}{end}",
-   "en": "",
+   "en": "Yes. It's a brand-new course,{br}you see.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBB36",
@@ -656,10 +656,10 @@
     2359
    ],
    "jp": "まあ　仕方ない{br}決勝まで　ゆっくり休むとするか{next}{end}",
-   "en": "",
+   "en": "Oh, well. Guess I'll take it easy{br}till the final.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBC57",
@@ -777,10 +777,10 @@
     2370
    ],
    "jp": "申し訳ありません{next}{end}",
-   "en": "",
+   "en": "We're very sorry.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBD2E",
@@ -898,10 +898,10 @@
     2381
    ],
    "jp": "あと3時間もあるのか・・・{next}{end}",
-   "en": "",
+   "en": "Three more hours...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBE32",
@@ -1019,10 +1019,10 @@
     2392
    ],
    "jp": "ボケッとしてても　しょうがない{br}車でも見てくるか{next}{end}",
-   "en": "",
+   "en": "No point zoning out.{br}I'll go check on my car.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EBF1A",

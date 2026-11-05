@@ -700,10 +700,10 @@
     2163
    ],
    "jp": "チャンプにだって　きっと勝てるさ{next}{end}",
-   "en": "",
+   "en": "You can beat the Champ, too.{br}I know it.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAFE1",
@@ -711,10 +711,10 @@
     2164
    ],
    "jp": "そ　そうかなあ・・・{next}{end}",
-   "en": "",
+   "en": "Y-you think so...?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAFEF",
@@ -722,10 +722,10 @@
     2165
    ],
    "jp": "自信持てって{br}あっ　チャンプだ{next}{end}",
-   "en": "",
+   "en": "Have some confidence.{br}Oh, it's the Champ.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB006",
@@ -733,10 +733,10 @@
     2166
    ],
    "jp": "やあ　赤沢君{br}今日は　お互い　いいレースをしよう{next}{end}",
-   "en": "",
+   "en": "Hey, Akazawa.{br}Let's both have a good race today.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB029",
@@ -744,10 +744,10 @@
     2167
    ],
    "jp": "そ　そうですね{br}じゃあ　また後で{next}{end}",
-   "en": "",
+   "en": "Y-yeah, sure.{br}See you later.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB03F",
@@ -755,10 +755,10 @@
     2168
    ],
    "jp": "やっぱ　かっこいいなあ・・・{next}{end}",
-   "en": "",
+   "en": "He's so cool...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB051",
@@ -766,10 +766,10 @@
     2169
    ],
    "jp": "ま　まあな{next}{end}",
-   "en": "",
+   "en": "W-well, yeah.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB05A",
@@ -777,10 +777,10 @@
     2170
    ],
    "jp": "人格者だしなあ{br}チャンプになる人は　ああじゃなくちゃな{next}{end}",
-   "en": "",
+   "en": "And he's such a good guy. That's{br}how a Champ's supposed to be.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB07E",
@@ -788,10 +788,10 @@
     2171
    ],
    "jp": "オレじゃ　ダメだろうか・・・{next}{end}",
-   "en": "",
+   "en": "Maybe I'm just not cut out for it...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB090",
@@ -799,10 +799,10 @@
     2172
    ],
    "jp": "そういう意味じゃないって{br}バカだなあ　お前らしくないぞ{br}どうしたんだよ　いったい{next}{end}",
-   "en": "",
+   "en": "That's not what I meant.{br}You idiot. This isn't like you.{br}What's gotten into you?{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAEA6",
@@ -821,10 +821,10 @@
     2174
    ],
    "jp": "いつもの　お前なら{br}オレの方が　全てにおいて上だぜ{br}カカカカカ!!　なんて言うくせに{next}{end}",
-   "en": "",
+   "en": "Normally you'd be all, \"I'm better{br}than him at EVERYTHING!{br}Ka ka ka ka ka!!\"{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB0F6",
@@ -832,10 +832,10 @@
     2175
    ],
    "jp": "ああ・・・{br}何ていうかその　燃えないんだよな・・・{next}{end}",
-   "en": "",
+   "en": "Yeah...{br}I don't know. I'm just not{br}fired up...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB116",
@@ -843,10 +843,10 @@
     2176
    ],
    "jp": "なに言ってんだ　お前{br}バッカじゃねえの!{br}くだらないこと考えてんなよ{next}{end}",
-   "en": "",
+   "en": "What are you talking about?{br}Are you stupid or something?!{br}Quit thinking such garbage.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB141",
@@ -854,10 +854,10 @@
     2177
    ],
    "jp": "くだらないってことは　ねえだろ!{br}こっちは真剣なんだぜ!{next}{end}",
-   "en": "",
+   "en": "It's not garbage!{br}I'm serious here!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB164",
@@ -865,10 +865,10 @@
     2178
    ],
    "jp": "アホか　お前!{br}一体　何の為にゼロヨンやってんだ{br}1番になる為じゃないのか!{next}{end}",
-   "en": "",
+   "en": "Are you an idiot?! Why do you even{br}race Zero-Yon? Isn't it to be{br}No. 1?!{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB197",
@@ -876,10 +876,10 @@
     2179
    ],
    "jp": "誰にも負けない{br}最強の男になる為じゃないのか!{br}違うのか!{next}{end}",
-   "en": "",
+   "en": "To be the toughest guy around,{br}the one nobody can beat?!{br}Isn't it?!{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB1C1",
@@ -887,10 +887,10 @@
     2180
    ],
    "jp": "違わないけど・・・{next}{end}",
-   "en": "",
+   "en": "Well, yeah, but...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB1CF",
@@ -898,10 +898,10 @@
     2181
    ],
    "jp": "だったら　燃えないなんて{br}くだらないこと言ってないで{br}1戦　1戦を確実に勝つことを考えろ{next}{end}",
-   "en": "",
+   "en": "Then quit saying junk like \"I'm not{br}fired up,\" and think about winning{br}one race at a time!{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB209",
@@ -909,10 +909,10 @@
     2182
    ],
    "jp": "他のことは　勝ってから考えろ!{br}それとも何か?　今から{br}負けたときの言い訳　考えてんのか{next}{end}",
-   "en": "",
+   "en": "Think about everything else after{br}you win! Or what? Are you already{br}making excuses for losing?{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB244",
@@ -920,10 +920,10 @@
     2183
    ],
    "jp": "・・・・・そうだな{br}お前の言う通りだ{next}{end}",
-   "en": "",
+   "en": "..... You're right.{br}You're absolutely right.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAEE3",
@@ -942,10 +942,10 @@
     2185
    ],
    "jp": "なんか　フッ切れたよ{br}サンキューな{next}{end}",
-   "en": "",
+   "en": "I feel like I just snapped out of it.{br}Thanks.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB275",
@@ -953,10 +953,10 @@
     2186
    ],
    "jp": "な　なんだよ　気味悪いな{br}お前　今日　熱でもあるんじゃないか?{next}{end}",
-   "en": "",
+   "en": "Wh-what's with you? That's creepy.{br}You got a fever or something?{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB2A0",
@@ -964,10 +964,10 @@
     2187
    ],
    "jp": "まあ　いいや{br}とにかく頑張れよ{next}{end}",
-   "en": "",
+   "en": "Oh, whatever.{br}Anyway, give it your all.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB2B6",
@@ -975,10 +975,10 @@
     2188
    ],
    "jp": "ああ　まかしとけ{next}{end}",
-   "en": "",
+   "en": "Yeah. Leave it to me.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB2C2",
@@ -986,10 +986,10 @@
     2189
    ],
    "jp": "次に　お前と話すときは{br}オレは日本チャンプだぜ!{br}口のきき方に　気をつけろよ!{next}{end}",
-   "en": "",
+   "en": "Next time we talk, I'll be the{br}Champ of Japan! So you'd better{br}watch your mouth!{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB2F7",
@@ -997,10 +997,10 @@
     2190
    ],
    "jp": "それでこそ　{hero}だ{br}じゃあ　オレは観客席で応援してるぜ{next}{end}",
-   "en": "",
+   "en": "That's the {hero} I know.{br}I'll be cheering in the stands.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB31C",
@@ -1008,10 +1008,10 @@
     2191
    ],
    "jp": "最初はアイスコースだったな{br}セッティングをミスらないようにしなきゃ{next}{end}",
-   "en": "",
+   "en": "The ice course is first. I'd{br}better not blow the setup.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAF04",
@@ -1085,10 +1085,10 @@
     2198
    ],
    "jp": "絶対　勝って{br}チャンプに返り咲いてやる!{next}{end}",
-   "en": "",
+   "en": "I'm gonna win, no matter what,{br}and be the Champ again!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB362",
@@ -1096,10 +1096,10 @@
     2199
    ],
    "jp": "いよいよだな{br}いっちょ　やったるか!{next}{end}",
-   "en": "",
+   "en": "This is it.{br}Let's do this!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
