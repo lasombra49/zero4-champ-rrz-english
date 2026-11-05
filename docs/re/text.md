@@ -83,8 +83,9 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
   mini-story prose 16,20: ~224 px · mini-story title 64,80: ~176 px x 1.
   No box clips: text past the frame draws over it, and the 256 px bitmap wraps, so a too-long menu or list line
   reappears at the left edge of the screen.
-- Mini-story prose has no line breaks in the Japanese: the engine wraps by character count. English needs a
-  word-wrap (engine) or pre-wrapped lines from the build: decide before translating the mini stories.
+- Mini-story prose (rechecked 2026-11-05): the Japanese breaks lines itself with {br24} (code 14, +24 px), up to
+  8 lines a page; no engine wrap is involved. textfit wraps mini_prose paragraphs to 224 px x 8 and joins the
+  lines with {br24}; author with {br} (or {br24}) for forced breaks, {wait}{br} where a sentence waits.
 - RPG windows (2026-11-05): the RPG draws with the same text VM. Way in: `warp.py 0C6BA1 --fine` (Sayuri sends
   the hero down; the run ends on the first dungeon floor; state work/states/rpg_b1.mss), then
   tools/routes/rpg_explore.txt (random walk, Y menu, battles) with tools/lua/boxshot.lua on the ORIGINAL ROM

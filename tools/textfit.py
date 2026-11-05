@@ -95,7 +95,10 @@ def wrap(sid, en):
     # a trailing {next} before {end} belongs to the tail; strip a final page break of the body
     if lim is None:                                 # unmeasured RPG window: keep as authored, place {x:N}
         return "{br}".join(expand_x(p) if XTOK.search(p) else p for p in body.split("{br}")) + tail
-    _, maxw, maxl = lim
+    name, maxw, maxl = lim
+    prose = name == "mini_prose"                     # mini stories: lines are {br24} (+24 px), not {br}
+    if prose:
+        body = body.replace("{br24}", "{br}")
     pages, seps = [], []
     parts = re.split(r"(\{p\}|\{next\}|\{page\})", body)
     for k in range(1, len(parts), 2):        # keep the author's break code: {page} stays {page}
@@ -121,7 +124,7 @@ def wrap(sid, en):
     out = pages[0]
     for sep, page in zip(seps, pages[1:]):
         out += sep + page
-    return out + tail
+    return (out.replace("{br}", "{br24}") if prose else out) + tail
 
 
 if __name__ == "__main__":

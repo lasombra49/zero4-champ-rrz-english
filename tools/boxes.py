@@ -24,8 +24,8 @@ BOXES = {
     "68,185": ("save_prompt", 178, 1),
     "178,10": ("menu_panel", 70, 6),      # interior ends at x 247; 70 px = ink to x 246 (advance has +1)
     "10,16": ("price_list", 152, 9),
-    "16,20": ("mini_prose", 224, 9),
-    "16,19": ("mini_prose", 224, 9),
+    "16,20": ("mini_prose", 224, 8),
+    "16,19": ("mini_prose", 224, 8),
     "64,80": ("mini_title", 176, 1),
     # RPG windows (2026-11-05: original-ROM runs from a dungeon state, tools/lua/boxshot.lua; ruler lines on the
     # first two, the rest measured from screenshots: origin to the inside of the frame)
