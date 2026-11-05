@@ -524,7 +524,7 @@
     3552
    ],
    "jp": "はい　お兄さま{next}{end}",
-   "en": "Yes, brother?{next}{end}",
+   "en": "Yes, Brother dear?{next}{end}",
    "max": 12,
    "notes": "",
    "status": "translated"
@@ -557,7 +557,7 @@
     3555
    ],
    "jp": "お兄さま{br}この方が　あのとき助けてくれたんです{next}{end}",
-   "en": "Brother,{br}this is the one who saved me{br}that day.{next}{end}",
+   "en": "Brother dear,{br}this is the gentleman who{br}saved me that day.{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     3586
    ],
    "jp": "チカンに下着泥棒{br}女装マニアってやつさ{next}{end}",
-   "en": "The pervert, the panty thief,{br}the cross-dressing.{next}{end}",
+   "en": "That he's a pervert, a panty thief{br}and a cross-dresser.{next}{end}",
    "max": 30,
    "notes": "",
    "status": "translated"

@@ -59,8 +59,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
      To check in visual QA: Gan-san's 0E3E8B showed the hero's portrait in one warp capture; the {k102}
      glyph in the English build; price-list alignment of "00 yen" / "00{ball}" after the number (the
      shop/map/prize menus can't be reached by warp yet: menu input from a warped home state is ignored).
-     Next: a review pass of the main story per the skill (reviewer subagents need the user's go-ahead),
-     then the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
+     Batch review done (2026-11-05, user go-ahead): one reviewer subagent (sonnet) per batch, pilot +
+     main01-29, brief `docs/reviewer-brief.md`, pairs from `tools/pairs.py` (work/review/). 22 Critical/
+     Important fixes applied straight to script/ with tools/fix.py from work/review/fixes.tsv (the main??.tsv
+     work files are NOT updated: never re-merge a main batch). Main ones: the funny-car/clown-car gag kept as
+     a localisation (reviewer wanted the untranslatable harmonica pun) with Daisuke's reply clarified;
+     "on steroids" (post-1995) replaced; Sayuri/Sasuke old-timer voice; Yayoi's "Brother dear"; Reiko's
+     短気短足単細胞 triple as "Short-fused, short-legged and short on brains"; wrong addressee 0EF2E2,
+     0F41FA, 0E899E. 124 Minors in `docs/polish.md` for the polish pass (incl. "cell phone" vs 1995 wording,
+     staff "Mr. Akazawa"). Still owed before release: the per-chapter story pass (skill §Review).
+     Next: the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
      Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a

@@ -700,7 +700,7 @@
     4163
    ],
    "jp": "何丁目で捕まえる?{br}{br}{nowait}{col24}　1丁目　2丁目　3丁目　4丁目{end}",
-   "en": "Which chome do I stake out?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
+   "en": "Which chome will you catch him in?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
    "max": 47,
    "notes": "",
    "status": "translated"
@@ -876,7 +876,7 @@
     4181
    ],
    "jp": "どの車をチューンするんだ?{end}",
-   "en": "Which car am I tuning?{end}",
+   "en": "Which car are we tuning?{end}",
    "max": 16,
    "notes": "",
    "status": "translated"

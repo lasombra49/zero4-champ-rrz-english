@@ -987,7 +987,7 @@
     3290
    ],
    "jp": "拙者が　死ぬ訳がござらん{next}{end}",
-   "en": "As if I would die so easily.{next}{end}",
+   "en": "Die? I? Such a thing could not be,{br}milady.{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -1009,7 +1009,7 @@
     3292
    ],
    "jp": "1カ月ですと?{br}拙者は3年ぶりに戻ってきたのじゃが{next}{end}",
-   "en": "A month, you say?{br}For me it has been three years.{next}{end}",
+   "en": "A month, you say?{br}I have returned after three years,{br}I tell you.{next}{end}",
    "max": 35,
    "notes": "",
    "status": "translated"
@@ -1031,7 +1031,7 @@
     3294
    ],
    "jp": "1日で　しっぽ巻いて帰って来たお主が{br}偉そうに言うな{next}{end}",
-   "en": "Don't you talk big, when you came{br}running home with your tail between{br}your legs after one day.{next}{end}",
+   "en": "You came running home with your{br}tail between your legs after one{br}day, and you dare talk big?{next}{end}",
    "max": 38,
    "notes": "",
    "status": "translated"

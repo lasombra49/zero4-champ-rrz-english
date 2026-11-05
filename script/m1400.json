@@ -1030,7 +1030,7 @@
     1493
    ],
    "jp": "空気の充てん率が高いから{br}少し絞ったり　ガスの量を増やしたり{br}調整しなきゃダメだ{next}{end}",
-   "en": "The air's denser, so you've got{br}to adjust it: lean it out a bit,{br}add more fuel, and so on.{next}{end}",
+   "en": "The air's denser, so you've got{br}to adjust it: restrict the intake{br}a bit, add more fuel, and so on.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"

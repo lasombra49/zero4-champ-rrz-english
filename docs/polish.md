@@ -119,3 +119,12 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0F363B - mocking ちゃん: "Too bad! Little Yayoi isn't there!"
 - [ ] 携帯電話 "cell phone" (glossary) vs 1995 "cellular / portable phone": decide once, apply everywhere
 - [ ] 0F3D1F - "Whew... Well, that's that."
+- [ ] 0F4290 - トホホ: "Aw, man..."
+- [ ] 0F486B - "a Zero-Yon racer who's a credit to the sport, the great Akazawa"
+- [ ] 0F3E0A - "Really?" (optional)
+- [ ] 0F2E68 - sing-song taunt: "You dummy! I'm not gonna do it, nyah!"
+- [ ] 0F2F26 - "He said something or other..."
+- [ ] 0F32C8 - "Oh, Daisuke."
+- [ ] 0F32F6 - "Calm down?! Come on, man!" (optional)
+- [ ] 0F3130 - "I'll let you hear something nice!"
+- [ ] 0F2AE4 - "Like I'd ever do what you say, jerk!" (optional)

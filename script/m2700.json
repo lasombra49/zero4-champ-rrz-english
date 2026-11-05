@@ -678,7 +678,7 @@
     2762
    ],
    "jp": "{clear16}{clear}パーフェクト7は{br}ビンゴ形式を取り入れた{br}一風変わった機種です{next}中央のチャッカーに玉が入ると{br}3X3のリールが回転し{br}7が何ラインそろったかで{next}アタッカーの開く回数が決まります{br}1ラインで1回　2ラインで2回{br}3ラインで4回　4ラインで8回{next}5ラインで16回　6ラインで32回{br}そして9つのリール全て7がそろうと{br}8ラインになり64回オープンします{next}{end}",
-   "en": "{clear16}{clear}Perfect 7 is an unusual machine{br}with a bingo twist.{next}When a ball enters the center{br}chucker, the 3x3 reels spin,{br}and the number of lines of 7s{next}decides how many times the{br}attacker opens: 1 line, 1 time,{br}2 lines, 2, 3 lines, 4, 4 lines, 8,{next}5 lines, 16, and 6 lines, 32. And if{br}all nine reels show 7, that makes{br}8 lines, and it opens 64 times.{next}{end}",
+   "en": "{clear16}{clear}Perfect 7 is an unusual machine{br}with a bingo twist.{next}When a ball enters the center{br}chucker, the 3x3 reels spin,{br}and the number of lines of 7s{next}decides how many times the{br}attacker opens: 1 line = 1 time,{br}2 lines = 2, 3 = 4, 4 = 8,{next}5 = 16, and 6 = 32. And if{br}all nine reels show 7, that makes{br}8 lines, and it opens 64 times.{next}{end}",
    "max": 221,
    "notes": "",
    "status": "translated"

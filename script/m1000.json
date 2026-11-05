@@ -624,7 +624,7 @@
     1057
    ],
    "jp": "そりゃ　ハーモニカだろ!{br}全然違うじゃねーか!{next}{end}",
-   "en": "That's a clown car!{br}Not even close!{next}{end}",
+   "en": "You're thinking of a clown car!{br}This is totally different!{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"
@@ -657,7 +657,7 @@
     1060
    ],
    "jp": "ドラッグレースってのはな{br}簡単に言うとすっげえゼロヨンのことだ{br}このマシンはその為だけに造られた車だ{next}{end}",
-   "en": "Drag racing is basically Zero-Yon{br}on steroids. This machine was built{br}for that and nothing else.{next}{end}",
+   "en": "Drag racing is basically Zero-Yon,{br}only way crazier. This machine was{br}built for that and nothing else.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -668,7 +668,7 @@
     1061
    ],
    "jp": "どんな風に　すげえんだ?{next}{end}",
-   "en": "How on steroids?{next}{end}",
+   "en": "Crazier how?{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"

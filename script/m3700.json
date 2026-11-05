@@ -29,7 +29,7 @@
     3702
    ],
    "jp": "何が{next}{end}",
-   "en": "How?{next}{end}",
+   "en": "What do you mean?{next}{end}",
    "max": 7,
    "notes": "",
    "status": "translated"
@@ -73,7 +73,7 @@
     3706
    ],
    "jp": "短気　短足　単細胞のあなたも{br}少しは考えるってことを覚えたのかしら{next}{end}",
-   "en": "Hot-headed, short-legged and{br}simple-minded as you are, maybe{br}you've learned to think a little.{next}{end}",
+   "en": "Short-fused, short-legged and{br}short on brains as you are, maybe{br}you've learned to think a little.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"
@@ -128,7 +128,7 @@
     3711
    ],
    "jp": "とまあ{br}関西芸人の突っ込みはこれくらいにして{next}{end}",
-   "en": "Anyway,{br}enough of the comedy routine.{next}{end}",
+   "en": "Anyway,{br}enough of the Kansai comedy act.{next}{end}",
    "max": 33,
    "notes": "",
    "status": "translated"
