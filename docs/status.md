@@ -40,11 +40,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`tools/boxes.py`), nine box types measured with ruler lines (docs/re/text.md "Width gate").
     Non-text table entries: none left besides 3 placeholders (だみーメッセージ x2, だみーエネミー).
 - **Next:**
-  0. Translation pilot: the opening (ch00, ~25 segments) translated by hand against the style reference,
-     inserted, shown to the user in-game; then `docs/style-reference.md` gets the approved pairs. Port RR's
-     `tools/rr/batches.py` / `textfit.py` (wrap to the box limits in tools/boxes.json) for the batches.
-     Before the mini stories: word-wrap decision (their Japanese wraps by character count). Before the RPG:
-     measure its windows.
+  0. Translation (phase 6) under way: pilot approved by the user (2026-11-05, style reference "Approved
+     pilot"). Tools: `tools/batches.py split|export|merge|status` (work/tl/: NAME.src.tsv with box and choice
+     label positions, NAME.terms.md, NAME.tsv = id<TAB>English), `tools/fix.py` (checks), `tools/textfit.py`
+     (build wraps paragraphs to each segment's box; `{p}` page break; `{x:N}` places choice labels).
+     Done: pilot + main01-main04 (384 / 2631 main-story segments). Next: main05 onward in order, then a
+     review pass per the skill, then the RPG (measure its windows first) and the mini stories (word-wrap
+     decision first: their Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
