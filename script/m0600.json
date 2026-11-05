@@ -18,10 +18,10 @@
     601
    ],
    "jp": "はい　ダンカズラです{br}本日の営業時間は終了いたしました{next}{end}",
-   "en": "",
+   "en": "Thank you for calling Dankazura.{br}We are now closed for the day.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8654",
@@ -29,10 +29,10 @@
     602
    ],
    "jp": "電話番号は・・・{br}0467ーXXX・・・{br}0467　鎌倉の市外局番だ!!!{next}{end}",
-   "en": "",
+   "en": "The phone number is...{br}0467-XXX...{br}0467! That's the Kamakura area code!!!{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8689",
@@ -40,10 +40,10 @@
     603
    ],
    "jp": "鎌倉。21時・・・つながった!!{br}親父さんは　鎌倉のダンカズラだ!!{next}{end}",
-   "en": "",
+   "en": "Kamakura. 21:00... It all fits!!{br}Your dad went to Dankazura{br}in Kamakura!!{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E86B7",
@@ -51,10 +51,10 @@
     604
    ],
    "jp": "でも　鎌倉っていったって場所が{br}わからなきゃ・・・{next}{end}",
-   "en": "",
+   "en": "But just \"Kamakura\" doesn't help{br}if we don't know where it is...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E86D9",
@@ -62,10 +62,10 @@
     605
    ],
    "jp": "こまった時のNTT・・{br}まだ20時前だ{br}ハローダイヤルで　バッチリさっ!!{next}{end}",
-   "en": "",
+   "en": "When in doubt, call NTT...{br}It's not even 8 yet. Directory{br}assistance will sort us out!!{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E826F",

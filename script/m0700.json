@@ -30,10 +30,10 @@
     703
    ],
    "jp": "勝った・・・{next}{end}",
-   "en": "",
+   "en": "I won...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8712",
@@ -41,10 +41,10 @@
     704
    ],
    "jp": "おい　やったな!{br}{hero}　勝ったんだぞ!!{br}日本一だ!!!{next}{end}",
-   "en": "",
+   "en": "Hey, you did it!{br}{hero}, you WON!!{br}You're No. 1 in Japan!!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8803",
@@ -52,10 +52,10 @@
     705
    ],
    "jp": "そうか　チャンプのだよね・・・{next}{end}",
-   "en": "",
+   "en": "Oh, right. For the Champ...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8816",
@@ -63,10 +63,10 @@
     706
    ],
    "jp": "ガンさんは　君の応援に来たんだよ{next}{end}",
-   "en": "",
+   "en": "Gan-san came to cheer for you.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E882E",
@@ -74,10 +74,10 @@
     707
    ],
    "jp": "違うぞ{br}ワシャ　自分のチューンした車を{br}見に来たのじゃ{next}{end}",
-   "en": "",
+   "en": "Wrong. I came to see the{br}car I tuned, that's all.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8855",
@@ -85,10 +85,10 @@
     708
    ],
    "jp": "どっちでも　うれしいよ{br}ありがとう{next}{end}",
-   "en": "",
+   "en": "Either way, I'm glad.{br}Thanks.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E886B",
@@ -96,10 +96,10 @@
     709
    ],
    "jp": "でも　ガンさんは　なぜ{br}急にオレの車をチューンしてくれるように{br}なったんだい?{next}{end}",
-   "en": "",
+   "en": "But Gan-san, why did you{br}suddenly start tuning my car?{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E889A",
@@ -107,10 +107,10 @@
     710
    ],
    "jp": "それはな{br}こいつに頼まれたんじゃ{next}{end}",
-   "en": "",
+   "en": "Because{br}this fella asked me to.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E88B0",
@@ -118,10 +118,10 @@
     711
    ],
    "jp": "えっ?{br}チャンプに!?{next}{end}",
-   "en": "",
+   "en": "Huh?{br}The Champ did?!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E88C0",
@@ -129,10 +129,10 @@
     712
    ],
    "jp": "そうじゃ{br}見どころのある奴じゃから{br}チューンしてやって欲しいと・・・{next}{end}",
-   "en": "",
+   "en": "That's right. Said you showed{br}promise, and asked me to{br}tune for you...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E88EB",
@@ -140,10 +140,10 @@
     713
    ],
    "jp": "ワシャ　生意気な奴は{br}嫌いじゃったんじゃがのう{next}{end}",
-   "en": "",
+   "en": "And me, I can't stand{br}cocky kids.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E890C",
@@ -151,10 +151,10 @@
     714
    ],
    "jp": "よく言うよ{br}今どき　めずらしく骨のある奴じゃ{br}なんて言ってたくせに{next}{end}",
-   "en": "",
+   "en": "Oh, come on. You said he was{br}a kid with real backbone,{br}rare these days.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8738",
@@ -162,10 +162,10 @@
     715
    ],
    "jp": "わかってる・・・{next}{end}",
-   "en": "",
+   "en": "I know...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8938",
@@ -173,10 +173,10 @@
     716
    ],
    "jp": "・・・・・そうだったのか{next}{end}",
-   "en": "",
+   "en": "..... So that's how it was.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8948",
@@ -184,10 +184,10 @@
     717
    ],
    "jp": "チャンプ・・・{br}オレ　あんたのこと誤解してたよ{br}ゴメン{next}{end}",
-   "en": "",
+   "en": "Champ...{br}I had you all wrong.{br}I'm sorry.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E896B",
@@ -195,10 +195,10 @@
     718
    ],
    "jp": "謝ることなんてないさ{br}別に　君のためにやったことじゃない{br}自分の為にやったんだ{next}{end}",
-   "en": "",
+   "en": "No need to apologize.{br}I didn't do it for you.{br}I did it for me.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E899E",
@@ -206,10 +206,10 @@
     719
    ],
    "jp": "自分の為に?{next}{end}",
-   "en": "",
+   "en": "For you?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E89AB",
@@ -217,10 +217,10 @@
     720
    ],
    "jp": "そうさ{br}速い奴がいなくちゃ{br}レースやってても　つまんないだろ{next}{end}",
-   "en": "",
+   "en": "That's right.{br}Racing's no fun without{br}someone fast to race.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E89D1",
@@ -228,10 +228,10 @@
     721
    ],
    "jp": "強敵がいるからこそ{br}燃えることができるんだ{next}{end}",
-   "en": "",
+   "en": "It's having a real rival{br}that gets you fired up.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E89EE",
@@ -239,10 +239,10 @@
     722
    ],
    "jp": "強敵がいるから燃える・・・{br}そうか・・・{next}{end}",
-   "en": "",
+   "en": "Having a rival gets you fired up...{br}I see...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8A0A",
@@ -250,10 +250,10 @@
     723
    ],
    "jp": "でも　オレ・・・{br}今回　優勝できたのは{br}ガンさんのおかげだし・・・{next}{end}",
-   "en": "",
+   "en": "But I...{br}The only reason I won this time{br}was thanks to Gan-san...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8A35",
@@ -261,10 +261,10 @@
     724
    ],
    "jp": "何言ってんだよ{br}オレの車だって{br}ガンさんに　チューンしてもらってるぜ{next}{end}",
-   "en": "",
+   "en": "What are you talking about?{br}Gan-san tunes my car, too.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8A60",
@@ -272,10 +272,10 @@
     725
    ],
    "jp": "え　そうなの?{next}{end}",
-   "en": "",
+   "en": "Huh? He does?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8744",
@@ -283,10 +283,10 @@
     726
    ],
    "jp": "本当に　わかっているのか?{br}ハハーン　あんまりうれしいもんで{br}気が動転してるな{next}{end}",
-   "en": "",
+   "en": "Do you, really?{br}Ah-ha, you're so happy{br}you're all shook up.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8A6B",
@@ -294,10 +294,10 @@
     727
    ],
    "jp": "ああ{br}オレの車は　昔っから{br}ガンさんに　チューンしてもらってるんだ{next}{end}",
-   "en": "",
+   "en": "Yep. Gan-san's been tuning{br}my car for years.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8A94",
@@ -305,10 +305,10 @@
     728
    ],
    "jp": "自分で全部やってるんじゃあ・・・{next}{end}",
-   "en": "",
+   "en": "I thought you did it all yourself...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8AAC",
@@ -316,10 +316,10 @@
     729
    ],
    "jp": "だいたいは自分でやるけど{br}最後の調整は{br}ガンさんに　やってもらってるよ{next}{end}",
-   "en": "",
+   "en": "I do most of it myself, but{br}Gan-san does the final{br}adjustments.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8ADB",
@@ -327,10 +327,10 @@
     730
    ],
    "jp": "オレ達は　ドライバーだろ{br}チューンもできるにこしたことはないけど{br}基本的には最高の走りをすればいい{next}{end}",
-   "en": "",
+   "en": "We're drivers, right? Being able{br}to tune doesn't hurt, but the main{br}thing is to drive our best.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8B19",
@@ -338,10 +338,10 @@
     731
    ],
    "jp": "でも　オレ{br}スーパーEFI使ってるから・・・{next}{end}",
-   "en": "",
+   "en": "But I use a Super EFI, so...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8B35",
@@ -349,10 +349,10 @@
     732
    ],
    "jp": "なんだって?{next}{end}",
-   "en": "",
+   "en": "What's that?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8B3F",
@@ -360,10 +360,10 @@
     733
    ],
    "jp": "スーパーEFIっていう{br}すごいパーツ　つけてるんだ{br}だから　オレの方が有利なんだ{next}{end}",
-   "en": "",
+   "en": "I've got this amazing part{br}called a Super EFI.{br}That gave me the edge.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8B70",
@@ -371,10 +371,10 @@
     734
    ],
    "jp": "ハッハッハ{br}そんなの　オレもつけてるよ{next}{end}",
-   "en": "",
+   "en": "Ha ha ha.{br}I've got one too.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8B88",
@@ -382,10 +382,10 @@
     735
    ],
    "jp": "え?{br}だって　藤春商会のおやじが開発した{br}世界初のパーツなのに・・・{next}{end}",
-   "en": "",
+   "en": "Huh? But the guy at Fujiharu & Co.{br}invented it. It's the first one{br}in the world...{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8BB9",
@@ -393,10 +393,10 @@
     736
    ],
    "jp": "なに言ってんだよ{br}あれは　まゆみちゃんが作ったんだぜ{next}{end}",
-   "en": "",
+   "en": "What are you talking about?{br}Mayumi made it.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8776",
@@ -404,10 +404,10 @@
     737
    ],
    "jp": "そんなんじゃないよ・・・{next}{end}",
-   "en": "",
+   "en": "That's not it...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8BDA",
@@ -415,10 +415,10 @@
     738
    ],
    "jp": "え???{next}{end}",
-   "en": "",
+   "en": "Huh???{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8BE2",
@@ -426,10 +426,10 @@
     739
    ],
    "jp": "何も知らないのかい?{next}{end}",
-   "en": "",
+   "en": "You really don't know?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8BF2",
@@ -437,10 +437,10 @@
     740
    ],
    "jp": "あのスーパーEFIは{br}まゆみちゃんが　君の為に作ったんだ{next}{end}",
-   "en": "",
+   "en": "Mayumi made that{br}Super EFI for you.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8C16",
@@ -448,10 +448,10 @@
     741
    ],
    "jp": "君が初めてチャンプになったとき{br}あのパーツをつけてたんだよ{next}{end}",
-   "en": "",
+   "en": "When you first became Champ,{br}you had that part on your car.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8C3A",
@@ -459,10 +459,10 @@
     742
    ],
    "jp": "あの時は　まだ試作段階だったから{br}まゆみちゃんが付きっきりじゃないと{br}セッティングできなかったけど{next}{end}",
-   "en": "",
+   "en": "Back then it was still a prototype,{br}so it couldn't be set up unless{br}Mayumi was right there.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8C77",
@@ -470,10 +470,10 @@
     743
    ],
    "jp": "今は　誰にでもできるようになったんだ{br}オレや君にでもね{next}{end}",
-   "en": "",
+   "en": "Now anyone can set it up.{br}Even guys like you and me.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8C9A",
@@ -481,10 +481,10 @@
     744
    ],
    "jp": "でも　なんで　まゆみは・・・{next}{end}",
-   "en": "",
+   "en": "But why would Mayumi...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8CAC",
@@ -492,10 +492,10 @@
     745
    ],
    "jp": "まゆみちゃんはね{br}君に　真のチャンプに{br}なってもらいたかったんだ{next}{end}",
-   "en": "",
+   "en": "Mayumi wanted you to become{br}a true Champ.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8CD4",
@@ -503,10 +503,10 @@
     746
    ],
    "jp": "だから　チャンプになり慢心した{br}君の態度を見て　腹を立てたのさ{next}{end}",
-   "en": "",
+   "en": "So when you became Champ and{br}got full of yourself, she got mad.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8D00",
@@ -514,10 +514,10 @@
     747
    ],
    "jp": "そうだったのか・・・{next}{end}",
-   "en": "",
+   "en": "So that's how it was...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8786",
@@ -525,10 +525,10 @@
     748
    ],
    "jp": "どうしたんだよ{br}チャンプに勝ったんだぞ{br}うれしくないのか!?{next}{end}",
-   "en": "",
+   "en": "What's wrong?{br}You beat the Champ!{br}Aren't you happy?!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8D0E",
@@ -536,10 +536,10 @@
     749
    ],
    "jp": "そして　オレのところに{br}完成した　スーパーEFIを持って{br}やって来たんだ{next}{end}",
-   "en": "",
+   "en": "Then she came to me with{br}the finished Super EFI.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8D3C",
@@ -547,10 +547,10 @@
     750
    ],
    "jp": "君のハナをあかしてやってくれってね{next}{end}",
-   "en": "",
+   "en": "Asked me to take you down a peg.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8D52",
@@ -558,10 +558,10 @@
     751
    ],
    "jp": "スーパーEFIをつけた後{br}オレのタイムは飛躍的に上がった{br}もう　誰にも負ける気はしなかった{next}{end}",
-   "en": "",
+   "en": "Once I put the Super EFI on, my{br}times shot way up. I didn't think{br}anybody could beat me anymore.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8D8D",
@@ -569,10 +569,10 @@
     752
    ],
    "jp": "そのオレを　君は破ったんだぜ{br}同じ条件で　このオレに勝ったんだ{br}自慢していい{next}{end}",
-   "en": "",
+   "en": "And you beat me. Same equipment,{br}and you beat me. You can be{br}proud of that.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8DC1",
@@ -580,10 +580,10 @@
     753
    ],
    "jp": "そうか　そうだったのか・・・{next}{end}",
-   "en": "",
+   "en": "So... that's how it was...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8DD3",
@@ -591,10 +591,10 @@
     754
    ],
    "jp": "イヤッホ・・・{next}{end}",
-   "en": "",
+   "en": "Yahoo...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8DDE",
@@ -602,10 +602,10 @@
     755
    ],
    "jp": "ただし!{br}いつまでもチャンプでいられると{br}思わない方がいいぜ{next}{end}",
-   "en": "",
+   "en": "But!{br}Don't think you'll stay{br}Champ forever.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8E04",
@@ -613,10 +613,10 @@
     756
    ],
    "jp": "今度は　オレがチャレンジャーだ{br}君をブチ抜いてやる!{next}{end}",
-   "en": "",
+   "en": "Now I'm the challenger.{br}I'm gonna blow right past you!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8E27",
@@ -624,10 +624,10 @@
     757
    ],
    "jp": "えっ　チャンプまだゼロヨンやるの?{next}{end}",
-   "en": "",
+   "en": "Huh? You're still racing Zero-Yon,{br}Champ?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8E3C",
@@ -635,10 +635,10 @@
     758
    ],
    "jp": "あたり前だ{br}オレは　まだ22だぜ{br}引退するような歳じゃない{next}{end}",
-   "en": "",
+   "en": "Of course.{br}I'm only 22.{br}I'm not about to retire.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E87AB",
@@ -646,10 +646,10 @@
     759
    ],
    "jp": "いや{br}うれしいには　うれしいんだが・・・{next}{end}",
-   "en": "",
+   "en": "No...{br}I'm happy, I'm happy, but...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8E63",
@@ -657,10 +657,10 @@
     760
    ],
    "jp": "まだ22なの?{br}もっと上かと思ってた{next}{end}",
-   "en": "",
+   "en": "You're only 22?{br}I thought you were older.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8E7C",
@@ -668,10 +668,10 @@
     761
    ],
    "jp": "オレだけじゃないぜ{next}{end}",
-   "en": "",
+   "en": "And it's not just me.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8E89",
@@ -679,10 +679,10 @@
     762
    ],
    "jp": "ゼロヨンやってる全ての奴らが{br}君を倒しに　やってくるんだ{next}{end}",
-   "en": "",
+   "en": "Everybody who races Zero-Yon{br}will be coming for you.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8EAE",
@@ -690,10 +690,10 @@
     763
    ],
    "jp": "チャンプの座を守り抜くことが{br}いかに大変か　思い知るぜ{next}{end}",
-   "en": "",
+   "en": "You'll find out how hard it is{br}to hang on to the title of Champ.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8ED5",
@@ -701,10 +701,10 @@
     764
    ],
    "jp": "・・・ウカウカしてられないな{next}{end}",
-   "en": "",
+   "en": "...Guess I can't slack off.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8EE7",
@@ -712,10 +712,10 @@
     765
    ],
    "jp": "今日のところは　君の勝ちだ{br}早く表彰台に登るといい{next}{end}",
-   "en": "",
+   "en": "For today, you win.{br}Go on, get up on the podium.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F0E",
@@ -723,10 +723,10 @@
     766
    ],
    "jp": "ありがとう!{br}オレ　頑張るよ!!{next}{end}",
-   "en": "",
+   "en": "Thanks!{br}I'll give it everything I've got!!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E87C4",
@@ -734,10 +734,10 @@
     767
    ],
    "jp": "なんだよ{br}ハッキリしない奴だな{next}{end}",
-   "en": "",
+   "en": "What, then?{br}Spit it out already.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E87D9",
@@ -745,10 +745,10 @@
     768
    ],
    "jp": "{hero}{br}いい走りじゃったぞ{next}{end}",
-   "en": "",
+   "en": "{hero}.{br}That was a fine run.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E87EB",
@@ -756,10 +756,10 @@
     769
    ],
    "jp": "ガンさん{br}応援に来てくれたの!?{next}{end}",
-   "en": "",
+   "en": "Gan-san!{br}You came to cheer for me?!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F25",
@@ -767,10 +767,10 @@
     770
    ],
    "jp": "ま　まゆみ!{next}{end}",
-   "en": "",
+   "en": "M-Mayumi!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F2F",
@@ -778,10 +778,10 @@
     771
    ],
    "jp": "おめでとう!{br}カッコよかったよ{next}{end}",
-   "en": "",
+   "en": "Congratulations!{br}You looked great out there.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FCD",
@@ -789,10 +789,10 @@
     772
    ],
    "jp": "{hero}君!{next}{end}",
-   "en": "",
+   "en": "{hero}!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FD6",
@@ -800,10 +800,10 @@
     773
    ],
    "jp": "なんだい?{next}{end}",
-   "en": "",
+   "en": "What is it?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FDF",
@@ -811,10 +811,10 @@
     774
    ],
    "jp": "だ{dashL}{dashM}{dashM}{dashR}い好きっ!{end}",
-   "en": "",
+   "en": "I lo-o-ove you!{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F82",
@@ -822,10 +822,10 @@
     775
    ],
    "jp": "ううん{br}とっても変わった{next}{end}",
-   "en": "",
+   "en": "Uh-uh.{br}You've changed a lot.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F43",
@@ -833,10 +833,10 @@
     776
    ],
    "jp": "・・・・・・・・・・{br}いろいろ　ありがとう{next}{end}",
-   "en": "",
+   "en": "..........{br}Thanks for everything.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F5D",
@@ -844,10 +844,10 @@
     777
    ],
    "jp": "{hero}君　変わったね{next}{end}",
-   "en": "",
+   "en": "{hero}, you've changed.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F6C",
@@ -855,10 +855,10 @@
     778
    ],
    "jp": "オレが?{br}別に　変わってないよ{next}{end}",
-   "en": "",
+   "en": "Me?{br}I haven't changed.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8F94",
@@ -866,10 +866,10 @@
     779
    ],
    "jp": "そうかなあ・・・{next}{end}",
-   "en": "",
+   "en": "You think so...?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FA0",
@@ -877,10 +877,10 @@
     780
    ],
    "jp": "{hero}君{next}{end}",
-   "en": "",
+   "en": "{hero}...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FA8",
@@ -888,10 +888,10 @@
     781
    ],
    "jp": "ん?{next}{end}",
-   "en": "",
+   "en": "Hm?{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FAE",
@@ -899,10 +899,10 @@
     782
    ],
    "jp": "{hero}君　{hero}君{next}{end}",
-   "en": "",
+   "en": "{hero}... {hero}...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FBB",
@@ -910,10 +910,10 @@
     783
    ],
    "jp": "何だよ{br}ヘンな奴だなあ{next}{end}",
-   "en": "",
+   "en": "What?{br}You're acting weird.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A8C",

@@ -316,10 +316,10 @@
     1029
    ],
    "jp": "はい　赤沢です{next}{end}",
-   "en": "",
+   "en": "Hello, Akazawa here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FF9",
@@ -327,10 +327,10 @@
     1030
    ],
    "jp": "オレだ　大輔だ{next}{end}",
-   "en": "",
+   "en": "It's me. Daisuke.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E917B",
@@ -448,10 +448,10 @@
     1041
    ],
    "jp": "おお　大輔か　どうした?{next}{end}",
-   "en": "",
+   "en": "Oh, Daisuke. What's up?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E92A9",
@@ -492,10 +492,10 @@
     1045
    ],
    "jp": "この間のお礼をあらためて言いたくてな{br}本当に　ありがとう{next}{end}",
-   "en": "",
+   "en": "I wanted to thank you again{br}for the other day. Really, thanks.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E903E",
