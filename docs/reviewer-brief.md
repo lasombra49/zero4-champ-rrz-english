@@ -33,6 +33,17 @@ the controller saves it.
 - The villains' sexual innuendo toward Yayoi is kept as in the Japanese (user ruling 2026-11-05).
 - Reiko's flat chest is a running gag; the hero's lechery and crude jokes are in character.
 
+## RPG batches (rpg01-rpg16)
+- The RPG (the dungeon under Daisanji, then the other world) is in `docs/synopsis.md` "The RPG under Daisanji".
+  Field dialogue box 236 px x 3 lines; `{hero}:{br}` starts the hero's lines; `{page}` / `{page7}` / `{wait}`
+  are page breaks / waits; `{p}` is a page break the translator added to fit the box.
+- Names, items, equipment, arts and labels are short on purpose (menus about 50-100 px): stat abbreviations
+  follow RR (STR STA AGI ATK DEF, plus SPD EQP CRT SOR FTH); equipment lines are `ATK n DEF n SPD n /
+  Special: Yes|None / Equip: Hr Wr Pr So Fi Sa Ni` (class initials). Don't flag these as abbreviations.
+- Voices: Farmia farm folk speak country English (ain't, reckon, -in'); the merchant and the gem dealer use
+  Kansai salesman patter (pal, ya, D26); Ahriman speaks in broken capitals with "..."; Sayuri and the Sages
+  are old-timers; Mudo and Sasuke archaic-lite. Hindu / yokai / racehorse names are deliberate.
+
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say
   what it means.
