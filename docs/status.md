@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2 (debug tool) working (2026-11-05): chapter homes, every story scene, mini stories and the
-  Daisanji RPG entry warp from a cold boot on the original ROM (`docs/re/events.md`). Next: finish phase 2's
-  gaps (below), then phase 3 (identity build) and phase 5 (marker build).
+- **Phase:** 5 (marker build + width gate) done for the story, menus and mini stories (2026-11-05); the RPG's
+  own windows are still unmeasured. Phases 3 (identity, a test) and 4 (extract) done. Next: the translation
+  pilot (skill step 2: translate a short slice myself, insert, user approves it in-game), then batches.
 - **Done:**
   - Repo seeded from the RR translation (commit 5cae514 there): glossary, style reference, decisions D1-D20,
     subagent types and briefs. RR's game-specific tools moved to `tools/rr/` (reference only).
@@ -33,7 +33,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the flag solver (enters at the real entry with the story flags the path needs). Sweep (2026-11-05): all
     215 entries reach their scene from a cold boot (the 2 chapter-18 scenes after the ch18 fix; chapter homes
     with mash 0); contact sheets in work/qa/warp/<name>/ (not in git; `warp.py sweep` regenerates, ~1.5 h). Asar 1.91 built from source into `tools/asar/` (not in git).
+  - Builds (2026-11-05): `build.py --identity` byte-identical (tests/test_identity.py), `--reloc-jp` (text in
+    $F0-$FF, ROM 4 MB), `--marker`, English build; VWF hooks ($D0:7014 / $D0:7031, asm/vwf.asm) and the English
+    font from the game's own Latin glyphs (tools/mkfont.py, D7); second pointer table at $CC:06D2 rewritten.
+  - Width gate (2026-11-05): marker sweep of all 234 entries, box per segment in `tools/boxes.json`
+    (`tools/boxes.py`), nine box types measured with ruler lines (docs/re/text.md "Width gate").
+    Non-text table entries: none left besides 3 placeholders (だみーメッセージ x2, だみーエネミー).
 - **Next:**
+  0. Translation pilot: the opening (ch00, ~25 segments) translated by hand against the style reference,
+     inserted, shown to the user in-game; then `docs/style-reference.md` gets the approved pairs. Port RR's
+     `tools/rr/batches.py` / `textfit.py` (wrap to the box limits in tools/boxes.json) for the batches.
+     Before the mini stories: word-wrap decision (their Japanese wraps by character count). Before the RPG:
+     measure its windows.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world

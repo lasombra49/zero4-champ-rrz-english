@@ -73,8 +73,19 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
   `build.py --try ID=text` puts spike lines into the English build.
 - Width gate, first measurement (2026-11-05, chapter-4 home, work/qa/en_try): dialogue box text from x 68 to
   about 246 = **176 px per line, 3 lines** (~31 characters); text past it draws over the frame (no clipping).
-  Still to measure: the home menu panel (x ~176-248, 6 rows), shop / dealer lists, yes/no prompts, the RPG
-  windows, mini-story full-screen text, car descriptions.
+- Width gate, all box types (2026-11-05): marker build swept through all 234 warp entries with
+  `tools/lua/boxlog.lua` (box origin per message) -> `tools/boxes.json` via `tools/boxes.py update` (1480
+  segments seen); each box measured with ruler lines (`build.py --try`, digits 7 px, "1" 6 px), limit = text
+  origin to the inside of the frame:
+  dialogue 68,169: 178 px x 3 · no portrait 12,169: 234 px x 3 · parts shop 72,169: 174 px x 3 · save prompt
+  68,185: 178 px x 1 · menu panel 178,10: 68 px x 6 rows · price lists 10,16: 152 px incl. the price column ·
+  mini-story prose 16,20: ~224 px · mini-story title 64,80: ~176 px x 1.
+  No box clips: text past the frame draws over it, and the 256 px bitmap wraps, so a too-long menu or list line
+  reappears at the left edge of the screen.
+- Mini-story prose has no line breaks in the Japanese: the engine wraps by character count. English needs a
+  word-wrap (engine) or pre-wrapped lines from the build: decide before translating the mini stories.
+- Not measured yet: the RPG's own windows (dungeon, towns, battle, status; text region $CC:xxxx and below),
+  car descriptions on the dealer screen (seen in the no-portrait box), item / car names in lists.
 
 ## Next
 - Exact table length (code bound), messages reached another way (menus, names, graphics text), event VM.
