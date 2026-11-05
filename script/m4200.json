@@ -942,10 +942,10 @@
     4285
    ],
    "jp": "「よし!!　成功だ!!」{br24}僕は思わず叫んだ{wait}{br24}さて・・もうすこし練習するかな?{br24}{nowait}　　　　やる　　　　　　　やらない{end}",
-   "en": "",
+   "en": "\"Yes!! It worked!!\" I shouted in spite of myself.{wait}{br24}Now... should I practice a little more?{br24}{nowait}{x:32}Yes{x:104}No{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA296",
@@ -953,10 +953,10 @@
     4286
    ],
    "jp": "「ちくしょお{dashL}{dashR}っ!!　ミスった・・・」{br24}僕は思わず叫んだ{wait}{br24}さて・・もうすこし練習するかな?{br24}{nowait}　　　　やる　　　　　　　やらない{end}",
-   "en": "",
+   "en": "\"Dammiiit!! I blew it...\" I shouted in spite of myself.{wait}{br24}Now... should I practice a little more?{br24}{nowait}{x:32}Yes{x:104}No{end}",
    "max": 78,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA2E4",
@@ -964,10 +964,10 @@
     4287
    ],
    "jp": "{clear15}「よし　もう一丁　行ってみよう!!」{page}{end}",
-   "en": "",
+   "en": "{clear15}\"OK, let's give it one more go!!\"{page}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA2FF",
@@ -975,10 +975,10 @@
     4288
    ],
    "jp": "{clear15}「よし　もう充分練習した・・今日は終わりにしよう{br24}　明日は本番のつもりで走るぞ!!」{wait}{br24}そう・・明日の練習で失敗するようなら{br24}この仕事はキャンセルしよう・・と決めている{wait}{br24}そうなれば　この業界にはいられなくなるだろう・・{wait}{br24}だが失敗して　人を殺してしまうよりは　ずっとマシだ{wait}{br24}「とにかく明日だ!!」{br24}僕は眠りについた・・・{page}{end}",
-   "en": "",
+   "en": "{clear15}\"All right, that's plenty of practice... I'll call it a day. Tomorrow I run it like the real thing!!\"{wait}{br24}Yes...{p}I'd decided that if I failed in tomorrow's practice, I'd cancel this job.{wait}{br24}Then I probably couldn't stay in this business...{wait}{br24}But that's far better than failing and killing someone.{wait}{br24}\"Anyway, it's all on tomorrow!!\" I went to sleep...{page}{end}",
    "max": 210,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA3D1",
@@ -986,10 +986,10 @@
     4289
    ],
    "jp": "本番前日{wait}{br24}しかし僕にとっては今日が本番だ{wait}{br24}もしも3回連続で出来たなら{br24}明日は失敗のことは　一切　考えずにできる{wait}{br24}・・そう自己暗示をかけた{wait}{br24}「1回目　行きます!!」{wait}{br24}僕は　ゆっくりアクセルを踏みこんだ・・・{page}{end}",
-   "en": "",
+   "en": "The day before the shoot.{wait}{br24}But for me, today was the real thing.{wait}{br24}If I could do it three times in a row, tomorrow I could go in without a single thought of failing.{wait}{br24}...That's what I told myself.{wait}{br24}\"Run one, here I go!!\"{wait}{br24}I slowly stepped on the gas...{page}{end}",
    "max": 152,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA469",
@@ -997,10 +997,10 @@
     4290
    ],
    "jp": "「よし!!　1回目成功!!」{br24}僕は叫び　そしてハンドルにキスをした{wait}{br24}「あと2回・・がんばろうな!!」{page}{end}",
-   "en": "",
+   "en": "\"Yes!! Run one, success!!\" I shouted, and kissed the steering wheel.{wait}{br24}\"Two more... let's do our best!!\"{page}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA4AA",
@@ -1008,10 +1008,10 @@
     4291
    ],
    "jp": "「よし!!　2回目も成功だ!!」{br24}緊張で汗が　噴き出してくる{wait}{br24}僕は僕を　まだ100%は信用しきれない{wait}{br24}次は失敗するかもしれない・・しかし!!{wait}{br24}3回連続で成功したならば　僕は今後100%{br24}失敗することはない・・先輩はそう言った{wait}{br24}次がラストだ　僕は気合いを入れ直した{wait}{br24}「3回目　行きます!!」{page}{end}",
-   "en": "",
+   "en": "\"Yes!! Run two's a success, too!!\" Nervous sweat poured out of me.{wait}{br24}I still don't trust myself 100%.{wait}{br24}I might fail the next one... But!!{wait}{br24}If I make three in a row, I'll never fail again, 100%... That's what my senior said.{wait}{br24}The next one's the last.{p}I pulled myself together.{wait}{br24}\"Run three, here I go!!\"{page}{end}",
    "max": 203,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA575",
@@ -1019,10 +1019,10 @@
     4292
    ],
    "jp": "「ちくしょう・・ダメだったか・・・」{br24}僕は　すごく悔しい反面　さっぱりもしていた{wait}{br24}「でも・・明日じゃなくて良かったよな」{br24}もしも明日だったら人を殺していたかもしれないのだ{wait}{br24}・・僕は覚悟を決めた{wait}{br24}荷物をまとめた後　先輩にあいさつに行った{wait}{br24}もちろん　止められたが　僕の決心は変わらない{page}{end}",
-   "en": "",
+   "en": "\"Dammit... I didn't make it...\" I was bitterly disappointed, but somehow relieved, too.{wait}{br24}\"Still... good thing it wasn't tomorrow.\"{p}If it had been, I might have killed someone.{wait}{br24}...I made up my mind.{wait}{br24}After packing my things, I went to say goodbye to my senior.{wait}{br24}Of course he tried to stop me, but my mind was made up.{page}{end}",
    "max": 184,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA62D",
@@ -1030,10 +1030,10 @@
     4293
    ],
    "jp": "1ヶ月後{wait}{br24}僕は大学に入るための受験勉強を始めていた{wait}{br24}高校を出て1年以上　体ばかりを使っていたから{br24}頭のなまりかたは　ハンパじゃない{wait}{br24}しかし今日だけは見なきゃならない番組がある{wait}{br24}あのスタントが入る番組だ{page}そこにはケガしたはずの足で{br24}見事にスタントを成功させる先輩の姿があった{wait}{br24}もちろん　TVに映ったのは　ほんの一瞬だが{br24}僕には　はっきりと先輩の誇らしげな顔が見えた{wait}{br24}「才能・・かな・・・」{br24}僕はTVを消して単語帳を開いた・・{page}{end}",
-   "en": "",
+   "en": "A month later.{wait}{br24}I had started studying for college entrance exams.{wait}{br24}After more than a year out of high school using nothing but my body,{p}my brain was rustier than you'd believe.{wait}{br24}But today there was one show I had to watch.{wait}{br24}The show with that stunt in it.{page}There was my senior, on the leg that should have been hurt, pulling off the stunt beautifully.{wait}{br24}Of course, he was only on TV for an instant, but I could clearly see the pride on his face.{wait}{br24}\"Talent... I guess...\" I turned off the TV and opened my vocab cards...{page}{end}",
    "max": 291,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA750",
@@ -1041,10 +1041,10 @@
     4294
    ],
    "jp": "「・・やった成功だ!!」{wait}{br24}横転する車の中で　僕は小さくガッツポーズを取った{wait}{br24}昨日　3回連続で成功した時点で{br24}この成功は見えていた・・先輩の言ったとおりだ{wait}{br24}ロケ現場にいる全員の　大拍手を受けながら{br24}僕は車を降りて　運転手役の俳優さんと交代した{wait}{br24}「先輩・・やりましたよ!!」{br24}僕は　松葉杖をつく先輩の方へ歩いていった{page}{end}",
-   "en": "",
+   "en": "\"...I did it, it worked!!\"{wait}{br24}Inside the rolling car, I pumped my fist a little.{wait}{br24}When I made three in a row yesterday, I could already see this success...{p}Just like my senior said.{wait}{br24}To a big round of applause from the whole location crew, I got out and swapped places with the actor playing the driver.{wait}{br24}\"I did it!!\" I walked over to my senior on his crutches.{page}{end}",
    "max": 228,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA834",
@@ -1052,10 +1052,10 @@
     4295
    ],
    "jp": "・・1ヶ月後に　このシーンはオンエアされた{wait}{br24}ビールを飲みながら　TVを見ていた僕は{br24}自分が本当に　このスタントを成功させたのかと{br24}信じられないような　うれしいような気持ちになった{wait}{br24}車載カメラからの映像は　あの日の興奮と感動を{br24}存分に　よみがえらせてくれた{wait}{br24}・・そして　先輩には悪いが　僕はちょっとだけ{br24}本当にちょっとだけ　カブト虫に感謝した・・・{page}{end}",
-   "en": "",
+   "en": "...A month later, the scene went on the air.{wait}{br24}Watching TV with a beer, I could hardly believe I'd really pulled off that stunt,{p}and I was thrilled.{wait}{br24}The footage from the onboard camera brought back all the thrill and emotion of that day.{wait}{br24}...And, sorry to my senior, but I was a little...{p}just a little bit thankful to that beetle...{page}{end}",
    "max": 224,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D9950",
@@ -1096,10 +1096,10 @@
     4299
    ],
    "jp": "3日後に　揚り直しが決定した{wait}{br24}そして・・こともあろうか先輩は{br24}ドライバーの代役に　僕を推薦した{wait}{br24}「え?　僕ですか?　僕にはまだ無理ですよ・・・」{br24}僕は断った　当然だ・・しかし先輩は言った{wait}{br24}「お前　いつも夜中に練習してただろ?{br24}　このスタントの日本一が俺なら{br24}　日本二は　まちがいなく　お前だよ・・」{page}まさか　僕が毎晩　ひそかに練習してるのを{br24}先輩が知っていたとは・・・{wait}{br24}「そりゃ　ただ速けりゃいいってなら　レーサーにでも{br24}　頼むさ・・でもスタントってのは　いかに魅せるかだ{wait}{br24}　俺は　そのことに誇りを持ってるから{br24}　レーサーになんざ　代役をやって欲しくないんだよ」{wait}{br24}そりゃそうだ・・僕は　誇りを持てるほどエラくはないが{br24}この仕事が好きだから・・できるなら自分でやりたい{page}「けどな　夜中の練習はやめろよ・・うるさいから」{br24}先輩は笑った　僕も照れ笑いをした{wait}{br24}そして　僕は・・この大仕事を受けることに決めた{wait}{br24}先輩は　真剣な顔つきになって言った{br24}「本番は3日後だ{br24}　明日は　とにかく納得がいくまで練習しろ{wait}{br24}　明後日は本番のつもりで3回だけ走れ{br24}　それで　3回とも成功できたら・・・」{page}「・・たら?」{br24}僕は聞き返す{wait}{br24}「本番も間違いない　この俺が保証する!!」{wait}{br24}真剣な顔の先輩に　僕も真剣な顔で答えた{br24}「カブト虫が・・飛んでこなければですね?」{wait}{br24}先輩はさらに真剣な顔で言った{br24}「ああ　カブト虫が飛んでこなければ・・だ」{wait}{br24}短い沈黙・・そして2人で思い切り　吹き出した{page}{end}",
-   "en": "",
+   "en": "The reshoot was set for three days later.{wait}{br24}And of all things, my senior recommended me as the stand-in driver.{wait}{br24}\"Huh? Me? I'm not ready for that yet...\" I refused. Naturally... But he said,{wait}{br24}\"You've been practicing every night, haven't you?{p}If I'm the best at this stunt in Japan, you're second best, no question...\"{page}I never dreamed he knew I'd been secretly practicing every night...{wait}{br24}\"Look, if all it took was speed, I'd ask a racer... But a stunt is all about how good it looks.{wait}{br24}I take pride in that, so I don't want some racer standing in for me.\"{wait}{br24}He was right...{p}I'm not big enough to have pride, but I love this work... If I can, I want to do it myself.{page}\"But knock off the night practice... It's noisy.\" He laughed, and I gave a sheepish laugh too.{wait}{br24}And so... I decided to take the big job.{wait}{br24}His face turned serious. \"The real thing's in three days.{p}Tomorrow, practice till you're satisfied, no matter what.{wait}{br24}The day after, run it just three times like it's the real thing. And if you nail all three...\"{page}\"...If I do?\" I asked back.{wait}{br24}\"Then the real thing's a sure bet. I guarantee it!!\"{wait}{br24}I answered his serious face with a serious face of my own. \"As long as... no beetle flies in, right?\"{wait}{br24}He said, even more seriously, \"Right.{p}As long as no beetle flies in.\"{wait}{br24}A short silence... and then we both burst out laughing.{page}{end}",
    "max": 828,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

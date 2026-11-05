@@ -7,10 +7,10 @@
     4300
    ],
    "jp": "一晩が過ぎた{wait}{br24}今日は先輩に言われた通り{br24}とにかく納得がいくまで　練習しよう!!{wait}{br24}「よし　がんばろうな・・」{br24}僕はGTOにあいさつをしてから　乗り込んだ{wait}{br24}周りにカブト虫は・・・いない{page}{end}",
-   "en": "",
+   "en": "A night went by.{wait}{br24}Today, just as my senior said, I'll practice till I'm satisfied, no matter what!!{wait}{br24}\"All right, let's do our best...\" I said hello to the GTO before climbing in.{wait}{br24}Any beetles around...? None.{page}{end}",
    "max": 123,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DB416",
