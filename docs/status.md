@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1 (recon) done. Story research done and its questions ruled (D21-D26, 2026-11-05). Next: phase 2
-  (debug tool).
+- **Phase:** 2 (debug tool) working (2026-11-05): chapter homes, every story scene, mini stories and the
+  Daisanji RPG entry warp from a cold boot on the original ROM (`docs/re/events.md`). Next: finish phase 2's
+  gaps (below), then phase 3 (identity build) and phase 5 (marker build).
 - **Done:**
   - Repo seeded from the RR translation (commit 5cae514 there): glossary, style reference, decisions D1-D20,
     subagent types and briefs. RR's game-specific tools moved to `tools/rr/` (reference only).
@@ -26,10 +27,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - User rulings D21-D26 (Gan-san, demons, horse names as read, Religion / Sak, real pop-culture references,
     salesman patter for friendly Kansai speakers) in glossary, style reference, synopsis and `tools/terms.json`
     (honorific rule now skips Gan-san / Tomo-chan; bans "yoma" and "Sack"; requires the new key names).
+  - Debug tool (2026-11-05): event VM decoded (`docs/re/events.md`); `tools/re/evdis.py` walks the scripts
+    (2708 of 2812 message opcodes, 227 entry labels); `tools/debug/warp.py` + `warp.lua` (no ROM patch):
+    ch00-ch18, m00-m14, s_EFxxxx scenes, friendly names (`tools/debug/names.json`), segment ids, `--fine` with
+    the flag solver (enters at the real entry with the story flags the path needs). Sweep of all scenes:
+    `work/sweep1.txt` (results below). Asar 1.91 built from source into `tools/asar/` (not in git).
 - **Next:**
-  1. Debug tool (phase 2). Survey items left for it: confirm each graphics row's screen; the strings drawn with
-     the small fonts (G6, G15, G16, G20); pin 削 in sys1 #86; map each mini-story title to its car. Tool: warp to scenes; the event VM ($E1:3B87 message opcode, picture opcode -> $E1:5AF6 ->
-     $80:F636) and story flags. Then confirm each survey row's screen with a zoomed shot.
+  1. Phase 2 gaps: review the sweep sheets for wrong pictures / crashes; skip or auto-finish minigames on a
+     solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
+     (own engine: floors, towns, battles); shops / races / pachinko / mahjong / Stealth / Factory / Borderline
+     screens (entries exist as scenes: add routes); VS / card modes; credits. Survey items: confirm each graphics
+     row's screen; small-font strings (G6, G15, G16, G20); pin 削 in sys1 #86; map each mini-story to its car.
   2. Identity build + marker build (phases 3, 5): relocation of the 6 regions, English font / VWF spike.
 - **Opening route:** `tools/routes/opening.txt` with `--mash 40` (title -> new game -> name entry -> dialogue).
 - **Session tools (not in git):** Shinonome 12 = sparse clone of github.com/9fans/plan9port font/shinonome;
