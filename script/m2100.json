@@ -436,10 +436,10 @@
     2139
    ],
    "jp": "その日は大雨だった{br24}オレは仕事を終え　帰宅の途へついたところだった{br24}オレはムシャクシャしていた{page}{end}",
-   "en": "",
+   "en": "It was pouring that day. I'd just finished work and was heading home. I was in a foul mood.{page}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D228C",
@@ -447,10 +447,10 @@
     2140
    ],
    "jp": "黒猫が追いかけて来るのだ{wait}{br24}正確に言うと　親猫が子猫をくわえて{br24}追いかけてくるのだ{wait}{br24}2匹とも真っ黒だ{page}「ま　まさか　さっきの子猫の親が・・・」{br24}オレは　黒猫から逃れるように右足に力をこめた{wait}{br24}40・・・50・・・60キロ!{br24}「もう　追いかけてこないだろう」と　バックミラーを見る{wait}{br24}すると　驚いたことに　まだ黒猫は追い続けてくる{br24}オレは自分の目を疑ったが　間違いない{page}さっきより　距離は開いているが{br24}雨の中　黒猫はオレの車を追いかけてくる{wait}{br24}料金所が見えてきた{br24}「助かった　あそこに行けば人がいるハズだ」{wait}{br24}しかし料金所に人はいなかった{br24}自動的にチケットが出てくるタイプのものだ{page}{end}",
-   "en": "",
+   "en": "A black cat was chasing me.{wait}{br}To be exact, a mother cat with a kitten in its mouth was chasing me.{wait}{br}Both of them jet black.{page}\"D-don't tell me that's the kitten's mother...\" I stepped on it to get away from the black cat.{wait} 40... 50... 60 km/h! \"It can't keep chasing me now,\" I thought, and looked in the mirror.{wait} And to my shock, the black cat was still on my tail. I couldn't believe my eyes, but there was no mistake.{page}The gap was wider than before, but in the rain the black cat kept chasing my car.{wait}{br}The tollgate came into view. \"Saved. There's bound to be people there.\"{wait}{br}But there was no one at the tollgate. It was the kind that spits out a ticket automatically.{page}{end}",
    "max": 376,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2404",
@@ -480,10 +480,10 @@
     2143
    ],
    "jp": "前の会社をクビになり{br24}新しく入った会社じゃあ　新入り扱い{br24}年下の奴が偉そうに　クンづけで呼びやがる{wait}{br24}その上　出張先のバカ社長が{br24}人のことを新米と　ぬかしやがった{wait}{br24}「くっそう　あのバカ社長め!{br24}　こっちが　おとなしくしてりゃあ　ナメやがって!!」{page}{end}",
-   "en": "",
+   "en": "I'd been fired from my last company, and at the new one they treated me like a rookie. Guys younger than me bossing me around, calling me \"kid.\"{wait}{br}On top of that, the idiot president at the client I visited called me a greenhorn.{wait}{br}\"Dammit, that idiot president! I keep my mouth shut and he walks all over me!!\"{page}{end}",
    "max": 162,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D201D",
@@ -491,10 +491,10 @@
     2144
    ],
    "jp": "オレは　いまいましさを右足にこめ{br24}力いっぱいアクセルを踏みこんだ{wait}{br24}雨の中　280馬力のオレの車は{br24}いともたやすく　ホイルスピンを始める{wait}{br24}並の奴ならスピンするところだろうが　このオレは違う{br24}絶妙にカウンターを当てつつ　横すべりして{br24}コーナーを抜けていく{page}{end}",
-   "en": "",
+   "en": "I put all my frustration into my right foot and floored the gas.{wait}{br}In the rain, my 280-hp car broke into wheelspin with no effort at all.{wait}{br}An average driver would spin out, but not me. Countersteering just right, I slid sideways through the corner.{page}{end}",
    "max": 157,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D20BA",
@@ -502,10 +502,10 @@
     2145
    ],
    "jp": "「これだ　この感じだよ」{br24}オレの機嫌は戻りつつあった{wait}{br24}本来なら　出張に車で行くのは{br24}禁止されているんだが{br24}そんなの構うもんか{wait}{br24}こういう事でもなけりゃ　やってられない{page}高速へと続く　1本道に入ったとき{br24}オレの視界に　黒いものが飛び込んできた{wait}{br24}{end}",
-   "en": "",
+   "en": "\"That's it, that's the feeling.\"{br}My mood was coming back.{wait}{br}Normally we're not allowed to take our own cars on business trips, but who cares?{wait}{br}Without something like this, I'd go nuts.{page}As I turned onto the straight road to the expressway, something black leapt into view.{wait}{br24}{end}",
    "max": 161,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D215B",
@@ -513,10 +513,10 @@
     2146
    ],
    "jp": "「黒猫だ!!」{page}急ブレーキを踏むが　雨のせいで全く効かない{br24}オレの車は黒猫の上を　すべるように通って行った{wait}{br24}{end}",
-   "en": "",
+   "en": "\"A black cat!!\"{page}I slammed on the brakes, but in the rain they did nothing at all. My car slid right over the black cat.{wait}{br24}{end}",
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D21A5",
@@ -524,10 +524,10 @@
     2147
    ],
    "jp": "「やっちまったか!{br24}　くっそう!　バカ猫め!!{br24}　車が汚れるじゃねえか!!!」{page}オレは車を降りて　様子を見ようかとも思ったが{br24}この大雨だ{br24}車の外に出た瞬間　ズブぬれになるだろう{wait}{br24}オレは外に出るのをあきらめ　車をスタートさせた{br24}今さら見に行ったところで　どうなる訳でもない{page}しばらく走ったあと　後ろに気配を感じて{br24}バックミラーを見たオレは　その光景に背筋が凍った{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Did I hit it?! Dammit! Stupid cat!! Now my car's dirty!!!\"{page}I thought about getting out to look, but in this downpour, I'd be soaked the moment I stepped out.{wait}{br}I gave up on going out and started the car. Going to look now wouldn't change anything.{page}After driving a while, I sensed something behind me and looked in the rearview mirror. The sight froze my spine.{wait}{br24}{end}",
    "max": 231,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2479",
