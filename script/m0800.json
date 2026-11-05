@@ -62,10 +62,10 @@
     805
    ],
    "jp": "特攻隊長{end}",
-   "en": "",
+   "en": "Gang Captain{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B2B",
@@ -73,10 +73,10 @@
     806
    ],
    "jp": "三代目総長{end}",
-   "en": "",
+   "en": "Gang Boss III{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B37",
@@ -84,10 +84,10 @@
     807
    ],
    "jp": "えーぶい{end}",
-   "en": "",
+   "en": "Blue Movie{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B3D",
@@ -95,10 +95,10 @@
     808
    ],
    "jp": "銀の王様{end}",
-   "en": "",
+   "en": "Silver King{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B46",
@@ -106,10 +106,10 @@
     809
    ],
    "jp": "青龍{end}",
-   "en": "",
+   "en": "Blue Dragon{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B4C",
@@ -117,10 +117,10 @@
     810
    ],
    "jp": "泥田坊{end}",
-   "en": "",
+   "en": "Dorotabo{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B54",
@@ -128,10 +128,10 @@
     811
    ],
    "jp": "青大将{end}",
-   "en": "",
+   "en": "Rat Snake{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B5C",
@@ -139,10 +139,10 @@
     812
    ],
    "jp": "意地悪ばばあ{end}",
-   "en": "",
+   "en": "Mean Old Hag{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B67",
@@ -150,10 +150,10 @@
     813
    ],
    "jp": "赤バニー{end}",
-   "en": "",
+   "en": "Red Bunny{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B6E",
@@ -161,10 +161,10 @@
     814
    ],
    "jp": "ガマの油売り{end}",
-   "en": "",
+   "en": "Toad Oil Seller{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B78",
@@ -172,10 +172,10 @@
     815
    ],
    "jp": "ウネラー{end}",
-   "en": "",
+   "en": "Wriggler{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B7E",
@@ -183,10 +183,10 @@
     816
    ],
    "jp": "人面ぐも{end}",
-   "en": "",
+   "en": "Face Spider{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B86",
@@ -194,10 +194,10 @@
     817
    ],
    "jp": "バクザーン{end}",
-   "en": "",
+   "en": "Bakuzan{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B8D",
@@ -205,10 +205,10 @@
     818
    ],
    "jp": "ムウ{end}",
-   "en": "",
+   "en": "Mu{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B91",
@@ -216,10 +216,10 @@
     819
    ],
    "jp": "トレント{end}",
-   "en": "",
+   "en": "Treant{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B97",
@@ -227,10 +227,10 @@
     820
    ],
    "jp": "赤尻{end}",
-   "en": "",
+   "en": "Red Rump{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1B9D",
@@ -238,10 +238,10 @@
     821
    ],
    "jp": "バリアマン{end}",
-   "en": "",
+   "en": "Barrier Man{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BA4",
@@ -249,10 +249,10 @@
     822
    ],
    "jp": "千年樹{end}",
-   "en": "",
+   "en": "Elder Tree{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BAC",
@@ -260,10 +260,10 @@
     823
    ],
    "jp": "サンドマン{end}",
-   "en": "",
+   "en": "Sandman{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BB3",
@@ -271,10 +271,10 @@
     824
    ],
    "jp": "鬼ぐも{end}",
-   "en": "",
+   "en": "Demon Spider{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BB9",
@@ -282,10 +282,10 @@
     825
    ],
    "jp": "なまけもの{end}",
-   "en": "",
+   "en": "Sloth{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BC0",
@@ -293,10 +293,10 @@
     826
    ],
    "jp": "毒沼坊{end}",
-   "en": "",
+   "en": "Bog Man{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BC8",
@@ -304,10 +304,10 @@
     827
    ],
    "jp": "ホワイトスラグ{end}",
-   "en": "",
+   "en": "White Slug{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BD1",
@@ -315,10 +315,10 @@
     828
    ],
    "jp": "ぢょそーまにあ{end}",
-   "en": "",
+   "en": "Drag Queen{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BDA",
@@ -326,10 +326,10 @@
     829
    ],
    "jp": "青アジャ{end}",
-   "en": "",
+   "en": "Blue Aja{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BE1",
@@ -337,10 +337,10 @@
     830
    ],
    "jp": "氷龍{end}",
-   "en": "",
+   "en": "Ice Dragon{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BE7",
@@ -348,10 +348,10 @@
     831
    ],
    "jp": "黒尻{end}",
-   "en": "",
+   "en": "Black Rump{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BED",
@@ -359,10 +359,10 @@
     832
    ],
    "jp": "不知火{end}",
-   "en": "",
+   "en": "Shiranui{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BF5",
@@ -370,10 +370,10 @@
     833
    ],
    "jp": "しゅう{end}",
-   "en": "",
+   "en": "Shu{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1BFA",
@@ -381,10 +381,10 @@
     834
    ],
    "jp": "ホタテマン{end}",
-   "en": "",
+   "en": "Scallop Man{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C01",
@@ -392,10 +392,10 @@
     835
    ],
    "jp": "イソギン{end}",
-   "en": "",
+   "en": "Anemone{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C07",
@@ -403,10 +403,10 @@
     836
    ],
    "jp": "桃ナース{end}",
-   "en": "",
+   "en": "Pink Nurse{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C0E",
@@ -414,10 +414,10 @@
     837
    ],
    "jp": "鉄人{end}",
-   "en": "",
+   "en": "Iron Man{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C14",
@@ -425,10 +425,10 @@
     838
    ],
    "jp": "お墟さん{end}",
-   "en": "",
+   "en": "Mr. Grave{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C1B",
@@ -436,10 +436,10 @@
     839
    ],
    "jp": "ミノタウロス{end}",
-   "en": "",
+   "en": "Minotaur{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C23",
@@ -447,10 +447,10 @@
     840
    ],
    "jp": "夜叉{end}",
-   "en": "",
+   "en": "Yaksha{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C29",
@@ -458,10 +458,10 @@
     841
    ],
    "jp": "灼熱蛙{end}",
-   "en": "",
+   "en": "Scorch Frog{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C31",
@@ -469,10 +469,10 @@
     842
    ],
    "jp": "黄尻{end}",
-   "en": "",
+   "en": "Yellow Rump{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C37",
@@ -480,10 +480,10 @@
     843
    ],
    "jp": "ダークブライド{end}",
-   "en": "",
+   "en": "Dark Bride{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C40",
@@ -491,10 +491,10 @@
     844
    ],
    "jp": "とちじ{end}",
-   "en": "",
+   "en": "Gov'nor{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C45",
@@ -502,10 +502,10 @@
     845
    ],
    "jp": "三冠馬{end}",
-   "en": "",
+   "en": "Triple Crown{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C4D",
@@ -513,10 +513,10 @@
     846
    ],
    "jp": "クーザ{end}",
-   "en": "",
+   "en": "Kuza{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C52",
@@ -524,10 +524,10 @@
     847
    ],
    "jp": "桃バニー{end}",
-   "en": "",
+   "en": "Pink Bunny{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C59",
@@ -535,10 +535,10 @@
     848
    ],
    "jp": "赤夜叉{end}",
-   "en": "",
+   "en": "Red Yaksha{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C61",
@@ -546,10 +546,10 @@
     849
    ],
    "jp": "ブラックスラグ{end}",
-   "en": "",
+   "en": "Black Slug{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C6A",
@@ -557,10 +557,10 @@
     850
    ],
    "jp": "白ナース{end}",
-   "en": "",
+   "en": "White Nurse{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C71",
@@ -568,10 +568,10 @@
     851
    ],
    "jp": "アガースラ{end}",
-   "en": "",
+   "en": "Aghasura{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C78",
@@ -579,10 +579,10 @@
     852
    ],
    "jp": "雷牛鬼{end}",
-   "en": "",
+   "en": "Thunder Ox{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C80",
@@ -590,10 +590,10 @@
     853
    ],
    "jp": "炎龍{end}",
-   "en": "",
+   "en": "Fire Dragon{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C86",
@@ -601,10 +601,10 @@
     854
    ],
    "jp": "ブリトラ{end}",
-   "en": "",
+   "en": "Vritra{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C8C",
@@ -612,10 +612,10 @@
     855
    ],
    "jp": "金の王様{end}",
-   "en": "",
+   "en": "Gold King{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C95",
@@ -623,10 +623,10 @@
     856
    ],
    "jp": "鉄人2号{end}",
-   "en": "",
+   "en": "Iron Man 2{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1C9E",
@@ -634,10 +634,10 @@
     857
    ],
    "jp": "パール兄弟{end}",
-   "en": "",
+   "en": "Pearl Bros.{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CA7",
@@ -645,10 +645,10 @@
     858
    ],
    "jp": "パンプキンマン{end}",
-   "en": "",
+   "en": "Pumpkin Man{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CB0",
@@ -656,10 +656,10 @@
     859
    ],
    "jp": "いてまえ牛{end}",
-   "en": "",
+   "en": "Itemae Bull{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CB8",
@@ -667,10 +667,10 @@
     860
    ],
    "jp": "けうけげん{end}",
-   "en": "",
+   "en": "Keukegen{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CBF",
@@ -678,10 +678,10 @@
     861
    ],
    "jp": "ウィスプ{end}",
-   "en": "",
+   "en": "Wisp{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CC5",
@@ -689,10 +689,10 @@
     862
    ],
    "jp": "ダルマガウ{end}",
-   "en": "",
+   "en": "Darmagau{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CCC",
@@ -700,10 +700,10 @@
     863
    ],
    "jp": "白夜叉{end}",
-   "en": "",
+   "en": "White Yaksha{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CD4",
@@ -711,10 +711,10 @@
     864
    ],
    "jp": "牛魔オックス{end}",
-   "en": "",
+   "en": "Bull King{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CDE",
@@ -722,10 +722,10 @@
     865
    ],
    "jp": "キョンシー{end}",
-   "en": "",
+   "en": "Kyonshi{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CE5",
@@ -733,10 +733,10 @@
     866
    ],
    "jp": "青ナース{end}",
-   "en": "",
+   "en": "Blue Nurse{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CEC",
@@ -744,10 +744,10 @@
     867
    ],
    "jp": "パールの王様{end}",
-   "en": "",
+   "en": "Pearl King{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1CF6",
@@ -755,10 +755,10 @@
     868
    ],
    "jp": "長老なまけもの{end}",
-   "en": "",
+   "en": "Elder Sloth{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D01",
@@ -766,10 +766,10 @@
     869
    ],
    "jp": "メサイジャ{end}",
-   "en": "",
+   "en": "Mesaija{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D08",
@@ -777,10 +777,10 @@
     870
    ],
    "jp": "ダルマガウ2{end}",
-   "en": "",
+   "en": "Darmagau 2{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D10",
@@ -788,10 +788,10 @@
     871
    ],
    "jp": "闇の五将{end}",
-   "en": "",
+   "en": "Dark General{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D19",
@@ -799,10 +799,10 @@
     872
    ],
    "jp": "闇の五将{end}",
-   "en": "",
+   "en": "Dark General{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D22",
@@ -810,10 +810,10 @@
     873
    ],
    "jp": "闇の五将{end}",
-   "en": "",
+   "en": "Dark General{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D2B",
@@ -821,10 +821,10 @@
     874
    ],
    "jp": "封魔人{end}",
-   "en": "",
+   "en": "Demon Sealer{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D33",
@@ -832,10 +832,10 @@
     875
    ],
    "jp": "メタルブライド{end}",
-   "en": "",
+   "en": "Metal Bride{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D3C",
@@ -843,10 +843,10 @@
     876
    ],
    "jp": "キングシェフ{end}",
-   "en": "",
+   "en": "King Chef{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D44",
@@ -854,10 +854,10 @@
     877
    ],
    "jp": "ダルマガウ3{end}",
-   "en": "",
+   "en": "Darmagau 3{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D4C",
@@ -865,10 +865,10 @@
     878
    ],
    "jp": "ヒドラ{end}",
-   "en": "",
+   "en": "Hydra{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D51",
@@ -876,10 +876,10 @@
     879
    ],
    "jp": "闇の五将{end}",
-   "en": "",
+   "en": "Dark General{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D5A",
@@ -887,10 +887,10 @@
     880
    ],
    "jp": "妖魔人{end}",
-   "en": "",
+   "en": "Demon Man{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D62",
@@ -898,10 +898,10 @@
     881
    ],
    "jp": "絶対者{end}",
-   "en": "",
+   "en": "The Absolute{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D6A",
@@ -909,10 +909,10 @@
     882
    ],
    "jp": "ラーヴァナ{end}",
-   "en": "",
+   "en": "Ravana{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D71",
@@ -920,10 +920,10 @@
     883
    ],
    "jp": "ブート{end}",
-   "en": "",
+   "en": "Bhuta{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D76",
@@ -931,10 +931,10 @@
     884
    ],
    "jp": "プレタ{end}",
-   "en": "",
+   "en": "Preta{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D7B",
@@ -942,10 +942,10 @@
     885
    ],
    "jp": "ジャラー{end}",
-   "en": "",
+   "en": "Jara{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D81",
@@ -953,10 +953,10 @@
     886
    ],
    "jp": "偽絶対者{end}",
-   "en": "",
+   "en": "False Absolute{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D8B",
@@ -964,10 +964,10 @@
     887
    ],
    "jp": "マサーン{end}",
-   "en": "",
+   "en": "Masan{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D91",
@@ -975,10 +975,10 @@
     888
    ],
    "jp": "ドーント{end}",
-   "en": "",
+   "en": "Daunt{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D97",
@@ -986,10 +986,10 @@
     889
    ],
    "jp": "メーガナーダ{end}",
-   "en": "",
+   "en": "Meghanada{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1D9F",
@@ -997,10 +997,10 @@
     890
    ],
    "jp": "チュレル{end}",
-   "en": "",
+   "en": "Churel{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DA5",
@@ -1008,10 +1008,10 @@
     891
    ],
    "jp": "アーリマン{end}",
-   "en": "",
+   "en": "Ahriman{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DAC",
@@ -1019,10 +1019,10 @@
     892
    ],
    "jp": "アーリマン{end}",
-   "en": "",
+   "en": "Ahriman{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DB3",
@@ -1030,10 +1030,10 @@
     893
    ],
    "jp": "七冠馬{end}",
-   "en": "",
+   "en": "Seven Crowns{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DBB",
@@ -1041,10 +1041,10 @@
     894
    ],
    "jp": "死埋樹{end}",
-   "en": "",
+   "en": "Death Tree{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DC3",
