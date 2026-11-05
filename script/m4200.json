@@ -546,10 +546,10 @@
     4249
    ],
    "jp": "ちくしょう・・結構　難しいもんだな・・・{br24}まあいい　もう1回　挑戦だ!!{page}{end}",
-   "en": "",
+   "en": "Dammit... This is tougher than I thought...{br}Fine. One more try!!{page}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7CD2",
@@ -557,10 +557,10 @@
     4250
    ],
    "jp": "ちくしょう・・こりゃダメだな・・・{br24}しかたがない　専門家にやってもらおう・・・{page}{end}",
-   "en": "",
+   "en": "Dammit... It's no good...{br}Can't be helped. I'll have an expert do it...{page}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7D01",
@@ -568,10 +568,10 @@
     4251
    ],
    "jp": "東京から呼んだという　この手のレースの{br24}日本ランカーは　たった1回のトライで17秒を切った{wait}{br24}ま　誰がやっても成功は成功だ・・・{wait}{br24}詳しくは語らないが　このことがきっかけで{br24}この後　捜査は一気に進み　事件は解決した{wait}{br24}しかし・・悔しいよなあ　17秒・・・{page}{end}",
-   "en": "",
+   "en": "The Japan-ranked racer they called in from Tokyo broke 17 seconds on his very first try.{wait}{br}Well, a success is a success, whoever does it...{wait}{br}I won't go into details, but this got things moving, and the case was soon solved.{wait}{br}Still... it stings. 17 seconds...{page}{end}",
    "max": 167,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7DA8",
@@ -579,10 +579,10 @@
     4252
    ],
    "jp": "やった・・やったぞ・・17秒だ!!{br24}いやあ　走れるもんだなあ　自分でもビックリだ・・・{wait}{br24}この実験をもとに　反野に詰め寄った結果{br24}まったく意外な返事が返ってきた{wait}{br24}確かに　反野は　金田を襲う計画を立て{br24}アリバイ工作を練ったが　殺すつもりは全然なく{br24}ケガさせてやろう・・くらいしか思っていなかったらしい{page}しかし相手が抵抗したので勢いで殺してしまった・・{wait}{br24}というなら　まあ　ない話でもない{wait}{br24}が　なんと　反野が金田の部屋に行ったときには{br24}すでに金田は死んでいたというのだ!!{wait}{br24}恐くなった反野は　その場を逃げだしたという・・・{page}普通なら　そんな話は信用しないところだが{br24}長年　刑事をしてきた　俺のカンが{br24}この話はウソではない・・と言っている{wait}{br24}すなわち　犯人は　反野の計画を事前に知り{br24}それを利用して　自分から{br24}捜査の目をそらそうと考えたのだろう{page}しかも　我ヵが　まんまと反野を疑うほど{br24}なんの証拠も残さずに　殺しを行えるとなると{br24}これはもう　その道のプロがやったとしか思えない・・{wait}{br24}うーむ・・なんと　すばらしい推理力だ!!{wait}{br24}反野の計画を事前に知ることができた{br24}その道のプロという新たな犯人像で捜査は続いた{page}{end}",
-   "en": "",
+   "en": "I did it... I did it... 17 seconds!!{br}Wow, I can still drive. Even I'm surprised...{wait}{br}When I pressed Sorino with this test, I got a completely unexpected answer.{wait}{br}It's true Sorino planned to attack Kaneda and worked out an alibi, but he never meant to kill him. He only meant to hurt him a bit, apparently.{page}If he'd said Kaneda fought back and he killed him in the heat of the moment...{wait}{br}well, that could happen.{wait}{br}But no: when Sorino got to Kaneda's room, Kaneda was already dead!!{wait}{br}Scared, Sorino ran from the scene, he says...{page}Normally I wouldn't buy a story like that, but my gut, after all my years as a detective, says it's no lie.{wait}{br}In other words, the real killer knew Sorino's plan in advance and used it to steer the investigation away from himself.{page}And to kill without leaving any evidence, so well that we fell right into suspecting Sorino, it had to be a pro...{wait}{br}Hmm... What brilliant deduction!!{wait}{br}The investigation went on, now after a new suspect: a professional who knew Sorino's plan in advance.{page}{end}",
    "max": 652,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8034",
@@ -667,10 +667,10 @@
     4260
    ],
    "jp": "部下の電話応対が終わるのを待つこと30秒{wait}{br24}{end}",
-   "en": "",
+   "en": "I waited thirty seconds for my subordinate to finish on the phone.{wait}{br24}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7570",
@@ -678,10 +678,10 @@
     4261
    ],
    "jp": "「警部　殺人事件ですっ!!」{page}ほおら　仕事だ・・・{wait}{br24}なぜ　みんな平和に暮らせないんだ?{wait}{br24}まったく日本中・・せめて{br24}この県内のみんなが　俺のように平和主義者なら{br24}俺の仕事も　楽なのに・・・{wait}{br24}犯人のヤツ　見つけたらタダじゃおかねえ{page}現場の屋敷のまわりは　野次馬でいっぱいだ{wait}{br24}「おめーら　仕事はどーしたよ・・?」{br24}という言葉を飲み込みつつ　被害者の前に着いた{wait}{br24}金田成男　48歳　典型的な成金オヤジだ{wait}{br24}仕事柄　死体を見るのは初めてじゃあないが{br24}まあ気持ちのいいもんじゃない・・しかし・・何か違う{wait}{br24}そう　悲しんでいる人間が1人もいないのだ!!{page}{end}",
-   "en": "",
+   "en": "\"Inspector, it's a murder!!\"{page}See? Work...{wait}{br}Why can't everyone just live in peace?{wait}{br}If everybody in Japan... or at least in this prefecture were a pacifist like me, my job would be so easy...{wait}{br}When I find the guy who did it, he's gonna pay.{page}The mansion was ringed with gawkers.{wait} Swallowing the words \"Don't you people have jobs?\", I reached the victim.{wait} Nario Kaneda, 48. A textbook nouveau-riche old goat.{wait} In my line of work, it's not my first corpse, but it's never pleasant... But... something's off.{wait} Right. Not a single person is grieving!!{page}{end}",
    "max": 369,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D76E1",
@@ -689,10 +689,10 @@
     4262
    ],
    "jp": "捜査を始めて3日{wait}{br24}彼に恨みを持つ者の多さには　まったく驚かされる{wait}{br24}そんなに悪どい商売をしてたのか　このオヤジは・・・{wait}{br24}しかし　だからといって殺人はよくないぞ　殺人は!!{wait}{br24}俺の仕事が増えるからだ!!{wait}{br24}この3日間　ほとんど寝ちゃいねえ・・・{br24}早く事件を解決して　ぐいっと一杯やりたいもんだ{page}{end}",
-   "en": "",
+   "en": "Three days into the investigation.{wait} The sheer number of people with a grudge against him is astonishing.{wait} Was this old goat really in such a crooked business...{wait} Still, that's no excuse for murder. Murder is bad!!{wait} Because it makes more work for me!!{wait} I've hardly slept these three days...{p}I want to crack this case fast and knock back a drink.{page}{end}",
    "max": 193,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D77A2",
@@ -700,10 +700,10 @@
     4263
    ],
    "jp": "捜査を始めて1週間{wait}{br24}容疑者は1人に絞り込まれた{wait}{br24}反野義人　26歳　金田の運転手をしていた男だ{wait}{br24}反野は　同じ頃から金田に雇われている{br24}メイドの土橋明美と　つきあっていた{wait}{br24}その彼女に　金田が手を出したらしいのだ{page}金田は立場にモノを言わせて彼女に迫った{br24}すなわち拒めばクビだと・・・{wait}{br24}しかも彼女だけでなく{br24}反野も一緒にクビにすると脅していたらしい{wait}{br24}いっそ2人ともクビになっちまえば・・?{br24}と思っていたら　なんと反野には{br24}金田への莫大な借金があるらしいのだ{page}反野は　かつてF1レーサーを目指していて{br24}その時に　金田の口車に引っかかって{br24}大金を借りてしまったらしい{wait}{br24}そうそう　金田の職業は高利貸し　いわゆるサラ金だ{wait}{br24}とにかく　反野の借金は{br24}おいそれと返せる額ではないのだ・・・{page}そして土橋明美は金田を受け入れた{wait}{br24}もちろん反野に　それが許せるわけがない{wait}{br24}現場の鑑定結果も　犯人が屋敷内部に詳しく{br24}金田の顔見知りであることを物語っている{wait}{br24}反野が犯人であるか　少なくとも共犯者の{br24}1人であることは　まず間違いないだろう{wait}{br24}・・しかし　彼にはアリバイがあるのだ!!{page}死体鑑定で割り出された犯行時間は{br24}2月6日の　午前6時から午前7時の間だ{wait}{br24}しかし反野は　その間ずっと　現場から{br24}800m離れたコンビニで立ち読みをしているのだ{wait}{br24}コンビニの店員も　その客が反野であることを{br24}認めているし　何より防犯カメラに写っている顔は{br24}反野そのもの・・100%のアリバイだ{page}気になる点があるとすれば　立ち読みの途中{br24}ポケットからタバコを取り出して{br24}ほんの2分だけ外に行っていることだ{wait}{br24}しかし　どう考えても犯行は不可能だろう{wait}{br24}殺人をした上　前日の吹雪でカチンカチンの{br24}氷道800mを　往復して・・計2分?{wait}{br24}絶対　無理だろ・・・{page}それでも気にはなるので{br24}一応　専門家に調べてもらった{wait}{br24}その結果　最初の400mを17秒以内で{br24}走り抜ければ　犯行は可能だと言われた{wait}{br24}ちょっと無理そうなタイムだが{br24}反野は元レーサー　あるいは・・?{page}ともかく反野と同じ車　同じ条件で{br24}実験をしてみよう{wait}{br24}さすがに同じ道は使えないが・・・{wait}{br24}こう見えても　若い頃はバリバリの高速機動隊{br24}運転なら元レーサーにだって負けねえ!!{page}{end}",
-   "en": "",
+   "en": "A week into the investigation.{wait}{br}We narrowed it to one suspect.{wait}{br}Yoshito Sorino, 26. He was Kaneda's chauffeur.{wait}{br}Sorino was dating Akemi Dobashi, a maid Kaneda hired around the same time.{wait}{br}It seems Kaneda made a move on her.{page}Kaneda used his position to pressure her: refuse, and she's fired...{wait}{br}And not just her. He threatened to fire Sorino too.{wait}{br}Why not just let them both get fired...? I thought, but it turns out Sorino owed Kaneda a fortune.{page}Sorino once wanted to be an F1 racer, and back then he fell for Kaneda's smooth talk and borrowed a lot of money.{wait}{br}Oh yes, Kaneda's line of work: a loan shark. A consumer-loan outfit.{wait}{br}Anyway, Sorino's debt wasn't something he could pay off just like that...{page}And Akemi Dobashi gave in to Kaneda.{wait} Of course, Sorino could never forgive that.{wait} The crime scene findings also say the killer knew the mansion well and knew Kaneda.{wait} Sorino is the killer, or at least an accomplice. No doubt about it.{wait} ...But he has an alibi!!{page}The autopsy puts the time of the crime between 6 and 7 a.m. on February 6.{wait} But all that time, Sorino was browsing magazines at a convenience store 800 meters from the scene.{wait} The clerk confirms the customer was Sorino, and above all, the face on the security camera is Sorino himself... A 100% alibi.{page}If anything bugs me, it's that partway through, he took cigarettes from his pocket and stepped outside for just two minutes.{wait} But any way you look at it, the crime would be impossible.{wait} Commit a murder, and drive 800 meters there and back on roads frozen solid by the previous day's blizzard... in two minutes?{wait}{p}No way...{page}It still bugged me, so I had an expert look into it.{wait}{br}The result: if he covered the first 400 meters in under 17 seconds, the crime was possible.{wait}{br}It sounds like an impossible time, but Sorino's an ex-racer. Maybe...?{page}Anyway, let's test it, same car as Sorino, same conditions.{wait}{br}We can't use the same road, of course...{wait}{br}I may not look it, but in my younger days I was a hotshot in the highway patrol. When it comes to driving, I won't lose to any ex-racer!!{page}{end}",
    "max": 1281,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D881D",
