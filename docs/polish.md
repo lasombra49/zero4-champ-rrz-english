@@ -153,3 +153,7 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0C5EF9 - "Here's today's bounty."
 - [ ] 0C6469 - "At about 10 million yen"
 - [ ] 0C640C/0C64D1 - ps -> "PS" (measurement as in the JP)?
+- [ ] 0C6AD1 - "My master is on B16 of the pit."
+- [ ] 0C6BA1 - "Well, I'll go see her, then."
+- [ ] 0C7437 - "could hit harder than a grown man"
+- [ ] 0C7B69 - "has at least not been a 'god'"

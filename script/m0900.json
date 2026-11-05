@@ -191,7 +191,7 @@
     924
    ],
    "jp": "残念じゃが　ワシャ　さゆりではない{br}ワシの名はリューサ　この町いちばんの長生きじゃ{br}まあ　そんなことはどうでもよい{page}とにかく　お前を拾ったレリジオンの僧侶から{br}お前の世話を任せられておるというわけじゃ{br}この町がいちばん平和なんもんでな・・・{next}{end}",
-   "en": "Sorry, but I'm not Sayuri. My name is Ryusa, the oldest one in this town. Well, never mind that.{page}Anyway, the priest from Religion who found you left you in my care. This town is the most peaceful, you see...{next}{end}",
+   "en": "Sorry, lad, but I'm not Sayuri. I'm Ryusa, the oldest soul in this town. Well, never mind that.{page}Anyhow, the priest from Religion who found you left you in my care. This town's the most peaceful, you see...{next}{end}",
    "max": 146,
    "notes": "",
    "status": "translated"
@@ -202,7 +202,7 @@
     925
    ],
    "jp": "そうそう　仲間は全員　無事じゃ{br}パーティーを組んで出かけるときや{br}転職したいときは　ワシのところに来るのじゃぞ{next}{end}",
-   "en": "Oh yes, your friends are all safe. When you want to form a party and head out, or change jobs, come see me.{next}{end}",
+   "en": "Oh yes, your friends are all safe, lad. When you want to form a party and head out, or change jobs, you come see me.{next}{end}",
    "max": 72,
    "notes": "",
    "status": "translated"
@@ -213,7 +213,7 @@
     926
    ],
    "jp": "そうそう　お前は一匹狼のようじゃが{br}もしも　パーティーが組みたくなったら{br}ワシのところに来るのじゃぞ{next}{end}",
-   "en": "Oh yes, you seem to be a lone wolf, but{br}if you ever want to form a party,{br}come see me.{next}{end}",
+   "en": "Oh yes, you seem a lone wolf, lad, but if ever you want to form a party, you come see me.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
