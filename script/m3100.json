@@ -7,10 +7,10 @@
     3100
    ],
    "jp": "やったわ!{next}{end}",
-   "en": "",
+   "en": "We did it!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E68C3",
@@ -18,10 +18,10 @@
     3101
    ],
    "jp": "ふう　ギリギリだ{next}{end}",
-   "en": "",
+   "en": "Whew. Just made it.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E68CF",
@@ -29,10 +29,10 @@
     3102
    ],
    "jp": "レイコさん　ここは?{next}{end}",
-   "en": "",
+   "en": "Reiko, what is this place?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E68DD",
@@ -40,10 +40,10 @@
     3103
    ],
    "jp": "輸入物の保管倉庫よ{next}{end}",
-   "en": "",
+   "en": "The warehouse for imported goods.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E68F1",
@@ -51,10 +51,10 @@
     3104
    ],
    "jp": "輸入って{br}たしか　親父さんの彫刻{br}輸出されるんだろ{next}{end}",
-   "en": "",
+   "en": "Imported? I thought your dad's{br}statue was being EXPORTED.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6918",
@@ -62,10 +62,10 @@
     3105
    ],
    "jp": "あったわ{next}{end}",
-   "en": "",
+   "en": "There it is.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6920",
@@ -73,10 +73,10 @@
     3106
    ],
    "jp": "{hero}君　これを車に積んで{next}{end}",
-   "en": "",
+   "en": "{hero}, put this in the car.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6933",
@@ -84,10 +84,10 @@
     3107
    ],
    "jp": "レイコさん{br}彫刻を見るだけだろ{br}これじゃ話が違う{next}{end}",
-   "en": "",
+   "en": "Reiko, we were just gonna LOOK{br}at the statue. That's not what{br}we agreed on.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6956",
@@ -95,10 +95,10 @@
     3108
    ],
    "jp": "いいから積んで!{br}訳は後で話すわ　早くして!!{next}{end}",
-   "en": "",
+   "en": "Just load it! I'll explain later.{br}Hurry!!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6977",
@@ -106,10 +106,10 @@
     3109
    ],
    "jp": "わっ　誰か来た!{next}{end}",
-   "en": "",
+   "en": "Whoa! Somebody's coming!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6985",
@@ -117,10 +117,10 @@
     3110
    ],
    "jp": "早く車に乗って{next}{end}",
-   "en": "",
+   "en": "Get in the car, quick.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6993",
@@ -128,10 +128,10 @@
     3111
    ],
    "jp": "で　でも{next}{end}",
-   "en": "",
+   "en": "B-but...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E699B",
@@ -139,10 +139,10 @@
     3112
    ],
    "jp": "いいから早く!{next}{end}",
-   "en": "",
+   "en": "Just hurry!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E69A7",
@@ -150,10 +150,10 @@
     3113
    ],
    "jp": "レイコ　やっぱり貴様か{next}{end}",
-   "en": "",
+   "en": "Reiko. I knew it was you.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E69B8",
@@ -161,10 +161,10 @@
     3114
    ],
    "jp": "観念したらどうなの　山田!{br}あんたが刑事の立場を利用して{br}悪事をはたらいているのはお見通しよ{next}{end}",
-   "en": "",
+   "en": "Why don't you give up, Yamada?{br}I know you've been using your badge{br}to run a racket on the side.{next}{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E69FA",
@@ -172,10 +172,10 @@
     3115
    ],
    "jp": "めいどのみやげに教えてやろう{page}レイコ　お前の思った通りだ{br}絵のわくや銅像の中に麻薬を入れ{br}密輸していたのよ{page}重要絵画には　麻薬捜査犬も{br}手を出せないからな{br}日本に持ち込むのは簡単だったよ{next}{end}",
-   "en": "",
+   "en": "I'll tell you, since you're about{br}to die.{page}You figured right, Reiko. We hid{br}drugs in picture frames and statues{br}and smuggled them in.{page}Drug dogs won't touch valuable{br}paintings. Getting it into Japan{br}was a piece of cake.{next}{end}",
    "max": 133,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6A7F",
@@ -183,10 +183,10 @@
     3116
    ],
    "jp": "てめえ　刑事だろ　汚ねえぞ!{next}{end}",
-   "en": "",
+   "en": "You're a cop, you dirty rat!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6A94",
@@ -194,10 +194,10 @@
     3117
    ],
    "jp": "よけいなことを感づかなければ{br}長生きできたものを{next}{end}",
-   "en": "",
+   "en": "You'd have lived a long life if{br}you hadn't stuck your nose in.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6AB4",
@@ -205,10 +205,10 @@
     3118
    ],
    "jp": "ムダなことをするな{next}{end}",
-   "en": "",
+   "en": "Don't waste your breath.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6AC1",
@@ -216,10 +216,10 @@
     3119
    ],
    "jp": "うう・・・{next}{end}",
-   "en": "",
+   "en": "Urgh...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6ACA",
@@ -227,10 +227,10 @@
     3120
    ],
    "jp": "なんだ　こいつ{next}{end}",
-   "en": "",
+   "en": "What happened to him?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6AD5",
@@ -238,10 +238,10 @@
     3121
    ],
    "jp": "跳弾よ{br}この車のウインドウは防弾ガラスなの{next}{end}",
-   "en": "",
+   "en": "A ricochet. This car's windows{br}are bulletproof glass.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6AF4",
@@ -249,10 +249,10 @@
     3122
    ],
    "jp": "そうか　ウインドウで跳ね返った弾が{br}自分に当たったのか{br}ざまみろ　いい気味だ{next}{end}",
-   "en": "",
+   "en": "So the bullet bounced off the{br}window and hit him. Serves you{br}right, you creep.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6B28",
@@ -260,10 +260,10 @@
     3123
    ],
    "jp": "ぐぐ{br}このままで済むと思うなよ・・・{next}{end}",
-   "en": "",
+   "en": "Urgh... Don't think you'll get{br}away with this...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6B41",
@@ -271,10 +271,10 @@
     3124
    ],
    "jp": "へっ　バカ野郎{br}強がり言ってんじゃねえ{br}その体で　何ができる{page}あっ　おまわりさんだ{br}おーい　ここだよー{next}{end}",
-   "en": "",
+   "en": "Heh, you moron. Quit the tough-guy{br}act. What can you do like that?{page}Oh, it's a cop!{br}Hey, over here!{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6B82",
@@ -282,10 +282,10 @@
     3125
    ],
    "jp": "こ　こいつらにやられた・・・{br}こいつらが麻薬密輸の犯人だ{br}ピストルで俺を撃ちやがった{next}{end}",
-   "en": "",
+   "en": "Th-they got me... They're the{br}drug smugglers! They shot me{br}with a pistol!{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6BBA",
@@ -293,10 +293,10 @@
     3126
    ],
    "jp": "こ　この野郎!{br}なに　ウソ言ってんだ!!{next}{end}",
-   "en": "",
+   "en": "Wh-why you...!{br}Who are you calling a liar?!!{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6BD6",
@@ -304,10 +304,10 @@
     3127
    ],
    "jp": "早く　こいつらを逮捕しろ!{next}{end}",
-   "en": "",
+   "en": "Hurry! Arrest them!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6BEA",
@@ -315,10 +315,10 @@
     3128
    ],
    "jp": "残念だったわね{br}あんたがここでしゃべったことは{br}すべてテープに録音してあるわ{page}十分すぎる　証拠になるわね{next}{end}",
-   "en": "",
+   "en": "Too bad for you. Everything you{br}said here is on tape.{page}That's more than enough evidence.{next}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6C2D",
@@ -326,10 +326,10 @@
     3129
    ],
    "jp": "やったぜ!　レイコさん!{next}{end}",
-   "en": "",
+   "en": "All right! Way to go, Reiko!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6C3D",
@@ -337,10 +337,10 @@
     3130
    ],
    "jp": "レイコさん{br}こりゃいったいどういうことだよ!{next}{end}",
-   "en": "",
+   "en": "Reiko, what's going on here?!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6C58",
@@ -348,10 +348,10 @@
     3131
    ],
    "jp": "ごめんなさい{br}あなたを　だますつもりはなかったのよ{page}でも　そうでもしないと{br}{hero}君{br}協力してくれなかったでしょ{next}{end}",
-   "en": "",
+   "en": "I'm sorry. I didn't mean to{br}trick you.{page}But otherwise, {hero},{br}you'd never have helped me,{br}would you?{next}{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6C9A",
@@ -359,10 +359,10 @@
     3132
    ],
    "jp": "当たり前だよ{br}ピストルで撃たれるとわかってたら{br}絶対協力なんかしなかったぜ{next}{end}",
-   "en": "",
+   "en": "Of course not! If I knew I'd get{br}shot at, there's no way I would've{br}helped!{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6CCC",
@@ -370,10 +370,10 @@
     3133
    ],
    "jp": "まあ　そうおこんないで{br}ちゃんとお礼はするわ{next}{end}",
-   "en": "",
+   "en": "Oh, don't be so mad.{br}I'll make it up to you.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6CE8",
@@ -381,10 +381,10 @@
     3134
    ],
    "jp": "お礼といえば・・・{br}レイコさん　あの約束おぼえてる?{next}{end}",
-   "en": "",
+   "en": "Speaking of making it up to me...{br}Reiko, remember what you promised?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D0A",
@@ -392,10 +392,10 @@
     3135
    ],
    "jp": "約束って?{next}{end}",
-   "en": "",
+   "en": "What I promised?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D15",
@@ -403,10 +403,10 @@
     3136
    ],
    "jp": "とぼけんなよ{br}キスしてくれるって言っただろ{next}{end}",
-   "en": "",
+   "en": "Don't play dumb.{br}You said you'd give me a kiss.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D30",
@@ -414,10 +414,10 @@
     3137
    ],
    "jp": "わかってるわよ{br}ハイ{next}{end}",
-   "en": "",
+   "en": "I remember.{br}Here you go.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D3F",
@@ -425,10 +425,10 @@
     3138
    ],
    "jp": "あっ　投げキッス{br}きったねえ!!{next}{end}",
-   "en": "",
+   "en": "A blown kiss?{br}No fair!!{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D55",
@@ -436,10 +436,10 @@
     3139
    ],
    "jp": "はい　赤沢です{next}{end}",
-   "en": "",
+   "en": "Hello, Akazawa here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D62",
@@ -447,10 +447,10 @@
     3140
    ],
    "jp": "{hero}君?{br}私　レイコよ{next}{end}",
-   "en": "",
+   "en": "{hero}?{br}It's me, Reiko.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D74",
@@ -458,10 +458,10 @@
     3141
    ],
    "jp": "あっ　レイコさん{br}どうしたの{next}{end}",
-   "en": "",
+   "en": "Oh, Reiko.{br}What's up?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6D87",
@@ -469,10 +469,10 @@
     3142
    ],
    "jp": "ちょっと　{hero}君に{br}会いたいなと思って{br}これからヒマ?{next}{end}",
-   "en": "",
+   "en": "I just thought I'd like to see{br}you, {hero}. Are you free?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6DAB",
@@ -480,10 +480,10 @@
     3143
    ],
    "jp": "うん　ヒマだけど・・・{br}ひょっとして　デートのおさそい?{next}{end}",
-   "en": "",
+   "en": "Yeah, I'm free...{br}Wait, are you asking me on a date?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6DCC",
@@ -491,10 +491,10 @@
     3144
    ],
    "jp": "まさか{br}そんな訳ないでしょ{next}{end}",
-   "en": "",
+   "en": "As if.{br}Don't be silly.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6DDF",
@@ -502,10 +502,10 @@
     3145
    ],
    "jp": "まさかって　あんた{br}人をさんざん利用しといて{br}そりゃないんじゃ・・・ブツブツ{next}{end}",
-   "en": "",
+   "en": "\"As if\"? After using me like that,{br}that's kinda harsh... grumble,{br}grumble...{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6E0E",
@@ -513,10 +513,10 @@
     3146
    ],
    "jp": "何ブツブツ言ってんのよ{next}ちょっと話があるの{br}2丁目のグレースマンションまで{br}来てくれる?　206号室よ{next}とにかく早く来てね{br}待ってるから{next}{end}",
-   "en": "",
+   "en": "What are you grumbling about?{next}I need to talk to you. Can you{br}come to the Grace Mansion in{br}2-chome? Room 206.{next}Anyway, come quick.{br}I'll be waiting.{next}{end}",
    "max": 88,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6E66",
@@ -524,10 +524,10 @@
     3147
    ],
    "jp": "しょうがねえな{br}とりあえず行ってやるか{next}{end}",
-   "en": "",
+   "en": "Oh, brother.{br}I guess I'll go.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6E7F",
@@ -535,10 +535,10 @@
     3148
    ],
    "jp": "ようこそ{br}高木探偵事務所へ{next}{end}",
-   "en": "",
+   "en": "Welcome to the{br}Takagi Detective Agency.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6E98",
@@ -546,10 +546,10 @@
     3149
    ],
    "jp": "高木探偵事務所?{br}なんだ　そりゃ{next}{end}",
-   "en": "",
+   "en": "Takagi Detective Agency?{br}What's that?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6EB4",
@@ -557,10 +557,10 @@
     3150
    ],
    "jp": "ここは私のオフィスなの{br}私がここの社長　高木令子よ{next}{end}",
-   "en": "",
+   "en": "This is my office. I'm the head{br}of the agency, Reiko Takagi.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6EDA",
@@ -568,10 +568,10 @@
     3151
    ],
    "jp": "じゃ　じゃあ{br}探偵なの?{next}{end}",
-   "en": "",
+   "en": "S-so, then...{br}you're a detective?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6EED",
@@ -579,10 +579,10 @@
     3152
    ],
    "jp": "だましてゴメンね{next}{end}",
-   "en": "",
+   "en": "Sorry I tricked you.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6EF9",
@@ -590,10 +590,10 @@
     3153
    ],
    "jp": "くっそう　じゃあ{br}あの輸入業をやってるって話も・・・{next}{end}",
-   "en": "",
+   "en": "Dammit... So the story about{br}the import business was...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6F1C",
@@ -601,10 +601,10 @@
     3154
    ],
    "jp": "ゴメンね{next}{end}",
-   "en": "",
+   "en": "Sorry.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6F24",
@@ -612,10 +612,10 @@
     3155
    ],
    "jp": "じゃ　じゃあ　彫刻家の・・・{next}{end}",
-   "en": "",
+   "en": "S-so the sculptor...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6F39",
@@ -623,10 +623,10 @@
     3156
    ],
    "jp": "ゴメンナサイ{next}{end}",
-   "en": "",
+   "en": "Sooorry.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6F43",
@@ -634,10 +634,10 @@
     3157
    ],
    "jp": "く　くそう{br}でも美人だから許す!{next}{end}",
-   "en": "",
+   "en": "D-dammit...{br}But you're pretty, so I forgive you!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6F5B",
@@ -645,10 +645,10 @@
     3158
    ],
    "jp": "あなたのおかげで{br}以前から目をつけていた刑事の山田を{br}つかまえることができたわ{page}その報酬で　私は事務所を{br}持つことができたの{next}{end}",
-   "en": "",
+   "en": "Thanks to you, I caught Yamada,{br}the detective I've had my eye on{br}for a long time.{page}With the reward money,{br}I opened my own office.{next}{end}",
    "max": 84,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6FAF",
@@ -656,10 +656,10 @@
     3159
    ],
    "jp": "なんだよ!{br}オレを金もうけの道具に{br}使いやがったのか!!{next}{end}",
-   "en": "",
+   "en": "What?!{br}You used me to make money?!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6FD5",
@@ -667,10 +667,10 @@
     3160
    ],
    "jp": "ゴメンね{next}{end}",
-   "en": "",
+   "en": "Sorry.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6FDD",
@@ -678,10 +678,10 @@
     3161
    ],
    "jp": "くっそう!{br}美人だから許す!!{next}{end}",
-   "en": "",
+   "en": "Dammit!{br}You're pretty, so I forgive you!!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6FF4",
@@ -689,10 +689,10 @@
     3162
    ],
    "jp": "これは　あなたへの謝礼よ{br}受け取って{next}{end}",
-   "en": "",
+   "en": "This is a thank-you for you.{br}Take it.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E700F",
@@ -700,10 +700,10 @@
     3163
    ],
    "jp": "さ　札束!{br}いくらあるの　これ{next}{end}",
-   "en": "",
+   "en": "A w-wad of cash!{br}How much is this?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7025",
@@ -711,10 +711,10 @@
     3164
    ],
    "jp": "100万よ{next}{end}",
-   "en": "",
+   "en": "A million yen.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E702F",
@@ -722,10 +722,10 @@
     3165
    ],
    "jp": "ひゃ　ひゃく・・・{br}いいの?{next}{end}",
-   "en": "",
+   "en": "A m-m-million...{br}For real?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7042",
@@ -733,10 +733,10 @@
     3166
    ],
    "jp": "ええ　当然の権利よ{br}もうけは折半{next}{end}",
-   "en": "",
+   "en": "Of course. You earned it.{br}We split the take down the middle.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E705D",
@@ -744,10 +744,10 @@
     3167
    ],
    "jp": "これで　許してくれるかしら{next}{end}",
-   "en": "",
+   "en": "Does this mean you forgive me?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E706F",
@@ -755,10 +755,10 @@
     3168
    ],
    "jp": "許すも　許さないも{br}もう　美人じゃなくても許す!{next}{end}",
-   "en": "",
+   "en": "Forgive you? I'd forgive you{br}even if you WEREN'T pretty!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7091",
@@ -766,10 +766,10 @@
     3169
    ],
    "jp": "そう　良かった{br}それでね{br}実は話というのは　これからなのよ{next}{end}",
-   "en": "",
+   "en": "Good. Now then, the real reason{br}I called you here...{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E70B7",
@@ -777,10 +777,10 @@
     3170
    ],
    "jp": "なんだい?{next}{end}",
-   "en": "",
+   "en": "What is it?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E70C0",
@@ -788,10 +788,10 @@
     3171
    ],
    "jp": "{hero}君{br}私のところでバイトしない?{next}{end}",
-   "en": "",
+   "en": "{hero}, how'd you like to{br}work for me part-time?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E70D8",
@@ -799,21 +799,21 @@
     3172
    ],
    "jp": "バイトって・・・{br}探偵の?{next}{end}",
-   "en": "",
+   "en": "Part-time...{br}as a detective?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E70EC",
    "idx": [
     3173
    ],
-   "jp": "そうよ{br}あなたは探偵の素貢があるわ{page}頭もいいし　運動神経もいい{br}そして何より度胸があるわ{next}{end}",
-   "en": "",
+   "jp": "そうよ{br}あなたは探偵の素質があるわ{page}頭もいいし　運動神経もいい{br}そして何より度胸があるわ{next}{end}",
+   "en": "That's right.{br}You've got a knack for detective work.{page}You're smart, athletic, and above{br}all, you've got guts.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E712B",
@@ -821,10 +821,10 @@
     3174
    ],
    "jp": "ルックスは?{next}{end}",
-   "en": "",
+   "en": "And my looks?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7135",
@@ -832,10 +832,10 @@
     3175
    ],
    "jp": "私　あなたみたいな人を探してたの{next}{end}",
-   "en": "",
+   "en": "Someone like you is just{br}what I've been looking for.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E714C",
@@ -843,10 +843,10 @@
     3176
    ],
    "jp": "あの　ルックス・・・{next}{end}",
-   "en": "",
+   "en": "Um, my looks...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E715A",
@@ -854,10 +854,10 @@
     3177
    ],
    "jp": "どう?　やってくれるかしら{next}{end}",
-   "en": "",
+   "en": "So? Will you do it?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E716B",
@@ -865,10 +865,10 @@
     3178
    ],
    "jp": "・・・ルックス{next}{end}",
-   "en": "",
+   "en": "...My looks...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7176",
@@ -876,10 +876,10 @@
     3179
    ],
    "jp": "やってくれるわよね{next}{end}",
-   "en": "",
+   "en": "You'll do it, won't you?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7183",
@@ -887,10 +887,10 @@
     3180
    ],
    "jp": "わかったよ　チクショウ!{br}やるよ　やってやるよ{br}ったく　無視しやがって{next}{end}",
-   "en": "",
+   "en": "Okay, dammit! I'll do it,{br}I'll do it! Geez, totally{br}ignoring me...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E71AE",
@@ -898,10 +898,10 @@
     3181
    ],
    "jp": "ありがとう{br}そう言ってくれると思ってたわ{next}{end}",
-   "en": "",
+   "en": "Thank you.{br}I knew you'd say yes.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E71C9",
@@ -909,10 +909,10 @@
     3182
    ],
    "jp": "そのかわり　バイト代は高いぜ{next}{end}",
-   "en": "",
+   "en": "But it's gonna cost you.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E71DD",
@@ -920,10 +920,10 @@
     3183
    ],
    "jp": "もちろんよ　アガリは折半{next}{end}",
-   "en": "",
+   "en": "Of course. We split the take.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E71EF",
@@ -931,10 +931,10 @@
     3184
    ],
    "jp": "で?{br}具体的には何やるんだい?{next}{end}",
-   "en": "",
+   "en": "So?{br}What exactly would I be doing?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7207",

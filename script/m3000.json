@@ -1052,10 +1052,10 @@
     3095
    ],
    "jp": "通行許可証を提示してください{next}{end}",
-   "en": "",
+   "en": "Please show your pass.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6884",
@@ -1063,10 +1063,10 @@
     3096
    ],
    "jp": "あっ　後ろに花子さんが!{next}{end}",
-   "en": "",
+   "en": "Look! It's Hanako, the toilet ghost!{br}Right behind you!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6897",
@@ -1074,10 +1074,10 @@
     3097
    ],
    "jp": "えっ　どっ　どこっ!!{next}{end}",
-   "en": "",
+   "en": "Huh? Wh-wh-where?!!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E68A6",
@@ -1085,10 +1085,10 @@
     3098
    ],
    "jp": "今よ!!!{next}{end}",
-   "en": "",
+   "en": "NOW!!!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E68B0",
@@ -1096,10 +1096,10 @@
     3099
    ],
    "jp": "よっしゃっ!{next}{end}",
-   "en": "",
+   "en": "You got it!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
