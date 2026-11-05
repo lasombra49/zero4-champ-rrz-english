@@ -17,7 +17,7 @@ ROWS = [
     "　アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマ",
     "ミムメモヤユヨラリルレロワヲンァィゥェォッャュョガギグゲゴザジズ",
     "ゼゾダヂヅデドバビブベボパピプペポ/〔〕〓~()♡ヴヵ・.:「」",
-    "~abcdefghijklmnopqrstuvwxyz~~~~~",
+    "abcdefghijklmnopqrstuvwxyz~~~~~~",  # a = glyph 224 = byte E6 ... z = byte FF (checked: "400m" in the script)
 ]
 # D8-DA (glyphs 210-212) are the left/middle/right pieces of one long dash: written 〔 〕 〓 until named.
 # 83 is one glyph for both "-" and the katakana long vowel: jp.tbl shows it as ー (the en table maps "-" to it)
@@ -28,6 +28,18 @@ CTRL = {0x00: "end", 0x01: "br", 0x02: "page", 0x03: "wait", 0x04: "sub58", 0x05
         0x0E: "endwait", 0x0F: "col20", 0x10: "col24", 0x11: "col28", 0x12: "col2C", 0x13: "col00",
         0x14: "br24", 0x15: "clear15", 0x16: "clear16", 0x17: "num32", 0x18: "snum", 0x19: "subtab"}
 KANJI_END = 0x648  # kanji font $CF:9000 runs to the 1-byte font at $CF:EF10: (0xEF10 - 0x9000) / 18 = 1351 glyphs
+
+
+def read_kanji():
+    """tbl/kanji.tsv: index (hex) <TAB> character. Missing indices stay {kNNN}."""
+    path = ROOT / "tbl" / "kanji.tsv"
+    out = {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                i, ch = line.split("\t")
+                out[int(i, 16)] = ch.strip()
+    return out
 
 
 def build():
@@ -47,11 +59,10 @@ def build():
             ch = f"{{x{b:02X}}}"
         seen.add(ch)
         out.append(f"{b:02X}={ch}")
-    kfile = ROOT / "tbl" / "kanji.txt"
-    ks = "".join(kfile.read_text(encoding="utf-8").split()) if kfile.exists() else ""
+    ks = read_kanji()
     for code in range(0x100, KANJI_END):
         i = code - 0x100
-        ch = ks[i] if i < len(ks) and ks[i] != "?" else f"{{k{code:03X}}}"
+        ch = ks.get(i) or f"{{k{code:03X}}}"
         if ch in seen:
             ch = f"{{k{code:03X}}}"
         seen.add(ch)
