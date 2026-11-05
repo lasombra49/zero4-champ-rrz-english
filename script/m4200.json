@@ -260,10 +260,10 @@
     4223
    ],
    "jp": "{nowait}　　　　最高のスタント{end}",
-   "en": "",
+   "en": "{nowait}{x:12}The Ultimate Stunt{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D569D",
@@ -271,10 +271,10 @@
     4224
    ],
    "jp": "{nowait}　　ドキドキお料理大作戦{end}",
-   "en": "",
+   "en": "{nowait}{x:0}Operation: Cooking Jitters{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D56B2",
@@ -282,10 +282,10 @@
     4225
    ],
    "jp": "{nowait}　　　　　　黒猫{end}",
-   "en": "",
+   "en": "{nowait}{x:38}Black Cat{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D56C0",
@@ -293,10 +293,10 @@
     4226
    ],
    "jp": "{nowait}Back　to　the　2295{end}",
-   "en": "",
+   "en": "{nowait}{x:16}Back to the 2295{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D56D4",
@@ -304,10 +304,10 @@
     4227
    ],
    "jp": "{nowait}　　　　　　ボクサー{end}",
-   "en": "",
+   "en": "{nowait}{x:48}Boxer{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D56E2",
@@ -315,10 +315,10 @@
     4228
    ],
    "jp": "{nowait}　　　リアシートの花子さん{end}",
-   "en": "",
+   "en": "{nowait}{x:0}Hanako in the Back Seat{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D56F5",
@@ -326,10 +326,10 @@
     4229
    ],
    "jp": "{nowait}　　　　赤いロードスター{end}",
-   "en": "",
+   "en": "{nowait}{x:16}The Red Roadster{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5706",
@@ -337,10 +337,10 @@
     4230
    ],
    "jp": "{nowait}　　　　　　SPY{end}",
-   "en": "",
+   "en": "{nowait}{x:53}SPY{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5713",
@@ -348,10 +348,10 @@
     4231
    ],
    "jp": "終{end}",
-   "en": "",
+   "en": "The End{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6D3A",

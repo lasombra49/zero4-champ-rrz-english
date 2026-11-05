@@ -73,10 +73,10 @@
     4106
    ],
    "jp": "私　トモちゃん　高校3年生{br24}ついに　念願の自動車免許がとれたの!{wait}{br24}きのうの晩はうれしくて　なかなか眠れなかったから{br24}けさは少し　おねぼうさん{page}{end}",
-   "en": "",
+   "en": "I'm Tomo-chan, a senior in high school.{br}I finally got the driver's license I've wanted sooo bad!{wait}{br}I was so happy last night I could hardly sleep, so this morning I'm a teeny bit of a sleepyhead.{page}{end}",
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5775",
@@ -84,10 +84,10 @@
     4107
    ],
    "jp": "「いっけな{dashL}{dashR}い　おくれちゃう!{br24}　お兄ちゃんの車に　乗ってっちゃえ!」{page}{end}",
-   "en": "",
+   "en": "\"Oh nooo, I'm gonna be late!{br}I'll just take my big brother's car!\"{page}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D57A1",
@@ -95,10 +95,10 @@
     4108
    ],
    "jp": "お兄ちゃんの車は　トヨタセリカGTーFourっていうの{br24}トモちゃん　車はよくわかんないんだけど{br24}つぶらな　おめめと　片側だけ鼻の穴があって{br24}とってもかわい{dashL}{dashM}{dashR}いの{page}だから　この車は　だ{dashL}{dashR}い好き!{br24}セリ坊って呼んでるわ♡{page}「くつをはいてっと{br24}　ウフッ　トモちゃん　今日もとってもプリティーよ♡」{br24}思わず　カガミに見とれちゃったわ{page}{end}",
-   "en": "",
+   "en": "My brother's car is called a Toyota Celica GT-Four.{br}Tomo-chan doesn't really know much about cars, but it's got these round little eyes and a nostril on just one side, and it's sooo cuuute!{page}So I loooove this car!{br}I call it Seri-bo.♡{page}\"On go the shoes...{br}Tee-hee, Tomo-chan, you look super pretty today, too!♡\"{br}I couldn't help admiring myself in the mirror.{page}{end}",
    "max": 192,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5861",
@@ -106,10 +106,10 @@
     4109
    ],
    "jp": "「あっ　もうこんな時間　電車に乗りおくれちゃう{br24}　お母さん　行ってきま{dashL}{dashR}す!」{wait}{br24}駅まで　約400m　あとちょっとで電車が来ちゃう{br24}「よーし　こうなったら!」{page}{end}",
-   "en": "",
+   "en": "\"Oh, look at the time! I'm gonna miss my train!{br}Mom, I'm leaviiing!\"{wait}{br}It's about 400 meters to the station, and the train's almost here.{br}\"Okay, here goes!\"{page}{end}",
    "max": 100,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D58C5",
@@ -117,10 +117,10 @@
     4110
    ],
    "jp": "「ふう　間に合った」{br24}と思ったけど　今日は車だったんだ{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Phew, made it!\"{br}...is what I thought, but today I'd come by car.{wait}{br24}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D58ED",
