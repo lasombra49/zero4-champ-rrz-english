@@ -7,10 +7,10 @@
     400
    ],
    "jp": "{clear}{col00}ためいきの出るような　美しいスタイリングは空力特性も{br}ずば抜けている　そこに世界のトヨタが最強と呼ぶ{br}エンジンを積んだからには　速くないわけがない{end}",
-   "en": "",
+   "en": "{clear}{col00}Gorgeous styling with superb aerodynamics, plus the engine Toyota calls its strongest. How could it NOT be fast?{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C61B2",
@@ -18,10 +18,10 @@
     401
    ],
    "jp": "{clear}{col00}新型が出ても　まったく走り屋人気の衰えないR32型{br}「走るぜ!!」というスタイリングと　乗り手を選ぶ{br}ちょっと辛目のセッティングが　人気の秘密か{end}",
-   "en": "",
+   "en": "{clear}{col00}New model or not, street racers still love the R32. Its \"Let's ride!!\" looks and tough, driver-picking setup are the secret.{end}",
    "max": 99,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6215",
@@ -29,10 +29,10 @@
     402
    ],
    "jp": "{clear}{col00}ドイツのニュルブルリンク・サーキットでR32GTーRの{br}タイムを21秒も縮め　世界記録を出した速さは本物{br}誰が乗っても速いセッティングも一般人には魅力だ{end}",
-   "en": "",
+   "en": "{clear}{col00}It beat the R32 GT-R at the Nurburgring by 21 seconds for a world record. Real speed, and a setup that's fast for anyone.{end}",
    "max": 102,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C627B",
@@ -40,10 +40,10 @@
     403
    ],
    "jp": "{clear}{col00}日本初　INVECーⅡ　スポーツモード4ATを搭載{br}そして斬新なスタイリング・・だけが話題になりがちだが{br}リッター100馬力を超えるMIVECエンジンも魅力{end}",
-   "en": "",
+   "en": "{clear}{col00}Japan's first INVECS-II Sports Mode 4AT and bold styling get all the talk, but its MIVEC engine tops 100 hp per liter, too.{end}",
    "max": 100,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C62DF",
@@ -51,10 +51,10 @@
     404
    ],
    "jp": "{clear}{col00}無限の進化を続けるエボリューションモデルの3代目{br}WRCでつちかった技術を存分に投入した限定モデル{br}トータルバランスが良く　最強の呼び声も高い{end}",
-   "en": "",
+   "en": "{clear}{col00}Third of the ever-evolving Evolutions, a limited run packed with WRC know-how. Superb balance: many call it the best.{end}",
    "max": 100,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6343",
@@ -62,10 +62,10 @@
     405
    ],
    "jp": "{clear}{col00}とにかく大きく　そして重い　しかし速いヘビー級チャンプ{br}流線型でありながら　スパルタンさを失わないデザイン{br}そして4WDでなければ　押さえきれないパワーを誇る{end}",
-   "en": "",
+   "en": "{clear}{col00}Big, heavy, and fast: a heavyweight champ. Sleek yet no-nonsense, with power only 4WD can hold down.{end}",
    "max": 97,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C63A4",
@@ -73,10 +73,10 @@
     406
    ],
    "jp": "{clear}{col00}オーストラリアのバサースト市で行われる耐久レースでの{br}RXー7　3年連続優勝の　記念特別仕様車{br}ロータリーエンジン搭載で軽量　そして何より美しい・・{end}",
-   "en": "",
+   "en": "{clear}{col00}A special edition for three straight RX-7 wins in the Bathurst enduro in Australia. Light, rotary-powered, and gorgeous...{end}",
    "max": 104,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C640C",
@@ -84,10 +84,10 @@
     407
    ],
    "jp": "{clear}{col00}日本車で唯一　ルマン24時間耐久レースを制した{br}マツダが誇るロータリーエンジン　それも3ローターを搭載{br}280psをたたき出す高級サルーン{end}",
-   "en": "",
+   "en": "{clear}{col00}Mazda's rotary, Japan's only Le Mans winner, as a three-rotor in a luxury saloon that cranks out 280 hp.{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6469",
@@ -95,10 +95,10 @@
     408
    ],
    "jp": "{clear}{col00}採算度外視のオールアルミでワイド&ローなスタイリング{br}F1で　つちかった国内最強のNAエンジンを搭載し{br}値段はなんと約1000万円　まさに国産スーパーカーだ{end}",
-   "en": "",
+   "en": "{clear}{col00}All-aluminum, wide and low, cost be hanged, with Japan's top NA engine, bred in F1. At 10 million yen, a true supercar.{end}",
    "max": 104,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C64D1",
@@ -106,10 +106,10 @@
     409
    ],
    "jp": "{clear}{col00}サファリを制したラリーカーの限定市販バージョン{br}2000ccのターボエンジンで275psをたたきだす{br}パワーウェイトレシオ4.36は国内最強だ{end}",
-   "en": "",
+   "en": "{clear}{col00}The limited street version of the Safari-winning rally car. Its 2000cc turbo makes 275 hp: 4.36 kg/hp, Japan's best.{end}",
    "max": 88,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6529",
@@ -117,10 +117,10 @@
     410
    ],
    "jp": "{clear}{col00}インプレッサ登場まではスバルのWRCカーだったレガシィ{br}発売当時　10万km連続走行スピード世界記録を{br}樹立したボクサーエンジンは　3代目となった今も健在だ{end}",
-   "en": "",
+   "en": "{clear}{col00}Subaru's WRC car before the Impreza. Its boxer engine set a 100,000 km speed record and still rules in gen three.{end}",
    "max": 108,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6595",
@@ -128,10 +128,10 @@
     411
    ],
    "jp": "{clear}{col00}これホントに公道走れるの?　と思わず　聞きたくなる{br}個性的フォルムの　超軽量国産オープンカー{br}走りを楽しむ大人のおもちゃだ{end}",
-   "en": "",
+   "en": "{clear}{col00}\"Can this really drive on public roads?\" A super-light convertible with a shape all its own: a grown-up's toy.{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C65EB",
@@ -139,10 +139,10 @@
     412
    ],
    "jp": "{clear}{col00}アメリカから逆輸入されている左ハンドルカー{br}洗練されたフォルムは空力特性にも反映し　なにより{br}1馬力=1万円というコストパフォーマンスが魅力だ{end}",
-   "en": "",
+   "en": "{clear}{col00}A left-hand-drive import from America. Its sleek form pays off in aero, and 1 hp = 10,000 yen is a real bargain.{end}",
    "max": 97,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C664C",
@@ -150,10 +150,10 @@
     413
    ],
    "jp": "{clear}{col00}アルコールを燃料とする高出力エンジン　極限まで{br}グリップ力を高めたタイヤ　驚くほど軽い車重{br}全てがゼロヨンの為だけに造られた究極のマシンだ{end}",
-   "en": "",
+   "en": "{clear}{col00}An alcohol-burning engine, tires with all the grip there is, and amazingly low weight: the ultimate machine, built just for Zero-Yon.{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7896",

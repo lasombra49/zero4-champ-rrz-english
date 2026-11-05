@@ -426,10 +426,10 @@
     2639
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下1階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B1{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C52BF",
@@ -437,10 +437,10 @@
     2640
    ],
    "jp": "　　　　　イーストウッドの洞窟　地下4階{endwait}",
-   "en": "",
+   "en": "{x:60}Eastwood Cave B4{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C52DA",
@@ -448,10 +448,10 @@
     2641
    ],
    "jp": "{sp4}　　　　　　絶対者の塔　地下1階{endwait}",
-   "en": "",
+   "en": "{x:36}Tower of the Absolute B1{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C52F5",
@@ -459,10 +459,10 @@
     2642
    ],
    "jp": "{sp4}{sp6}　　　　　　絶対者の塔　小部屋{endwait}",
-   "en": "",
+   "en": "{x:15}Tower of the Absolute: Small Room{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5311",
@@ -470,10 +470,10 @@
     2643
    ],
    "jp": "{sp4}　　　　　　絶対者の塔　地下2階{endwait}",
-   "en": "",
+   "en": "{x:36}Tower of the Absolute B2{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C532C",
@@ -481,10 +481,10 @@
     2644
    ],
    "jp": "{sp4}　　　　　　絶対者の塔　地下3階{endwait}",
-   "en": "",
+   "en": "{x:36}Tower of the Absolute B3{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5347",
@@ -492,10 +492,10 @@
     2645
    ],
    "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　1階{endwait}",
-   "en": "",
+   "en": "{x:38}Tower of the Absolute 1F{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5361",
@@ -503,10 +503,10 @@
     2646
    ],
    "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　2階{endwait}",
-   "en": "",
+   "en": "{x:38}Tower of the Absolute 2F{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C537B",
@@ -514,10 +514,10 @@
     2647
    ],
    "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　3階{endwait}",
-   "en": "",
+   "en": "{x:38}Tower of the Absolute 3F{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5395",
@@ -525,10 +525,10 @@
     2648
    ],
    "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　4階{endwait}",
-   "en": "",
+   "en": "{x:38}Tower of the Absolute 4F{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C53AF",
@@ -536,10 +536,10 @@
     2649
    ],
    "jp": "{sp4}{sp6}　　　　　　　絶対者の塔　5階{endwait}",
-   "en": "",
+   "en": "{x:38}Tower of the Absolute 5F{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C53C9",
@@ -547,10 +547,10 @@
     2650
    ],
    "jp": "{sp4}{sp6}　　　　　　　時空の狭間　1層{endwait}",
-   "en": "",
+   "en": "{x:53}Rift in Time, Layer 1{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C53E3",
@@ -558,10 +558,10 @@
     2651
    ],
    "jp": "{sp4}{sp6}　　　　　　　時空の狭間　2層{endwait}",
-   "en": "",
+   "en": "{x:52}Rift in Time, Layer 2{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C53FD",
@@ -569,10 +569,10 @@
     2652
    ],
    "jp": "{sp4}{sp6}　　　　　　　時空の狭間　3層{endwait}",
-   "en": "",
+   "en": "{x:52}Rift in Time, Layer 3{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5417",
@@ -580,10 +580,10 @@
     2653
    ],
    "jp": "{sp4}{sp6}　　　　　　　時空の狭間　4層{endwait}",
-   "en": "",
+   "en": "{x:52}Rift in Time, Layer 4{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5431",
@@ -591,10 +591,10 @@
     2654
    ],
    "jp": "{sp4}{sp6}　　　　　　　時空の狭間　5層{endwait}",
-   "en": "",
+   "en": "{x:52}Rift in Time, Layer 5{endwait}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0083",

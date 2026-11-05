@@ -84,10 +84,10 @@
     607
    ],
    "jp": "おお　{hero}ではないか{br}そろそろ　来るころだと思っておったぞ{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}!{br}I thought you would be coming{br}around about now.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C66CF",
@@ -95,10 +95,10 @@
     608
    ],
    "jp": "あれ?　ばあちゃんは?{next}{end}",
-   "en": "",
+   "en": "Huh? Where's Granny?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C66DE",
@@ -106,10 +106,10 @@
     609
    ],
    "jp": "お師匠様は　あれ以来{br}穴にこもって修行しておる{next}{end}",
-   "en": "",
+   "en": "Ever since then, my master{br}has been training down in the pit.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6702",
@@ -117,10 +117,10 @@
     610
    ],
    "jp": "サスケじいさんのことが{br}よっぽどショックだったのかな・・・{next}{end}",
-   "en": "",
+   "en": "Guess the thing with Old Man{br}Sasuke really hit her hard...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6724",
@@ -128,10 +128,10 @@
     611
    ],
    "jp": "それもあるが・・・{next}お主に　お師匠様からの{br}手紙を預かっておる{br}これじゃ{next}{end}",
-   "en": "",
+   "en": "That is part of it...{next}I am holding a letter{br}for you from my master.{br}Here.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6BB6",
@@ -174,10 +174,10 @@
     613
    ],
    "jp": "オレに?{br}何だろ{next}どれどれ{next}「{hero}よ　お主のおかげで{br}地底の穴から　妖魔が出てくる{br}危険は無くなった{next}しかし　それは出口の一つが{br}封印されたというだけで{br}根本の解決に　なったわけではない{next}つまり　妖魔には妖魔の世界があり{br}奴らが　こちら側の世界に来たがって{br}いるという事実に　変わりはないのじゃ{next}ワシは今　なぜ妖魔がこちらの世界に{br}やって来るのかを　調査しておる{next}調査が進むにつれ　非常に恐ろしい{br}事実が判明してきた{next}その内容については　この手紙では{br}伏せておくことにするが　ワシのような{br}年寄りの手に負えるものではない{next}お主にも手伝ってもらいたいというのが{br}正直な気持ちじゃが{br}今はまだ　そうするわけにはいかん{next}なぜならば　お主にはお主の生活があり{br}目標があるじゃろう{br}今は　それに全力を傾けるべきじゃ{next}じゃがもし　ワシらの力だけでは{br}どうしようもならなくなったときには{br}ぜひ　お主の力を貸してもらいたい{next}その時まで　くいの残らぬよう{br}自分の夢を追いかけてくれ{br}　　　　　　　　　　　　　　　　さゆり」{next}・・・・・・{next}ばあちゃん・・・{next}無道{br}判明した事実って　一体なんなんだ?{next}{end}",
-   "en": "",
+   "en": "For me?{br}What's this?{next}Let's see...{next}\"{hero}, thanks to you, the{br}danger of demons coming out of{br}the pit is gone.{next}But only one exit has been{br}sealed. The root of the problem{br}is not solved.{next}In short, the demons have a world of{br}their own, and they still want to{br}come over to this side.{next}I am now looking into why the{br}demons come to this world.{next}As I dig deeper, I am finding out{br}some truly terrible things.{next}I won't write them in this letter,{br}but they are more than an old{br}woman like me can handle.{next}Truth be told, I'd like your help,{br}but I can't ask for it yet.{next}After all, you have a life of your{br}own, and goals of your own. You{br}should give them everything now.{next}But if ever the day comes when our{br}strength alone isn't enough, I hope{br}you will lend us yours.{next}Until then, chase your dream,{br}so you'll have no regrets.{br}{x:120}Sayuri\"{next}......{next}Granny...{next}Mudo,{br}what are these terrible things?{next}{end}",
    "max": 624,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C69C6",

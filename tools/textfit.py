@@ -42,7 +42,7 @@ def expand_x(line):
 
 
 def is_menu(par):
-    return bool(XTOK.search(par)) or "{nowait}" in par or "{col" in par
+    return bool(XTOK.search(par)) or "{nowait}" in par or "{col" in par.replace("{col00}", "")
 _T = {}
 
 

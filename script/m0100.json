@@ -359,10 +359,10 @@
     132
    ],
    "jp": "{hero}:{br}ばあちゃん{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Granny!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5459",
@@ -370,10 +370,10 @@
     133
    ],
    "jp": "よう来たな{page}てっとり早く話を済ませるぞ{br}あまり　時間が無いのでな{page}お主も知っての通り{br}妖魔は地底の穴から　地上に向かって　やって来る{page}昔は　たまに紛れ込んで来るだけで{br}妖魔自体も　自分の世界へ帰りたがっていた{page}しかし　ここ数年{br}急激にその数が　増えてきたのじゃ{page}しかも　その妖魔達は　明らかに{br}地上に出る目的でやって来た　凶暴な奴らじゃ{page}幸い　地上に近づけば近づくほど{br}妖力を失ってしまうので{br}地上近くにいる妖魔は　弱くなっていく{page}じゃからこそ{br}ワシの結界で防ぐことができたのじゃが{br}年ヵ　妖魔は強力になっていく{page}そこでワシは調べたのじゃ{br}妖魔がなぜ　何のために　どこからやって来るのかを{page}その結果　何者かが妖魔を創り{br}地上に向かって　送り出しているということがわかった{page}それは明らかに　地上への{br}このワシらの世界への攻撃を目的としたものじゃ!!!{next}{end}",
-   "en": "",
+   "en": "Glad you came.{page}Let's get straight to it.{br}There isn't much time.{page}As you know, demons come up{br}from the pit toward the surface.{page}In the old days, one would just stray up now and then,{br}and the demons themselves wanted to go back home.{page}But these last few years,{br}their numbers have shot up.{page}And these demons are vicious ones,{br}plainly come here to reach the surface.{page}Luckily, the closer they get to the surface, the more{br}demon power they lose, so the ones near the top are weak.{page}That's why my barrier could hold them back.{br}But year by year, the demons grow stronger.{page}So I looked into it. Why the demons come,{br}what for, and from where.{page}And I found that someone is creating demons{br}and sending them up toward the surface.{page}It's plainly meant as an attack on the surface,{br}on this world of ours!!!{next}{end}",
    "max": 499,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C564C",
@@ -381,10 +381,10 @@
     134
    ],
    "jp": "{hero}:{br}そんな・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}No way...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C565B",
@@ -392,10 +392,10 @@
     135
    ],
    "jp": "・・調査が進むにつれ{br}妖魔の世界へ　行く方法が判明してきた{page}この地底の穴には{br}地下17階があり　そこのどこかが{br}妖魔の世界とつながっているらしいのじゃ{page}そこで　お主に頼みがある{page}地下17階に下りて{br}妖魔の世界とつながってる場所を{br}突き止めてもらいたいのじゃ{page}その後は　ワシと無道でなんとかする{br}どうじゃ　行ってくれるか?{br}　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "...As my research went on,{br}I learned how to reach the demon world.{page}This pit goes down to B17,{br}and somewhere there, it seems,{br}it connects to the demon world.{page}So I have a favor to ask you.{page}Go down to B17 and find the place{br}that connects to the demon world.{page}After that, Mudo and I will handle it.{br}Well? Will you go?{br}{x:80}Yes{x:120}No{end}",
    "max": 232,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5795",
@@ -403,10 +403,10 @@
     136
    ],
    "jp": "気を付けて行くのじゃぞ{br}お主に　阿弥陀様の御加護が{br}ありますように・・・{next}{end}",
-   "en": "",
+   "en": "Take care down there.{br}May Amida Buddha{br}watch over you...{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C57CA",
@@ -414,10 +414,10 @@
     137
    ],
    "jp": "そうか　行ってくれるか!!{page}もう　このダンジョンには{br}妖魔はいないはずじゃ{br}1人でも　大丈夫じゃろ{page}お主に　阿弥陀様の御加護が{br}ありますように・・・{next}{end}",
-   "en": "",
+   "en": "So you'll go!!{page}There shouldn't be any more{br}demons in this dungeon.{br}You'll be fine on your own.{page}May Amida Buddha{br}watch over you...{next}{end}",
    "max": 98,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C582C",
@@ -425,10 +425,10 @@
     138
    ],
    "jp": "{hero}:{br}じゃ　ちょっくら行ってくるぜ!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Well, I'm off!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5845",
@@ -436,10 +436,10 @@
     139
    ],
    "jp": "そうか・・・{wait}{br}残念じゃが　仕方がないの{page}後はワシと無道でやるから　心配するな{wait}{br}気をつけて帰れよ{next}{end}",
-   "en": "",
+   "en": "I see...{wait}{br}A shame, but it can't be helped.{page}Mudo and I will handle the rest, so don't worry.{wait}{br}Get home safe.{next}{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5ADC",
@@ -458,10 +458,10 @@
     158
    ],
    "jp": "だみーメッセージ{next}{end}",
-   "en": "",
+   "en": "Dummy message{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5743",
@@ -469,10 +469,10 @@
     142
    ],
    "jp": "どうした　気が変わったのか?{page}地下17階にある　妖魔の世界への{br}入口を見つけてきてくれるか?{br}　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "What is it? Changed your mind?{page}Will you go find the entrance{br}to the demon world on B17?{br}{x:80}Yes{x:120}No{end}",
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C588A",
@@ -480,10 +480,10 @@
     143
    ],
    "jp": "!!{wait}{br}待つのじゃ　{hero}!!{page}お主　そのまま妖魔の世界に行く気じゃな!?{wait}{br}そんなことは許さんぞ!!{page}お主の役目は　妖魔の世界とつながってる場所を{br}突き止めて来ること・・{wait}{br}後はワシと無道に任せるのじゃ!!{next}{end}",
-   "en": "",
+   "en": "!!{wait}{br}Wait, {hero}!!{page}You mean to go right on into the demon world, don't you?!{wait}{br}I won't allow it!!{page}Your job is to find the place{br}that connects to the demon world...{wait}{br}Leave the rest to Mudo and me!!{next}{end}",
    "max": 141,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5917",
@@ -491,10 +491,10 @@
     144
    ],
    "jp": "{hero}:{br}まあ　そうかたいこと言うなって{page}{hero}:{br}妖魔の世界ってのがどんなところか{br}ちょっと見てくるだけだよ{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Aw, don't be so uptight.{page}{hero}:{br}I just wanna take a quick look{br}at what this demon world is like.{next}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C595A",
@@ -502,10 +502,10 @@
     145
    ],
    "jp": "バカモン!{br}妖魔の世界がどんな恐ろしいところかも知らんで{br}のん気なことを言いおって{page}お主のような　いいかげんな男が{br}妖魔の世界に行ったら　それこそ・・・{next}{end}",
-   "en": "",
+   "en": "You fool!{br}You don't know how terrible the demon world is,{br}and you talk so carelessly.{page}If a sloppy man like you went to the{br}demon world, why, you'd...{next}{end}",
    "max": 99,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C59BD",
@@ -513,10 +513,10 @@
     146
    ],
    "jp": "{hero}:{br}オレは・・・{wait}{br}オレは　もっと強くなりたいんだ{page}{hero}:{br}オレが　もっと強かったら・・・{wait}{br}サスケじいさんは　死なずに済んだんだ{page}{hero}:{br}サスケじいさんは{br}オレにすべてをたくして　死んでいった{page}{hero}:{br}だから　オレが・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}I...{wait}{br}I want to get stronger.{page}{hero}:{br}If I'd been stronger...{wait}{br}Old Man Sasuke wouldn't have died.{page}{hero}:{br}Old Man Sasuke{br}left everything to me and died.{page}{hero}:{br}So I've gotta...{next}{end}",
    "max": 135,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5A44",
@@ -524,10 +524,10 @@
     147
    ],
    "jp": "{hero}・・・{page}わかった{br}お主の気のすむようにするが良い{wait}{br}まったく・・・若い頃のサスケにそっくりじゃ{page}これをもって行け　100万ギルじゃ{wait}{br}向こうでのお金はギルになるはずじゃから{br}きっと役に立つじゃろう{next}{end}",
-   "en": "",
+   "en": "{hero}...{page}All right.{br}Do as you see fit.{wait}{br}Honestly... You're just like Sasuke when he was young.{page}Take this. It's a million gil.{wait}{br}The money over there should be gil,{br}so it'll surely come in handy.{next}{end}",
    "max": 123,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5ABF",
@@ -535,10 +535,10 @@
     148
    ],
    "jp": "{hero}:{br}ばあちゃん　ありがとう{br}行ってくるよ{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Thanks, Granny.{br}I'm off.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF756",
