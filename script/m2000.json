@@ -7,10 +7,10 @@
     2000
    ],
    "jp": "攻撃力　　0　　防御力　13　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 13{sp6}SPD 0{br}Special: None{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4037",
@@ -18,10 +18,10 @@
     2001
    ],
    "jp": "攻撃力　　0　　防御力　18　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 18{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C407E",
@@ -29,10 +29,10 @@
     2002
    ],
    "jp": "攻撃力　　0　　防御力　22　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:女性キャラ{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 22{sp6}SPD 0{br}Special: None{sp6}Equip: Women only{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C40BE",
@@ -40,10 +40,10 @@
     2003
    ],
    "jp": "攻撃力　　0　　防御力　34　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 34{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4105",
@@ -51,10 +51,10 @@
     2004
    ],
    "jp": "攻撃力　　0　　防御力　37　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 37{sp6}SPD 0{br}Special: None{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4142",
@@ -62,10 +62,10 @@
     2005
    ],
    "jp": "攻撃力　　0　　防御力　39　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:武忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 39{sp6}SPD 0{br}Special: None{sp6}Equip: Fi Ni{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C417F",
@@ -73,10 +73,10 @@
     2006
    ],
    "jp": "攻撃力　　0　　防御力　43　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 43{sp6}SPD 0{br}Special: None{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C41BC",
@@ -84,10 +84,10 @@
     2007
    ],
    "jp": "攻撃力　　0　　防御力　48　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 48{sp6}SPD 0{br}Special: None{sp6}Equip: Ni{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C41F7",
@@ -95,10 +95,10 @@
     2008
    ],
    "jp": "攻撃力　　0　　防御力　50　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 50{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C423E",
@@ -106,10 +106,10 @@
     2009
    ],
    "jp": "攻撃力　　0　　防御力　53　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 53{sp6}SPD 0{br}Special: None{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C427B",
@@ -117,10 +117,10 @@
     2010
    ],
    "jp": "攻撃力　　0　　防御力　68　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 68{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C42C2",
@@ -128,10 +128,10 @@
     2011
    ],
    "jp": "攻撃力　　0　　防御力225　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 225{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4309",
@@ -139,10 +139,10 @@
     2012
    ],
    "jp": "攻撃力　　6　　防御力　50　　機動力　　3{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 6{sp6}DEF 50{sp6}SPD 3{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4350",
@@ -150,10 +150,10 @@
     2013
    ],
    "jp": "攻撃力　　0　　防御力　　3　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦侍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 3{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Sa{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C438F",
@@ -161,10 +161,10 @@
     2014
    ],
    "jp": "攻撃力　　0　　防御力　　7　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 7{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C43CC",
@@ -172,10 +172,10 @@
     2015
    ],
    "jp": "攻撃力　　0　　防御力　11　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 11{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4409",
@@ -304,10 +304,10 @@
     2027
    ],
    "jp": "攻撃力　　0　　防御力　　2　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:戦侍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 2{sp6}SPD 0{br}Special: None{sp6}Equip: Wr Sa{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C46F1",
@@ -315,10 +315,10 @@
     2028
    ],
    "jp": "攻撃力　　0　　防御力　　3　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 3{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C472E",

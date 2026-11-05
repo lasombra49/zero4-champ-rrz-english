@@ -293,10 +293,10 @@
     1946
    ],
    "jp": "攻撃力　　2　　防御力　　1　　機動力　　1{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖{end}",
-   "en": "",
+   "en": "ATK 2{sp6}DEF 1{sp6}SPD 1{br}Special: None{sp6}Equip: Hr Wr Pr So{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C334B",
@@ -304,10 +304,10 @@
     1947
    ],
    "jp": "攻撃力　11　　防御力　　6　　機動力　　3{br}特殊効果ナシ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 11{sp6}DEF 6{sp6}SPD 3{br}Special: None{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3388",
@@ -315,10 +315,10 @@
     1948
    ],
    "jp": "攻撃力　24　　防御力　12　　機動力　　6{br}特殊効果ナシ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 24{sp6}DEF 12{sp6}SPD 6{br}Special: None{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C33C5",
@@ -326,10 +326,10 @@
     1949
    ],
    "jp": "攻撃力　36　　防御力　18　　機動力　　9{br}特殊効果アリ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 36{sp6}DEF 18{sp6}SPD 9{br}Special: Yes{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3402",
@@ -337,10 +337,10 @@
     1950
    ],
    "jp": "攻撃力　42　　防御力　21　　機動力　11{br}特殊効果アリ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 42{sp6}DEF 21{sp6}SPD 11{br}Special: Yes{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C343F",
@@ -348,10 +348,10 @@
     1951
    ],
    "jp": "攻撃力　52　　防御力　26　　機動力　13{br}特殊効果アリ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 52{sp6}DEF 26{sp6}SPD 13{br}Special: Yes{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C347C",
@@ -359,10 +359,10 @@
     1952
    ],
    "jp": "攻撃力　65　　防御力　33　　機動力　16{br}特殊効果アリ{sp4}　装備可能:僧妖{end}",
-   "en": "",
+   "en": "ATK 65{sp6}DEF 33{sp6}SPD 16{br}Special: Yes{sp6}Equip: Pr So{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C34B9",
@@ -370,10 +370,10 @@
     1953
    ],
    "jp": "攻撃力　　6　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 6{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C34F6",
@@ -381,10 +381,10 @@
     1954
    ],
    "jp": "攻撃力　18　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 18{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3533",
@@ -392,10 +392,10 @@
     1955
    ],
    "jp": "攻撃力　32　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦妖{end}",
-   "en": "",
+   "en": "ATK 32{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr So{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3572",
@@ -403,10 +403,10 @@
     1956
    ],
    "jp": "攻撃力　58　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 58{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C35AF",
@@ -414,10 +414,10 @@
     1957
    ],
    "jp": "攻撃力　75　　防御力　　5　　機動力　　5{br}特殊効果アリ{sp4}　装備可能:主{end}",
-   "en": "",
+   "en": "ATK 75{sp6}DEF 5{sp6}SPD 5{br}Special: Yes{sp6}Equip: Hr{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C35EA",
@@ -425,10 +425,10 @@
     1958
    ],
    "jp": "攻撃力　78　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 78{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3627",
@@ -436,10 +436,10 @@
     1959
    ],
    "jp": "攻撃力　98　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 98{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3664",
@@ -447,10 +447,10 @@
     1960
    ],
    "jp": "攻撃力126　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 126{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C36A1",
@@ -458,10 +458,10 @@
     1961
    ],
    "jp": "攻撃力148　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 148{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C36DE",
@@ -469,10 +469,10 @@
     1962
    ],
    "jp": "攻撃力176　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦妖{end}",
-   "en": "",
+   "en": "ATK 176{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr So{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C371D",
@@ -480,10 +480,10 @@
     1963
    ],
    "jp": "攻撃力190　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 190{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C375A",
@@ -491,10 +491,10 @@
     1964
    ],
    "jp": "攻撃力450　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 450{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3797",
@@ -502,10 +502,10 @@
     1965
    ],
    "jp": "攻撃力150　　防御力　25　　機動力　13{br}特殊効果ナシ{sp4}　装備可能:忍{end}",
-   "en": "",
+   "en": "ATK 150{sp6}DEF 25{sp6}SPD 13{br}Special: None{sp6}Equip: Ni{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C37D2",
@@ -513,10 +513,10 @@
     1966
    ],
    "jp": "攻撃力　38　　防御力　　6　　機動力　　3{br}特殊効果ナシ{sp4}　装備可能:忍{end}",
-   "en": "",
+   "en": "ATK 38{sp6}DEF 6{sp6}SPD 3{br}Special: None{sp6}Equip: Ni{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C380D",
@@ -524,10 +524,10 @@
     1967
    ],
    "jp": "攻撃力　86　　防御力　14　　機動力　　7{br}特殊効果ナシ{sp4}　装備可能:忍{end}",
-   "en": "",
+   "en": "ATK 86{sp6}DEF 14{sp6}SPD 7{br}Special: None{sp6}Equip: Ni{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3848",
@@ -535,10 +535,10 @@
     1968
    ],
    "jp": "攻撃力　40　　防御力　　5　　機動力　　3{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 40{sp6}DEF 5{sp6}SPD 3{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3883",
@@ -546,10 +546,10 @@
     1969
    ],
    "jp": "攻撃力　62　　防御力　　8　　機動力　　4{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 62{sp6}DEF 8{sp6}SPD 4{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C38BE",
@@ -557,10 +557,10 @@
     1970
    ],
    "jp": "攻撃力999　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦{end}",
-   "en": "",
+   "en": "ATK 999{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C38FB",
@@ -568,10 +568,10 @@
     1971
    ],
    "jp": "攻撃力　76　　防御力　10　　機動力　　5{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 76{sp6}DEF 10{sp6}SPD 5{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3936",
@@ -579,10 +579,10 @@
     1972
    ],
    "jp": "攻撃力　86　　防御力　11　　機動力　　5{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 86{sp6}DEF 11{sp6}SPD 5{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3971",
@@ -590,10 +590,10 @@
     1973
    ],
    "jp": "攻撃力125　　防御力　　0　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 125{sp6}DEF 0{sp6}SPD 0{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C39AC",
@@ -601,10 +601,10 @@
     1974
    ],
    "jp": "攻撃力100　　防御力　13　　機動力　　6{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 100{sp6}DEF 13{sp6}SPD 6{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C39E7",
@@ -612,10 +612,10 @@
     1975
    ],
    "jp": "攻撃力120　　防御力　15　　機動力　　8{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 120{sp6}DEF 15{sp6}SPD 8{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3A22",
@@ -623,10 +623,10 @@
     1976
    ],
    "jp": "攻撃力138　　防御力　17　　機動力　　9{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 138{sp6}DEF 17{sp6}SPD 9{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3A5D",
@@ -634,10 +634,10 @@
     1977
    ],
    "jp": "攻撃力185　　防御力　23　　機動力　12{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 185{sp6}DEF 23{sp6}SPD 12{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3A98",
@@ -645,10 +645,10 @@
     1978
    ],
    "jp": "攻撃力450　　防御力　40　　機動力　30{br}特殊効果ナシ{sp4}　装備可能:侍{end}",
-   "en": "",
+   "en": "ATK 450{sp6}DEF 40{sp6}SPD 30{br}Special: None{sp6}Equip: Sa{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3AD3",
@@ -656,10 +656,10 @@
     1979
    ],
    "jp": "攻撃力　29　　防御力　10　　機動力　　2{br}特殊効果ナシ{sp4}　装備可能:武{end}",
-   "en": "",
+   "en": "ATK 29{sp6}DEF 10{sp6}SPD 2{br}Special: None{sp6}Equip: Fi{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3B0E",
@@ -667,10 +667,10 @@
     1980
    ],
    "jp": "攻撃力　45　　防御力　15　　機動力　　4{br}特殊効果ナシ{sp4}　装備可能:武{end}",
-   "en": "",
+   "en": "ATK 45{sp6}DEF 15{sp6}SPD 4{br}Special: None{sp6}Equip: Fi{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3B49",
@@ -678,10 +678,10 @@
     1981
    ],
    "jp": "攻撃力　57　　防御力　19　　機動力　　5{br}特殊効果ナシ{sp4}　装備可能:武{end}",
-   "en": "",
+   "en": "ATK 57{sp6}DEF 19{sp6}SPD 5{br}Special: None{sp6}Equip: Fi{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3B84",
@@ -689,10 +689,10 @@
     1982
    ],
    "jp": "攻撃力　72　　防御力　24　　機動力　　6{br}特殊効果ナシ{sp4}　装備可能:武{end}",
-   "en": "",
+   "en": "ATK 72{sp6}DEF 24{sp6}SPD 6{br}Special: None{sp6}Equip: Fi{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3BBF",
@@ -700,10 +700,10 @@
     1983
    ],
    "jp": "攻撃力107　　防御力　36　　機動力　　9{br}特殊効果ナシ{sp4}　装備可能:武{end}",
-   "en": "",
+   "en": "ATK 107{sp6}DEF 36{sp6}SPD 9{br}Special: None{sp6}Equip: Fi{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3BFA",
@@ -711,10 +711,10 @@
     1984
    ],
    "jp": "攻撃力350　　防御力　75　　機動力　30{br}特殊効果ナシ{sp4}　装備可能:武{end}",
-   "en": "",
+   "en": "ATK 350{sp6}DEF 75{sp6}SPD 30{br}Special: None{sp6}Equip: Fi{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3C35",
@@ -722,10 +722,10 @@
     1985
    ],
    "jp": "攻撃力　　0　　防御力　　2　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:戦{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 2{sp6}SPD 0{br}Special: None{sp6}Equip: Wr{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3C70",
@@ -821,10 +821,10 @@
     1994
    ],
    "jp": "攻撃力　　0　　防御力115　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 115{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3EA5",
@@ -832,10 +832,10 @@
     1995
    ],
    "jp": "攻撃力　　0　　防御力　17　　機動力　11{br}特殊効果アリ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 17{sp6}SPD 11{br}Special: Yes{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3EEC",
@@ -843,10 +843,10 @@
     1996
    ],
    "jp": "攻撃力　　0　　防御力　23　　機動力　16{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 23{sp6}SPD 16{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3F33",
@@ -854,10 +854,10 @@
     1997
    ],
    "jp": "攻撃力　　9　　防御力113　　機動力　19{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武侍忍{end}",
-   "en": "",
+   "en": "ATK 9{sp6}DEF 113{sp6}SPD 19{br}Special: None{sp6}Equip: Hr Wr Pr So Fi Sa Ni{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3F7A",
@@ -865,10 +865,10 @@
     1998
    ],
    "jp": "攻撃力　　0　　防御力　　2　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:主戦僧妖武{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 2{sp6}SPD 0{br}Special: None{sp6}Equip: Hr Wr Pr So Fi{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C3FBD",
@@ -876,10 +876,10 @@
     1999
    ],
    "jp": "攻撃力　　0　　防御力　　9　　機動力　　0{br}特殊効果ナシ{sp4}　装備可能:武忍{end}",
-   "en": "",
+   "en": "ATK 0{sp6}DEF 9{sp6}SPD 0{br}Special: None{sp6}Equip: Fi Ni{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
