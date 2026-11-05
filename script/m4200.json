@@ -590,10 +590,10 @@
     4253
    ],
    "jp": "数日後{wait}{br24}捕まった真犯人は　まさか刑事が{br24}反野の言うことを信用するとは{br24}思ってもみなかった・・と　もらした{wait}{br24}日本の警察をなめてもらっちゃあ　困るな・・{wait}{br24}当然　彼に殺しを依頼した人物も逮捕した{wait}{br24}つまり　事件はすべて解決したのだ{page}一方　反野はどうなったかというと{br24}まあ　半年ほど臭いメシを　食ってもらうことになったが{br24}土橋明美との愛情は　より深まったようだ{wait}{br24}金や時間とは代えられない　いい愛を育んでいくだろう{wait}{br24}いやあ・・若いってのはいいことだ{page}{end}",
-   "en": "",
+   "en": "A few days later.{wait} The real killer, once caught, let slip that he never dreamed a detective would believe Sorino's story.{wait} Don't underestimate the Japanese police, pal...{wait} Naturally, we also arrested the person who hired him for the killing.{wait} In short, the case was completely solved.{page}As for Sorino, well, he'll be eating prison food for about half a year, but his love for Akemi Dobashi seems to have grown deeper.{wait}{br}I'm sure they'll build a good love that money and time can't buy.{wait}{br}Ah... it's great to be young.{page}{end}",
    "max": 301,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8161",
@@ -601,10 +601,10 @@
     4254
    ],
    "jp": "ようやく　うまいビールが飲める・・{wait}{br24}そうだな・・今夜は　難事件の解決と{br24}そして　俺様の17秒に　乾杯だ!!{wait}{br24}{end}",
-   "en": "",
+   "en": "At last I can drink a good beer...{wait}{br}Let's see... Tonight I'll toast a tough case solved, and my 17 seconds!!{wait}{br24}{end}",
    "max": 76,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D81AD",
@@ -612,10 +612,10 @@
     4255
    ],
    "jp": "プルルルル　プルルルル・・・{wait}{br24}{end}",
-   "en": "",
+   "en": "Brrring, brrring...{wait}{br24}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D81C1",
@@ -623,10 +623,10 @@
     4256
    ],
    "jp": "「はい　もしも・・」{br24}「警部!!　殺人事件です!!」{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Hello, this is...\"{br}\"Inspector!! It's a murder!!\"{wait}{br24}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D81E8",
@@ -634,10 +634,10 @@
     4257
    ],
    "jp": "げげげげっっ・・・・・・{page}{end}",
-   "en": "",
+   "en": "Oh, nooooo......{page}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D74C0",
@@ -788,10 +788,10 @@
     4271
    ],
    "jp": "カンカンカンカ{dashL}{dashM}{dashM}{dashR}ン!!{wait}{br24}かん高くゴングが鳴り響く中　アナウンサーが叫ぶ{wait}{br24}「ここで試合終了です　両者よく戦い抜きました!!{br24}　結果は判定に持ち込まれます・・・」{wait}{br24}しかし了太は勝利を確信していた{br24}「やった　やったよオッサン　ついにチャンピオンだぜ!!」{wait}{br24}トレーナーも大きくうなづく・・・{page}{end}",
-   "en": "",
+   "en": "Ding ding ding diiing!!{wait} As the gong rang out, the announcer shouted,{wait} \"And that's the end of the fight! Both men fought to the last!! It goes to the judges...\"{wait} But Ryota was sure he'd won. \"I did it, Pops, I did it! I'm the champ at last!!\"{wait} His trainer nodded hard...{page}{end}",
    "max": 188,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D82B4",
@@ -799,10 +799,10 @@
     4272
    ],
    "jp": "4年前・・暴走族「狼怒雷蛇」の総長だった{br24}了太は　走りもケンカも　誰にも負けることなく{br24}無敗伝説を誇っていた・・・{wait}{br24}しかし　浪花ジムの老トレーナー柴崎に{br24}会った日から　人生が変わった{wait}{br24}「ボーズ　そのパワーをボクシングで活かしてみねーか?」{wait}{br24}了太は鼻で笑った{br24}「ボクシングだあ?　マンガみてーなこと言ってじゃねえ」{page}しかし　了太はボクシングを始めた{wait}{br24}初めは単なる気まぐれだった・・が　見事にハマった{wait}{br24}プロテスト　デビュー戦　2戦目　3戦目を{br24}1ラウンドKOで飾り　東日本の新人王となる{wait}{br24}その後も連戦連勝　KOの山を築き{br24}気がつけば日本チャンピオンへの挑戦権獲得{wait}{br24}しかも　KO勝ちすれば　デビュー以来の{br24}連続KO勝ち日本記録というオマケ付きだった{page}{end}",
-   "en": "",
+   "en": "Four years ago... Ryota, leader of the \"Road Riders\" biker gang, had never lost a race or a fight to anyone. He was a legend, unbeaten...{wait} But his life changed the day he met Shibasaki, the old trainer at Naniwa Gym.{wait} \"Kid, how about putting that power to use in boxing?\"{wait} Ryota snorted. \"Boxing? What is this, a comic book?\"{page}But Ryota took up boxing.{wait} At first it was just a whim... but he got hooked.{wait} His pro test, his debut, his second and third fights: all first-round KOs, and he became Eastern Japan's top rookie.{wait} After that came win after win, a mountain of KOs, and before he knew it, he'd earned a shot at the Japan title.{wait}{p}And a KO would also set the Japan record for straight KO wins since a debut.{page}{end}",
    "max": 437,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8469",
@@ -810,10 +810,10 @@
     4273
    ],
    "jp": "アナウンサーの声が響く{wait}{br24}「判定　チャンピオン　道場健一!!」{br24}大歓声で　後楽園ホールが揺れる{wait}{br24}・・しかし　了太の耳には届かない{wait}{br24}チャンピオンの勝ち?　なぜだ!?{br24}あいつは　ただ逃げ回っていただけだ!!{wait}{br24}しかしチャンピオンは誇らしげにベルトを持ち上げている{wait}{br24}生まれて初めて　悔しくて涙が出た・・・{page}そして・・了太はボクシングをやめた・・・{page}{end}",
-   "en": "",
+   "en": "The announcer's voice rang out.{wait} \"On the judges' decision, the champion, Kenichi Dojo!!\" Korakuen Hall shook with cheers.{wait} ...But Ryota didn't hear it.{wait} The champ won? How!? All that guy did was run around!!{wait} But the champion was proudly holding up the belt.{wait} For the first time in his life, he cried tears of frustration...{page}And so... Ryota quit boxing...{page}{end}",
    "max": 222,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8547",
@@ -821,10 +821,10 @@
     4274
    ],
    "jp": "失意の日ヵを過ごす了太は　暴走族時代からの{br24}大親友　水城がのところへ行った{br24}「よう　水城・・ひさしぶりだな」{wait}{br24}自動車整備工をしている水城は{br24}車の下から出ると　工具を持つ手を止めて答えた{wait}{br24}「おお　了太か・・こないだは残念だったな」{wait}{br24}了太が怒鳴る{br24}「残念じゃねえ!!　ありゃオレの勝ちだ!!」{page}「ああ　オレにもそう見えたよ」{br24}水城がなだめる{wait}{br24}「けど　ま　終わっちまったもんはしゃーねーな・・{br24}　で　お前　最近　ヒマなんか?」{wait}{br24}「ヒマじゃなきゃ　誰がこんな小汚い工場に来るかよ」{br24}これがいつもの了太の口調だ・・水城は気にしない{wait}{br24}「そーか・・オレ今さ　ゼロヨンやってんだけど{br24}　お前　ドライバーやってみねえか?」{page}「ゼロヨンの・・ドライバーだ?」{br24}了太は意外そうな顔をした{wait}{br24}「ああ　走りの腕も落ちてねえんだろ?」{br24}水城の問いかけに　了太は怒鳴り返す{wait}{br24}「あたぼうよ　何なら今から試してみるか?」{wait}{br24}水城がニヤッと笑いながら答える{br24}「そうくると思ったよ・・」{wait}{br24}水城は　油まみれのツナギを脱ぎ捨てた{page}{end}",
-   "en": "",
+   "en": "Down in the dumps, Ryota went to see Mizuki, his best friend since his biker gang days. \"Hey, Mizuki... Long time.\"{wait} Mizuki, who worked as an auto mechanic, slid out from under a car and stopped, tools in hand.{wait} \"Oh, Ryota... Tough break the other day.\"{wait} Ryota bellowed, \"Tough break nothing!! I won that!!\"{page}\"Yeah, looked that way to me, too,\" Mizuki soothed.{wait} \"But, well, what's done is done... So, you got time on your hands these days?\"{wait} \"Would I come to this dump if I didn't?\" That was just how Ryota talked... Mizuki didn't mind.{wait} \"I see... I'm into Zero-Yon right now. Wanna try being my driver?\"{page}\"A Zero-Yon... driver?\"{br}Ryota looked surprised.{wait}{br}\"Yeah. Your driving's still as good as ever, right?\"{br}Ryota shouted back,{wait}{br}\"You bet it is. Wanna try me right now?\"{wait}{br}Mizuki grinned. \"Thought you'd say that...\"{wait}{br}Mizuki peeled off his oil-stained coveralls.{page}{end}",
    "max": 586,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8791",
