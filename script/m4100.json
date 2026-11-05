@@ -7,10 +7,10 @@
     4100
    ],
    "jp": "もしもし　藤原だ{next}{end}",
-   "en": "",
+   "en": "Hello, Fujiwara here.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3E99",
@@ -40,10 +40,10 @@
     4103
    ],
    "jp": "はい　藤原です{next}{end}",
-   "en": "",
+   "en": "Hello, Fujiwara residence.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F355D",
@@ -51,10 +51,10 @@
     4104
    ],
    "jp": "やってくれたな{br}これから楽しいショーの始まりだ{next}{end}",
-   "en": "",
+   "en": "You've done it now.{br}Time for the fun show to start.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF641",

@@ -1096,10 +1096,10 @@
     3999
    ],
    "jp": "親父はまだ{br}やよいがいなくなったことは知らない{next}{end}",
-   "en": "",
+   "en": "Father doesn't know yet{br}that Yayoi's gone.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

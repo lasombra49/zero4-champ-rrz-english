@@ -7,10 +7,10 @@
     4000
    ],
    "jp": "そうか　好都合だ{br}いいか　大輔{br}お前の親父さんに　こう言うんだ{next}{end}",
-   "en": "",
+   "en": "Good, that works for us.{br}Listen, Daisuke.{br}Here's what you tell your dad.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F33DA",
@@ -18,10 +18,10 @@
     4001
    ],
    "jp": "やよいちゃんは　安全なところに{br}預かってもらっているから{br}心配はいらないって{next}{end}",
-   "en": "",
+   "en": "Tell him Yayoi's being looked{br}after somewhere safe, so{br}there's nothing to worry about.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F340B",
@@ -29,10 +29,10 @@
     4002
    ],
    "jp": "しかし・・・{next}{end}",
-   "en": "",
+   "en": "But...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3415",
@@ -40,10 +40,10 @@
     4003
    ],
    "jp": "いいから　言う通りにしろ{br}今　親父さんが騒ぎ出したら{br}元もこもないんだ{next}{end}",
-   "en": "",
+   "en": "Just do what I say. If your dad{br}starts making a fuss now,{br}it'll ruin everything.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3446",
@@ -51,10 +51,10 @@
     4004
    ],
    "jp": "信じていいんだな{next}{end}",
-   "en": "",
+   "en": "I can trust you on this?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3453",
@@ -62,10 +62,10 @@
     4005
    ],
    "jp": "ああ{next}{end}",
-   "en": "",
+   "en": "Yeah.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3459",
@@ -73,10 +73,10 @@
     4006
    ],
    "jp": "わかった{br}やよいを・・・{br}やよいを頼む{next}{end}",
-   "en": "",
+   "en": "All right.{br}Yayoi...{br}Take care of Yayoi.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F30AB",
@@ -95,10 +95,10 @@
     4008
    ],
    "jp": "まかしとけ{next}{end}",
-   "en": "",
+   "en": "Leave it to me.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F347C",
@@ -106,10 +106,10 @@
     4009
    ],
    "jp": "とは言ったものの{br}うまくいくかなあ・・・{next}{end}",
-   "en": "",
+   "en": "That's what I said, but{br}will it really work...{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F30BD",
@@ -172,10 +172,10 @@
     4015
    ],
    "jp": "今日がレースの日だ{br}運命の別れ道ってやつだな{next}{end}",
-   "en": "",
+   "en": "Today's race day.{br}The moment of truth.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F34B8",
@@ -183,10 +183,10 @@
     4016
    ],
    "jp": "はい　ゼロヨン事務局です{next}{end}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F357B",
@@ -194,10 +194,10 @@
     4017
    ],
    "jp": "お前の娘の叫び声を{br}実況中継してやる{next}{end}",
-   "en": "",
+   "en": "I'll give you a play-by-play{br}of your daughter's screams.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F359A",
@@ -205,10 +205,10 @@
     4018
    ],
    "jp": "できるもんなら　やってみろ{next}{end}",
-   "en": "",
+   "en": "Go ahead and try.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F35AB",
@@ -216,10 +216,10 @@
     4019
    ],
    "jp": "なに?{br}脅しだと思っているのか{br}いいだろう　待ってろ{next}{end}",
-   "en": "",
+   "en": "What?{br}You think I'm bluffing?{br}Fine. Just wait.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F35CE",
@@ -227,10 +227,10 @@
     4020
    ],
    "jp": "おい　お前ら{br}女を好きにしていいぞ!{next}{end}",
-   "en": "",
+   "en": "Hey, you guys!{br}Go ahead, rough the girl up!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F35E8",
@@ -238,10 +238,10 @@
     4021
    ],
    "jp": "かわいそうな娘だ{br}これから生き地獄を味わうことになる{next}{end}",
-   "en": "",
+   "en": "Poor girl.{br}She's about to go through{br}a living hell.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F360C",
@@ -249,10 +249,10 @@
     4022
    ],
    "jp": "そうかな{next}{end}",
-   "en": "",
+   "en": "Is she, now?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3614",
@@ -260,10 +260,10 @@
     4023
    ],
    "jp": "ボス!　大変です{br}娘がいません!{next}{end}",
-   "en": "",
+   "en": "Boss! We've got trouble!{br}The girl's gone!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F362C",
@@ -271,10 +271,10 @@
     4024
    ],
    "jp": "何だと　よく捜せ!{next}{end}",
-   "en": "",
+   "en": "What?! Search everywhere!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F363B",
@@ -282,10 +282,10 @@
     4025
    ],
    "jp": "ギャ{dashL}{dashM}{dashR}ッハッハ{br}残念だったな{br}やよいちゃんは　そこにはいねえよ{next}{end}",
-   "en": "",
+   "en": "Bwahahaha!{br}Too bad! Yayoi's not there!{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3664",
@@ -293,10 +293,10 @@
     4026
    ],
    "jp": "き　貴様　誰だ!{br}藤原じゃないな{next}{end}",
-   "en": "",
+   "en": "Y-you! Who are you?!{br}You're not Fujiwara!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F34CB",
@@ -304,10 +304,10 @@
     4027
    ],
    "jp": "今日の優勝者を教えてください{next}{end}",
-   "en": "",
+   "en": "Who won today?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F367E",
@@ -315,10 +315,10 @@
     4028
    ],
    "jp": "今頃　気がついたのか{br}このバカ野郎!!{next}{end}",
-   "en": "",
+   "en": "Figured that out just now,{br}you moron?!!{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F369B",
@@ -326,10 +326,10 @@
     4029
    ],
    "jp": "てめえは　このオレを{br}今まで　藤原大作だと思って{br}電話してたんだよ{next}{end}",
-   "en": "",
+   "en": "All this time, you've been{br}calling me, thinking I was{br}Daisaku Fujiwara.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F36CA",
@@ -337,10 +337,10 @@
     4030
    ],
    "jp": "とんだ抜け作だな{next}{end}",
-   "en": "",
+   "en": "What a dope.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F36D8",
@@ -348,10 +348,10 @@
     4031
    ],
    "jp": "キ　キサマー{br}誰だ!!{next}{end}",
-   "en": "",
+   "en": "Wh-why, you!{br}Who are you?!!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F36E9",
@@ -359,10 +359,10 @@
     4032
    ],
    "jp": "さあね{br}てめえの様なウスノロには{br}一生わかんねえよ{next}{end}",
-   "en": "",
+   "en": "Who knows?{br}A dimwit like you will{br}never figure it out.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F370B",
@@ -370,10 +370,10 @@
     4033
    ],
    "jp": "その代わり　いいことを教えてやる{br}表を見てみろ{next}{end}",
-   "en": "",
+   "en": "But I'll tell you something good.{br}Take a look outside.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F372B",
@@ -381,10 +381,10 @@
     4034
    ],
    "jp": "なに?{br}おい　外を見てみろ!{next}{end}",
-   "en": "",
+   "en": "What?{br}Hey, somebody look outside!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3740",
@@ -392,10 +392,10 @@
     4035
    ],
    "jp": "ボス　大変です!{br}表を警察が取り囲んでます{next}{end}",
-   "en": "",
+   "en": "Boss, we've got trouble!{br}The police have us surrounded!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3761",
@@ -403,10 +403,10 @@
     4036
    ],
    "jp": "な　なに?{next}{end}",
-   "en": "",
+   "en": "Wh-what?!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F376A",
@@ -414,10 +414,10 @@
     4037
    ],
    "jp": "オレのプレゼントは{br}気に入ってくれたかな{next}{end}",
-   "en": "",
+   "en": "How do you like my present?{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F34E3",
@@ -425,10 +425,10 @@
     4038
    ],
    "jp": "本日の優勝者は伊東選手です{next}{end}",
-   "en": "",
+   "en": "Today's winner is Ito.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3785",
@@ -436,10 +436,10 @@
     4039
    ],
    "jp": "てめえみてえなクズは{br}一生　臭いメシ食ってろ!{next}{end}",
-   "en": "",
+   "en": "Scum like you can eat{br}prison food for the rest{br}of your life!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F37A5",
@@ -447,10 +447,10 @@
     4040
    ],
    "jp": "ぐぐぐぐ　キ　キサマ・・・{next}{end}",
-   "en": "",
+   "en": "Grrrrr... Y-you...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F37B6",
@@ -458,10 +458,10 @@
     4041
    ],
    "jp": "ハ{dashL}{dashR}ッハッハ{br}ザマ{dashL}{dashR}ミロ!!{next}{end}",
-   "en": "",
+   "en": "Hahahaha!{br}Serves you riiight!!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F37CB",
@@ -469,10 +469,10 @@
     4042
    ],
    "jp": "あ{dashL}{dashR}　スッとした{next}{end}",
-   "en": "",
+   "en": "Ahhh, that felt good.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F37E5",
@@ -480,10 +480,10 @@
     4043
    ],
    "jp": "オレだ　{hero}だ{next}{end}",
-   "en": "",
+   "en": "It's me, {hero}.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F37F0",
@@ -491,10 +491,10 @@
     4044
    ],
    "jp": "{hero}か{br}やよいは?{br}やよいは無事か{next}{end}",
-   "en": "",
+   "en": "{hero}!{br}Yayoi? Is Yayoi safe?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3809",
@@ -502,10 +502,10 @@
     4045
    ],
    "jp": "ああ{br}ちょっとこっちに来てくれないか?{next}{end}",
-   "en": "",
+   "en": "Yeah.{br}Can you come over here?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3822",
@@ -513,10 +513,10 @@
     4046
    ],
    "jp": "わかった　すぐ行く{next}{end}",
-   "en": "",
+   "en": "Okay. I'll be right there.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3830",
@@ -524,10 +524,10 @@
     4047
    ],
    "jp": "レイコさん{br}大輔を連れて来たよ{next}{end}",
-   "en": "",
+   "en": "Reiko,{br}I brought Daisuke.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3848",
@@ -535,10 +535,10 @@
     4048
    ],
    "jp": "お兄さま{next}{end}",
-   "en": "",
+   "en": "Brother!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F34FD",
@@ -546,10 +546,10 @@
     4049
    ],
    "jp": "そうですか　どうもありがとう{next}{end}",
-   "en": "",
+   "en": "I see. Thanks a lot.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3851",
@@ -557,10 +557,10 @@
     4050
    ],
    "jp": "や　やよいが2人・・・{br}どうなってんだ!?{next}{end}",
-   "en": "",
+   "en": "T-two Yayois...{br}What's going on?!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F386C",
@@ -568,10 +568,10 @@
     4051
    ],
    "jp": "こういうことよ{next}{end}",
-   "en": "",
+   "en": "This is what's going on.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3877",
@@ -579,10 +579,10 @@
     4052
    ],
    "jp": "レイコさん{br}おい　{hero}{br}一体どういうことだ　説明しろ{next}{end}",
-   "en": "",
+   "en": "Reiko...{br}Hey, {hero}!{br}What is all this? Explain!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F389B",
@@ -590,10 +590,10 @@
     4053
    ],
    "jp": "お前　床屋のとみえ　知ってるだろう{next}{end}",
-   "en": "",
+   "en": "You know Tomie at the{br}barbershop, right?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F38B4",
@@ -601,10 +601,10 @@
     4054
    ],
    "jp": "ああ　あの特殊メイクが得意な・・・{next}{end}",
-   "en": "",
+   "en": "Yeah, the one who's good at{br}special-effects makeup...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F38CD",
@@ -612,10 +612,10 @@
     4055
    ],
    "jp": "そう　あのとみえに協力してもらったんだ{next}{end}",
-   "en": "",
+   "en": "Right. We got Tomie to help us.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F38E6",
@@ -623,10 +623,10 @@
     4056
    ],
    "jp": "まず　オレがお前の親父に変装して{br}あいつのところに行き{next}{end}",
-   "en": "",
+   "en": "First, I disguised myself as{br}your dad and went to see that guy,{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F390C",
@@ -634,10 +634,10 @@
     4057
    ],
    "jp": "オレの携帯電話に{br}すべての連絡を入れるように{br}指示したんだ{next}{end}",
-   "en": "",
+   "en": "and told him to make all his{br}calls to my cell phone.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3938",
@@ -645,10 +645,10 @@
     4058
    ],
    "jp": "あいつから八百長の指示があっても{br}オレは無視し続けた{br}電話では言うことを聞くふりをしてな{next}{end}",
-   "en": "",
+   "en": "Whenever he told me to fix a race,{br}I just ignored it. On the phone,{br}I pretended to go along.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3976",
@@ -656,10 +656,10 @@
     4059
    ],
    "jp": "あいつらは賭けに負け続けて{br}相当　損したみたいだ{next}{end}",
-   "en": "",
+   "en": "They kept losing their bets,{br}and lost a bundle.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F350F",
@@ -667,10 +667,10 @@
     4060
    ],
    "jp": "伊東選手が優勝したか・・・{br}順当なところだな{next}{end}",
-   "en": "",
+   "en": "So Ito won...{br}About what you'd expect.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3999",
@@ -678,10 +678,10 @@
     4061
    ],
    "jp": "そこで　やよいちゃんを誘拐して{br}言うことを　きかせようとしたんだ{next}{end}",
-   "en": "",
+   "en": "So they kidnapped Yayoi to{br}make me do what they said.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F39C1",
@@ -689,10 +689,10 @@
     4062
    ],
    "jp": "でも　誘拐したやよいちゃんは{br}変装したレイコさんだった{next}{end}",
-   "en": "",
+   "en": "But the Yayoi they kidnapped{br}was Reiko in disguise.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F39E5",
@@ -700,10 +700,10 @@
     4063
    ],
    "jp": "そこから先は私が説明するわ{next}{end}",
-   "en": "",
+   "en": "I'll take it from here.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F39FA",
@@ -711,10 +711,10 @@
     4064
    ],
    "jp": "あいつらは私をやよいちゃんだと思って{br}誘拐した後　隠れ家の一室に{br}閉じ込めたわ{next}{end}",
-   "en": "",
+   "en": "They thought I was Yayoi, and{br}after the kidnapping they locked{br}me in a room at their hideout.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3A32",
@@ -722,10 +722,10 @@
     4065
    ],
    "jp": "一応　ロープで縛られたけど{br}あんな縛り方じゃ{br}1分もあれば　すぐ解けるわ{next}{end}",
-   "en": "",
+   "en": "They did tie me up, but the{br}way they did it, I could get{br}loose in under a minute.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3A63",
@@ -733,10 +733,10 @@
     4066
    ],
    "jp": "私はつかまってる間{br}写真やテープに{br}あいつらの犯罪の証拠を揚りまくった{next}{end}",
-   "en": "",
+   "en": "While I was their captive, I got{br}all the evidence of their crimes{br}I could, on film and on tape.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3A95",
@@ -744,10 +744,10 @@
     4067
    ],
    "jp": "そして　今日のレースの結果がでる{br}直前に　抜け出して{br}その足で　警察に向かったって訳{next}{end}",
-   "en": "",
+   "en": "Then, right before today's race{br}results came in, I slipped out{br}and went straight to the police.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3AD2",
@@ -755,10 +755,10 @@
     4068
    ],
    "jp": "あいつらの犯罪の証拠を{br}山ほど持ってね{next}{end}",
-   "en": "",
+   "en": "With a mountain of evidence{br}of their crimes.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3AF0",
@@ -766,10 +766,10 @@
     4069
    ],
    "jp": "そうだったのか・・・{next}{end}",
-   "en": "",
+   "en": "So that's what happened...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3AFE",
@@ -777,10 +777,10 @@
     4070
    ],
    "jp": "その間　やよいちゃんは{br}ずっとここにいたんだ{br}ねっ　やよいちゃん{next}{end}",
-   "en": "",
+   "en": "And all that time, Yayoi{br}was right here.{br}Right, Yayoi?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3532",
@@ -788,10 +788,10 @@
     4071
    ],
    "jp": "さてと{br}あいつらがどうでるか・・・{next}{end}",
-   "en": "",
+   "en": "Well then.{br}Let's see what they do...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3B25",
@@ -799,10 +799,10 @@
     4072
    ],
    "jp": "はい{next}{end}",
-   "en": "",
+   "en": "Yes.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3B2B",
@@ -810,10 +810,10 @@
     4073
    ],
    "jp": "でも　あいつらの残党が{br}報復に来ないかな{next}{end}",
-   "en": "",
+   "en": "But what if the rest of the{br}gang comes back for revenge?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3B49",
@@ -821,10 +821,10 @@
     4074
    ],
    "jp": "それは大丈夫よ{br}私の揚った写真は{br}賭博組織全員が写ってるわ{next}{end}",
-   "en": "",
+   "en": "No need to worry.{br}My pictures show everyone{br}in the gambling ring.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3B7A",
@@ -832,10 +832,10 @@
     4075
    ],
    "jp": "それに　あいつら今日のレースに{br}すべての資金を投入して{br}スカンピンになっちゃったから{next}{end}",
-   "en": "",
+   "en": "Besides, they sank all their money{br}into today's race, and now they're{br}flat broke.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3BB0",
@@ -843,10 +843,10 @@
     4076
    ],
    "jp": "もう　悪いことはできないわ{br}いい気味よ{next}{end}",
-   "en": "",
+   "en": "They can't do any more harm.{br}Serves them right.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3BCB",
@@ -854,10 +854,10 @@
     4077
    ],
    "jp": "そうならそうと{br}オレにも教えといてくれたら良かったのに{next}{end}",
-   "en": "",
+   "en": "If that was the plan, you{br}could've told me, too.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3BED",
@@ -865,10 +865,10 @@
     4078
    ],
    "jp": "敵を欺くには　まず味方からってね{next}{end}",
-   "en": "",
+   "en": "To fool the enemy, first{br}fool your friends.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3C05",
@@ -876,10 +876,10 @@
     4079
    ],
    "jp": "とにかく　ありがとう　助かったよ{next}{end}",
-   "en": "",
+   "en": "Anyway, thank you. You saved us.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3C1A",
@@ -887,10 +887,10 @@
     4080
    ],
    "jp": "レイコさん　ありがとうございました{br}親父に言って{br}調査料は弾んでもらいます{next}{end}",
-   "en": "",
+   "en": "Thank you very much, Reiko.{br}I'll make sure my father pays{br}you a generous fee.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3C4C",
@@ -898,10 +898,10 @@
     4081
    ],
    "jp": "いやあねえ{br}そんなのいいのよ{br}今回はサービス!{next}{end}",
-   "en": "",
+   "en": "Oh, don't be silly.{br}That's not necessary.{br}This one's on the house!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3548",
@@ -909,10 +909,10 @@
     4082
    ],
    "jp": "きたな{next}{end}",
-   "en": "",
+   "en": "Here it comes.{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3C6B",
@@ -920,10 +920,10 @@
     4083
    ],
    "jp": "ゲッ　めずらしい{next}{end}",
-   "en": "",
+   "en": "Whoa, that's a first.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3C77",
@@ -931,10 +931,10 @@
     4084
    ],
    "jp": "{hero}君のお友達から{br}お金とる訳ないじゃないの{next}{end}",
-   "en": "",
+   "en": "How could I take money from{br}a friend of {hero}'s?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3C97",
@@ -942,10 +942,10 @@
     4085
    ],
    "jp": "でも　それじゃボクの気持ちが済みません{br}どうか払わせてください{next}{end}",
-   "en": "",
+   "en": "But I wouldn't feel right.{br}Please, let me pay.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3CBF",
@@ -953,10 +953,10 @@
     4086
    ],
    "jp": "いいから　いいから{br}レイコさんも　そう言ってんだ{br}こんなこと2度とないぞ　大雨降るかも{next}{end}",
-   "en": "",
+   "en": "Don't worry about it. Reiko says{br}so herself. This'll never happen{br}again. It might even pour rain.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3CF5",
@@ -964,10 +964,10 @@
     4087
    ],
    "jp": "そうか?{br}じゃあ　お言葉に甘えて{next}{end}",
-   "en": "",
+   "en": "Really?{br}Then I'll take you up on it.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3D0D",
@@ -975,10 +975,10 @@
     4088
    ],
    "jp": "どうもありがとうございました{next}{end}",
-   "en": "",
+   "en": "Thank you very much.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3D1F",
@@ -986,10 +986,10 @@
     4089
    ],
    "jp": "いや{dashL}{dashR}{br}やれやれだね{next}{end}",
-   "en": "",
+   "en": "Whew...{br}What a job, huh?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3D2F",
@@ -997,10 +997,10 @@
     4090
    ],
    "jp": "でも　うまくいって良かったわ{next}{end}",
-   "en": "",
+   "en": "But I'm glad it worked out.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3D42",
@@ -1008,10 +1008,10 @@
     4091
    ],
    "jp": "正直言って　あなたから{br}この計画を聞いたときには{br}うまくいくか　不安だったのよ{next}{end}",
-   "en": "",
+   "en": "To be honest, when you told me{br}this plan, I was worried{br}whether it would work.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3D77",
