@@ -83,8 +83,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      box, so the build added unplanned waits; refit (author {br}s dropped where they overflowed, long pages
      split at sentence ends with {p}); the lint now flags any overflow; menus are never paged (textfit).
      The script JSON is the source now: never re-merge an old work/tl batch TSV.
-     Next: rpg12-rpg16, the RPG review, then the mini stories (word-wrap decision first: their Japanese
-     wraps by character count).
+     RPG translation complete (2026-11-05): rpg12-rpg16 (the Sages, Religion, Ancia, Unibus, the Five Dark
+     Generals, the Absolute, Ahriman, Sasuke's return, shops, the gem dealer). 3964 / 4228 segments done.
+     Next: the RPG review (reviewer per batch, as for the story), then the mini stories (word-wrap decision
+     first: their Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world

@@ -909,7 +909,7 @@
     3383
    ],
    "jp": "{clear}そんなに同じ薬を大量に持つのはどうかと...{br}いつでも新鮮なものを御用意しますので{br}今あるものを使ってからお求めください{wait}{end}",
-   "en": "{clear}So much of one medicine is hardly wise...{br}Use yours first. We always have fresh stock.{wait}{end}",
+   "en": "{clear}So much of one medicine is hardly wise...{br}Use yours first. We keep fresh stock.{wait}{end}",
    "max": 81,
    "notes": "",
    "status": "translated"

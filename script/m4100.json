@@ -458,10 +458,10 @@
     4141
    ],
    "jp": "あっ　こりゃめずらしい{br}客が来るなんて　久しぶりだ{br}ここは地底のなんでも屋だよ{page}武器・防具・その他なんでもあるよ{br}支払いはギルが基本だが{br}たりないときは　円でもいいよ{page}なんで　こんなとこで商売してるかって?{br}これでも昔は　けっこう客が来たんだよ{br}でも　最近はめっきり減っちゃってねえ{page}こんな地底に　妖魔退治に来る変わり者は{br}いなくなったんだろうけど・・・{page}ここにある商品も　ほとんどサスケさんから{br}買い取ったものだよ{br}あの人も80を越えてるってのによくやるよ{page}ありゃ化け物だね・・・{br}よっぽど　うちの師匠のことが{br}好きなんだろうねえ{page}せっかくだから　何かかってっておくれよ{next}{end}",
-   "en": "",
+   "en": "Oh, now this is rare. A customer, after so long. This is the underground general store.{page}Weapons, armor, anything you want. We take gil, mostly, but if you're short, yen is fine, too.{page}Why do business in a place like this, you ask? Believe it or not, I used to get lots of customers.{p}But lately they've really dropped off.{page}I guess there's nobody odd enough anymore to come down here hunting demons...{page}Most of the goods here I bought from Sasuke. He's over 80, and still at it.{page}That man's a monster... He must really love my master.{page}Since you're here, buy something, won't you?{next}{end}",
    "max": 352,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3EDA",

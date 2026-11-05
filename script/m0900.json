@@ -708,10 +708,10 @@
     971
    ],
    "jp": "おおっ!!　前人未踏の48個や!!{br}奇跡の64個　目指してがんばってな{next}{end}",
-   "en": "",
+   "en": "Whoa!! 48, a first in history!! Go for the miracle 64, pal!{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CED75",
@@ -719,10 +719,10 @@
     972
    ],
    "jp": "・・・まさか　まさか64個集めきるとはな・・{br}はっきり言って脱帽や・・まいった・・・{page}今後は　あんさんのこと{br}ストーンマスター呼ばしてもらいますわ・・{next}{end}",
-   "en": "",
+   "en": "...No way, no way you collected all 64... Honestly, I take my hat off to ya... You got me...{page}From now on, I'm callin' you the Stone Master...{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEDCF",
@@ -730,10 +730,10 @@
     973
    ],
    "jp": "ほな　さいなら{next}{end}",
-   "en": "",
+   "en": "Well, so long!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB4DE",
@@ -807,10 +807,10 @@
     980
    ],
    "jp": "今日は1個もないんか・・{br}まぁそういう日もあるわな{next}{end}",
-   "en": "",
+   "en": "None at all today, huh... Well, some days are like that.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBD1A",
@@ -896,10 +896,10 @@
     988
    ],
    "jp": "おお　16個を越えたで{br}16個は・・あった　これや!!{next}{end}",
-   "en": "",
+   "en": "Whoa, you passed 16! For 16, we got... here it is!!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CECF7",
@@ -907,10 +907,10 @@
     989
    ],
    "jp": "あ　24個　越えよった{br}あんさん　なかなか根性あるな・・{next}{end}",
-   "en": "",
+   "en": "Hey, you went past 24! You've got real grit, pal...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CED1C",
@@ -918,10 +918,10 @@
     990
    ],
    "jp": "ついに32個を越えよった{br}よう　見つかりまんな　大したもんや{next}{end}",
-   "en": "",
+   "en": "You finally passed 32! How do you keep findin' 'em? Impressive!{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBD5F",
