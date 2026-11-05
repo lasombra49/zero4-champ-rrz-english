@@ -133,3 +133,19 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0C1464 - Sayuri's voice from afar: old-timer flavour ("...in the demon world, lad.")
 - [ ] 0C1893 - "Delete {sub58}? Are you sure?" if it fits
 - [ ] 0C17BF - 失神 label "Down" vs "KO" (optional)
+- [ ] 0C0AEB/0C0B00 - echo only half of Mudo's phrase ("Ghouls and goblins? You mean monsters?")
+- [ ] 0C0B2A - "Be serious! ...to keep the demons from reaching the surface."
+- [ ] 0C0CFC - Sayuri throws back "old bag's barrier"
+- [ ] 0C0817 / 0C0CB0 - a touch more old-timer / archaic (optional)
+- [ ] 0C2190 - "Gangadhara Sword" if it fits
+- [ ] 0C22F9 - "Battle Gi"
+- [ ] 0C23B6 - "Inferno Armor" to match the art
+- [ ] 0C2599 - "Doppel" -> "Double" / "Clone"
+- [ ] 0C25E9/0C25F3 - "Quick Draw" / "Super Draw" (optional)
+- [ ] 0C27AB - ブルセラ joke: "Bloomer Attack"?
+- [ ] 0C27B5 - "Ultimate Butt Writing" if it fits
+- [ ] 0C2754 - "Summon Fire Dragon" if it fits
+- [ ] 0C1DDF - "Yamata Orochi" if it fits
+- [ ] 0C20D6 - "Chakram Knife" if it fits
+- [ ] 0C1BC0 - "Toxic Bog Man" (optional)
+- [ ] 0C1E88 - "Pachi-Pro Skill" (optional)

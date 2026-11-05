@@ -169,7 +169,7 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 妖魔の眼 | the Demon Eye (D22) | "open your Demon Eye" |
 | 邪気 | miasma | |
 | ギル / ギルガメ | gil / Gilgame | jar of gil; keep the TV-show pun in a note |
-| 魔除け / 時空の魔除け | charm / time charm | |
+| 魔除け / 時空の魔除け | amulet / Time Amulet | |
 | 免許皆伝の書 | Scroll of Mastery | lets a character become a Ninja |
 | 秘伝の書 / 古びた書物 | the Secret Book / an old book | |
 | 超爆弾 / 超破魔の火薬 | Super Bomb / super demon-bane powder | |
