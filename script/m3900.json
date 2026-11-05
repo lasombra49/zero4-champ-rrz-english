@@ -7,10 +7,10 @@
     3900
    ],
    "jp": "もうそろそろ{br}レースの終わる時間だな{next}{end}",
-   "en": "",
+   "en": "The race should be{br}just about over.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F292C",
@@ -18,10 +18,10 @@
     3901
    ],
    "jp": "はい　ゼロヨン事務局です{next}{end}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F29E0",
@@ -29,10 +29,10 @@
     3902
    ],
    "jp": "どういうことだって聞いてるんだ!{next}{end}",
-   "en": "",
+   "en": "I asked you what this means!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F29F5",
@@ -40,10 +40,10 @@
     3903
    ],
    "jp": "い　いや　いろいろとやってみたんだが{br}時間が無くて　うまくいかなかった・・・{next}{end}",
-   "en": "",
+   "en": "W-well, I tried all sorts of{br}things, but there wasn't enough{br}time, and it didn't work out...{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2A23",
@@ -51,10 +51,10 @@
     3904
    ],
    "jp": "ふざけるな!{br}娘がどうなってもいいのか!{next}{end}",
-   "en": "",
+   "en": "Don't mess with me!{br}Don't you care what happens{br}to your daughter?!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2A3D",
@@ -62,10 +62,10 @@
     3905
    ],
    "jp": "頼む{br}娘にだけは手を出さないでくれ!{br}次からは　うまくやる{next}{end}",
-   "en": "",
+   "en": "Please!{br}Just leave my daughter alone!{br}I'll get it right next time.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2A65",
@@ -73,10 +73,10 @@
     3906
    ],
    "jp": "じゃあ　もう1度だけチャンスをやる{next}{end}",
-   "en": "",
+   "en": "Then I'll give you one more chance.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2A7B",
@@ -139,10 +139,10 @@
     3912
    ],
    "jp": "今日のレース結果を知りたいんですが{br}優勝者は誰ですか?{next}{end}",
-   "en": "",
+   "en": "I'd like to know today's race{br}results. Who won?{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2B0F",
@@ -260,10 +260,10 @@
     3923
    ],
    "jp": "白井選手です{next}{end}",
-   "en": "",
+   "en": "Shirai did.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2C44",
@@ -337,10 +337,10 @@
     3930
    ],
    "jp": "そうですか　どうもありがとう!{next}{end}",
-   "en": "",
+   "en": "I see. Thanks a lot!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2989",
@@ -348,10 +348,10 @@
     3931
    ],
    "jp": "やったあ{br}あいつら大損だ　ザマアミロ!{next}{end}",
-   "en": "",
+   "en": "All riiight!{br}They lost big. Serves 'em right!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F29A3",
@@ -359,10 +359,10 @@
     3932
    ],
    "jp": "あいつだな{br}ア{dashL}{dashR}　ア{dashL}{dashR}　よし{next}{end}",
-   "en": "",
+   "en": "That's him.{br}Ahh... ahhh... Okay.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F29B8",
@@ -370,10 +370,10 @@
     3933
    ],
    "jp": "もしもし　藤原だ{next}{end}",
-   "en": "",
+   "en": "Hello, Fujiwara here.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F29C6",
@@ -381,10 +381,10 @@
     3934
    ],
    "jp": "どういうことだ!{next}{end}",
-   "en": "",
+   "en": "What's the meaning of this?!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F29D2",
@@ -392,10 +392,10 @@
     3935
    ],
    "jp": "ああ　お前か・・・{next}{end}",
-   "en": "",
+   "en": "Oh, it's you...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2CB2",

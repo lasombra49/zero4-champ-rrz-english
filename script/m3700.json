@@ -370,10 +370,10 @@
     3733
    ],
    "jp": "・・・・・{hero}君ね{next}{end}",
-   "en": "",
+   "en": ".....It's you, {hero}.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F214E",
@@ -381,10 +381,10 @@
     3734
    ],
    "jp": "へへ　バレたか{br}どうだい　オレの変装{next}{end}",
-   "en": "",
+   "en": "Heh, busted.{br}So how's my disguise?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2167",
@@ -392,10 +392,10 @@
     3735
    ],
    "jp": "完ペキよ{br}話を聞いてなかったら{br}最後までダマされるところだったわ{next}{end}",
-   "en": "",
+   "en": "Perfect.{br}If you hadn't told me, I'd have{br}been fooled all the way.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2192",
@@ -403,10 +403,10 @@
     3736
    ],
    "jp": "な　オレの言ったとおりだろ{next}{end}",
-   "en": "",
+   "en": "See? Just like I told you.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F21A4",
@@ -414,10 +414,10 @@
     3737
    ],
    "jp": "床屋のとみえの特殊メイクはすげえんだ{br}前にも何回か助けてもらったことがある{next}{end}",
-   "en": "",
+   "en": "Tomie at the barbershop does amazing{br}special-effects makeup. She's{br}helped me out a few times before.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F21D6",
@@ -425,10 +425,10 @@
     3738
    ],
    "jp": "詳しくは　ゼロヨンチャンプRRを{br}やってみてくれ{next}{end}",
-   "en": "",
+   "en": "For details, play Zero4 Champ RR!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F21F4",
@@ -436,10 +436,10 @@
     3739
    ],
    "jp": "誰に話してるの?{next}{end}",
-   "en": "",
+   "en": "Who are you talking to?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F11D7",
@@ -458,10 +458,10 @@
     3741
    ],
    "jp": "いや　ちょっと宣伝を・・・{next}{end}",
-   "en": "",
+   "en": "Oh, just a little plug...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2215",
@@ -469,10 +469,10 @@
     3742
    ],
    "jp": "オレのモノマネも大したもんだろ{next}{end}",
-   "en": "",
+   "en": "Pretty good impression, huh?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2229",
@@ -480,10 +480,10 @@
     3743
    ],
    "jp": "あなたに　そんな特技があったとはね{br}本当にそっくりよ{br}気味が悪いくらい{next}{end}",
-   "en": "",
+   "en": "I never knew you had that talent.{br}You sound exactly like him.{br}It's almost creepy.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2259",
@@ -491,10 +491,10 @@
     3744
    ],
    "jp": "じゃあ　特別サービス!{br}大輔の親父の姿で{br}ルパンのマネ{next}{end}",
-   "en": "",
+   "en": "Then here's a special treat!{br}As Daisuke's dad, my{br}impression of Lupin!{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2281",
@@ -502,10 +502,10 @@
     3745
    ],
    "jp": "ふっじこちゃ{dashL}{dashR}ん!{next}{end}",
-   "en": "",
+   "en": "Fu-u-ujiko-cha-a-an!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F228F",
@@ -513,10 +513,10 @@
     3746
    ],
    "jp": "キャ{dashL}{dashM}{dashR}ッハッハッハ!{next}{end}",
-   "en": "",
+   "en": "Ahahahahaha!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F229F",
@@ -524,10 +524,10 @@
     3747
    ],
    "jp": "大輔の親父の姿で{br}うさぎちゃんのマネ{next}{end}",
-   "en": "",
+   "en": "As Daisuke's dad, my{br}impression of Sailor Moon!{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F22BB",
@@ -535,10 +535,10 @@
     3748
    ],
    "jp": "月にかわって　おしおきよっ!!{next}{end}",
-   "en": "",
+   "en": "In the name of the Moon,{br}I'll punish you!!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F22CF",
@@ -546,10 +546,10 @@
     3749
    ],
    "jp": "キャ{dashL}{dashM}{dashM}{dashR}ッハッハッハ!{next}{end}",
-   "en": "",
+   "en": "Ahahahahahaha!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F22E0",
@@ -557,10 +557,10 @@
     3750
    ],
    "jp": "大輔の親父の姿で・・・{next}{end}",
-   "en": "",
+   "en": "As Daisuke's dad...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F11E5",
@@ -579,10 +579,10 @@
     3752
    ],
    "jp": "いいかげんになさい!{next}{end}",
-   "en": "",
+   "en": "That's enough!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2302",
@@ -590,10 +590,10 @@
     3753
    ],
    "jp": "は{dashL}{dashR}い{next}{end}",
-   "en": "",
+   "en": "Yes, ma'am...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F230A",
@@ -601,10 +601,10 @@
     3754
    ],
    "jp": "でも　本当に大丈夫なの?{next}{end}",
-   "en": "",
+   "en": "But are you really going to be okay?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F231F",
@@ -612,10 +612,10 @@
     3755
    ],
    "jp": "まかしとけって{br}イザとなったら{br}全員ブッ飛ばして逃げてくるよ{next}{end}",
-   "en": "",
+   "en": "Leave it to me.{br}If it comes to it, I'll knock{br}'em all flat and get out.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2347",
@@ -623,10 +623,10 @@
     3756
    ],
    "jp": "まあ　あなたならきっと平気ね{br}気をつけて行ってらっしゃい{next}{end}",
-   "en": "",
+   "en": "Well, I'm sure you'll be fine.{br}Be careful out there.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F236C",
@@ -634,10 +634,10 @@
     3757
    ],
    "jp": "ああ　ちょっくら行ってくるぜ{next}{end}",
-   "en": "",
+   "en": "Yeah. I'll be back in a jiffy.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F237F",
@@ -645,10 +645,10 @@
     3758
    ],
    "jp": "どうしたんですか{br}急に呼び出したりして{next}{end}",
-   "en": "",
+   "en": "What's this about?{br}Calling me out all of a sudden.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F239A",
@@ -656,10 +656,10 @@
     3759
    ],
    "jp": "まさか気が変わったなんてことは{br}ないでしょうね{br}娘さんのことも考えてあげなさいよ{next}{end}",
-   "en": "",
+   "en": "Don't tell me you've changed{br}your mind. Think about{br}your daughter, now.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F23CC",
@@ -667,10 +667,10 @@
     3760
    ],
    "jp": "クソッ　いい気になりやがって・・・{br}ブッ飛ばしてやりたいけど{br}ここはガマンして・・・{next}{end}",
-   "en": "",
+   "en": "Dang, he's getting cocky...{br}I'd love to knock him flat,{br}but I've gotta hold it in...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F23FE",
@@ -678,10 +678,10 @@
     3761
    ],
    "jp": "気が変わったりはしない{br}ちょっと伝えたいことがあってな{next}{end}",
-   "en": "",
+   "en": "I haven't changed my mind.{br}There's just something I need{br}to tell you.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F11F6",
@@ -700,10 +700,10 @@
     3763
    ],
    "jp": "何ですか?{next}{end}",
-   "en": "",
+   "en": "What is it?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F242B",
@@ -711,10 +711,10 @@
     3764
    ],
    "jp": "今度から　連絡するときは{br}携帯電話の方にかけて欲しい{next}{end}",
-   "en": "",
+   "en": "From now on, when you contact{br}me, call my cell phone.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2454",
@@ -722,10 +722,10 @@
     3765
    ],
    "jp": "どうしてですか?{next}{end}",
-   "en": "",
+   "en": "Why's that?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2460",
@@ -733,10 +733,10 @@
     3766
    ],
    "jp": "うちの電話だと{br}家の者が出るおそれがある{next}{end}",
-   "en": "",
+   "en": "If you call the house, someone{br}in my family might answer.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F247E",
@@ -744,10 +744,10 @@
     3767
    ],
    "jp": "あの電話は{br}あんたの書斎に直通でしょう{next}{end}",
-   "en": "",
+   "en": "That phone goes straight{br}to your study, doesn't it?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F249C",
@@ -755,10 +755,10 @@
     3768
    ],
    "jp": "そ　それはそうなんだが{br}メイドが掃除中だと{br}でてしまうことがあるんだ{next}{end}",
-   "en": "",
+   "en": "W-well, yes, but if the maid{br}is cleaning, she sometimes{br}picks it up.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F24C7",
@@ -766,10 +766,10 @@
     3769
    ],
    "jp": "それに　家庭用の電話だと{br}電話局にどこからかかってきたのか{br}記録されてしまう{next}{end}",
-   "en": "",
+   "en": "Besides, with a home phone, the{br}phone company keeps a record of{br}where calls come from.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F24FD",
@@ -777,10 +777,10 @@
     3770
    ],
    "jp": "証拠を残したくないと・・・{next}{end}",
-   "en": "",
+   "en": "Don't want to leave evidence...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2511",
@@ -788,10 +788,10 @@
     3771
    ],
    "jp": "まあな{next}{end}",
-   "en": "",
+   "en": "Something like that.{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2518",
@@ -799,10 +799,10 @@
     3772
    ],
    "jp": "悪いことをする自覚がでてきた訳だ{br}いいことです{next}{end}",
-   "en": "",
+   "en": "So you know you're doing{br}something bad now. Good.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1206",
@@ -821,10 +821,10 @@
     3774
    ],
    "jp": "コンニャロ{br}いつか　ハリ倒してやる{next}{end}",
-   "en": "",
+   "en": "Why, you...{br}Someday I'll smack you flat.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F254F",
@@ -832,10 +832,10 @@
     3775
    ],
    "jp": "そういう訳だ{br}この紙に電話番号が書いてある{next}{end}",
-   "en": "",
+   "en": "So that's how it is.{br}The number's on this paper.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2570",
@@ -843,10 +843,10 @@
     3776
    ],
    "jp": "わかりました{next}{end}",
-   "en": "",
+   "en": "Understood.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F257A",
@@ -854,10 +854,10 @@
     3777
    ],
    "jp": "じゃ　失礼する{next}{end}",
-   "en": "",
+   "en": "Well, I'll be going.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2587",
@@ -865,10 +865,10 @@
     3778
    ],
    "jp": "どうだった?{next}{end}",
-   "en": "",
+   "en": "How did it go?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2591",
@@ -876,10 +876,10 @@
     3779
    ],
    "jp": "うまくいったよ{next}{end}",
-   "en": "",
+   "en": "It worked like a charm.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F259C",
@@ -887,10 +887,10 @@
     3780
    ],
    "jp": "あとは電話が　かかってくるのを{br}待つばかりね{next}{end}",
-   "en": "",
+   "en": "Now all we have to do is{br}wait for the call.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F25BA",
@@ -898,10 +898,10 @@
     3781
    ],
    "jp": "ああ{br}じゃあ　オレは家で待機してるよ{br}このメイクも落としたいし{next}{end}",
-   "en": "",
+   "en": "Yeah.{br}I'll wait at home, then.{br}I wanna get this makeup off, too.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F25E3",
@@ -909,10 +909,10 @@
     3782
    ],
    "jp": "お疲れ様{next}{end}",
-   "en": "",
+   "en": "Good work.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F10DF",
