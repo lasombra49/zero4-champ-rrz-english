@@ -282,10 +282,10 @@
     4325
    ],
    "jp": "結局　俺に勝った{col20}が{br24}そのまま4連勝して　湾岸最速の名を　手にした{wait}{br24}「がぎょーーん!　川崎のウルフ　敗れるうーーっ!!」{br24}「バンザーーイ　ナシよ・・さあ　みなさんご一緒に!!」{br24}「バンザーーイ　ナシよ　くーー　みんなバカーーーっ!!」{wait}{br24}気が付くと　俺も一緒に「バンザーーイ　ナシよ」を{br24}やっていた・・そうだな　こいつらといりゃ楽しいし・・{br24}別に湾岸最速じゃなくてもいいか・・・{page}{end}",
-   "en": "",
+   "en": "In the end, the guy who beat me won four straight and took the title of fastest on the bay.{wait}{br24}\"Ka-blooey! The Kawasaki Wolf goes dooown!!\" \"Hooray... NOT... Now, everybody together!!\" \"Hooray... NOT. Whoaaa, you're all idiots!!\"{wait}{br24}Before I knew it, I was doing \"Hooray...{p}NOT\" with them... Yeah, it's fun hanging out with these guys... Who cares if I'm not the fastest on the bay...{page}{end}",
    "max": 232,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DD7C3",
@@ -293,10 +293,10 @@
     4326
    ],
    "jp": "ひゅーーーーーーーーー・・・ばばばばんっ!!!!{br24}どこからか花火が上がる　すげー演出だ・・奴らか{wait}{br24}「よくやった　嵐堂くん・・君は川崎の誇りじゃ!!」{br24}「では　みなさん　万歳三唱ーーっ　せーーーの」{br24}「バンザーーイ　バンザーーイ　バンザーーイ!!」{wait}{br24}「さらに胴上げ」{br24}ちょっと待て・・胴上げはマズい・・・{br24}「そーーれ　わっしょい　わっしょい　わっしょい・・・」{page}ドッボーーーーーーーーーン!!!{br24}「よっ!!　水もしたたるイイ男っ!!　ニクイよっ!!」{wait}{br24}やっぱりだ　そう来ると思ったよ・・しかし・・{br24}今夜の東京湾は　勝利の美酒の味だ　乾杯!!{wait}{br24}「嵐堂くん　あんなこと言っちゃってますよ・・・」{br24}「おつかれさまでしたーーっ　今日は解散でーーす」{br24}ちょっと待て・・ここから出してくれ!!{page}「ちくしょーーーーーっ　納得できねーーーーーっ!!」{br24}「珍しく気が合うな・・俺もだ!!」{br24}横浜ゴッドと平和島ギースだ{wait}{br24}「川崎に負けるなんざ　納得いかん!!」{br24}ハモるな　ハモるな・・・{wait}{br24}お?　ギースが拡声器を取ったぞ　何か叫ぶんか?{br24}「ア・ア・・テステス・・来月の湾岸最速グランプリ{br24}　第2戦はー・・平和島だあーーーーーーっ!!」{page}うおおおおおおおおーーーーーーーー・・・・・{br24}大歓声だ・・この　お祭りを毎月やろうってか?{wait}{br24}・・・・・・・・・・{wait}{br24}面白い　望むところだぜっ!!{wait}{br24}だが　その前に・・俺を　ここから出してくれ・・・!!{page}{end}",
-   "en": "",
+   "en": "Wheeeeeeeee... ba-ba-ba-bang!!!! Fireworks went up from somewhere. Some show... Them, I bet.{wait}{br24}\"Well done, Arashido... you're the pride of Kawasaki!!\" \"Now, everyone, three cheers! Ready...\" \"Banzai! Banzai! Banzai!!\"{wait}{br24}\"And now, toss him in the air!\" Hold on... tossing me is a bad idea...{p}\"Heave-ho, heave-ho, heave-ho...\"{page}Sploooooosh!!!{br24}\"Yo!! Mr. Dripping Handsome!! You lady-killer!!\"{wait}{br24}Knew it. Saw that coming... But... tonight Tokyo Bay tastes like the wine of victory. Cheers!!{wait}{br24}\"Listen to Arashido talk...\" \"Good work, everybooody. That's all for today!!\"{p}Hold on... get me out of here!!{page}\"Daaaaamn!! I can't accept thiiiis!!\" \"For once we agree... Me neither!!\" The Yokohama God and Heiwajima's Geese.{wait}{br24}\"Losing to Kawasaki? I can't accept that!!\" Quit harmonizing...{wait}{br24}Oh? Geese grabbed the bullhorn. Gonna yell something? \"Ah, ah... testing, testing...{p}Next month, round two of the Fastest on the Bay Grand Prix is... at Heiwajimaaaaa!!\"{page}Wooooooooooaaaaaaah......{br24}Huge cheers... So they want to hold this party every month?{wait}{br24}..........{wait}{br24}Sounds fun. Bring it on!!{wait}{br24}But first... somebody get me out of here...!!{page}{end}",
    "max": 743,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DCBC7",
@@ -315,10 +315,10 @@
     4328
    ],
    "jp": "「ああ{dashL}{dashM}{dashM}{dashR}っっ　ダメだった{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}っっ!!」{wait}{br24}助手のショックは　強烈に大きかった・・・{wait}{br24}しかし　落ち込んでるヒマは　これっぽちもないぞ!!{wait}{br24}後ろからは　逃げたことにますます怒っている{br24}100人以上の男たちが　猛スピードで迫ってくる{wait}{br24}「このまま　逃げるっきゃね{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}っっ!!」{wait}{br24}果たして助手は　逃げ切ることができるか・・・?{page}{end}",
-   "en": "",
+   "en": "\"Aaaaargh, it didn't wooooooork!!\"{wait}{br24}The shock hit the assistant hard...{wait}{br24}But there's not a second to feel down!!{wait}{br24}From behind, over 100 men, madder than ever that he ran, were closing in at top speed.{wait}{br24}\"Just keep running, that's alllll!!\"{wait}{br24}Can the assistant get away...?{page}{end}",
    "max": 213,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DDAAA",
@@ -326,10 +326,10 @@
     4329
    ],
    "jp": "西暦2295年・・地球の周りを{br24}数千のコロニーが取り囲み　火星・木星に続き{br24}土星の衛星も　人類の支配下となった時代・・・{wait}{br24}ついに　タイムマシーンが開発された!!{wait}{br24}とはいっても　実用化されたわけではない・・・{wait}{br24}その第一号試作品が　地球連邦に住む{br24}とある博士によって　完成した・・というだけだ{page}「この実験が　成功すれば{br24}　お前は　300年前の世界に行けるはずじゃ・・・」{br24}マシンに乗る助手に向かって　博士は言った{wait}{br24}「でも失敗したら・・・?」{br24}助手が　心配そうに答える{wait}{br24}「成功のあかつきには{br24}　ワシと　お前は　世界的英雄じゃぞ!!」{br24}博士は得意げに　話し続ける{page}「でも失敗したら・・・」{wait}{br24}「祝賀パーティの様子が目に浮かぶわい・・{br24}　酒池肉林・・国民栄誉賞・・ノーベル賞・・・」{wait}{br24}「でも・・・」{wait}{br24}{end}",
-   "en": "",
+   "en": "The year 2295...{p}An age when thousands of colonies circle the Earth, and after Mars and Jupiter, the moons of Saturn too have come under human rule...{wait}{br24}At last,{p}a time machine was developed!!{wait}{br24}Not that it was ready for practical use...{wait}{br24}A certain doctor living in the Earth Federation had just finished the first prototype, that's all.{page}\"If this experiment succeeds, you should be able to travel to the world of 300 years ago...\" the doctor said to his assistant in the machine.{wait}{br24}\"But if it fails...?\" the assistant answered, worried.{wait}{br24}\"When we succeed, you and I will be heroes to the whole world!!\"{p}the doctor went on proudly.{page}\"But if it fails...\"{wait}{br24}\"I can just see the celebration party... Wine, women and song... the People's Honor Award... the Nobel Prize...\"{wait}{br24}\"But...\"{wait}{br24}{end}",
    "max": 483,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DDCD7",
@@ -337,10 +337,10 @@
     4330
    ],
    "jp": "・・気が付くと　助手は見知らぬ世界にいた{wait}{br24}学生時代に　歴史の授業のホログラフィーで見た{br24}まさに1995年であった!!{wait}{br24}「やった・・成功だ!!　せ・・何い{dashL}{dashR}っ!!{br24}　かか加速装置が壊れているっ!!!?」{wait}{br24}このタイムマシーンは{br24}ある一定の瞬間加速度がないと{br24}時空移動ができない原理になっている・・・{page}「えっと　20世紀末か・・この時代の乗り物で{br24}　必要な加速度を得られるのは・・軍事用か・・」{wait}{br24}助手は　腕に巻いたデータベースを調べながら言った{wait}{br24}「え?　こんなチャチなもんで　宇宙開発してんのか?{br24}　信じられない・・恐ろしい・・絶対　乗らねえ・・」{wait}{br24}しばらく調べた後　彼は　ため息をついた{wait}{br24}「何にしても個人で手に入るレベルじゃあない・・{br24}　現代だったらオモチャでも得られる加速度なのに」{page}「ま　それでも　あるだけマシか・・・」{wait}{br24}助手は　途方に暮れつつも　再度　個人で{br24}手に入れられる　最高加速度の乗り物を調べ始めた{wait}{br24}「ゼロヨン・・?　ええっ!!　こんな旧式の・・しかも{br24}　接地しっぱなしの乗り物がこんなに加速するのか?」{wait}{br24}彼は　さらに調べ続けた{wait}{br24}「このバイクってのも速いが・・ちょっと機械の類が{br24}　積めないなあ・・やっぱり　このNSXーRか・・・」{page}幸いなことに　万が一のために持ってきたカゼ薬が{br24}ななんと　2000万円で売れたので{br24}彼は　新車でNSXーRを手に入れ{br24}なおかつ　考えうる最高のチューンをすることができた{wait}{br24}・・しかし　この時点のゼロヨン世界記録を{br24}コンマ2秒も上回るタイム=7.60秒を出さなければ{br24}時空移動のための　加速度は得られない・・・{wait}{br24}彼は練習した・・ただひたすらに練習した・・・{page}・・1ヶ月後　すでに世界記録には追いついていた{wait}{br24}しかし・・最後のコンマ2秒が縮まらない・・・{wait}{br24}とそこへ　黒光りする車から1人の男が降りてきた{wait}{br24}「・・あんたが幻のNSXか?」{wait}{br24}幻のNSX?　なんじゃそりゃ・・助手は思った{wait}{br24}「サーキットじゃあ　あんたの話題で　持ちきりだよ{br24}　ランキングに入ってない　最速の男がいるって・・」{wait}{br24}そう言うと　男は　ニヤッと笑った{page}「気に入らないな・・幻のNSXだの　最速の男だの{br24}　・・・あんた　目立ちすぎなんだよ!!!!!」{wait}{br24}男はサングラスを外した・・とても恐い顔だ!!{wait}{br24}「ううっ・・なんか怒ってるぞ・・どうしよう・・・{br24}　そうだ!!　一緒に練習して仲良くなろう!!」{wait}{br24}そう思った助手は　男に言った{br24}「一緒に・・走りませんか?」{page}しかし男は　さらに怒ったようだ{wait}{br24}「俺様と・・勝負しようっていうのか?　面白い・・」{br24}そう言うと彼は　何かを合図するように腕をあげた{wait}{br24}と同時に　はるか彼方から　ざっと数えても{br24}100人以上の　シュワちゃんそっくりの{br24}イカツイ男たちが　周りを取り囲むように歩いてくる{wait}{br24}正面の男の眼が　赤く光る{br24}「我が名は時の番人　乱れた歴史を正す者・・・」{page}眼を赤く光らせ　異音を発しながら{br24}近づいてくる男たち・・その数　約100人!!{wait}{br24}これって古文で習った「ターOネーター2」じゃあ・・?{wait}{br24}「・・ってコトは　勝負して・・負けたら切腹!?」{br24}・・理数系の助手は　古文が大の苦手だ{wait}{br24}まあ　切腹はないにしても　勝ち負けに関わらず{br24}ボコボコにされることは　間違いなさそうだ!!{page}これは逃げるしかない・・しかし　一体どこへ・・?{wait}{br24}逃げ道なんて　どこにも・・いや1つだけある!!{wait}{br24}今こそ・・今こそ時空を越えるのだ!!!!!{page}{end}",
-   "en": "",
+   "en": "...When he came to, the assistant was in an unknown world.{wait}{br24}It was 1995, just like the holograms he'd seen in history class as a student!!{wait}{br24}\"Yes... it worked!! It wor... Whaaat!!{p}Th-th-the accelerator's broken!!!?\"{wait}{br24}This time machine works on a principle where it can't move through space-time without a certain instantaneous acceleration...{page}\"Let's see, the late 20th century... A vehicle of this era that can reach the acceleration I need... military, maybe...\"{wait}{br24}The assistant checked the database strapped to his arm.{wait}{br24}\"Huh? They explore space in junk like this? Unbelievable... Scary...{p}I'm never riding one...\"{wait}{br24}After looking a while, he sighed.{wait}{br24}\"None of it's anything a private citizen can get... In my time, even a toy has this kind of acceleration.\"{page}\"Well, it's better than nothing...\"{wait}{br24}At his wit's end, the assistant started over, looking for the fastest-accelerating vehicle a private citizen could get.{wait}{br24}\"Zero-Yon...? Whaaat!! Something this primitive... that never even leaves the ground...{p}accelerates this hard?\"{wait}{br24}He kept on looking.{wait}{br24}\"These motorcycles are fast, too... but there's no room for the equipment... It's gotta be this NSX-R...\"{page}Luckily, the cold medicine he'd brought just in case sold for a whopping 20 million yen, so he got a brand-new NSX-R and gave it the best tune-up imaginable.{wait}{br24}...But unless he ran a 7.60, two tenths faster than the current Zero-Yon world record,{p}he wouldn't reach the acceleration to move through space-time...{wait}{br24}He practiced...{p}He practiced and practiced...{page}...A month later, he had already caught up to the world record.{wait}{br24}But... he couldn't shave off that last two tenths...{wait}{br24}Just then, a man got out of a gleaming black car.{wait}{br24}\"...You the Phantom NSX?\"{wait}{br24}Phantom NSX? What's that...{p}the assistant thought.{wait}{br24}\"You're all anybody talks about at the circuit. The fastest man who isn't in the rankings...\"{wait}{br24}With that, the man smirked.{page}\"I don't like it... Phantom NSX, fastest man... You stick out way too much!!!!!\"{wait}{br24}The man took off his sunglasses... A really scary face!!{wait}{br24}\"Ugh... he's mad about something... What do I do... I know!!{p}We'll practice together and make friends!!\"{wait}{br24}With that thought, the assistant said to the man, \"Want to... run together?\"{page}But that seemed to make him even madder.{wait}{br24}\"You want to... race me? Interesting...\"{p}With that, he raised his arm as if giving a signal.{wait}{br24}At the same moment, from far off, over 100 tough guys, every one an Arnold look-alike, came walking in to surround him.{wait}{br24}The eyes of the man in front glowed red. \"I am the Keeper of Time. The one who sets history right...\"{page}Eyes glowing red, making strange noises, the men closed in... about 100 of them!!{wait}{br24}Isn't this \"Ter...nator 2,\" from the classics class...?{wait}{br24}\"...So that means a race... and if I lose, I have to commit hara-kiri!?\"{p}...The assistant was a science type, and terrible at the classics.{wait}{br24}Well, maybe not hara-kiri, but win or lose, he was sure to get beaten to a pulp!!{page}There was nothing to do but run... But where...?{wait}{br24}No way out anywhere... No, there was one!!{wait}{br24}Now... now was the time to cross space-time!!!!!{page}{end}",
    "max": 1862,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DDC8D",
@@ -348,10 +348,10 @@
     4331
    ],
    "jp": "「スイッチオン!!!」{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Switch on!!!\"{wait}{br24}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DDC9E",
@@ -359,10 +359,10 @@
     4332
    ],
    "jp": "どぐわあああああ{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}ん!!!!!{br24}と　轟音を立ててタイムマシーンは時空に消えた・・・{page}{end}",
-   "en": "",
+   "en": "Ka-voooooooom!!!!! With a roar, the time machine vanished into space-time...{page}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF3C4",
@@ -557,10 +557,10 @@
     4350
    ],
    "jp": "それは　ひとつの事件だった{wait}{br24}ゼロヨン大会で　FTOが優勝したのだ・・・{wait}{br24}それのどこが事件かって?{br24}FTOだってドライバーによっては優勝できるって?{wait}{br24}そう　それはもちろん　その通りだ・・が!!{br24}なんと　そのFTOには人間が乗っていなかったのだ!!{wait}{br24}ががが{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}んっっ!!!!!{page}では・・一体　何が乗っていたでしょう?{br24}{br24}1.イタリアの空に散った　セOの魂{br24}2.ゼロヨン・テクを完全にマスターしたサル{br24}3.ゼロヨンに興味を持った宇宙人{br24}4.ゼロヨン用のコンピュータ{br24}{br24}{nowait}{col24}　　　　　　1　　　　2　　　　3　　　　4{end}",
-   "en": "",
+   "en": "It was quite an incident.{wait}{br24}An FTO won a Zero-Yon meet...{wait}{br24}What's so special about that? An FTO can win too, with the right driver?{wait}{br24}Yes, of course, that's true... But!! That FTO had no human in it!!{wait}{br24}Ka-blooooooooey!!!!!{page}So... what was in it?{br24}{br24}1. The soul of Se...a, lost in the Italian sky{br24}2. A monkey who mastered Zero-Yon tech{br24}3. An alien interested in Zero-Yon{br24}4. A Zero-Yon computer{br24}{br24}{nowait}{col24}{x:48}1{x:88}2{x:128}3{x:168}4{end}",
    "max": 320,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DEA2E",
@@ -601,10 +601,10 @@
     4354
    ],
    "jp": "「よしっ!!　成功だっ!!!!!」{wait}{br24}助手を乗せたNSXーRは{br24}ゼロヨン世界新記録とともに{br24}時間の壁を超え　五次元空間へと突入した!!{wait}{br24}「これで・・酒池肉林だ・・うし・うしししし・・・」{wait}{br24}五次元空間の短い旅の中{br24}助手は　今後の輝かしい人生について考えていた{wait}{br24}そしてNSXーRは光に包まれた・・・{page}{end}",
-   "en": "",
+   "en": "\"Yes!! It worked!!!!!\"{wait}{br24}With a new Zero-Yon world record, the NSX-R carrying the assistant broke through the time barrier and plunged into fifth-dimensional space!!{wait}{br24}\"Now... wine, women and song...{p}heh, heh-heh-heh...\"{wait}{br24}On his short trip through fifth-dimensional space, the assistant thought about the glorious life ahead.{wait}{br24}And then the NSX-R was wrapped in light...{page}{end}",
    "max": 208,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE5C2",
@@ -612,10 +612,10 @@
     4355
    ],
    "jp": "「博士っ!!　ただ今　戻りまし・・たれ・・?」{wait}{br24}・・そこは　猿人たちが狩りをする世界だった{wait}{br24}「人類は・・人類はどうしたんだっ!?{br24}　まさか　僕が過去を変えたから・・・?{br24}　ああ・・なんということだ・・僕は・・僕は・・・」{wait}{br24}助手は　何を考えるでもなく　タイムゲージを見た{wait}{br24}「確かに2295年・・にせんにひゃくきゅ・・!?{br24}　BC?　BCって紀元前じゃ・・がが{dashL}{dashM}{dashM}{dashR}ん!!」{page}時は流れて紀元前2275年・・・{wait}{br24}大陸と比べて　大きく遅れていた小さな島に{br24}当時としては　考えられないような文明が起こった{wait}{br24}その名もジョシュ王朝!!{wait}{br24}まあ　一代限りで　跡形もなく滅び去る{br24}王朝ではあるが　国王は満足していた{wait}{br24}「うしし・・酒池肉林・・・・・・」{page}{end}",
-   "en": "",
+   "en": "\"Doctor!! I'm baaack... huh...?\"{wait}{br24}...It was a world where ape-men hunted.{wait}{br24}\"Mankind... what happened to mankind!? Don't tell me it's because I changed the past...? Oh... what have I done... I... I...\"{wait}{br24}Without thinking, the assistant looked at the time gauge.{wait}{br24}\"It's 2295 all right...{p}two thousand two hundred nine... !? BC? Doesn't BC mean before Christ...? Ka-blooey!!\"{page}Time passed.{p}2275 BC...{wait}{br24}On a small island far behind the mainland, a civilization arose that was unthinkable for its time.{wait}{br24}Its name: the Joshu Dynasty!!{wait}{br24}Well, it was a dynasty that lasted one generation and vanished without a trace,{p}but the king was satisfied.{wait}{br24}\"Heh-heh...{p}wine, women and song......\"{page}{end}",
    "max": 418,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2EDB",

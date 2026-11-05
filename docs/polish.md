@@ -177,3 +177,4 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0C80FE - keep the "..." beat
 - [ ] 0C9930 - smoother page split
 - [ ] 0CA8D4 - "Who am I kidding?"
+- 0DD6DB (Kawasaki Wolf loss): the JP has a stray {col20} (colour attr $20) mid-sentence; dropped in English. Check in-game that the text colour matches the rest of the story.
