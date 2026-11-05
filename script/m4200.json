@@ -711,10 +711,10 @@
     4264
    ],
    "jp": "「どんなもんでいっ!!」{br24}吠える了太に　水城が答える{wait}{br24}「ああ・・さすがだよ　もう1戦行ってみよう!!」{page}{end}",
-   "en": "",
+   "en": "\"How d'ya like that!!\"{br}Mizuki answered Ryota's roar.{wait}{br}\"Yeah... Not bad at all. Let's go another round!!\"{page}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8860",
@@ -722,10 +722,10 @@
     4265
    ],
    "jp": "「くっくっく・・負ける気がしねえぜ!!」{br24}ごきげんな了太に　水城が口を挟む{wait}{br24}「ボクシングやってたときも　そんなこと言ってたよな{wait}{br24}　まいっか・・次　行ってみよう!!」{wait}{end}",
-   "en": "",
+   "en": "\"Heh heh heh... No way I'm gonna lose!!\"{br}Mizuki cut in on the cocky Ryota.{wait}{br}\"You said that back when you were boxing, too.{wait} Oh well... Next one!!\"{wait}{end}",
    "max": 104,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D88C8",
@@ -733,10 +733,10 @@
     4266
    ],
    "jp": "「オレ・・レーサーになっても成功してただろうな」{br24}了太は　満足そうに言った{wait}{br24}「でも　お前はレーサーじゃなくてボクサーを選んだ」{br24}水城は　あまり満足そうではない{wait}{br24}「・・・・・・」{br24}考え込む了太の肩を　水城がたたく{wait}{br24}「まあいいさ・・がんがんいこうぜ!!」{page}{end}",
-   "en": "",
+   "en": "\"I'd have made it as a racer, too, y'know,\" Ryota said, satisfied.{wait}{br}\"But you chose to be a boxer, not a racer.\" Mizuki didn't look so satisfied.{wait}{br}\"......\"{br}As Ryota fell to thinking, Mizuki slapped him on the shoulder.{wait}{br}\"Ah, never mind... Let's keep it rolling!!\"{page}{end}",
    "max": 161,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8969",
@@ -744,10 +744,10 @@
     4267
    ],
    "jp": "「よし　4連勝だっ!!」{br24}さっき考え込んでいだことも　吹っ飛んだようだ{wait}{br24}水城が誉め称える{br24}「お前の走り　昔よりリズム感があるぜ{br24}　ボクシングやってたおかげだろーな・・・」{wait}{br24}水城は　チラリと倉庫の方を見てから続けた{br24}「ま　キリもいいし　次で終わりにしよう{br24}　どうせなら　全勝しよーぜ!!」{page}{end}",
-   "en": "",
+   "en": "\"All right, four in a row!!\" Whatever he'd been brooding on seemed to have blown away.{wait} Mizuki praised him. \"Your driving's got more rhythm than before. Must be from boxing...\"{wait} Mizuki glanced toward the warehouse, then went on. \"Well, good place to stop. Next one's the last. Might as well win 'em all!!\"{page}{end}",
    "max": 183,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8A20",
@@ -755,10 +755,10 @@
     4268
    ],
    "jp": "「ちくしょお{dashL}{dashM}{dashM}{dashM}{dashR}っっ!!!」{br24}了太は　ぶつけどころのない怒りを爆発させた{wait}{br24}水城は少し困った顔をして言った{br24}「ちょっとチューンが悪かったみたいだな・・」{wait}{br24}影で見ていたサングラスとマスクの男は{br24}多分　水城の3倍くらい{br24}困った顔をしていることだろう・・・{page}{end}",
-   "en": "",
+   "en": "\"Damn iiiiit!!!\"{br}Ryota exploded with nowhere to put his anger.{wait}{br}Mizuki looked a little troubled. \"Guess the tune was a little off...\"{wait}{br}The man in sunglasses and mask watching from the shadows probably looked about three times as troubled as Mizuki...{page}{end}",
    "max": 163,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8AC3",
@@ -766,10 +766,10 @@
     4269
    ],
    "jp": "「よし　今日は終わりにしようか・・で　どうだった?{br24}　ゼロヨンやってみた感想は・・?」{br24}水城が話しかけた{wait}{br24}「そうだな　オレは何やっても天才ってことがわかった」{br24}自慢しつつも　了太は少し寂しそうだ{wait}{br24}「でもよ・・お前ぐらいのドライバーなら全国に{br24}　ゴロゴロいるぜ・・例えばオレだってそうだ」{br24}水城は　ゆっくりと言った{page}「なんだとっ!!」{br24}怒る了太をなだめつつ　水城は続ける{wait}{br24}「けどな　お前くらいのボクサーは日本・・{br24}　いや　世界でも1人・・オレはそう思う」{wait}{br24}「・・・・・・」{br24}了太は黙っている・・水城が続ける{wait}{br24}「1回　負けたくらいがなんだよ・・{br24}　いや　あれは負けなんかじゃねえよ・・そうだろ?」{page}「水城・・・」{br24}了太の目が輝き始めた{wait}{br24}「やれよ　もう1回・・オッサンが待ってるぜ!!」{br24}水城の視線の先　倉庫の影にはマスクとサングラスを{br24}はずした老トレーナー柴崎が立っている{wait}{br24}「オッサン・・・・・!?　てめえら・・グルだな?」{br24}了太の言葉を　水城が軽く流す{wait}{br24}「さて・・何のことだ?」{page}「てめえ・・・」{br24}口では怒っても　了太の目は笑っている{wait}{br24}「いいから行けよ　そして日本チャンピオン・・なんて{br24}　ケチなこと言ってねえで　獲れよ・・世界を!!」{wait}{br24}水城に送り出されて　了太は走り出した{wait}{br24}マシンではなく　自分の足で・・・{page}{end}",
-   "en": "",
+   "en": "\"Okay, let's call it a day... So? How'd you like Zero-Yon?\" Mizuki asked.{wait}{br}\"Well, I found out I'm a genius at anything I do.\" For all his bragging, Ryota looked a little lonely.{wait}{br}\"But y'know... drivers as good as you are a dime a dozen across Japan... Me, for one,\" Mizuki said slowly.{page}\"What'd you say!!\" Calming the angry Ryota, Mizuki went on.{wait} \"But a boxer as good as you... there's one in Japan... no, in the world. That's what I think.\"{wait} \"......\" Ryota said nothing... Mizuki went on.{wait} \"So what if you lost once... No, that wasn't even a loss... Right?\"{page}\"Mizuki...\" Ryota's eyes began to shine.{wait} \"Go for it. One more time... Pops is waiting!!\" Where Mizuki was looking, in the shadow of the warehouse, stood the old trainer Shibasaki, mask and sunglasses off.{wait} \"Pops......!? You guys... You were in on this?\" Mizuki shrugged it off.{wait} \"Now... what're you talking about?\"{page}\"Why, you...\" His words were angry, but Ryota's eyes were smiling.{wait} \"Just go. And don't settle for something as small as Japan champion... Take the world!!\"{wait} Sent off by Mizuki, Ryota started to run...{wait} not in a machine, but on his own two feet...{page}{end}",
    "max": 708,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D8D87",
@@ -777,10 +777,10 @@
     4270
    ],
    "jp": "カンカンカンカ{dashL}{dashM}{dashM}{dashR}ン!!{wait}{br24}かん高くゴングが鳴り響く中　アナウンサーが叫ぶ{wait}{br24}「テンカウントが入りました!!　堂ヵのKO勝ち{br24}　そして新チャンピオンの誕生です!!」{wait}{br24}了太は拳を突き上げ　水城と柴崎が抱き合う{br24}いつしか韓国の大観衆のブーイングも拍手に変わる{wait}{br24}「リョータ!　リョータ!　リョータ!　リョータ・・・」{br24}了太は　誇らしげにベルトを掲げた・・・{page}{end}",
-   "en": "",
+   "en": "Ding ding ding diiing!!{wait} As the gong rang out, the announcer shouted,{wait} \"That's the ten count!! A splendid KO win, and a new champion is born!!\"{wait} Ryota thrust his fist in the air, and Mizuki and Shibasaki hugged. Before long, the boos of the huge Korean crowd turned to applause.{wait} \"Ryota! Ryota! Ryota! Ryota...\"{p}Ryota proudly held the belt high...{page}{end}",
    "max": 228,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D81F8",
@@ -832,10 +832,10 @@
     4275
    ],
    "jp": "2人は　草レース場に出かけた{wait}{br24}彼らのやりとりを影から見ていた{br24}マスクとサングラスの男も　それに続いた{wait}{br24}「よっしゃあ　オレの実力を思い出させてやるぜ!!」{wait}{br24}水城がチューンしたマシンで{br24}了太はスタートラインへと向かった{page}{end}",
-   "en": "",
+   "en": "The two of them headed to the street-race spot.{wait}{br}A man in a mask and sunglasses, who'd been watching them from the shadows, followed.{wait}{br}\"All right! I'll remind you what I can do!!\"{wait}{br}In the machine Mizuki had tuned, Ryota headed for the starting line.{page}{end}",
    "max": 140,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D94E7",
@@ -920,10 +920,10 @@
     4283
    ],
    "jp": "「へえ・・孤児院なんて本当にあるんだ・・・」{br24}晃は思った{wait}{br24}「桜の園か　かわいい女の子がいっぱいいそうな{br24}　名前だな・・あ!!　あの娘かわいい!!」{wait}{br24}別に晃はロリコンではない　彼の視線の先には{br24}保母さんエプロンをした17・8歳の女の子がいた{wait}{br24}しばらく見ていて　ふと　晃はつぶやいた{br24}「あれ・・?　あれって伊集院さんじゃ・・?」{page}伊集院静香・・才色兼備で大金持ちのお嬢様{br24}そして晃の同級生でもある{wait}{br24}「伊集院さんって・・あんな風にも笑うんだ・・」{wait}{br24}晃の知っている伊集院静香は　清楚だが高飛車{br24}そして何か　近寄りがたい空気を持っているハズ・・{wait}{br24}その彼女が　あんなに汗だくになって{br24}子供のよだれまみれのエプロンをして{br24}その上あんな　かわいらしい笑顔をしてるなんて・・・{page}自分でも心臓が高鳴るのがわかった{wait}{br24}「ホレた・・・」{br24}晃は思わずつぶやいた{wait}{br24}なぜ彼女が孤児院で働いているのか・・?{br24}なんて　まったく考えないところが晃らしい{wait}{br24}じつは　この「桜の園」の創始者が{br24}伊集院静香その人なのだが{br24}晃にはそんなことは　関係ないのだ{page}思い立ったが吉日　晃は彼女に話しかけた{br24}「君が好きになった　オレとつき合ってくれ」{wait}{br24}彼は国語がとても苦手なため　告白には前置きも{br24}へったくれもない・・それで過去15人にフラれている{wait}{br24}「みんな　ちょっと待っててね」{br24}子供達に笑いかけた後　外に出て2人きりになると{br24}静香は　いつもの清楚だが高飛車な口調で言った{wait}{br24}「私のことが好き?　どれくらい好きなの?」{page}「世界で・・世界でいちばん好きだ!!」{wait}{br24}おお　とっさにいい言葉が出てきたな・・晃は思った{wait}{br24}「世界でいちばん・・ってすごいことよ{br24}　そんな言葉を軽ヵく　思いつきで使うなんて・・」{br24}彼女は言った{wait}{br24}「世界でいちばん・・あなた　それを証明できて?」{wait}{br24}晃は驚いた　証明ときたか・・彼は数学も苦手である{wait}{br24}ただし　それで女にフラれたことは　まだない{page}少し考えて　晃は答えた{br24}「ゼロヨン・・って知ってる?」{wait}{br24}彼女は意外そうな顔をした{br24}「ゼロヨン?　まあ・・一応は知ってるけど・・??」{wait}{br24}晃はほっとした　口でゼロヨンの説明をするのは{br24}彼にとってはフルマラソンを走りきることより困難だ{wait}{br24}「オレ　そのゼロヨンやってて　来週　日本選手権に{br24}　出るんだ　それで優勝するってのは　どーだ?」{page}静香は少し感心したようだ・・が言うことはキツい{wait}{br24}「でも・・それって日本一でしょ?{br24}　世界でいちばんじゃないじゃない・・・」{wait}{br24}その通りだ　しかし晃は言った{br24}「今の日本チャンプは事実上の世界一と{br24}　言われている・・そいつに勝てばオレが世界一だ」{wait}{br24}その通りかもしれない・・でも　それが本当なら{br24}彼は　そんな大胆な約束をして大丈夫なんだろうか?{page}ともかく静香も納得したようだ{br24}「わかりました　その日本選手権{br24}　見に行かせてもらいます・・楽しみですね」{wait}{br24}「よっしゃあ!!」{br24}晃はもう勝ったつもりでいる{wait}{br24}　　　　　　　　　　　　　・{br24}　　　　　　　　　　　　　・{br24}{end}",
-   "en": "",
+   "en": "\"Huh... so orphanages really exist...,\" Akira thought.{wait} \"Cherry Garden, huh? Sounds like a place full of cute girls... Oh!! She's cute!!\"{wait} Don't get the wrong idea: he was looking at a girl of about seventeen or eighteen in a caregiver's apron.{wait} After watching a while, Akira murmured, \"Huh...? Isn't that Ijuin...?\"{page}Shizuka Ijuin... beautiful, brilliant, the daughter of a rich family, and Akira's classmate.{wait} \"Ijuin... smiles like that, too...\"{wait} The Shizuka Ijuin Akira knew was graceful but haughty, with an air that kept people at a distance...{wait}{p}And here she was, drenched in sweat, in an apron covered in kids' drool, smiling such a lovely smile...{page}He could feel his heart pounding.{wait}{br}\"I'm in love...,\" Akira murmured.{wait}{br}Why was she working at an orphanage...? That he didn't wonder about it at all was so like Akira.{wait}{br}In fact, the founder of this \"Cherry Garden\" was Shizuka Ijuin herself, but that didn't matter to Akira.{page}No time like the present: Akira went up to her. \"I've fallen for you. Go out with me.\"{wait} He's terrible with words, so his confessions have no preamble whatsoever... That's how he's been dumped fifteen times.{wait} \"Everyone, wait here a moment.\"{p}She smiled at the kids, stepped outside alone with him, and said in her usual graceful but haughty tone,{wait} \"You like me? How much do you like me?\"{page}\"More... more than anything in the world!!\"{wait} Whoa, that came out great... Akira thought.{wait} \"More than anything in the world... that's a big thing to say. To toss it off so lightly, on a whim...,\" she said.{wait} \"More than anything in the world... Can you prove it?\"{wait} Akira was stunned. Prove it? He's terrible at math, too.{wait}{p}Though no girl has dumped him over that yet.{page}After a little thought, Akira answered, \"Do you know Zero-Yon?\"{wait} She looked surprised. \"Zero-Yon? Well... I know of it...??\"{wait} Akira was relieved. Explaining Zero-Yon in words would be harder for him than running a full marathon.{wait} \"I do Zero-Yon, and next week I'm in the Japan Championship. What if I win it?\"{page}Shizuka seemed a little impressed... but her words were harsh.{wait} \"But... that's number one in Japan, isn't it? Not number one in the world...\"{wait} She was right. But Akira said, \"They say the current Japan Champ is the best in the world, in all but name. If I beat him, I'm number one in the world.\"{wait} That might be true...{p}but if it is, is he really okay making such a bold promise?{page}Anyway, Shizuka seemed convinced. \"Very well. I'll come watch this Japan Championship. I'm looking forward to it.\"{wait}{br}\"All riiight!!\"{br}Akira acts like he's already won.{wait}{br}...{br24}{end}",
    "max": 1626,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D94C5",
@@ -931,10 +931,10 @@
     4284
    ],
    "jp": "そして　ついに日本選手権　当日かやってきた!!{page}{end}",
-   "en": "",
+   "en": "And at last, the day of the Japan Championship arrived!!{page}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA24E",
