@@ -95,10 +95,10 @@
     4508
    ],
    "jp": "よしわかった{br}もう一度　優勝すりゃいいんだな{br}そうすりゃチャンプに挑戦できんだな{next}{end}",
-   "en": "",
+   "en": "Fine, I get it. So I just win{br}one more time, and then I can{br}challenge the Champ, right?{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E81E4",

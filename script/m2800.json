@@ -579,10 +579,10 @@
     2853
    ],
    "jp": "よし　さっそく電話だ{next}{end}",
-   "en": "",
+   "en": "Okay, time to make a call.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1BBB",
@@ -590,10 +590,10 @@
     2854
    ],
    "jp": "はい　ゼロヨン事務局です{next}{end}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1BCE",
@@ -601,10 +601,10 @@
     2855
    ],
    "jp": "レースの申し込みをしたいんだけど{next}{end}",
-   "en": "",
+   "en": "I'd like to sign up for a race.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1BE4",
@@ -612,10 +612,10 @@
     2856
    ],
    "jp": "ランキングと名前をおっしゃってください{next}{end}",
-   "en": "",
+   "en": "Your ranking and name, please.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1BFD",
@@ -623,10 +623,10 @@
     2857
    ],
    "jp": "{num}位の　赤沢{hero}　です{next}{end}",
-   "en": "",
+   "en": "No. {num}, {hero} Akazawa.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1C10",
@@ -634,10 +634,10 @@
     2858
    ],
    "jp": "かしこまりました{next}当日サーキットでお待ちしています{br}直接ピットの方へ　いらしてください{next}{end}",
-   "en": "",
+   "en": "Very good.{next}We'll see you at the circuit on race{br}day. Please go straight to the pits.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1C47",
@@ -645,10 +645,10 @@
     2859
    ],
    "jp": "おはようございます{next}本日のレースは{br}64台のトーナメント方式で行われます{next}優勝賞金は500万円{br}準優勝は50万円{br}ベスト4は25万円{next}ベスト8に入ると10万円の{br}賞金が出ますので{br}がんばってください{next}{end}",
-   "en": "",
+   "en": "Good morning.{next}Today's race is a 64-car{br}tournament.{next}The winner gets 5,000,000 yen,{br}second place 500,000 yen,{br}the final four 250,000 yen.{next}The final eight get 100,000 yen{br}in prize money. Good luck!{next}{end}",
    "max": 136,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1CCF",
@@ -656,10 +656,10 @@
     2860
    ],
    "jp": "やった{dashL}{dashR}!{br}優勝だ!!{next}{end}",
-   "en": "",
+   "en": "Yahoo!{br}I won!!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1CE2",
@@ -667,10 +667,10 @@
     2861
    ],
    "jp": "おめでとうございます{br}トロフィーと{br}優勝賞金500万円です{next}かっこよかったですよ{next}{end}",
-   "en": "",
+   "en": "Congratulations! Here are{br}your trophy and the 5,000,000 yen{br}first prize.{next}You looked great out there.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D17",
@@ -678,10 +678,10 @@
     2862
    ],
    "jp": "サンキュ{dashL}{dashR}!{next}{end}",
-   "en": "",
+   "en": "Thanks!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D22",
@@ -689,10 +689,10 @@
     2863
    ],
    "jp": "賞金の{num}万円です{br}よかったですね{next}{end}",
-   "en": "",
+   "en": "Here's your {num}0,000 yen prize.{br}Nice job.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D3C",
@@ -700,10 +700,10 @@
     2864
    ],
    "jp": "うーん　よかったのか悪かったのか・・・{next}{end}",
-   "en": "",
+   "en": "Hmm... Was that good or bad?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE965",

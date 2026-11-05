@@ -667,10 +667,10 @@
     2761
    ],
    "jp": "なっ　何かご用でしょうかっ{next}{end}",
-   "en": "",
+   "en": "C-can I help you with something?!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED4BC",

@@ -150,10 +150,10 @@
     1413
    ],
    "jp": "あった　ゲーセンだ{next}さっそく行って{br}バイトに　やとってもらおう{next}{end}",
-   "en": "",
+   "en": "There's an arcade!{next}I'll go in right now and{br}get them to hire me.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E16ED",
@@ -161,10 +161,10 @@
     1414
    ],
    "jp": "いって{dashL}{dashR}っ{next}{end}",
-   "en": "",
+   "en": "Owww!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E16F7",
@@ -172,10 +172,10 @@
     1415
    ],
    "jp": "わりい　わりい{next}{end}",
-   "en": "",
+   "en": "Sorry, sorry.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1702",
@@ -183,10 +183,10 @@
     1416
    ],
    "jp": "てめえ!{br}ぶつかっといて何だ!{br}その言い草は!!{next}{end}",
-   "en": "",
+   "en": "You punk!{br}You bump into me and{br}that's all you got to say?!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1723",
@@ -194,10 +194,10 @@
     1417
    ],
    "jp": "だから　謝ってるだろ{br}わりい　わりいって{next}{end}",
-   "en": "",
+   "en": "I said I was sorry.{br}Sorry, sorry, okay?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E173D",
@@ -205,10 +205,10 @@
     1418
    ],
    "jp": "ふざけやがって!{next}{end}",
-   "en": "",
+   "en": "Why, you little...!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1749",
@@ -216,10 +216,10 @@
     1419
    ],
    "jp": "わりい　わりい{br}またぶつかっちまった{next}{end}",
-   "en": "",
+   "en": "Sorry, sorry.{br}Bumped into you again.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1760",
@@ -227,10 +227,10 @@
     1420
    ],
    "jp": "てっめ{dashL}{dashR}っ{next}{end}",
-   "en": "",
+   "en": "You son of a...!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E176A",
@@ -238,10 +238,10 @@
     1421
    ],
    "jp": "わりい　わりい{next}{end}",
-   "en": "",
+   "en": "Sorry, sorry.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1775",
@@ -249,10 +249,10 @@
     1422
    ],
    "jp": "わりい　わりい{next}{end}",
-   "en": "",
+   "en": "Sorry, sorry.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1780",
@@ -260,10 +260,10 @@
     1423
    ],
    "jp": "わ　わかった{br}オレが悪かった{br}もうカンベンしてくれ{next}{end}",
-   "en": "",
+   "en": "O-okay, okay!{br}It's my fault, all right?!{br}Just lay off already!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E17A0",
@@ -271,10 +271,10 @@
     1424
    ],
    "jp": "悪いのはオレの方だろ{br}ほら　謝ってやるから{br}早く立ち上がれよ{next}{end}",
-   "en": "",
+   "en": "Nah, it was my fault, right?{br}Come on, I'm apologizing.{br}Get up already.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E17CA",
@@ -282,10 +282,10 @@
     1425
    ],
    "jp": "い　いや　すまねえ{br}もう　あんたの前には2度と現れねえ{br}だからカンベンしてくれ{next}{end}",
-   "en": "",
+   "en": "N-no, I'm sorry! I'll never{br}show my face around you again!{br}Just let me go!{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E17FA",
@@ -293,10 +293,10 @@
     1426
    ],
    "jp": "へっ　イモ引き野郎が・・・{next}{end}",
-   "en": "",
+   "en": "Heh. Chicken...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E180E",
@@ -304,10 +304,10 @@
     1427
    ],
    "jp": "そうだ　こんなことしている場合じゃない{br}バイトにやとってもらわなきゃ{next}{end}",
-   "en": "",
+   "en": "Right, no time for this.{br}I've gotta get myself hired.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1837",
@@ -315,10 +315,10 @@
     1428
    ],
    "jp": "店の人いないかな{next}おっ　いたいた{next}すいません{next}{end}",
-   "en": "",
+   "en": "Anybody working here?{next}Oh, there's someone.{next}Excuse me!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1855",
@@ -326,10 +326,10 @@
     1429
    ],
    "jp": "はい?{next}{end}",
-   "en": "",
+   "en": "Yes?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E185C",
@@ -337,10 +337,10 @@
     1430
    ],
    "jp": "ここでバイトに{br}やとってもらいたいんですけど{next}{end}",
-   "en": "",
+   "en": "I'd like to get a part-time{br}job here, if you're hiring.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1877",
@@ -348,10 +348,10 @@
     1431
    ],
    "jp": "えっ　君が?{br}本当かい?{br}いや{dashL}{dashR}　助かるよ{next}いや　実はね{br}たった今　バイトがやめたとこなんだよ{next}{end}",
-   "en": "",
+   "en": "What, you? Really?{br}Boy, that'd be a big help!{next}You see, my part-timer{br}just quit on me this minute.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E18B5",
@@ -359,10 +359,10 @@
     1432
    ],
    "jp": "たった今ですか?{next}{end}",
-   "en": "",
+   "en": "This minute?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E18C2",
@@ -370,10 +370,10 @@
     1433
    ],
    "jp": "そうなんだよ{br}あんなにおっかない奴が来るとこで{br}バイトしてられないって言って{next}{end}",
-   "en": "",
+   "en": "That's right. He said he couldn't{br}work someplace where such a scary{br}guy comes around.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E18F1",
@@ -381,10 +381,10 @@
     1434
    ],
    "jp": "も　もしかして　そのバイトって{br}茶パツでリーゼントの・・・{next}{end}",
-   "en": "",
+   "en": "B-by any chance, was that guy{br}the one with the dyed hair{br}and the pompadour...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1914",
@@ -392,10 +392,10 @@
     1435
    ],
    "jp": "君　知ってるのかい?{next}{end}",
-   "en": "",
+   "en": "You know him?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1924",
@@ -403,10 +403,10 @@
     1436
    ],
    "jp": "い　いや知ってるってほどじゃ・・・{next}{end}",
-   "en": "",
+   "en": "N-no, I wouldn't say I KNOW him...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E193A",
@@ -414,10 +414,10 @@
     1437
    ],
    "jp": "そうか　あいつがここのバイトだったのか{br}こりゃまた　ラッキー{next}{end}",
-   "en": "",
+   "en": "So he was the part-timer here.{br}Talk about lucky.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E195D",
@@ -425,10 +425,10 @@
     1438
    ],
    "jp": "じゃあ　君{br}うちでバイトしてくれるんだね{next}{end}",
-   "en": "",
+   "en": "So, then.{br}You'll work for us?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1977",
@@ -436,10 +436,10 @@
     1439
    ],
    "jp": "ええ　そりゃもう・・・{next}{end}",
-   "en": "",
+   "en": "Oh, absolutely...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1986",
@@ -447,10 +447,10 @@
     1440
    ],
    "jp": "そういえば{br}さっき　おっかない奴が{br}どうとか・・・{next}{end}",
-   "en": "",
+   "en": "By the way,{br}you said something about{br}a scary guy...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E19A6",
@@ -458,10 +458,10 @@
     1441
    ],
    "jp": "うっ　い　いや{br}今まで1度も{br}そんなこと無かったんだが・・・{next}{end}",
-   "en": "",
+   "en": "Ugh... w-well, that's never{br}happened before, not once...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E19CD",
@@ -469,10 +469,10 @@
     1442
    ],
    "jp": "オレいやですよ　おっかないのは{br}すっごく臆病者なんですから{next}{end}",
-   "en": "",
+   "en": "I don't do scary, sir.{br}I'm a big ol' chicken.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E19F2",
@@ -480,10 +480,10 @@
     1443
    ],
    "jp": "いや{br}そんなことはないハズなんだが・・・{next}{end}",
-   "en": "",
+   "en": "No, that shouldn't happen{br}again, really...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1A0B",
@@ -491,10 +491,10 @@
     1444
    ],
    "jp": "どうしよっかな{dashL}{dashR}{br}やっぱりやめよっかな{dashL}{dashR}{br}おっかないんじゃな{dashL}{dashR}{next}{end}",
-   "en": "",
+   "en": "Gee, I dunno...{br}Maybe I should pass...{br}If it's gonna be scary...{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1A33",
@@ -502,10 +502,10 @@
     1445
    ],
    "jp": "わ　わかった{br}バイト代をはずもう{br}今までの倍出すよ{next}{end}",
-   "en": "",
+   "en": "O-okay! I'll make it worth{br}your while. I'll pay you{br}double what he got.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1A56",
@@ -513,10 +513,10 @@
     1446
    ],
    "jp": "う{dashL}{dashR}ん{br}バイト代が高いだけなら{br}他にもあるしなあ・・・{next}{end}",
-   "en": "",
+   "en": "Hmmm...{br}Good pay alone? I could{br}find that anywhere...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1A7B",
@@ -524,10 +524,10 @@
     1447
    ],
    "jp": "よし　わかった{br}ゲームも好きなだけやっていい{br}だからうちでバイトしてくれ!{next}{end}",
-   "en": "",
+   "en": "All right, all right!{br}You can play all the games you want.{br}Just please work for me!{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1AA7",
@@ -535,10 +535,10 @@
     1448
    ],
    "jp": "わかりました{br}バイトさせてもらいます!{next}{end}",
-   "en": "",
+   "en": "Okay! I'll take the job!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1ABF",
@@ -546,10 +546,10 @@
     1449
    ],
    "jp": "そうか　ありがとう{br}さっそく今日から頼むよ{br}私は裏に行ってるから{next}{end}",
-   "en": "",
+   "en": "Great, thanks!{br}You can start today.{br}I'll be in the back.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1AEB",
@@ -557,10 +557,10 @@
     1450
    ],
    "jp": "はい!{next}{end}",
-   "en": "",
+   "en": "Yes, sir!{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1AF2",
@@ -568,10 +568,10 @@
     1451
    ],
    "jp": "よし　うまくいった{br}これでオレにも　チャンプのような{br}かわいい彼女ができるぞ!{next}{end}",
-   "en": "",
+   "en": "All right, it worked!{br}Now I'll get a cute girlfriend{br}just like the Champ!{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1B21",
@@ -579,10 +579,10 @@
     1452
    ],
    "jp": "ちわっす{next}{end}",
-   "en": "",
+   "en": "Hey there!{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1B29",
@@ -590,10 +590,10 @@
     1453
    ],
    "jp": "よお{hero}ちゃん{next}いつもの通り　よろしく頼むよ{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}!{next}Same as always, okay?{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1B46",
@@ -601,10 +601,10 @@
     1454
    ],
    "jp": "さて{br}店長もいなくなったことだし・・・{next}{end}",
-   "en": "",
+   "en": "Well, then.{br}With the manager gone...{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1B60",
@@ -612,10 +612,10 @@
     1455
    ],
    "jp": "よし　真面目にバイトしよう{next}{end}",
-   "en": "",
+   "en": "Okay. Time to actually work.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1B74",
@@ -623,10 +623,10 @@
     1456
    ],
    "jp": "おつかれさん{br}今日はもういいよ{next}はいよ{br}バイト代{num}00円だ{next}{end}",
-   "en": "",
+   "en": "Good work.{br}That's it for today.{next}Here you go.{br}Your pay: {num}00 yen.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1B9D",
@@ -634,10 +634,10 @@
     1457
    ],
    "jp": "どうも　ありがとう!{next}{end}",
-   "en": "",
+   "en": "Thanks a lot!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C948E",

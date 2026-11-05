@@ -326,10 +326,10 @@
     29
    ],
    "jp": "あの{dashL}{dashR}{br}赤沢{hero}さんですよね{next}{end}",
-   "en": "",
+   "en": "Um... You're {hero} Akazawa,{br}aren't you?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D6A",
@@ -337,10 +337,10 @@
     30
    ],
    "jp": "はい?{next}{end}",
-   "en": "",
+   "en": "Huh?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D71",
@@ -348,10 +348,10 @@
     31
    ],
    "jp": "おっ　すっげー　かわい{dashL}{dashR}{next}{end}",
-   "en": "",
+   "en": "Whoa! She's soooo cute!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1D95",
@@ -359,10 +359,10 @@
     32
    ],
    "jp": "実は　私・・・{br}赤沢さんのファンなんです{next}{end}",
-   "en": "",
+   "en": "Well, actually...{br}I'm a fan of yours, Akazawa.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1DB2",
@@ -370,10 +370,10 @@
     33
    ],
    "jp": "な　な　なんと!{next}・・・・・・・・・・オレの?{next}{end}",
-   "en": "",
+   "en": "Wh-wh-what?!{next}..........MY fan?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1DCE",
@@ -381,10 +381,10 @@
     34
    ],
    "jp": "はい・・・{next}{end}",
-   "en": "",
+   "en": "Yes...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1DD7",
@@ -392,10 +392,10 @@
     35
    ],
    "jp": "こ　これは　何かのワナか　それとも・・{next}もしや　ドッキリカメラ!{br}そーに違いない{br}ニヤケたおしてるオレの顔をどこかで・・{next}{end}",
-   "en": "",
+   "en": "I-is this some kind of trap, or...{next}Is this Candid Camera?!{br}It's gotta be! They're filming{br}my goofy grin from somewhere...{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1E1D",
@@ -403,10 +403,10 @@
     36
    ],
    "jp": "カメラはどこだ!{br}オレはだまされねーぞ!{next}ここはイッパツ　きぜんとした態度で{br}「悪いけど疲れてるんだ」{br}なんて決めて立ち去った方が・・・{next}{end}",
-   "en": "",
+   "en": "Where's the camera?!{br}You won't fool me!{next}I should play it cool and say{br}\"Sorry, I'm kinda tired,\"{br}and just walk away...{next}{end}",
    "max": 84,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1E71",
@@ -414,10 +414,10 @@
     37
    ],
    "jp": "い　いや　もしも・・・{br}このコが本当に　オレのファンだったら{br}もったいね{dashL}{dashR}　もったいなすぎる{next}それに　こんなかわいいコが{br}人をだましたりするハズが・・・{br}いや　人は見かけによらねえって言うし{next}{end}",
-   "en": "",
+   "en": "B-but what if... What if this girl{br}really is my fan? That'd be a waste,{br}a total waste!{next}And a cute girl like this would{br}never trick anybody... Then again,{br}they say looks can be deceiving.{next}{end}",
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1EE0",
@@ -425,10 +425,10 @@
     38
    ],
    "jp": "どうしたんですか?{next}{end}",
-   "en": "",
+   "en": "What's wrong?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1EED",
@@ -436,10 +436,10 @@
     39
    ],
    "jp": "い　いや　別に・・・{next}{end}",
-   "en": "",
+   "en": "N-nothing...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1EFC",
@@ -447,10 +447,10 @@
     40
    ],
    "jp": "あの　私　前からファンだったんです{br}でも　いつも声かけられなくて・・・{br}お話できて　うれしい{next}{end}",
-   "en": "",
+   "en": "I've been your fan for a long time.{br}I just never had the nerve to say{br}hi... I'm so glad we can talk.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1F34",
@@ -458,10 +458,10 @@
     41
    ],
    "jp": "こっ　こんなところで{br}立ち話ってのも何ですから{br}場所を変えませんか?{next}{end}",
-   "en": "",
+   "en": "W-why don't we go somewhere{br}better than standing around{br}talking here?{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1F62",
@@ -469,10 +469,10 @@
     42
    ],
    "jp": "・・・はい{next}{end}",
-   "en": "",
+   "en": "...Okay.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1F6B",
@@ -480,10 +480,10 @@
     43
    ],
    "jp": "うお{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}っ!!!{br}神様ありがとう!!!!!{next}{end}",
-   "en": "",
+   "en": "Yahoooooo!!!{br}Thank you, God!!!!!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1F8E",
@@ -491,10 +491,10 @@
     44
    ],
    "jp": "どっ　どこに行きましょおっ!?{next}{end}",
-   "en": "",
+   "en": "Wh-where shall we go?!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1FA2",
@@ -502,10 +502,10 @@
     45
    ],
    "jp": "おまかせします{next}{end}",
-   "en": "",
+   "en": "You decide.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1FAD",
@@ -513,10 +513,10 @@
     46
    ],
    "jp": "じゃっ　じゃあ・・・{br}{br}{nowait}{col24}　　　　お茶　　　お食事　　　ホテル{end}",
-   "en": "",
+   "en": "W-well, then...{br}{br}{nowait}{col24}{x:32}Tea{x:76}Dinner{x:132}Hotel{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1FD6",
@@ -524,10 +524,10 @@
     47
    ],
    "jp": "ホ　ホテル行こっか{next}{end}",
-   "en": "",
+   "en": "W-wanna go to a hotel?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1FE4",
@@ -535,10 +535,10 @@
     48
    ],
    "jp": "いいですよ{next}{end}",
-   "en": "",
+   "en": "Sure.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1FED",
@@ -546,10 +546,10 @@
     49
    ],
    "jp": "な　な　なんと!{next}{end}",
-   "en": "",
+   "en": "Wh-wh-what?!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1FF9",
@@ -557,10 +557,10 @@
     50
    ],
    "jp": "ホテルでお食事なんて　ステキ!{next}{end}",
-   "en": "",
+   "en": "Dinner at a hotel? How lovely!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E200E",
@@ -568,10 +568,10 @@
     51
    ],
    "jp": "お食事・・・・だよねえ{next}{end}",
-   "en": "",
+   "en": "Dinner.... Right...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E201F",
@@ -579,10 +579,10 @@
     52
    ],
    "jp": "よし　行こ　行こ{next}{end}",
-   "en": "",
+   "en": "Okay, let's go, let's go!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E202D",
@@ -590,10 +590,10 @@
     53
    ],
    "jp": "お　お茶しに行かない?{next}{end}",
-   "en": "",
+   "en": "W-wanna go get some tea?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E203E",
@@ -601,10 +601,10 @@
     54
    ],
    "jp": "お　お食事しに行かない?{next}{end}",
-   "en": "",
+   "en": "W-wanna go get some dinner?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2051",
@@ -612,10 +612,10 @@
     55
    ],
    "jp": "はい{next}{end}",
-   "en": "",
+   "en": "Okay.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2057",

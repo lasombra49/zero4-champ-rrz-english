@@ -403,10 +403,10 @@
     536
    ],
    "jp": "ええ{br}レースに出場することが決まったら{br}また電話してください{next}{end}",
-   "en": "",
+   "en": "That's right. Once you've decided{br}to enter a race, please call again.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E168F",
@@ -414,10 +414,10 @@
     537
    ],
    "jp": "ああ{br}そうするぜ{next}{end}",
-   "en": "",
+   "en": "Yeah.{br}Will do.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E7EAA",

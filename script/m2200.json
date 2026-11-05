@@ -854,10 +854,10 @@
     2277
    ],
    "jp": "今は　そんなことしてる場合じゃない{next}{end}",
-   "en": "",
+   "en": "This is no time for that.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E16B4",
@@ -865,10 +865,10 @@
     2278
    ],
    "jp": "そんなとこには　行きたくない{next}{end}",
-   "en": "",
+   "en": "I don't want to go there.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EB5C2",
