@@ -76,8 +76,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
      creation, item header: labels placed with full-width spaces -> author with {x:N}, now expanded in
      unmeasured windows too) and enemy / item / spell names (near table; keep names about <= 90 px: battle
      bar "{sub58} appeared!", command box 98 px). Look at each screen (Y menu from work/states/rpg_b1.mss)
-     before writing its labels. Next: the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
-     Japanese wraps by character count).
+     before writing its labels.
+     RPG batches done: rpg01-rpg11 (names, items, equipment stats, arts, menus checked in-game, banners, B16,
+     Sayuri's letter, car descriptions, arrival in the other world, Farmia: farm folk speak country English).
+     Page-overflow fix (2026-11-05): 193 translated segments had pages whose authored {br} lines outgrew the
+     box, so the build added unplanned waits; refit (author {br}s dropped where they overflowed, long pages
+     split at sentence ends with {p}); the lint now flags any overflow; menus are never paged (textfit).
+     The script JSON is the source now: never re-merge an old work/tl batch TSV.
+     Next: rpg12-rpg16, the RPG review, then the mini stories (word-wrap decision first: their Japanese
+     wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
