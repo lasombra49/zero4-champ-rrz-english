@@ -84,10 +84,10 @@
     4007
    ],
    "jp": "そうですか　どうもありがとう{next}{end}",
-   "en": "",
+   "en": "I see. Thanks a lot.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3473",
@@ -117,10 +117,10 @@
     4010
    ],
    "jp": "よくやった　関選手!!{br}これであいつら3連敗だ!{br}相当ひどい損をしたハズだぞ!{next}{end}",
-   "en": "",
+   "en": "Way to go, Seki!!{br}That's three losses in a row{br}for them! They must be hurting!{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F30F2",
@@ -128,10 +128,10 @@
     4011
    ],
    "jp": "そろそろ電話　かかってくる頃だな{br}のどの調子を整えておくか{next}{end}",
-   "en": "",
+   "en": "He oughta be calling soon.{br}I'd better warm up my voice.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F311A",
@@ -139,10 +139,10 @@
     4012
    ],
    "jp": "そらきた{next}{end}",
-   "en": "",
+   "en": "There it is.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3122",
@@ -150,10 +150,10 @@
     4013
    ],
    "jp": "もしもし　藤原だ{next}{end}",
-   "en": "",
+   "en": "Hello, Fujiwara here.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3130",
@@ -161,10 +161,10 @@
     4014
    ],
    "jp": "何度言っても　わからないようだな{br}いいもの聞かせてやる!{next}{end}",
-   "en": "",
+   "en": "I guess telling you doesn't work.{br}Let me play you something!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3496",
