@@ -623,10 +623,10 @@
     56
    ],
    "jp": "そうと決まりゃあ{br}出発だ!{next}{end}",
-   "en": "",
+   "en": "Then it's settled.{br}Let's go!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E206C",
@@ -634,10 +634,10 @@
     57
    ],
    "jp": "へえ　愛子ちゃんっていうんだ{br}いい名前だね{next}{end}",
-   "en": "",
+   "en": "So your name's Aiko, huh?{br}Nice name.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E208A",
@@ -645,10 +645,10 @@
     58
    ],
    "jp": "そうですか?{next}{end}",
-   "en": "",
+   "en": "You think so?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2094",
@@ -656,10 +656,10 @@
     59
    ],
    "jp": "うん　なんか引き分けみたいで{next}{end}",
-   "en": "",
+   "en": "Yeah. Like a tie in{br}rock-paper-scissors.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E20A8",
@@ -667,10 +667,10 @@
     60
    ],
    "jp": "くすくす　やだあ{next}{end}",
-   "en": "",
+   "en": "Hee hee. Oh, stop.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E20B4",
@@ -678,10 +678,10 @@
     61
    ],
    "jp": "かっ　かわいい・・・{next}{end}",
-   "en": "",
+   "en": "S-so cute...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E20C2",
@@ -689,10 +689,10 @@
     62
    ],
    "jp": "こっ　これから　どうしようか{br}何か用事ある?{next}{end}",
-   "en": "",
+   "en": "S-so what do you wanna do now?{br}Got anything going on?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E20E0",
@@ -700,10 +700,10 @@
     63
    ],
    "jp": "いいえ　別に・・・{next}{end}",
-   "en": "",
+   "en": "No, not really...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E20EE",
@@ -711,10 +711,10 @@
     64
    ],
    "jp": "じゃあさ{br}近くに草ゼロヨンやってるとこあるんだ{br}ちょっと行ってみない?{next}{end}",
-   "en": "",
+   "en": "Then how about this? There's{br}a street Zero-Yon spot nearby.{br}Wanna go check it out?{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E211A",
@@ -722,10 +722,10 @@
     65
    ],
    "jp": "いいですよ{next}{end}",
-   "en": "",
+   "en": "Sure.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2123",
@@ -733,10 +733,10 @@
     66
    ],
    "jp": "うっしゃあっ!{br}オレも出場して{br}かっこいいとこ見せるぜ!{next}{end}",
-   "en": "",
+   "en": "All riiight!{br}I'll race too and show her{br}how cool I am!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2148",
@@ -744,10 +744,10 @@
     67
    ],
    "jp": "よし　行こう{next}{end}",
-   "en": "",
+   "en": "Okay, let's go.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2153",
@@ -755,10 +755,10 @@
     68
    ],
    "jp": "・・・・・・・・・・{br}いつの間にか雨が降ってたのか・・・{next}くそう　せっかくかっこいいとこ{br}見せようと思ったのに{br}ついてねえな{next}{end}",
-   "en": "",
+   "en": "..........{br}When did it start raining...{next}Dammit. I wanted to show her{br}how cool I am. Just my luck.{next}{end}",
    "max": 75,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E219E",
@@ -766,10 +766,10 @@
     69
    ],
    "jp": "まあいいか　誰もいないし{br}この方が好都合かな・・・{next}{end}",
-   "en": "",
+   "en": "Oh, well. Nobody's here.{br}This might work out better...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E21C1",
@@ -777,10 +777,10 @@
     70
    ],
    "jp": "よお　兄ちゃん{br}お楽しみのとこ悪いけどよお{next}おれ達　今からここでゼロヨンやるんだよ{br}よそ行って　いちゃついてくんねえか{next}{end}",
-   "en": "",
+   "en": "Hey, pal. Sorry to break up{br}your little party,{next}but we're running Zero-Yon here.{br}Go do your smoochin' someplace else.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2209",
@@ -788,10 +788,10 @@
     71
    ],
    "jp": "しめた{br}これで　かっこいいとこ見せられるぞ{next}{end}",
-   "en": "",
+   "en": "Perfect. Now I can show her{br}how cool I am.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2224",
@@ -799,10 +799,10 @@
     72
    ],
    "jp": "オレがどこにいようと勝手だろ{br}お前らチンピラの指図は受けねえぜ!{next}{end}",
-   "en": "",
+   "en": "I'll be wherever I want.{br}I don't take orders from punks{br}like you!{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E224F",
@@ -810,10 +810,10 @@
     73
    ],
    "jp": "何だと!!　この野郎!!!{next}{end}",
-   "en": "",
+   "en": "What'd you say?! Why, you...!!!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2263",
@@ -821,10 +821,10 @@
     74
    ],
    "jp": "赤沢君　こわい!{next}{end}",
-   "en": "",
+   "en": "Akazawa, I'm scared!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2272",
@@ -832,10 +832,10 @@
     75
    ],
    "jp": "大丈夫　心配しないで{br}いざとなったら　このオレが{br}全員ブッ飛ばしてやるから{next}ははーん　お前らだな{br}草レース場に水まいて{br}ゼロヨンやってる奴らってのは{next}いつもここでやってる草レースじゃ{br}勝てねえもんだから{br}そんなことしてやがんだろ{next}何だったら勝負してやってもいいぜ{br}オレが勝ったら{br}お前らここから消え失せろ{next}{end}",
-   "en": "",
+   "en": "Don't worry. If it comes to it,{br}I'll knock all of 'em flat.{next}Ah-ha, so it's you guys.{br}You're the ones who water down{br}the street-race spot to run{br}Zero-Yon.{next}You can't win the regular street{br}races there, so you pull this{br}kind of stunt, right?{next}I'll race you if you want. If I win,{br}you get lost and stay lost.{next}{end}",
    "max": 189,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E232F",
@@ -843,10 +843,10 @@
     76
    ],
    "jp": "もし　おめえが負けたらどうすんだ!{next}{end}",
-   "en": "",
+   "en": "And what if you lose, huh?!{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2345",
@@ -854,10 +854,10 @@
     77
    ],
    "jp": "お前らのいうこと何でも聞いてやるぜ{next}{end}",
-   "en": "",
+   "en": "Then I'll do whatever you say.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E235D",
@@ -865,10 +865,10 @@
     78
    ],
    "jp": "へへ　じゃあその女を{br}好きにさせてもらうってのはどうだ?{next}{end}",
-   "en": "",
+   "en": "Heh. Then how about you let us{br}have our fun with the girl?{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2380",
@@ -876,10 +876,10 @@
     79
    ],
    "jp": "ああいいぜ　好きにしろよ{next}{end}",
-   "en": "",
+   "en": "Sure. Fine by me.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2391",
@@ -887,10 +887,10 @@
     80
    ],
    "jp": "赤沢君!{next}{end}",
-   "en": "",
+   "en": "Akazawa!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E239C",
@@ -898,10 +898,10 @@
     81
    ],
    "jp": "大丈夫だよ{br}このオレが負ける訳ないだろ{next}{end}",
-   "en": "",
+   "en": "Relax.{br}No way I'm gonna lose.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E23B9",
@@ -909,10 +909,10 @@
     82
    ],
    "jp": "こ　こんなハズは・・・{next}{end}",
-   "en": "",
+   "en": "Th-this can't be...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E23C8",
@@ -920,10 +920,10 @@
     83
    ],
    "jp": "兄ちゃん　約束だぜ女をもらおうか{next}{end}",
-   "en": "",
+   "en": "A deal's a deal, pal.{br}Hand over the girl.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E23E0",
@@ -931,10 +931,10 @@
     84
    ],
    "jp": "キャア　赤沢君!{next}{end}",
-   "en": "",
+   "en": "Eek! Akazawa!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E23EF",
@@ -942,10 +942,10 @@
     85
    ],
    "jp": "まて　待ってくれ{br}他のことなら何でも聞く{br}だからその娘には手を出さないでくれ!{next}{end}",
-   "en": "",
+   "en": "W-wait, hold on!{br}I'll do anything else!{br}Just don't lay a finger on her!{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2423",
@@ -953,10 +953,10 @@
     86
    ],
    "jp": "本当に何でも聞くんだな{br}じゃあおめえ　死んでみろ{br}おめえが死んだら女は助けてやる{next}{end}",
-   "en": "",
+   "en": "Anything, huh?{br}Then go ahead and die.{br}You die, and the girl walks.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2459",
@@ -964,10 +964,10 @@
     87
    ],
    "jp": "ぐぐぐ・・・{next}くそう　2　3人ブチのめして逃げるか{next}{end}",
-   "en": "",
+   "en": "Grrr...{next}Dammit. Should I take out two{br}or three of 'em and make a run?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2479",
@@ -975,10 +975,10 @@
     88
    ],
    "jp": "お前ら　何やってんだ{next}{end}",
-   "en": "",
+   "en": "What are you guys doing?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2489",
@@ -986,10 +986,10 @@
     89
    ],
    "jp": "チャンプ!{next}{end}",
-   "en": "",
+   "en": "Champ!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2492",
@@ -997,10 +997,10 @@
     90
    ],
    "jp": "あんたは黙っててもらおう{br}これは男同士の約束なんだ{next}おれ達はこの女を賭けてレースをやった{br}そして　このおれが勝ったんだ{next}{end}",
-   "en": "",
+   "en": "You stay out of this.{br}This is a deal between men.{next}We raced with the girl on the line.{br}And I won.{next}{end}",
    "max": 76,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E24DE",
@@ -1008,10 +1008,10 @@
     91
    ],
    "jp": "そうか　じゃあオレもその仲間に{br}入れてもらおう{next}{end}",
-   "en": "",
+   "en": "I see. Then deal me in, too.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E24FD",
@@ -1019,10 +1019,10 @@
     92
    ],
    "jp": "じゃあ　あんたもその横にいる{br}べっぴんさんを賭けるってのか?{next}{end}",
-   "en": "",
+   "en": "So you're putting up that{br}looker next to you?{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2522",
@@ -1030,10 +1030,10 @@
     93
    ],
    "jp": "いいかい?{next}{end}",
-   "en": "",
+   "en": "Okay with you?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E252B",
@@ -1041,10 +1041,10 @@
     94
    ],
    "jp": "しょうがないわねえ{next}{end}",
-   "en": "",
+   "en": "Oh, if I have to.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2538",
@@ -1052,10 +1052,10 @@
     95
    ],
    "jp": "へへ　決まりだ{br}早く準備しな{next}{end}",
-   "en": "",
+   "en": "Heh, it's a deal.{br}Hurry up and get ready.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E254F",
@@ -1063,10 +1063,10 @@
     96
    ],
    "jp": "や　やめろチャンプ　いくらあんたでも{br}そいつの車には　かなわねえ{br}そいつの車は　雨の日用なんだ{next}{end}",
-   "en": "",
+   "en": "D-don't, Champ! Even you can't{br}beat that guy's car.{br}His car's built for rain!{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2589",
@@ -1074,10 +1074,10 @@
     97
    ],
    "jp": "約束は守ってもらうぜ{next}{end}",
-   "en": "",
+   "en": "You'll keep your word.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E259A",
@@ -1085,10 +1085,10 @@
     98
    ],
    "jp": "わ　わかった{next}{end}",
-   "en": "",
+   "en": "O-okay.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E25A4",
@@ -1096,10 +1096,10 @@
     99
    ],
    "jp": "やった!　チャンプ!!　すごかった・・・{next}{end}",
-   "en": "",
+   "en": "You did it! Champ!! That was amazing...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

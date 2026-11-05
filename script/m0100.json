@@ -7,10 +7,10 @@
     100
    ],
    "jp": "女の子を賭けて{br}ゼロヨンをやるような奴は{br}レースをやる資格はない!{next}{end}",
-   "en": "",
+   "en": "Anyone who bets a girl{br}on a Zero-Yon race has no{br}business racing at all!{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E25E9",
@@ -18,10 +18,10 @@
     101
    ],
    "jp": "ウエエエエーン　あんたなんて大っ嫌い!{br}死んじゃえ!!!{next}{end}",
-   "en": "",
+   "en": "Waaahhh! I hate you!{br}Drop dead!!!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E260D",
@@ -29,10 +29,10 @@
     102
    ],
    "jp": "どうしてだ　どうして日本チャンプだった{br}オレが負けなきゃなんねえんだ・・・{next}{end}",
-   "en": "",
+   "en": "Why? Why do I have to lose,{br}when I was the Champ of Japan...{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E263A",
@@ -40,10 +40,10 @@
     103
    ],
    "jp": "くそう　チャンプの野郎!{br}ムカつくぜ!!{next}自分だって　彼女かけて{br}レースやったじゃねえか{br}かっこつけやがって!{next}{end}",
-   "en": "",
+   "en": "Damn that Champ!{br}He bugs the hell outta me!!{next}He bet his girlfriend in a race, too!{br}Who's he trying to impress?!{next}{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E267F",
@@ -51,10 +51,10 @@
     104
    ],
    "jp": "誰だろ?{next}あいてるよ{dashL}{dashR}{next}{end}",
-   "en": "",
+   "en": "Who's that?{next}It's open!{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2691",
@@ -62,10 +62,10 @@
     105
    ],
    "jp": "よお　{hero}　{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E269B",
@@ -73,10 +73,10 @@
     106
    ],
    "jp": "大輔か{br}めずらしいな{next}{end}",
-   "en": "",
+   "en": "Daisuke.{br}Haven't seen you in a while.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E26AC",
@@ -84,10 +84,10 @@
     107
    ],
    "jp": "ああ　ちょっと話があってな{next}{end}",
-   "en": "",
+   "en": "Yeah, I've got something to tell you.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E26BE",
@@ -95,10 +95,10 @@
     108
    ],
    "jp": "話って?{next}{end}",
-   "en": "",
+   "en": "What is it?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E26C7",
@@ -106,10 +106,10 @@
     109
    ],
    "jp": "おまえ　うちの親父　知ってるよな{next}{end}",
-   "en": "",
+   "en": "You know my father, right?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E26DE",
@@ -117,10 +117,10 @@
     110
    ],
    "jp": "ゼロヨンやってて{br}おまえの親父を知らない奴はいねえよ{next}「藤原大作」ったら{br}日本のゼロヨンレース全てを取りしきる{br}超大物プロモーターだろ{next}{end}",
-   "en": "",
+   "en": "Nobody who races Zero-Yon{br}doesn't know your old man.{next}Daisaku Fujiwara. The big-shot{br}promoter who runs every Zero-Yon{br}race in Japan, right?{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2738",
@@ -128,10 +128,10 @@
     111
    ],
    "jp": "実は　その親父がさ{br}日本でも　ゼロヨンを{br}もっと普及させようってんで{next}ドライ　ウエット　アイスの全てを備えた{br}超大型ゼロヨンサーキットを{br}造る計画なんだ{next}{end}",
-   "en": "",
+   "en": "Well, my dad wants to make{br}Zero-Yon bigger in Japan,{next}so he's planning a giant{br}Zero-Yon circuit with dry, wet{br}and ice courses, all of them.{next}{end}",
    "max": 100,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E279C",
@@ -139,10 +139,10 @@
     112
    ],
    "jp": "何だって!?{br}そんな話　聞いてねえぞ{next}{end}",
-   "en": "",
+   "en": "What?!{br}Nobody told me about this!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E27B6",
@@ -150,10 +150,10 @@
     113
    ],
    "jp": "当然だよ　極秘計画なんだから{next}{end}",
-   "en": "",
+   "en": "Of course not. It's top secret.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E27CE",
@@ -161,10 +161,10 @@
     114
    ],
    "jp": "そういえば　サーキットの横のところが{br}ず{dashL}{dashR}っと工事中だったよな{br}あれか?{next}{end}",
-   "en": "",
+   "en": "Come to think of it, the lot{br}next to the circuit's been under{br}construction forever. That it?{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E27FD",
@@ -172,10 +172,10 @@
     115
    ],
    "jp": "そうだ　あそこにウエットコース{br}さらにその奥にアイスコースができる{next}{end}",
-   "en": "",
+   "en": "That's it. The wet course goes{br}there, and the ice course{br}behind it.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2824",
@@ -183,10 +183,10 @@
     116
    ],
    "jp": "くそう!{br}このオレに内緒で{br}ウエットコースにアイスコースまで!{next}{end}",
-   "en": "",
+   "en": "Dammit! A wet course and{br}an ice course, and nobody{br}even told ME!{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E284B",
@@ -194,10 +194,10 @@
     117
    ],
    "jp": "すまん　すまん{br}極秘だったもんでな{next}{end}",
-   "en": "",
+   "en": "Sorry, sorry.{br}It was top secret.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2863",
@@ -205,10 +205,10 @@
     118
    ],
    "jp": "ところで{br}ウエットコースとアイスコースって{br}何なの?{next}{end}",
-   "en": "",
+   "en": "By the way, what are{br}a wet course and an ice course?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2884",
@@ -216,10 +216,10 @@
     119
    ],
    "jp": "ズルッ{next}{end}",
-   "en": "",
+   "en": "WHOA!{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E288B",
@@ -227,10 +227,10 @@
     120
    ],
    "jp": "お　おまえなあ・・・{next}{end}",
-   "en": "",
+   "en": "Y-you gotta be kidding me...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2899",
@@ -238,10 +238,10 @@
     121
    ],
    "jp": "まあいい{br}いいか　ゼロヨンのコースには{br}大きく分けて　3種類あるんだ{next}1つはドライコース{br}乾燥したアスファルトの路面で行う{br}おまえがいつもやってるやつだ{next}2つ目はウエットコース{br}水をまいた路面で行う{br}まあ雨の日にゼロヨンやるようなもんだ{next}{end}",
-   "en": "",
+   "en": "Okay, listen. There are three{br}basic kinds of Zero-Yon course.{next}One is the dry course: dry asphalt.{br}What you always race on.{next}Second is the wet course,{br}run on a watered-down road.{br}Like racing Zero-Yon in the rain.{next}{end}",
    "max": 146,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E292B",
@@ -249,10 +249,10 @@
     122
    ],
    "jp": "ん?　雨の日にゼロヨン?{next}{end}",
-   "en": "",
+   "en": "Huh? Zero-Yon in the rain?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E293D",
@@ -260,10 +260,10 @@
     123
    ],
    "jp": "なんだ　どうした?{br}続けるぞ{next}{end}",
-   "en": "",
+   "en": "What's the matter?{br}Anyway, I'll go on.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2951",
@@ -271,10 +271,10 @@
     124
    ],
    "jp": "3つ目はアイスコース{br}凍った路面で行うゼロヨンだ{br}スケートリンクでやると思ってくれ{next}今まではドライコースしか無かったんだが{br}このサーキットが完成すると{br}3種類全部が揃うことになる{next}{end}",
-   "en": "",
+   "en": "Third is the ice course. Zero-Yon{br}on a frozen track. Think of it{br}like racing on a skating rink.{next}Until now, there were only dry{br}courses, but once this circuit's{br}done, we'll have all three.{next}{end}",
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E29C2",
@@ -282,10 +282,10 @@
     125
    ],
    "jp": "ウエットコース・・・{br}雨の日のゼロヨン・・・{next}{end}",
-   "en": "",
+   "en": "Wet course...{br}Zero-Yon in the rain...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E29DF",
@@ -293,10 +293,10 @@
     126
    ],
    "jp": "おい　どうしたんだよ　{hero}　{next}{end}",
-   "en": "",
+   "en": "Hey, what's up, {hero}?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E29F1",
@@ -304,10 +304,10 @@
     127
    ],
    "jp": "いや・・・{br}ちょっと気になることがあったんだ{next}おい　大輔{br}この事は極秘だって言ったけど{br}どうしてなんだ?{next}{end}",
-   "en": "",
+   "en": "Nothing... Something's{br}just bugging me.{next}Hey, Daisuke. You said this was{br}top secret. How come?{next}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2A34",
@@ -315,10 +315,10 @@
     128
    ],
    "jp": "それはな{br}例えばウエットコースができるってことを{br}前もって知ったら{next}コースができる前に{br}道路に水をまいたりして練習する奴が{br}絶対でてくるだろ{next}できたばかりのコースだと{br}自分にもチャンプになれる可能性が{br}あるなんて思う奴が多いだろうし{next}まあ　そんなんでチャンプになれる程{br}甘いもんじゃ無いけどな{next}{end}",
-   "en": "",
+   "en": "Well, if people knew ahead of time{br}that a wet course was coming,{next}some guys would start watering{br}down roads to practice before{br}it even opened.{next}With a brand-new course, lots{br}of guys would figure they had{br}a shot at being Champ, too.{next}Not that it's easy enough to{br}become Champ that way.{next}{end}",
    "max": 183,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2AEB",
@@ -326,10 +326,10 @@
     129
    ],
    "jp": "どこからか情報がもれてた{br}なんて事はないのか?{next}{end}",
-   "en": "",
+   "en": "There's no way the word{br}leaked out somewhere?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2B0A",
@@ -337,10 +337,10 @@
     130
    ],
    "jp": "それは絶対に無い{br}なぜなら　この事は親父とオレと{br}あと数人の幹部しか知らないんだ{next}現にお前だって知らなかっただろう{br}当然この事は内緒だぞ{br}お前だからこそ話してるんだ{next}{end}",
-   "en": "",
+   "en": "No way. Only my dad, me and{br}a few executives know about it.{next}You didn't know, did you?{br}Keep this quiet, of course.{br}I'm only telling you because it's you.{next}{end}",
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2B7A",
@@ -348,10 +348,10 @@
     131
    ],
    "jp": "それは　わかってるけど・・・{next}{end}",
-   "en": "",
+   "en": "I know that, but...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C544B",

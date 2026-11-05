@@ -964,10 +964,10 @@
     487
    ],
    "jp": "ここからが重要な話なんだ{next}{end}",
-   "en": "",
+   "en": "Now here's the important part.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2B9F",
@@ -975,10 +975,10 @@
     488
    ],
    "jp": "なんだい?{next}{end}",
-   "en": "",
+   "en": "What?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2BA8",
@@ -986,10 +986,10 @@
     489
    ],
    "jp": "実は　ウエットコースが完成したんだ{next}{end}",
-   "en": "",
+   "en": "The wet course is finished.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2BC0",
@@ -997,10 +997,10 @@
     490
    ],
    "jp": "何!　もうできたのか!{next}{end}",
-   "en": "",
+   "en": "What! It's done already?!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2BD0",
@@ -1008,10 +1008,10 @@
     491
    ],
    "jp": "ああ{br}アイスコースは　まだだけどな{next}そこでお前にテストドライバーとして{br}ウエットコースで走ってもらいたいんだ{br}いろいろ取りたいデータがあるんでな{next}お前だって　他の連中より先に{br}練習できるんだ{br}悪い話じゃないだろ{next}{end}",
-   "en": "",
+   "en": "Yeah. The ice course isn't yet.{next}So I want you to run the wet{br}course as our test driver.{br}There's data we need to collect.{next}And you get to practice before{br}everybody else.{br}Not a bad deal, huh?{next}{end}",
    "max": 128,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2C50",
@@ -1019,10 +1019,10 @@
     492
    ],
    "jp": "まあな{next}{end}",
-   "en": "",
+   "en": "I guess.{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2C57",
@@ -1030,10 +1030,10 @@
     493
    ],
    "jp": "じゃあ　話は決まった{br}明日以降　好きなときに{br}サーキットに来てくれ{next}オレは毎日行ってるから{br}いつでも構わない{next}じゃあな　頼んだぞ{next}{end}",
-   "en": "",
+   "en": "Then it's settled. Come by{br}the circuit any time from{br}tomorrow on.{next}I'm there every day,{br}so any time's fine.{next}See you. I'm counting on you.{next}{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2CAD",
@@ -1041,10 +1041,10 @@
     494
    ],
    "jp": "実は　お前にこの話をしたのには{br}訳があるんだ{next}{end}",
-   "en": "",
+   "en": "Actually, there's a reason{br}I told you about this.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2CCC",
@@ -1052,10 +1052,10 @@
     495
    ],
    "jp": "何だよ{next}{end}",
-   "en": "",
+   "en": "What is it?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2CD4",
@@ -1063,10 +1063,10 @@
     496
    ],
    "jp": "コースができた　あかつきには{br}お前にテストドライバーとして{br}走ってもらいたいんだ{next}いろいろ取りたいデータもあるし{br}走ってみないと　わからないこともあるし{next}お前だって他の連中より先に{br}練習できるんだ{br}いい話だろ{next}{end}",
-   "en": "",
+   "en": "Once the course is done,{br}I want you to run it as our{br}test driver.{next}There's data we need, and some{br}things you can't know till you{br}actually run it.{next}And you get to practice before{br}everybody else.{br}Good deal, huh?{next}{end}",
    "max": 127,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2D53",
@@ -1074,10 +1074,10 @@
     497
    ],
    "jp": "まあな{next}{end}",
-   "en": "",
+   "en": "I guess.{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2D5A",
@@ -1085,10 +1085,10 @@
     498
    ],
    "jp": "じゃあ　話は決まった{br}コースが完成したらまた来るよ{br}じゃあな!{next}{end}",
-   "en": "",
+   "en": "Then it's settled. I'll come{br}by again once the course is{br}finished. See ya!{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2D84",
@@ -1096,10 +1096,10 @@
     499
    ],
    "jp": "よお　{hero}　{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
