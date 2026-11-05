@@ -85,8 +85,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
      The script JSON is the source now: never re-merge an old work/tl batch TSV.
      RPG translation complete (2026-11-05): rpg12-rpg16 (the Sages, Religion, Ancia, Unibus, the Five Dark
      Generals, the Absolute, Ahriman, Sasuke's return, shops, the gem dealer). 3964 / 4228 segments done.
-     Next: the RPG review (reviewer per batch, as for the story), then the mini stories (word-wrap decision
-     first: their Japanese wraps by character count).
+     RPG review done (2026-11-05): 15 batches (rpg08, generated stat lines, spot-checked inside rpg07/09);
+     fixes applied straight to script/ (work/review/rpg_fixes*.tsv): Heal 3 (D15), Ryusa's voice, the bomb pun,
+     the Absolute's 'only just', 0C5C17, shop tease; glossary aligned to the shipped terms (amulet, Master
+     Scroll, demon-busting powder, Fighter in menus). Minors in docs/polish.md.
+     Next: the mini stories (word-wrap decision first: their Japanese wraps by character count), then
+     visual QA and the per-chapter story pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world

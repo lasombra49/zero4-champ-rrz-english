@@ -171,3 +171,9 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0CDB1E - "Yeeess, Granny..."
 - [ ] 0CDA99 - Mudo: "My apologies..."
 - [ ] 0CDE69/0CDEAC - "Sayuri's my name, boy." / "Ah, how nostalgic..."
+- [ ] 0C9D48 - "I, Professor Rice, together with Professor Creek..."
+- [ ] 0C7E9D - "Are you... of a people from yet another world...?"
+- [ ] 0C89D0 - "are getting more and more at odds"
+- [ ] 0C80FE - keep the "..." beat
+- [ ] 0C9930 - smoother page split
+- [ ] 0CA8D4 - "Who am I kidding?"
