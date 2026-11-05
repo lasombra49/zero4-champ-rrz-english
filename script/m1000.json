@@ -338,10 +338,10 @@
     1031
    ],
    "jp": "バーカ　冗談だよ{next}{end}",
-   "en": "",
+   "en": "Dummy. I'm kidding.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9189",
@@ -349,10 +349,10 @@
     1032
    ],
    "jp": "それはそうと　お前{br}チャンプに挑戦するのか?{next}{end}",
-   "en": "",
+   "en": "Anyway. Are you going to{br}challenge the Champ?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E91A7",
@@ -360,10 +360,10 @@
     1033
    ],
    "jp": "あたぼうよ{br}その為に今まで頑張ってきたんだ{next}{end}",
-   "en": "",
+   "en": "You bet I am.{br}That's what I've been working{br}toward all this time.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E91C5",
@@ -371,10 +371,10 @@
     1034
    ],
    "jp": "でも　今のタイムじゃ{br}絶対に勝てないぞ{next}{end}",
-   "en": "",
+   "en": "But with your current times,{br}there's no way you'll win.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E91E1",
@@ -382,10 +382,10 @@
     1035
    ],
    "jp": "ん・・・　まあな{next}{end}",
-   "en": "",
+   "en": "Hmm... I guess.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E91ED",
@@ -393,10 +393,10 @@
     1036
    ],
    "jp": "オレが練習相手になってやるよ{next}{end}",
-   "en": "",
+   "en": "I'll be your practice partner.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9203",
@@ -404,10 +404,10 @@
     1037
    ],
    "jp": "お前が!?{br}バカ言ってんじゃないよ{br}オレを誰だと思ってんだよ{next}{end}",
-   "en": "",
+   "en": "YOU?!{br}Don't be stupid.{br}Who do you think I am?{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E922B",
@@ -415,10 +415,10 @@
     1038
    ],
    "jp": "日本ランキング2位だぜ{br}オレより速いのはチャンプしかいねえんだ{br}今さらお前と走っても練習になる訳が{next}{end}",
-   "en": "",
+   "en": "I'm ranked No. 2 in Japan. The only{br}one faster than me is the Champ.{br}Racing you won't do me any good.{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E926C",
@@ -426,10 +426,10 @@
     1039
    ],
    "jp": "あるんだな　それが{br}まあ　1度サーキットに来てみろ{br}いいもの見せてやるよ{next}{end}",
-   "en": "",
+   "en": "Oh, but it will. Just come by{br}the circuit once. I've got{br}something to show you.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9299",
@@ -437,10 +437,10 @@
     1040
    ],
    "jp": "いいものって　何だよ?{next}{end}",
-   "en": "",
+   "en": "Something? Like what?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9006",
@@ -459,10 +459,10 @@
     1042
    ],
    "jp": "それは　見てのお楽しみ{br}オレに勝てたら{br}チャンプに勝つのも夢じゃないぜ{next}{end}",
-   "en": "",
+   "en": "That's a surprise. If you{br}can beat me, beating the Champ{br}won't just be a dream.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E92D7",
@@ -470,10 +470,10 @@
     1043
    ],
    "jp": "じゃあ　待ってるから{br}車　ちゃんとチューンしてから来いよ{next}{end}",
-   "en": "",
+   "en": "I'll be waiting. Make sure{br}you tune your car before you come.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E92FB",
@@ -481,10 +481,10 @@
     1044
    ],
    "jp": "なんだよ　あいつ{br}もったいぶりやがって・・・{next}{end}",
-   "en": "",
+   "en": "What's with him?{br}Being all mysterious...{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9018",
@@ -503,10 +503,10 @@
     1046
    ],
    "jp": "よせやい{br}てれちまう{next}{end}",
-   "en": "",
+   "en": "Knock it off.{br}You're making me blush.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E904D",
@@ -514,10 +514,10 @@
     1047
    ],
    "jp": "実は　逮捕された連中の中に{br}うちの会社の幹部もいたんだ{br}そいつが情報をリークしていたらしい{next}{end}",
-   "en": "",
+   "en": "Turns out one of the guys arrested{br}was an executive at our company.{br}He's the one who leaked the info.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E908C",
@@ -525,10 +525,10 @@
     1048
    ],
    "jp": "そうか{br}だから　レースの時間を遅らせることや{br}組合せを事前に知ることができたのか{next}{end}",
-   "en": "",
+   "en": "I see. So that's how they could{br}delay races and know the{br}brackets ahead of time.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E90C2",
@@ -536,10 +536,10 @@
     1049
    ],
    "jp": "まったく　お恥ずかしい話だよ{br}今後こういったことが2度とないように{br}気をつけるよ{next}うちの親父も{br}直接お礼が言いたいってよ{next}{end}",
-   "en": "",
+   "en": "It's really embarrassing. We'll make{br}sure nothing like this ever{br}happens again.{next}My dad says he wants to thank{br}you in person, too.{next}{end}",
    "max": 80,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9112",
@@ -547,10 +547,10 @@
     1050
    ],
    "jp": "カンベンしてくれ{br}オレそういうの苦手なの知ってるだろ{next}{end}",
-   "en": "",
+   "en": "Spare me. You know I'm no good{br}at that kind of thing.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9134",
@@ -558,10 +558,10 @@
     1051
    ],
    "jp": "そういうと思ったよ{next}{end}",
-   "en": "",
+   "en": "I figured you'd say that.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9142",
@@ -569,10 +569,10 @@
     1052
    ],
    "jp": "やよいも{br}お礼にキスしたいって言ってたけど{br}断っとこうか?{next}{end}",
-   "en": "",
+   "en": "Yayoi said she wanted to thank{br}you with a kiss, too. Should I{br}tell her no thanks?{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9168",
@@ -580,10 +580,10 @@
     1053
    ],
    "jp": "それは　喜んでお受けする!{next}{end}",
-   "en": "",
+   "en": "THAT I'll gladly accept!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9316",
@@ -591,10 +591,10 @@
     1054
    ],
    "jp": "なにか見せたいものがあるって{br}言ってたよな・・・{next}{end}",
-   "en": "",
+   "en": "He said he had something{br}to show me...{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9335",
@@ -602,10 +602,10 @@
     1055
    ],
    "jp": "おっ　来たな{br}待ってたぜ{next}{end}",
-   "en": "",
+   "en": "Oh, there you are.{br}I've been waiting.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E93AF",
@@ -613,10 +613,10 @@
     1056
    ],
    "jp": "小学校の時に吹くやつか?{next}{end}",
-   "en": "",
+   "en": "You mean the little car{br}clowns pile out of?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E93C4",
@@ -624,10 +624,10 @@
     1057
    ],
    "jp": "そりゃ　ハーモニカだろ!{br}全然違うじゃねーか!{next}{end}",
-   "en": "",
+   "en": "That's a clown car!{br}Not even close!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E93E3",
@@ -635,10 +635,10 @@
     1058
    ],
    "jp": "こいつはな{br}アメリカで造られた{br}ドラッグレース専用のマシンだ{next}{end}",
-   "en": "",
+   "en": "This is a machine built in America,{br}just for drag racing.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E940A",
@@ -646,10 +646,10 @@
     1059
    ],
    "jp": "???{next}{end}",
-   "en": "",
+   "en": "???{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9411",
@@ -657,10 +657,10 @@
     1060
    ],
    "jp": "ドラッグレースってのはな{br}簡単に言うとすっげえゼロヨンのことだ{br}このマシンはその為だけに造られた車だ{next}{end}",
-   "en": "",
+   "en": "Drag racing is basically Zero-Yon{br}on steroids. This machine was built{br}for that and nothing else.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E944F",
@@ -668,10 +668,10 @@
     1061
    ],
    "jp": "どんな風に　すげえんだ?{next}{end}",
-   "en": "",
+   "en": "How on steroids?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9460",
@@ -679,10 +679,10 @@
     1062
    ],
    "jp": "エンジンはアルコール燃焼のV12気筒{br}1500馬力以上を発生する{br}F1の2倍以上だ{next}{end}",
-   "en": "",
+   "en": "The engine's an alcohol-burning V12.{br}It puts out over 1500 horsepower.{br}More than twice an F1 car.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E949C",
@@ -690,10 +690,10 @@
     1063
    ],
    "jp": "タイヤは見ての通りのバルーンタイヤだ{br}こいつを空転させて摩擦熱で{br}表面を溶かしてから走るんだ{next}{end}",
-   "en": "",
+   "en": "The tires are balloon tires, as you{br}can see. You spin them till the{br}friction melts the surface, then go.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E94DB",
@@ -701,10 +701,10 @@
     1064
    ],
    "jp": "何の為にそんなことするんだ?{next}{end}",
-   "en": "",
+   "en": "Why would you do that?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E94EF",
@@ -712,10 +712,10 @@
     1065
    ],
    "jp": "表面を溶かすことによって{br}グリップ力を増すんだ{br}ネバネバのベタベタになる{next}{end}",
-   "en": "",
+   "en": "Melting the surface gives you{br}more grip. It gets all gooey{br}and sticky.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9348",
@@ -723,10 +723,10 @@
     1066
    ],
    "jp": "何だよ　気合い入ってるな{next}{end}",
-   "en": "",
+   "en": "Whoa, you're all fired up.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E951E",
@@ -734,10 +734,10 @@
     1067
    ],
    "jp": "両面テープをタイヤに巻いて{br}走るようなもんだな{next}{end}",
-   "en": "",
+   "en": "Like wrapping your tires in{br}double-sided tape.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E953E",
@@ -745,10 +745,10 @@
     1068
    ],
    "jp": "しかも　この太さだ{br}普通のタイヤの4倍はあるだろうな{next}{end}",
-   "en": "",
+   "en": "And look how wide they are.{br}Four times a normal tire,{br}at least.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9561",
@@ -756,10 +756,10 @@
     1069
    ],
    "jp": "ほんとだ{br}後ろから見たら　ほとんどタイヤだ{br}これじゃ　グリップいいだろうな{next}{end}",
-   "en": "",
+   "en": "You're right. From behind,{br}it's practically all tire.{br}That's gotta grip like crazy.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E958E",
@@ -767,10 +767,10 @@
     1070
    ],
    "jp": "でも　ウエットやアイスコースは{br}走れないだろう{next}{end}",
-   "en": "",
+   "en": "But it can't run on the wet{br}or ice courses, can it?{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E95AB",
@@ -778,10 +778,10 @@
     1071
    ],
    "jp": "ちゃんと手は打ってある{br}特注のタイヤを作ったんだ{next}{end}",
-   "en": "",
+   "en": "I've got that covered.{br}I had custom tires made.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E95CD",
@@ -789,10 +789,10 @@
     1072
    ],
    "jp": "アイスコース用なんて{br}2センチもある　スパイクが{br}全面についてるんだ{next}{end}",
-   "en": "",
+   "en": "The ice-course tires have{br}2-centimeter spikes all over.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E95F8",
@@ -800,10 +800,10 @@
     1073
    ],
    "jp": "しかも　重さは1トンを切ってる{br}遅い訳ないだろ{next}{end}",
-   "en": "",
+   "en": "And it weighs under a ton.{br}No way it's slow.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9618",
@@ -811,10 +811,10 @@
     1074
    ],
    "jp": "きったねぇな{br}こんなんでレースに出たら{br}すぐ勝てるんじゃないのか{next}{end}",
-   "en": "",
+   "en": "That's cheating. If you raced{br}with this, you'd win right away,{br}wouldn't you?{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9640",
@@ -822,10 +822,10 @@
     1075
    ],
    "jp": "この車はレギュレーション違反なんだ{br}レースに出場することはできない{br}それに並の腕じゃ　いいタイムはでないよ{next}{end}",
-   "en": "",
+   "en": "This car breaks the regulations.{br}It can't enter races. And an average{br}driver can't post good times in it.{next}{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9682",
@@ -833,10 +833,10 @@
     1076
    ],
    "jp": "だろうな{br}でも何だって　レースにも{br}出場できない様な車　買ったんだ?{next}{end}",
-   "en": "",
+   "en": "I bet. But why buy a car{br}that can't even race?{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E935C",
@@ -844,10 +844,10 @@
     1077
    ],
    "jp": "へへっ　まあな{next}{end}",
-   "en": "",
+   "en": "Heh heh, you could say that.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E96B0",
@@ -855,10 +855,10 @@
     1078
    ],
    "jp": "親父が買ってくれたんだ{br}こいつなら　オレにでも{br}チャンプ並の走りができる{next}{end}",
-   "en": "",
+   "en": "My dad bought it for me. With this,{br}even I can drive like the Champ.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E96DF",
@@ -866,10 +866,10 @@
     1079
    ],
    "jp": "お前の練習相手になってやれってさ{next}{end}",
-   "en": "",
+   "en": "He told me to be your practice partner.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E96F8",
@@ -877,10 +877,10 @@
     1080
    ],
    "jp": "その為だけにこの車　買ったのか{br}いくら位するんだ?　これ{next}{end}",
-   "en": "",
+   "en": "He bought this car just for that?{br}How much did it cost?{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E971D",
@@ -888,10 +888,10 @@
     1081
    ],
    "jp": "5000万位かな{next}{end}",
-   "en": "",
+   "en": "About 50 million yen.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E972B",
@@ -899,10 +899,10 @@
     1082
    ],
    "jp": "ご　ごぜん・・・{br}金持ちのやることはわからんねえ・・・{next}{end}",
-   "en": "",
+   "en": "F-f-fifty mil...{br}I'll never understand rich people...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E974D",
@@ -910,10 +910,10 @@
     1083
    ],
    "jp": "それだけ{br}お前に感謝してるってことさ{next}{end}",
-   "en": "",
+   "en": "That's how grateful he is to you.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9767",
@@ -921,10 +921,10 @@
     1084
    ],
    "jp": "ま　ありがたく使わせてもらうよ{br}ところでお前{br}この車　運転できるのか?{next}{end}",
-   "en": "",
+   "en": "Well, I'll gladly use it, then.{br}By the way, can you even{br}drive this thing?{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9795",
@@ -932,10 +932,10 @@
     1085
    ],
    "jp": "オートクラッチに改造してあるから{br}なんとか運転できる{next}{end}",
-   "en": "",
+   "en": "It's been converted to an automatic{br}clutch, so I can manage.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E97B8",
@@ -943,10 +943,10 @@
     1086
    ],
    "jp": "でも　この車でオレが出した{br}ベストラップは　各コースとも{br}チャンプのタイムとほぼ同じなんだ{next}{end}",
-   "en": "",
+   "en": "But my best laps in this car{br}on every course are almost{br}the same as the Champ's times.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E97EF",
@@ -954,10 +954,10 @@
     1087
    ],
    "jp": "ゲッ　そうなのか!?{next}{end}",
-   "en": "",
+   "en": "Gack! Really?!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9367",
@@ -965,10 +965,10 @@
     1088
    ],
    "jp": "見せたいものって　何だよ{next}{end}",
-   "en": "",
+   "en": "So what did you want to show me?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E97FD",
@@ -976,10 +976,10 @@
     1089
    ],
    "jp": "ああ{br}オレの運転するこの車に勝てなければ{br}チャンプには勝てないと思っていい{next}{end}",
-   "en": "",
+   "en": "Yeah. If you can't beat this car{br}with me driving, you can forget{br}about beating the Champ.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E982E",
@@ -987,10 +987,10 @@
     1090
    ],
    "jp": "・・・厄介だな{next}{end}",
-   "en": "",
+   "en": "...This won't be easy.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E983B",
@@ -998,10 +998,10 @@
     1091
    ],
    "jp": "それだけ　チャンプはすごいってことさ{br}とにかく　やるしかない{next}{end}",
-   "en": "",
+   "en": "That's how good the Champ is.{br}Anyway, all you can do is try.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9379",
@@ -1009,10 +1009,10 @@
     1092
    ],
    "jp": "こっちへ　来いよ{next}{end}",
-   "en": "",
+   "en": "Come over here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9386",
@@ -1020,10 +1020,10 @@
     1093
    ],
    "jp": "これだ!{next}{end}",
-   "en": "",
+   "en": "This!{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E938E",
@@ -1031,10 +1031,10 @@
     1094
    ],
    "jp": "こ　これは!?{next}{end}",
-   "en": "",
+   "en": "Wh-what is this?!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9399",
@@ -1042,10 +1042,10 @@
     1095
    ],
    "jp": "ファニーカーだ{next}{end}",
-   "en": "",
+   "en": "A funny car.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E93A4",
@@ -1053,10 +1053,10 @@
     1096
    ],
    "jp": "ファニーカー?{next}{end}",
-   "en": "",
+   "en": "A funny car?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E985E",
@@ -1064,10 +1064,10 @@
     1097
    ],
    "jp": "よし　行くぜ!{next}{end}",
-   "en": "",
+   "en": "Okay, let's go!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E986A",
@@ -1075,10 +1075,10 @@
     1098
    ],
    "jp": "待ってたぞ{br}練習しに来たんだろ{next}{end}",
-   "en": "",
+   "en": "I've been waiting.{br}Here to practice?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9882",
@@ -1086,10 +1086,10 @@
     1099
    ],
    "jp": "どのコースで走る?{br}{br}{nowait}{col24}　　　　ドライ　　ウエット　　アイス{end}",
-   "en": "",
+   "en": "Which course?{br}{br}{nowait}{col24}{x:32}Dry{x:72}Wet{x:120}Ice{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

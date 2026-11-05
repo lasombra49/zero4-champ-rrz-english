@@ -7,10 +7,10 @@
     1100
    ],
    "jp": "よし　スタートラインにつけ{next}{end}",
-   "en": "",
+   "en": "Okay, take the starting line.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E98B9",
@@ -18,10 +18,10 @@
     1101
    ],
    "jp": "よし　このコースはもう大丈夫だろう{next}{end}",
-   "en": "",
+   "en": "Okay, you've got this course down.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E98D1",
@@ -29,10 +29,10 @@
     1102
    ],
    "jp": "もう1本　いくか?{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "One more run?{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E98F1",
@@ -40,10 +40,10 @@
     1103
    ],
    "jp": "まだまだだな{br}こんなことじゃ{br}チャンプには勝てないぞ{next}{end}",
-   "en": "",
+   "en": "Not yet. At this rate, you'll{br}never beat the Champ.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9912",
@@ -51,10 +51,10 @@
     1104
    ],
    "jp": "わかってらい{next}{end}",
-   "en": "",
+   "en": "I KNOW.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E991C",
@@ -62,10 +62,10 @@
     1105
    ],
    "jp": "さあ　もう1本いこうか{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Come on, one more run.{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E993E",
@@ -73,10 +73,10 @@
     1106
    ],
    "jp": "やったぜ!{br}これで　全コース勝ったぞ!!{next}{end}",
-   "en": "",
+   "en": "All right!{br}I beat you on every course!!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9959",
@@ -84,10 +84,10 @@
     1107
    ],
    "jp": "まったく　お前は大した奴だよ{br}まさかこんな短期間で{br}全コース　オレに勝つとはな{next}{end}",
-   "en": "",
+   "en": "You're really something. I never{br}thought you'd beat me on every{br}course this fast.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9A56",
@@ -95,10 +95,10 @@
     1108
    ],
    "jp": "な　何だか知らねえけど{br}熱くなっちゃってんなあ{next}{end}",
-   "en": "",
+   "en": "I don't know what you're on about,{br}but you're sure worked up.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9A75",
@@ -106,10 +106,10 @@
     1109
    ],
    "jp": "まあ　その話はいずれするとして{br}お前とチャンプとの　日本一決定戦{br}新しいルールになったぞ{next}{end}",
-   "en": "",
+   "en": "Well, we'll talk about that some{br}other time. Your Japan title match{br}with the Champ has new rules.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9AB0",
@@ -117,10 +117,10 @@
     1110
    ],
    "jp": "新しいルールって?{next}{end}",
-   "en": "",
+   "en": "New rules?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9ABE",
@@ -128,10 +128,10 @@
     1111
    ],
    "jp": "アイス　ウエット　ドライの順で{br}レースを行って　途中でお前が{br}1回でも負けたら　チャンプの勝ちだ{next}{end}",
-   "en": "",
+   "en": "You race ice, wet, then dry,{br}in that order. Lose even once,{br}and the Champ wins.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9AFC",
@@ -139,10 +139,10 @@
     1112
    ],
    "jp": "えっ!?{br}3レースとも　勝たなきゃダメなのか?{br}そりゃ無いんじゃないの{next}{end}",
-   "en": "",
+   "en": "What?!{br}I have to win all three?{br}That's not fair!{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9B27",
@@ -150,10 +150,10 @@
     1113
    ],
    "jp": "この方式はな{br}チャンプが全米NO.1になったときの{br}ルールなんだ{next}{end}",
-   "en": "",
+   "en": "That format is the rule they used{br}when the Champ became No. 1{br}in the States.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9B51",
@@ -161,10 +161,10 @@
     1114
    ],
    "jp": "チャンプは見事　3連勝して{br}全米NO.1になったんだぞ{next}{end}",
-   "en": "",
+   "en": "The Champ won three straight{br}and became No. 1 in the States.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9B77",
@@ -205,10 +205,10 @@
     1118
    ],
    "jp": "親父の見る目は確かだったってことか{next}{end}",
-   "en": "",
+   "en": "Guess my dad's got a good eye.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9BF3",
@@ -238,10 +238,10 @@
     1121
    ],
    "jp": "何のことだ?{next}{end}",
-   "en": "",
+   "en": "What do you mean?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E99B3",
@@ -249,10 +249,10 @@
     1122
    ],
    "jp": "いや　何でもない{br}今はチャンプに勝つことだけを考えろ{next}{end}",
-   "en": "",
+   "en": "Never mind. Right now, just{br}think about beating the Champ.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E99D6",
@@ -260,10 +260,10 @@
     1123
    ],
    "jp": "何だよ　気になるじゃねえか{next}{end}",
-   "en": "",
+   "en": "Come on, now I'm curious.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E99E9",
@@ -271,10 +271,10 @@
     1124
    ],
    "jp": "モータースポーツは{br}ゼロヨンだけじゃないってことだよ{next}{end}",
-   "en": "",
+   "en": "Let's just say there's more to{br}motorsport than Zero-Yon.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9A08",
@@ -282,10 +282,10 @@
     1125
    ],
    "jp": "なんのこっちゃ?{next}{end}",
-   "en": "",
+   "en": "What's THAT supposed to mean?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9A14",
@@ -293,10 +293,10 @@
     1126
    ],
    "jp": "いいから　早くチャンプに勝って{br}日本一になってくれ{next}{end}",
-   "en": "",
+   "en": "Never mind. Just hurry up, beat{br}the Champ, and be No. 1 in Japan.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9A37",
@@ -304,10 +304,10 @@
     1127
    ],
    "jp": "お前はゼロヨンだけで{br}終わるような男じゃない!{next}{end}",
-   "en": "",
+   "en": "You're not the kind of guy who{br}stops at Zero-Yon!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C1F",
