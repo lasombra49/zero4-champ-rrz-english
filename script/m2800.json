@@ -7,10 +7,10 @@
     2800
    ],
    "jp": "ファーミアの寺院にようこそ{br}私はこの町でヒーリングをしている僧侶です{next}{end}",
-   "en": "",
+   "en": "Welcome to the temple of Farmia. I'm the priest who does the healing in this town.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD942",
@@ -18,10 +18,10 @@
     2801
    ],
    "jp": "レリジオンの寺院にようこそ{br}私はこの町でヒーリングをしている僧侶です{next}{end}",
-   "en": "",
+   "en": "Welcome to the temple of Religion. I'm the priest who does the healing in this town.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD96F",
@@ -29,10 +29,10 @@
     2802
    ],
    "jp": "ユニバスの寺院にようこそ{br}私はこの町でヒーリングをしている僧侶です{next}{end}",
-   "en": "",
+   "en": "Welcome to the temple of Unibus. I'm the priest who does the healing in this town.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEC03",

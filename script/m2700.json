@@ -821,10 +821,10 @@
     2775
    ],
    "jp": "こんちは!{next}{end}",
-   "en": "",
+   "en": "Hey there!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD6A5",
@@ -832,10 +832,10 @@
     2776
    ],
    "jp": "おお　{hero}か{br}もう体は大丈夫かい?{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}. Is your body all right now?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD6BF",
@@ -843,10 +843,10 @@
     2777
    ],
    "jp": "ああ　1晩寝たら{br}すっかり　直っちまった{next}{end}",
-   "en": "",
+   "en": "Yeah, one night's sleep and I'm good as new.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD6DB",
@@ -854,10 +854,10 @@
     2778
    ],
    "jp": "ところで無道いる?{br}今日は　あいつといっしょに{br}妖魔退治に行こうと思うんだ{next}{end}",
-   "en": "",
+   "en": "By the way, is Mudo here? Today I'm thinking of going demon hunting with him.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD710",
@@ -865,10 +865,10 @@
     2779
    ],
    "jp": "残念じゃが　それはできんのじゃ{br}無道には　ここに残ってもらわんとな{next}{end}",
-   "en": "",
+   "en": "Sorry, but you can't. I need Mudo to stay here.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD73B",
@@ -876,10 +876,10 @@
     2780
    ],
    "jp": "そのかわり　仲間を紹介しよう{br}2人を選んで　連れて行ってもいいぞ{next}{end}",
-   "en": "",
+   "en": "Instead, let me introduce some companions. Pick two and take them along.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD768",
@@ -887,10 +887,10 @@
     2781
    ],
    "jp": "3人パーティーか{br}それなら　なんとかなるかな・・・{next}{end}",
-   "en": "",
+   "en": "A party of three, huh? Then I guess I can manage...{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD787",
@@ -898,10 +898,10 @@
     2782
    ],
    "jp": "一応　タイプ別に3人登録してあるが{br}気にいらんかったら　自分で好きな{br}キャラを登録するがよい{next}{end}",
-   "en": "",
+   "en": "I've signed up three, one of each type, but if you don't like them,{p}register any characters you like yourself.{next}{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD7C7",
@@ -909,10 +909,10 @@
     2783
    ],
    "jp": "職業は途中で変えることもできるが{br}変えたい職業に必要なパラメータを{br}満たしていなければ転職できん{next}{end}",
-   "en": "",
+   "en": "You can change jobs along the way,{p}but you can't switch unless you meet the stats the new job needs.{next}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD80A",
@@ -920,10 +920,10 @@
     2784
    ],
    "jp": "まあ　やってみるのが一番じゃ{br}ただ　むやみやたらと転職しても{br}いいキャラは育たんぞ{next}{end}",
-   "en": "",
+   "en": "Well, trying it is the best way to learn.{p}But switching jobs willy-nilly won't raise good characters.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED599",
@@ -1063,10 +1063,10 @@
     2797
    ],
    "jp": "ファーミアの寺院にようこそ{br}私はこの町でヒーリングをしている・・{next}{end}",
-   "en": "",
+   "en": "Welcome to the temple of Farmia. I do the healing in this town...{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD867",
@@ -1074,10 +1074,10 @@
     2798
    ],
    "jp": "レリジオンの寺院にようこそ{br}私はこの町でヒーリングをしている・・{next}{end}",
-   "en": "",
+   "en": "Welcome to the temple of Religion. I do the healing in this town...{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD890",
@@ -1085,10 +1085,10 @@
     2799
    ],
    "jp": "ユニバスの寺院にようこそ{br}私はこの町でヒーリングをしている・・{next}{end}",
-   "en": "",
+   "en": "Welcome to the temple of Unibus. I do the healing in this town...{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

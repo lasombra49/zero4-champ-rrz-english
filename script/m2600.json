@@ -712,10 +712,10 @@
     2666
    ],
    "jp": "おお　{hero}{br}まさか　お主に助けられるとはな・・{wait}{br}あの牛鬼には　ワシも苦戦しておったのじゃ{page}この短期間に　よくぞここまで強くなったものじゃ{br}ワシを追い越すのも時間の問題じゃろう{page}お主なら　これを使うことができるかもしれん{br}「免許皆伝の書」じゃ　受け取るがよい{page}これがあれば　忍者に転職することができる{br}むろん　すべてのパラメータが{br}基準を満たしていればの話じゃが・・・{page}では　さらばじゃ{br}さゆり殿に　よろしくな{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}. To think you'd be the one to save me...{wait} Even I was having a hard time with that Ox Demon.{page}You've grown so strong in so short a time. It's only a matter of time before you pass me.{page}You may be able to use this. The \"Master Scroll.\" Take it.{page}With it, you can change jobs to Ninja. Provided, of course, that all your stats meet the standard...{page}Well then, farewell. Give my regards to Lady Sayuri.{next}{end}",
    "max": 255,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A4D",

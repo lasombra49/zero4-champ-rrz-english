@@ -106,10 +106,10 @@
     3310
    ],
    "jp": "おお　気が付いたか{br}なんとも　ないようじゃの{next}{end}",
-   "en": "",
+   "en": "Oh, you've come to. Looks like you're none the worse.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDA3F",
@@ -117,10 +117,10 @@
     3311
    ],
    "jp": "まったく・・・{br}こんなになるまで戦いおって{br}このバカタレが!!{next}{end}",
-   "en": "",
+   "en": "Honestly... Fighting until you end up like this. You blockhead!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDA65",
@@ -128,10 +128,10 @@
     3312
    ],
    "jp": "サスケが連れ帰ってくれなかったら{br}どうなったと思うんじゃ!{br}以後　気をつけい!!{next}{end}",
-   "en": "",
+   "en": "What do you think would have happened if Sasuke hadn't brought you back?!{p}Be careful from now on!!{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDA99",
@@ -139,10 +139,10 @@
     3313
    ],
    "jp": "申し訳ない・・・{next}{end}",
-   "en": "",
+   "en": "Sorry...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDAA7",
@@ -150,10 +150,10 @@
     3314
    ],
    "jp": "う{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}ん・・・・・{next}{end}",
-   "en": "",
+   "en": "Uuuuunnh.....{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDAB8",
@@ -161,10 +161,10 @@
     3315
    ],
    "jp": "おお　気がついたか{br}体は大丈夫なようじゃの{br}他の仲間はみんな元気じゃ{next}{end}",
-   "en": "",
+   "en": "Oh, you've come to. Your body seems all right. Your friends are all fine.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDAEA",
@@ -172,10 +172,10 @@
     3316
    ],
    "jp": "仲間が失神したお主を{br}連れて来てくれたんじゃぞ{br}あとで礼を言っとくんじゃな{next}{end}",
-   "en": "",
+   "en": "Your friends carried you here after you fainted. Be sure to thank them later.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDB1E",
@@ -183,10 +183,10 @@
     3317
    ],
    "jp": "は{dashL}{dashM}{dashR}い{next}{end}",
-   "en": "",
+   "en": "Yes, ma'am...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDB27",
@@ -194,10 +194,10 @@
     3318
    ],
    "jp": "こりゃ大変じゃ{br}おおい無道!　ちょっと来てくれ!{next}{end}",
-   "en": "",
+   "en": "Oh, this is bad. Hey, Mudo! Come here a minute!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDB49",
@@ -205,10 +205,10 @@
     3319
    ],
    "jp": "バカタレが!!{br}何をやっとるんじゃ{br}仲間がこんなになるまで　戦いおって!{next}{end}",
-   "en": "",
+   "en": "You blockhead!! What are you doing, fighting until your friends end up like this!{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDB77",
@@ -216,10 +216,10 @@
     3320
    ],
    "jp": "ごめん・・・{next}{end}",
-   "en": "",
+   "en": "Sorry...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDB81",
@@ -227,10 +227,10 @@
     3321
    ],
    "jp": "おお　全員無事じゃったか{br}ご苦労じゃったのお{next}{end}",
-   "en": "",
+   "en": "Oh, all of you made it back safe. Good work.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDBA2",
@@ -238,10 +238,10 @@
     3322
    ],
    "jp": "バツとして{br}ギルは安く　買い取らせてもらうぞ{br}ほれ{num32}00円じゃ{next}{end}",
-   "en": "",
+   "en": "As punishment, I'll buy your gil cheap. Here, {num32}00 yen.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDBCC",
@@ -249,10 +249,10 @@
     3323
    ],
    "jp": "しゅん・・・{next}{end}",
-   "en": "",
+   "en": "Mope...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDBD6",
@@ -260,10 +260,10 @@
     3324
    ],
    "jp": "なんじゃ　ギルを持っとらんのか{br}それでは　1円も払うわけにはいかんのお{next}{end}",
-   "en": "",
+   "en": "What, you don't have any gil? Then I can't pay you a single yen.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC01",
@@ -271,10 +271,10 @@
     3325
    ],
    "jp": "ゲッ・・・{next}{end}",
-   "en": "",
+   "en": "Ack...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC0A",
@@ -282,10 +282,10 @@
     3326
    ],
    "jp": "1ギル1円で　買い取らせてもらうぞ{br}ほれ　{num32}00円じゃ{next}{end}",
-   "en": "",
+   "en": "I'll buy it at 1 gil = 1 yen. Here, {num32}00 yen.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC2F",
@@ -293,10 +293,10 @@
     3327
    ],
    "jp": "サンキュ!{next}{end}",
-   "en": "",
+   "en": "Thanks!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC38",
@@ -304,10 +304,10 @@
     3328
    ],
    "jp": "あ　そうだ{br}今日　変な奴に会ったよ{next}{end}",
-   "en": "",
+   "en": "Oh, right. I met a weird guy today.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC53",
@@ -315,10 +315,10 @@
     3329
    ],
    "jp": "変な奴とは?{next}{end}",
-   "en": "",
+   "en": "A weird guy?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC5F",
@@ -326,10 +326,10 @@
     3330
    ],
    "jp": "いや　それがいい奴なんだよ{br}爆弾なんかくれちゃってさ{next}{end}",
-   "en": "",
+   "en": "Well, he was a nice guy, actually. He even gave me a bomb.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC81",
@@ -337,10 +337,10 @@
     3331
    ],
    "jp": "爆弾?{br}もしや・・・{next}{end}",
-   "en": "",
+   "en": "A bomb? Could it be...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDC92",
@@ -348,10 +348,10 @@
     3332
    ],
    "jp": "いや　そんなはずは無い{next}{end}",
-   "en": "",
+   "en": "No, that can't be.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDCA2",
@@ -359,10 +359,10 @@
     3333
    ],
    "jp": "なに1人で　しゃべってんだよ{next}{end}",
-   "en": "",
+   "en": "What are you muttering to yourself about?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDCB5",
@@ -370,10 +370,10 @@
     3334
    ],
    "jp": "なんでもない・・・{br}妖魔の中にも　良い奴はいるのじゃ{br}すべてを　悪者と決めつけてはいかん{next}{end}",
-   "en": "",
+   "en": "Nothing... There are good ones among the demons, too.{p}You mustn't write them all off as villains.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDCEF",
@@ -381,10 +381,10 @@
     3335
    ],
    "jp": "ふーん{br}そんなもんかねえ・・・{next}{end}",
-   "en": "",
+   "en": "Hmm... If you say so...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDD03",
@@ -392,10 +392,10 @@
     3336
    ],
    "jp": "あっ　それと{br}さっき　例のサスケって忍者に会ったよ{page}なんか　「免許皆伝の書」とかいう{br}巻物をくれたけど・・・{next}{end}",
-   "en": "",
+   "en": "Oh, and I ran into that ninja Sasuke a while ago.{page}He gave me some scroll called the \"Master Scroll\"...{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDD4B",
@@ -403,10 +403,10 @@
     3337
    ],
    "jp": "なんと!!{wait}{br}そりゃ　お主　すごいことじゃぞ{br}あのサスケに　認められたのじゃから{next}{end}",
-   "en": "",
+   "en": "What!!{wait}{br}Why, that's something amazing. It means Sasuke acknowledged you.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDD7C",
@@ -414,10 +414,10 @@
     3338
    ],
    "jp": "ふうん　そんなもんかねえ・・・{wait}{br}じゃあ　オレも忍者に{br}転職しちゃおっかな{next}{end}",
-   "en": "",
+   "en": "Huh, is that so...{wait}{br}Then maybe I'll change jobs to ninja, too.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDDAC",
@@ -425,10 +425,10 @@
     3339
    ],
    "jp": "そりゃ無理じゃ{br}お主は「妖魔の目」を開眼しただけで{br}正式な修行を積んどらんからのお{next}{end}",
-   "en": "",
+   "en": "You can't. You only opened your \"Demon Eye.\" You never had any proper training.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDDE8",
@@ -436,10 +436,10 @@
     3340
    ],
    "jp": "へえ　そうなの・・まあいいや{br}別に忍者なんかに　なりたくねえもの{br}他の仲間に　忍者に転職してもらおう{page}そういえば　あのサスケって忍者{br}さゆり殿によろしくって言ってたけど{br}「さゆり」って誰なんだろ　美人かな?{next}{end}",
-   "en": "",
+   "en": "Oh, really... Well, whatever. I don't wanna be a ninja anyway.{p}I'll have one of my friends become one.{page}Come to think of it, that ninja Sasuke said to give his regards to Lady Sayuri. Who's \"Sayuri\"?{p}Is she pretty?{next}{end}",
    "max": 129,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDE69",
@@ -447,10 +447,10 @@
     3341
    ],
    "jp": "さゆりはワシの名じゃ{next}{end}",
-   "en": "",
+   "en": "Sayuri is my name.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDE78",
@@ -458,10 +458,10 @@
     3342
    ],
    "jp": "ゲッ!　ばあさんが　さゆり・・・{next}{end}",
-   "en": "",
+   "en": "Ack! Granny is Sayuri...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDE8C",
@@ -469,10 +469,10 @@
     3343
    ],
    "jp": "なんかオレ{br}すっげえ　イヤな気持ちになってきた・・{next}{end}",
-   "en": "",
+   "en": "Suddenly I've got a really bad feeling...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDEAC",
@@ -480,10 +480,10 @@
     3344
    ],
    "jp": "失敬な・・・{page}それにしても　サスケの奴{br}今だに　このワシに　ホレとるようじゃな{page}しかし　ワシは　頼りがいのある{br}年上の男が　好きじゃからのう{page}残念じゃがサスケは{br}ワシより2歳も年下なのじゃ{page}そう・・初めて告白されたのは{br}ワシが二十歳{br}サスケが十八歳のときじゃった・・・{page}なつかしいのお・・・{next}{end}",
-   "en": "",
+   "en": "How rude...{page}Still, that Sasuke. He still seems to be sweet on me.{page}But I like older men I can lean on.{page}Too bad, but Sasuke is two years younger than me.{page}Yes... The first time he confessed, I was twenty, and Sasuke was eighteen...{page}How nostalgic...{next}{end}",
    "max": 182,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDF62",
@@ -491,10 +491,10 @@
     3345
    ],
    "jp": "ばあさんが「さゆり」・・・{page}{end}",
-   "en": "",
+   "en": "Granny is \"Sayuri\"...{page}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDF73",
@@ -502,10 +502,10 @@
     3346
    ],
    "jp": "・・マジで気持ち悪くなってきた{next}{end}",
-   "en": "",
+   "en": "...I'm seriously starting to feel sick.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDF89",
@@ -513,10 +513,10 @@
     3347
    ],
    "jp": "帰って寝るわ{br}さいなら・・・{next}{end}",
-   "en": "",
+   "en": "I'm going home to sleep. Bye-bye...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDD06",

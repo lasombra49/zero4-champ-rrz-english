@@ -271,10 +271,10 @@
     1524
    ],
    "jp": "いらっしゃいませ　ここは宿屋です{br}1泊{num}00ギルになります　泊まりますか?{br}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Welcome. This is the inn. It's {num}00 gil a night. Will you stay?{br}{x:88}Yes{x:128}No{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD413",
@@ -282,10 +282,10 @@
     1525
    ],
    "jp": "おはようございます{br}よく眠れましたか?{next}{end}",
-   "en": "",
+   "en": "Good morning. Did you sleep well?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD42C",
@@ -293,10 +293,10 @@
     1526
    ],
    "jp": "あら　お金が足りないみたいね・・・{next}{end}",
-   "en": "",
+   "en": "Oh, it seems you don't have enough money...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD443",
@@ -304,10 +304,10 @@
     1527
    ],
    "jp": "そう・・それは残念だわ{br}あまり無理をしないようにね・・・{next}{end}",
-   "en": "",
+   "en": "I see... That's too bad. Don't push yourself too hard...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD468",
@@ -315,10 +315,10 @@
     1528
    ],
    "jp": "おう　よく来たな　ここは宿屋だ{br}1泊{num}00ギルだぞ　泊まっていくか?{br}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Hey, welcome! This is the inn. It's {num}00 gil a night. Stayin'?{br}{x:88}Yes{x:128}No{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD4A8",
@@ -326,10 +326,10 @@
     1529
    ],
    "jp": "ありがとう{br}また来てくれよなっ!{next}{end}",
-   "en": "",
+   "en": "Thanks! Come again!{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD4BE",
@@ -337,10 +337,10 @@
     1530
    ],
    "jp": "おっと　金が足りないみたいだぜ・・・{next}{end}",
-   "en": "",
+   "en": "Whoops, looks like you're short on cash...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD4D6",
@@ -348,10 +348,10 @@
     1531
    ],
    "jp": "そいつぁ　残念だな・・・{br}無理すんなよっ!{next}{end}",
-   "en": "",
+   "en": "Too bad... Don't overdo it!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD4F4",
@@ -359,10 +359,10 @@
     1532
    ],
    "jp": "いらっしゃい　ここは地下の宿屋だよ{br}1泊{num}00ギルだけど　泊まっていく?{br}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Hi there, this is the underground inn. It's {num}00 gil a night. Wanna stay?{br}{x:88}Yes{x:128}No{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD537",
@@ -370,10 +370,10 @@
     1533
    ],
    "jp": "ありがとうございました{br}それじゃ　がんばって!!{next}{end}",
-   "en": "",
+   "en": "Thank you very much. Well, good luck!!{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD554",
@@ -381,10 +381,10 @@
     1534
    ],
    "jp": "お金が足りないようだね・・残念!!{next}{end}",
-   "en": "",
+   "en": "Looks like you're short on money... Too bad!!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD56D",
@@ -392,10 +392,10 @@
     1535
    ],
    "jp": "確かに　ここは　寝心地悪いからなあ{br}安全は　保障するんだけどね・・・{next}{end}",
-   "en": "",
+   "en": "Sure, it's not the comfiest place to sleep. It's safe, though, I promise...{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E06",

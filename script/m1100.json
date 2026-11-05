@@ -491,10 +491,10 @@
     1147
    ],
    "jp": "これはいけない!　失神している方が居ますね{br}{num}00ギルかかります　直しますか?{br}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Oh dear! Someone here has fainted. It costs {num}00 gil. Shall I heal them?{br}{x:88}Yes{x:128}No{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD99B",
@@ -502,10 +502,10 @@
     1148
    ],
    "jp": "見たところ全員　健康のようですが・・・{next}{end}",
-   "en": "",
+   "en": "Everyone looks healthy to me...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD9D8",
@@ -513,10 +513,10 @@
     1149
    ],
    "jp": "失神者が残っています{br}あまり無理はされないように・・・{next}{end}",
-   "en": "",
+   "en": "Some are still fainted. Don't push yourselves too hard...{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC07D",
@@ -818,10 +818,10 @@
     1234
    ],
    "jp": "世界をおおっていた　邪悪なる「気」が消えた・・{br}そして気のせいか　世界が少し明るくなった気がする{br}これも伝説の勇者・・あなたのおかげなのか・・?{next}{end}",
-   "en": "",
+   "en": "The evil \"aura\" that covered the world is gone... And maybe it's my imagination, but the world seems a little brighter.{p}Is this thanks to you, the hero of legend...?{next}{end}",
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCBE9",
@@ -829,10 +829,10 @@
     1186
    ],
    "jp": "絶対者の塔に行っていた3人が帰ってきた!!{wait}{br}そして　伝説の勇者が　ここにいる!!{wait}{br}絶対者なぞ　恐るるに足りん　戦おう諸君!!{page}・・なんて　お前に言う必要はないんだけどな{page}とにかく一般の人ヵが{br}「邪気」の正体に気づく前に奴を倒してくれ{br}信用してるぞ!!{next}{end}",
-   "en": "",
+   "en": "The three who went to the Tower of the Absolute are back!!{wait} And the hero of legend is here!!{wait} The Absolute is nothing to fear.{p}Let's fight, everyone!!{page}...Not that I need to tell YOU that.{page}Anyway, defeat him before the common folk realize what the \"miasma\" really is. I'm counting on you!!{next}{end}",
    "max": 175,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCD01",
@@ -840,10 +840,10 @@
     1187
    ],
    "jp": "あ!　絶対者の塔から　帰ってきたんですね{page}で　どうでした?{br}ボクの情報は役に立ちました?{page}立ったなら　ぜひ「光の二将」{wait}{br}やっぱりダメすか・・ダメすね・・・{next}{end}",
-   "en": "",
+   "en": "Oh! You're back from the Tower of the Absolute.{page}So, how'd it go? Was my info any use?{page}If it was, then how about \"the Two Light Generals\"...{wait} Still no, huh... Yeah, figured...{next}{end}",
    "max": 100,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCDB4",
@@ -851,10 +851,10 @@
     1188
    ],
    "jp": "洞窟の中の「邪気」が　どんどん増しておる{br}「魔除け」があっても　長時間はいられないほどだ{page}もし　あの洞窟に行くつもりなら{br}充分　気を付けなさい{next}{end}",
-   "en": "",
+   "en": "The \"miasma\" in the cave keeps getting thicker. Even with an \"amulet,\" you can't stay long.{page}If you mean to go into that cave, be very careful.{next}{end}",
    "max": 96,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCE76",
@@ -862,10 +862,10 @@
     1189
    ],
    "jp": "さすがに町中で「超爆弾」を作るわけには行きません{br}しかも　あなたはもう「超爆弾」を必要としないはず{page}必要になったら　そのときは私が渡しに行きます{br}私が渡しに・・ワタシが・・あ　シャレじゃないんですよ{page}世界で初めて　シャレをいった妖魔なんていう{br}恥ずかしい十字架は{br}背負いたくないですもん・・ねえ{next}{end}",
-   "en": "",
+   "en": "I really can't make a \"Super Bomb\" in the middle of town. Besides, you shouldn't need a \"Super Bomb\" anymore.{page}If you need one, I'll bring it to you myself. Bring it myself... No, that's not a pun.{page}I don't want to bear the shameful cross of being the first demon in the world to make a pun... You know?{next}{end}",
    "max": 187,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCF31",
@@ -874,10 +874,10 @@
     1238
    ],
    "jp": "お前の双肩に{br}世界がかかっていることを忘れるな{page}そして　生きて帰ってきたら{br}ゆっくり酒でも飲もう{next}{end}",
-   "en": "",
+   "en": "Don't forget the world rests on your shoulders.{page}And when you come back alive, let's have a drink together.{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD011",
@@ -885,10 +885,10 @@
     1191
    ],
    "jp": "おお　伝説の勇者{hero}よ!!{br}この世界が滅びるかどうかは　お前の双肩に{br}かかっているのじゃ{page}頼む・・破壊神を倒してくれ!!{page}ワシら三賢者は　もう何の力にもなれん・・{br}しかし　これまでのように　お前を試したりはせん{br}心の底から　応援しておるぞ!!{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}, hero of legend!! Whether this world falls rests on your shoulders.{page}Please... defeat the God of Destruction!!{page}We Three Sages can't help you anymore... But we won't test you like before.{p}We're rooting for you from the bottom of our hearts!!{next}{end}",
    "max": 157,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD136",
@@ -901,10 +901,10 @@
     1242
    ],
    "jp": "ようこそ異世界の人よ{page}しかし　いっこうに時空が安定する気配を見せん・・{page}この状態で　扉にはいるのは{br}命を捨てることに等しい・・・{page}せっかくじゃが　まだ通すわけにはいかんのだ{next}{end}",
-   "en": "",
+   "en": "Welcome, person from the other world.{page}But time and space show no sign of settling down...{page}Going through the gate in this state is as good as throwing your life away...{page}Sorry, but I can't let you through yet.{next}{end}",
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD1A6",
@@ -914,10 +914,10 @@
     1244
    ],
    "jp": "おお　伝説の勇者よ!　よく来てくれた!!{page}破壊神アーリマンは強い!!!{br}想像を絶する強さだ{br}今の君の　レベルでは勝てないかもしれない{page}・・・本来なら　してはいけないことなのだが{br}砂漠の洞窟の鍵を開けておこう{page}あそこには　私はおろか破壊神さえも越える{br}いにしえの妖魔が{page}いや　妖魔と呼んでいいのかさえわからぬ怪物が{br}大量に封印されている{page}あの洞窟を制覇したとき{br}破壊神など恐るるにたりぬ力が　君に宿るだろう{page}もちろん　行かなくても　いっこうにかまわない{br}ただの修行の場と考えてもらいたい{next}{end}",
-   "en": "",
+   "en": "Oh, hero of legend! Thank you for coming!!{page}Ahriman, God of Destruction, is strong!!! Strong beyond imagining. At your level now, you may not win.{page}...It's not something I should do, but I'll unlock the Desert Cave.{page}Sealed in there are hordes of ancient demons, beyond not only me but even the God of Destruction...{page}No, monsters that I'm not sure can even be called demons.{page}When you conquer that cave, you'll have power that makes the God of Destruction nothing to fear.{page}Of course, you don't have to go at all. Think of it as just a place to train.{next}{end}",
    "max": 315,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD8FD",
@@ -925,10 +925,10 @@
     1198
    ],
    "jp": "残念ですがお金が足りません・・・{next}{end}",
-   "en": "",
+   "en": "I'm sorry, but you don't have enough money...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD9B7",
@@ -936,10 +936,10 @@
     1199
    ],
    "jp": "これで全員　健康です{br}どうぞ　お大事に・・・{next}{end}",
-   "en": "",
+   "en": "Now everyone is healthy. Take care...{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

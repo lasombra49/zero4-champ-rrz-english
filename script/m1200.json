@@ -18,10 +18,10 @@
     1201
    ],
    "jp": "・・・・・・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "...............{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDA11",
@@ -32,10 +32,10 @@
     3309
    ],
    "jp": "う{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}ん・・・・・{next}{end}",
-   "en": "",
+   "en": "Uuuuunnh.....{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC14D",
@@ -164,10 +164,10 @@
     1235
    ],
    "jp": "やったな　さすがは伝説の勇者だ!!{page}しかし　さらに強くなりたいなら{br}砂漠の洞窟に行くことをすすめる{page}もしかすると破壊神なみか{br}それ以上の奴が　いるかもしれんぞ!!{next}{end}",
-   "en": "",
+   "en": "You did it. Just what you'd expect from the hero of legend!!{page}But if you want to get even stronger, I recommend going to the Desert Cave.{page}There may be something there as strong as the God of Destruction, or stronger!!{next}{end}",
    "max": 105,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCD65",
@@ -175,10 +175,10 @@
     1236
    ],
    "jp": "レジスタンスは解散するそうです{page}となると　本当はアンシアに{br}帰らなくちゃならないんですけど{br}ローマンさんに弟子入りするのもいいな{next}{end}",
-   "en": "",
+   "en": "They say the resistance is disbanding.{page}So I really ought to go back to Ancia, but becoming Roman's apprentice wouldn't be bad, either.{next}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCE14",
@@ -186,10 +186,10 @@
     1237
    ],
    "jp": "洞窟の中のすべての「邪気」が　突然　消え去った{page}となると　私が調査する必要も特にないのだが{br}まあ「邪気」が発生した原因でも調べるとするか・・{next}{end}",
-   "en": "",
+   "en": "All the \"miasma\" in the cave suddenly vanished.{page}Which means there's no real need for me to research it, but... well, maybe I'll look into what caused it.{next}{end}",
    "max": 98,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCF72",
@@ -197,10 +197,10 @@
     1239
    ],
    "jp": "さあ　約束通り　酒を飲もう・・・乾杯っ!!{page}・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{page}なんだ?　もう酔ったのか{br}オレなんて全然・・あれ?{page}足腰が立たんぞ・・・{br}しかもお前たち何人いるんだ?{page}1・2・3・・9人か?{br}なんで　そんなにいるんだ・・?{next}{end}",
-   "en": "",
+   "en": "Now, as promised, let's drink... Cheers!!{page}.............................{page}What? Drunk already? Me, I'm not even... Huh?{page}My legs won't hold me... And how many of you are there?{page}One, two, three... nine? Why are there so many of you...?{next}{end}",
    "max": 159,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD0AE",
@@ -208,10 +208,10 @@
     1240
    ],
    "jp": "おお　伝説の勇者{hero}よ!!{page}ついに　この世界を救ってくれたのじゃな{br}ありがとう　本当にありがとう{page}しかし・・お前もまさか　世界を救うとは{br}これっぽっちも　思っとらんかったじゃろ・・?{br}まったく　人生　何があるかわからんな{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}, hero of legend!!{page}At last you've saved this world. Thank you, thank you truly.{page}But... you never dreamed for a moment that you'd save the world, did you...? Really, you never know what life has in store.{next}{end}",
    "max": 136,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD2E1",
@@ -219,10 +219,10 @@
     1243
    ],
    "jp": "おお　伝説の勇者よ!　よく来てくれた!!{page}しかし　まだ破壊神の「邪気」が消えていない・・{br}むしろ　増しているようだ{page}人ヵが　この「邪気」に気づかぬうちに{br}一刻も早く　奴を倒してくれ!!{page}そうすれば「時空の扉」も一時安定するはずだ{next}{end}",
-   "en": "",
+   "en": "Oh, hero of legend! Thank you for coming!!{page}But the God of Destruction's \"miasma\" isn't gone yet... If anything, it's growing.{page}Defeat him as soon as you can, before the people notice the \"miasma\"!!{page}Then the \"Gate of Time\" should settle down for a while, too.{next}{end}",
    "max": 151,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C06E7",
