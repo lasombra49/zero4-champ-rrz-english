@@ -7,10 +7,10 @@
     2600
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下1階{endwait}",
-   "en": "",
+   "en": "{x:59}Daisanji Cave B1{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4ECD",
@@ -18,10 +18,10 @@
     2601
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下3階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B3{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4EE9",
@@ -29,10 +29,10 @@
     2602
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下2階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B2{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4F05",
@@ -40,10 +40,10 @@
     2603
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下4階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B4{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4F21",
@@ -51,10 +51,10 @@
     2604
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下5階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B5{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4F3D",
@@ -62,10 +62,10 @@
     2605
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下6階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B6{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4F59",
@@ -73,10 +73,10 @@
     2606
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下7階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B7{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4F75",
@@ -84,10 +84,10 @@
     2607
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下8階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B8{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4F91",
@@ -95,10 +95,10 @@
     2608
    ],
    "jp": "{sp4}　　　　　大惨寺の洞窟　地下9階{endwait}",
-   "en": "",
+   "en": "{x:58}Daisanji Cave B9{endwait}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4FAD",
@@ -106,10 +106,10 @@
     2609
    ],
    "jp": "　　　　　大惨寺の洞窟　地下10階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B10{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4FC8",
@@ -117,10 +117,10 @@
     2610
    ],
    "jp": "　　　　　大惨寺の洞窟　地下11階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B11{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4FE3",
@@ -128,10 +128,10 @@
     2611
    ],
    "jp": "　　　　　大惨寺の洞窟　地下12階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B12{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4FFE",
@@ -139,10 +139,10 @@
     2612
    ],
    "jp": "　　　　　大惨寺の洞窟　地下13階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B13{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5019",
@@ -150,10 +150,10 @@
     2613
    ],
    "jp": "　　　　　大惨寺の洞窟　地下14階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B14{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5034",
@@ -161,10 +161,10 @@
     2614
    ],
    "jp": "　　　　　大惨寺の洞窟　地下15階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B15{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C504F",
@@ -172,10 +172,10 @@
     2615
    ],
    "jp": "　　　　　大惨寺の洞窟　地下16階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B16{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C506A",
@@ -183,10 +183,10 @@
     2616
    ],
    "jp": "　　　　　大惨寺の洞窟　地下17階{endwait}",
-   "en": "",
+   "en": "{x:56}Daisanji Cave B17{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5085",
@@ -194,10 +194,10 @@
     2617
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下3階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B3{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C50A0",
@@ -205,10 +205,10 @@
     2618
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下7階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B7{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C50BB",
@@ -216,10 +216,10 @@
     2619
    ],
    "jp": "　　　　　　　謎の洞窟　地下3階{endwait}",
-   "en": "",
+   "en": "{x:57}Mystery Cave B3{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C50D3",
@@ -227,10 +227,10 @@
     2620
    ],
    "jp": "{sp4}　　　　ノーザン山の洞窟　地下1階{endwait}",
-   "en": "",
+   "en": "{x:42}Mt. Northern Cave B1{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C50EE",
@@ -238,10 +238,10 @@
     2621
    ],
    "jp": "{sp4}　　　　ノーザン山の洞窟　地下2階{endwait}",
-   "en": "",
+   "en": "{x:41}Mt. Northern Cave B2{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5109",
@@ -249,10 +249,10 @@
     2622
    ],
    "jp": "{sp4}　　　　ノーザン山の洞窟　地下3階{endwait}",
-   "en": "",
+   "en": "{x:41}Mt. Northern Cave B3{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5124",
@@ -260,10 +260,10 @@
     2623
    ],
    "jp": "　　　　　イーストウッドの洞窟　地下1階{endwait}",
-   "en": "",
+   "en": "{x:60}Eastwood Cave B1{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C513F",
@@ -271,10 +271,10 @@
     2624
    ],
    "jp": "　　　　　イーストウッドの洞窟　地下2階{endwait}",
-   "en": "",
+   "en": "{x:60}Eastwood Cave B2{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C515A",
@@ -282,10 +282,10 @@
     2625
    ],
    "jp": "　　　　　イーストウッドの洞窟　地下3階{endwait}",
-   "en": "",
+   "en": "{x:60}Eastwood Cave B3{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5175",
@@ -293,10 +293,10 @@
     2626
    ],
    "jp": "　　　　　　　謎の洞窟　地下1階{endwait}",
-   "en": "",
+   "en": "{x:58}Mystery Cave B1{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C518D",
@@ -304,10 +304,10 @@
     2627
    ],
    "jp": "　　　　　　　謎の洞窟　地下2階{endwait}",
-   "en": "",
+   "en": "{x:57}Mystery Cave B2{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C51A5",
@@ -315,10 +315,10 @@
     2628
    ],
    "jp": "　　　　　　　謎の洞窟　地下4階{endwait}",
-   "en": "",
+   "en": "{x:57}Mystery Cave B4{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C51BD",
@@ -326,10 +326,10 @@
     2629
    ],
    "jp": "{sp4}　　　　　　絶壁の洞窟　地下1階{endwait}",
-   "en": "",
+   "en": "{x:71}Cliff Cave B1{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C51D8",
@@ -338,10 +338,10 @@
     2631
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下2階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B2{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C51F3",
@@ -349,10 +349,10 @@
     2632
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下6階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B6{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C520E",
@@ -360,10 +360,10 @@
     2633
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下4階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B4{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5229",
@@ -371,10 +371,10 @@
     2634
    ],
    "jp": "{sp4}　　　　　　砂漠の洞窟　地下5階{endwait}",
-   "en": "",
+   "en": "{x:64}Desert Cave B5{endwait}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5244",
@@ -382,10 +382,10 @@
     2635
    ],
    "jp": "{sp4}　　　　　　　　僧院遺跡　1階{endwait}",
-   "en": "",
+   "en": "{x:53}Monastery Ruins 1F{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C525C",
@@ -393,10 +393,10 @@
     2636
    ],
    "jp": "{sp4}　　　　　　　　僧院遺跡　2階{endwait}",
-   "en": "",
+   "en": "{x:52}Monastery Ruins 2F{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5274",
@@ -404,10 +404,10 @@
     2637
    ],
    "jp": "{sp4}　　　　　　　　僧院遺跡　3階{endwait}",
-   "en": "",
+   "en": "{x:52}Monastery Ruins 3F{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C528C",
@@ -415,10 +415,10 @@
     2638
    ],
    "jp": "{sp4}　　　　　　　　僧院遺跡　4階{endwait}",
-   "en": "",
+   "en": "{x:52}Monastery Ruins 4F{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C52A4",

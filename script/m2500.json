@@ -712,10 +712,10 @@
     2566
    ],
    "jp": "{sp4}　　　　　　　　　　フィールド{endwait}",
-   "en": "",
+   "en": "{x:92}Field{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C04",
@@ -723,10 +723,10 @@
     2567
    ],
    "jp": "{sp4}{sp6}　　　　　　　ファーミアの町{endwait}",
-   "en": "",
+   "en": "{x:54}Town of Farmia{endwait}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C19",
@@ -734,10 +734,10 @@
     2568
    ],
    "jp": "{sp4}{sp6}　　　　　　　レリジオンの町{endwait}",
-   "en": "",
+   "en": "{x:54}Town of Religion{endwait}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C2E",
@@ -745,10 +745,10 @@
     2569
    ],
    "jp": "{sp6}　　　　　　　　　アンシアの町{endwait}",
-   "en": "",
+   "en": "{x:66}Town of Ancia{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C42",
@@ -756,10 +756,10 @@
     2570
    ],
    "jp": "{sp6}　　　　　　　　　ユニバスの町{endwait}",
-   "en": "",
+   "en": "{x:63}Town of Unibus{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C56",
@@ -767,10 +767,10 @@
     2571
    ],
    "jp": "{sp4}{sp6}　　　　　　　　農夫の家{endwait}",
-   "en": "",
+   "en": "{x:54}Farmer's House{endwait}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C6B",
@@ -778,10 +778,10 @@
     2572
    ],
    "jp": "{sp4}{sp6}　　　　　　　　農夫の家{endwait}",
-   "en": "",
+   "en": "{x:54}Farmer's House{endwait}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C80",
@@ -789,10 +789,10 @@
     2573
    ],
    "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
-   "en": "",
+   "en": "{x:86}Temple{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4C93",
@@ -800,10 +800,10 @@
     2574
    ],
    "jp": "{sp6}　　　　　　　　　　道具屋{endwait}",
-   "en": "",
+   "en": "{x:78}Item Shop{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4CA7",
@@ -811,10 +811,10 @@
     2575
    ],
    "jp": "{sp4}　　　　　　　　　　　宿屋{endwait}",
-   "en": "",
+   "en": "{x:96}Inn{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4CBA",
@@ -822,10 +822,10 @@
     2576
    ],
    "jp": "{sp4}　　　　　　　　　　　倉庫{endwait}",
-   "en": "",
+   "en": "{x:74}Storehouse{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4CCD",
@@ -833,10 +833,10 @@
     2577
    ],
    "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
-   "en": "",
+   "en": "{x:86}Temple{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4CE0",
@@ -844,10 +844,10 @@
     2578
    ],
    "jp": "{sp6}　　　　　　　　　　大寺院{endwait}",
-   "en": "",
+   "en": "{x:68}Great Temple{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4CF4",
@@ -855,10 +855,10 @@
     2579
    ],
    "jp": "{sp6}　　　　　　　　　　道具屋{endwait}",
-   "en": "",
+   "en": "{x:78}Item Shop{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D08",
@@ -866,10 +866,10 @@
     2580
    ],
    "jp": "{sp4}　　　　　　　　　　　宿屋{endwait}",
-   "en": "",
+   "en": "{x:96}Inn{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D1B",
@@ -877,10 +877,10 @@
     2581
    ],
    "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
-   "en": "",
+   "en": "{x:86}Temple{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D2E",
@@ -888,10 +888,10 @@
     2582
    ],
    "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
-   "en": "",
+   "en": "{x:86}Temple{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D41",
@@ -899,10 +899,10 @@
     2583
    ],
    "jp": "{sp4}　　　　　　　　　修行者の家{endwait}",
-   "en": "",
+   "en": "{x:62}Ascetic's House{endwait}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D57",
@@ -910,10 +910,10 @@
     2584
    ],
    "jp": "{sp4}　　　　　　　　　修行者の家{endwait}",
-   "en": "",
+   "en": "{x:62}Ascetic's House{endwait}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D6D",
@@ -921,10 +921,10 @@
     2585
    ],
    "jp": "{sp4}{sp6}　　　　　　　　長老の家{endwait}",
-   "en": "",
+   "en": "{x:60}Elder's House{endwait}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D82",
@@ -932,10 +932,10 @@
     2586
    ],
    "jp": "{sp4}　　　　　　　宿屋　兼　道具屋{endwait}",
-   "en": "",
+   "en": "{x:62}Inn & Item Shop{endwait}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4D9B",
@@ -943,10 +943,10 @@
     2587
    ],
    "jp": "　　　　　　　　　　妖術学校{endwait}",
-   "en": "",
+   "en": "{x:56}School of Sorcery{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4DAF",
@@ -954,10 +954,10 @@
     2588
    ],
    "jp": "{sp4}　　　　　　　　　　　　?{endwait}",
-   "en": "",
+   "en": "{x:101}?{endwait}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4DC0",
@@ -965,10 +965,10 @@
     2589
    ],
    "jp": "{sp4}　　　　　　　　　妖術師の家{endwait}",
-   "en": "",
+   "en": "{x:58}Sorcerer's House{endwait}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4DD6",
@@ -976,10 +976,10 @@
     2590
    ],
    "jp": "{sp4}　　　　　　　　　妖術師の家{endwait}",
-   "en": "",
+   "en": "{x:58}Sorcerer's House{endwait}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4DEC",
@@ -987,10 +987,10 @@
     2591
    ],
    "jp": "{sp4}　　　　　　　　　　　寺院{endwait}",
-   "en": "",
+   "en": "{x:86}Temple{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4DFF",
@@ -998,10 +998,10 @@
     2592
    ],
    "jp": "{sp6}　　　　　　　　　　道具屋{endwait}",
-   "en": "",
+   "en": "{x:78}Item Shop{endwait}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E13",
@@ -1009,10 +1009,10 @@
     2593
    ],
    "jp": "{sp4}　　　　　　　　　　　宿屋{endwait}",
-   "en": "",
+   "en": "{x:96}Inn{endwait}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E26",
@@ -1020,10 +1020,10 @@
     2594
    ],
    "jp": "{sp4}{sp6}　　　　　　　北の賢者のほこら{endwait}",
-   "en": "",
+   "en": "{x:50}North Sage's Shrine{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E3E",
@@ -1031,10 +1031,10 @@
     2595
    ],
    "jp": "{sp4}{sp6}　　　　　　　西の賢者のほこら{endwait}",
-   "en": "",
+   "en": "{x:54}West Sage's Shrine{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E56",
@@ -1042,10 +1042,10 @@
     2596
    ],
    "jp": "{sp4}{sp6}　　　　　　　南の賢者のほこら{endwait}",
-   "en": "",
+   "en": "{x:51}South Sage's Shrine{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E6E",
@@ -1053,10 +1053,10 @@
     2597
    ],
    "jp": "{sp6}　　　　　　　　秘石商のほこら{endwait}",
-   "en": "",
+   "en": "{x:52}Gem Dealer's Shrine{endwait}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E84",
@@ -1064,10 +1064,10 @@
     2598
    ],
    "jp": "{sp4}　　　　　　　　　時空のほこら{endwait}",
-   "en": "",
+   "en": "{x:66}Shrine of Time{endwait}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4E99",
@@ -1075,10 +1075,10 @@
     2599
    ],
    "jp": "　　　　　　　大惨寺の洞窟　1階{endwait}",
-   "en": "",
+   "en": "{x:59}Daisanji Cave 1F{endwait}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
