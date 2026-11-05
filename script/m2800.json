@@ -997,10 +997,10 @@
     2891
    ],
    "jp": "あの　すみません{next}{end}",
-   "en": "",
+   "en": "Um, excuse me.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E44B3",
@@ -1008,10 +1008,10 @@
     2892
    ],
    "jp": "両替なら　自動販売機を使って・・・{next}{end}",
-   "en": "",
+   "en": "If you need change, the machine{br}over there...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E44D0",
@@ -1019,10 +1019,10 @@
     2893
    ],
    "jp": "うおっ{br}すっげー美人!!{next}{end}",
-   "en": "",
+   "en": "Whoa!{br}What a babe!!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E44E3",
@@ -1030,10 +1030,10 @@
     2894
    ],
    "jp": "両替じゃなくって・・・{next}{end}",
-   "en": "",
+   "en": "I don't need change...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E44F4",
@@ -1041,10 +1041,10 @@
     2895
    ],
    "jp": "りょっ　りょーがえじゃないとすると{br}なっ　なんでございましょー{next}{end}",
-   "en": "",
+   "en": "N-n-not change? Then wh-what{br}can I do for you, ma'am?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4518",
@@ -1052,10 +1052,10 @@
     2896
    ],
    "jp": "あの・・・{next}{end}",
-   "en": "",
+   "en": "Um...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4521",
@@ -1063,10 +1063,10 @@
     2897
    ],
    "jp": "あっ　クレーンゲームの{br}ぬいぐるみですねっ!{br}お好きなのを　差し上げますっ!{next}{end}",
-   "en": "",
+   "en": "Oh, a plush toy from the{br}crane game, right?!{br}Take any one you like!{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4550",
@@ -1074,10 +1074,10 @@
     2898
    ],
    "jp": "違うんです・・・{page}これ{next}{end}",
-   "en": "",
+   "en": "No, that's not it...{page}Here.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4561",
@@ -1085,10 +1085,10 @@
     2899
    ],
    "jp": "あっ　ちょっと待って・・・{next}{end}",
-   "en": "",
+   "en": "Oh, hey, wait...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

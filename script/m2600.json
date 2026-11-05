@@ -899,10 +899,10 @@
     2683
    ],
    "jp": "おっ　「練馬オート」か{br}チューニングショップみたいだな{br}ちょっと　行ってみよう{next}{end}",
-   "en": "",
+   "en": "Oh, \"Nerima Auto.\"{br}Looks like a tuning shop.{br}Let's check it out.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3CAE",
@@ -910,10 +910,10 @@
     2684
    ],
    "jp": "こんちは{next}{end}",
-   "en": "",
+   "en": "Hi there.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3CB6",
@@ -921,10 +921,10 @@
     2685
    ],
    "jp": "なんじゃ　何か用か{next}{end}",
-   "en": "",
+   "en": "What? Whaddaya want?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3CC5",
@@ -932,10 +932,10 @@
     2686
    ],
    "jp": "あのさ　ここチューニングショップでしょ{br}ゼロヨンのチューンできる?{next}{end}",
-   "en": "",
+   "en": "Say, this is a tuning shop, right?{br}Can you tune for Zero-Yon?{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3CEB",
@@ -943,10 +943,10 @@
     2687
    ],
    "jp": "できるかじゃと?{br}貴様　人をバカにしとるのか!{next}{end}",
-   "en": "",
+   "en": "CAN I?! You making fun{br}of me, boy?!{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3D0A",
@@ -954,10 +954,10 @@
     2688
    ],
    "jp": "いや　別にバカにしてる訳じゃ・・・{page}ただ　オレがやってもらいたいのは{br}ウエットコースっていう{br}ちょっと特殊な奴だから・・・{next}{end}",
-   "en": "",
+   "en": "N-no, I'm not making fun of you...{page}It's just that I need a tune for{br}something called a wet course.{br}It's kind of a special thing...{next}{end}",
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3D53",
@@ -965,10 +965,10 @@
     2689
    ],
    "jp": "なに!　ウエットコースだあ{next}{end}",
-   "en": "",
+   "en": "What! A wet course?!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3D64",
@@ -976,10 +976,10 @@
     2690
    ],
    "jp": "やっぱり　知らねえんだな{next}{end}",
-   "en": "",
+   "en": "See, I knew you'd never heard of it.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3D75",
@@ -987,10 +987,10 @@
     2691
    ],
    "jp": "いいかい　ウエットコースってのはね{br}ぬれた路面でやるゼロヨンで{br}グリップ力が低いため{next}{end}",
-   "en": "",
+   "en": "Okay, so a wet course is{br}Zero-Yon on a wet road,{br}and since there's less grip...{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3DA9",
@@ -998,10 +998,10 @@
     2692
    ],
    "jp": "そんなことは　わかっとる!!{next}{end}",
-   "en": "",
+   "en": "I KNOW that!!{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3DBB",
@@ -1009,10 +1009,10 @@
     2693
    ],
    "jp": "そんなに　いちいちどなんなくても・・・{next}{end}",
-   "en": "",
+   "en": "You don't have to yell{br}every single time...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3DD2",
@@ -1020,10 +1020,10 @@
     2694
    ],
    "jp": "声がでかいのは生まれつきじゃ!{next}{end}",
-   "en": "",
+   "en": "I was born loud!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3DE7",
@@ -1031,10 +1031,10 @@
     2695
    ],
    "jp": "でもまあ　知ってるのなら話は早い{br}オレの車　チューンしてくれよ{next}{end}",
-   "en": "",
+   "en": "Well, if you know, that makes it{br}easy. Tune my car for me.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3E0F",
@@ -1042,10 +1042,10 @@
     2696
    ],
    "jp": "いやじゃ{next}{end}",
-   "en": "",
+   "en": "No.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3E17",
@@ -1053,10 +1053,10 @@
     2697
    ],
    "jp": "え?{next}{end}",
-   "en": "",
+   "en": "Huh?{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3E1D",
@@ -1064,10 +1064,10 @@
     2698
    ],
    "jp": "いやじゃと　言ったんじゃ{br}お前のような奴の車は{br}チューンしてやらん!{next}{end}",
-   "en": "",
+   "en": "I said no. I won't tune{br}a car for the likes of you!{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3E49",
@@ -1075,10 +1075,10 @@
     2699
    ],
    "jp": "じじい　人が下手に出てりゃ{br}調子に乗りやがって!{next}{end}",
-   "en": "",
+   "en": "Look, old man, I'm being nice{br}here, so don't push it!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

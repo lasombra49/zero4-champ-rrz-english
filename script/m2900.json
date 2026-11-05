@@ -7,10 +7,10 @@
     2900
    ],
    "jp": "あーあ　行っちゃった・・・{br}オレにも春が来たとおもったのになあ{br}うまい話は　無いもんだ・・・{page}まったく・・・{br}ゴミ箱くらい　自分で探せよ{br}こんな紙クズ・・・{next}{end}",
-   "en": "",
+   "en": "Aw, she left... I thought spring{br}had finally come for me, too.{br}Things never work out...{page}Geez...{br}She could find a trash can{br}herself. Dumping her litter...{next}{end}",
    "max": 97,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E45D4",
@@ -18,10 +18,10 @@
     2901
    ],
    "jp": "紙クズ?{br}・・・・・・・・・・{page}03ー3704・・・・{page}こ　これ{br}電話番号じゃあ・・・{next}{end}",
-   "en": "",
+   "en": "Litter?{br}..........{page}03-3704....{page}Th-this is...{br}a phone number...{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E460C",
@@ -29,10 +29,10 @@
     2902
    ],
    "jp": "うっひょ{dashL}{dashR}っ!!!{br}春だ　　春が来た{br}オレにも春が来たぞ!!{page}チャンプ　ありがとうっ!{br}あなたの教えは　正しかった!!{next}{end}",
-   "en": "",
+   "en": "Wahooo!!!{br}It's spring! Spring has come!{br}Spring has come for me, too!!{page}Thank you, Champ!{br}You were right all along!!{next}{end}",
    "max": 75,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4657",
@@ -40,10 +40,10 @@
     2903
    ],
    "jp": "よお　お疲れさん{page}ん?　どうした{br}目が　ハートになってるぞ{next}{end}",
-   "en": "",
+   "en": "Hey, good work today.{page}Huh? What's with you?{br}Your eyes are all hearts.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E467C",
@@ -51,10 +51,10 @@
     2904
    ],
    "jp": "店長　オレは幸せ者です{br}こんないいゲーセンでバイトできて{next}{end}",
-   "en": "",
+   "en": "Boss, I'm a lucky man,{br}to work at an arcade this great.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E46A1",
@@ -62,10 +62,10 @@
     2905
    ],
    "jp": "そうか{br}そりゃ　良かった{next}{end}",
-   "en": "",
+   "en": "Is that so?{br}Well, good.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E46B3",
@@ -73,10 +73,10 @@
     2906
    ],
    "jp": "じゃ　オレ　今日は失礼します{next}{end}",
-   "en": "",
+   "en": "I'll be heading out now.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E46C9",
@@ -84,10 +84,10 @@
     2907
    ],
    "jp": "おい　今日のバイト代　{num}00円{br}いらないのかい?{next}{end}",
-   "en": "",
+   "en": "Hey, don't you want{br}today's {num}00 yen?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E46EB",
@@ -95,10 +95,10 @@
     2908
    ],
    "jp": "それは　もらっときます{br}それじゃっ!!{next}{end}",
-   "en": "",
+   "en": "Oh, I'll take that.{br}See ya!!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4703",
@@ -106,10 +106,10 @@
     2909
    ],
    "jp": "電話　電話っと{page}それにしてもあの人　美人だったよなあ{br}電話番号を書いて渡すってことは・・・{next}{end}",
-   "en": "",
+   "en": "Phone, phone...{page}She sure was gorgeous. If she{br}wrote down her number for me,{br}that means...{next}{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4743",
@@ -117,10 +117,10 @@
     2910
    ],
    "jp": "私　あなたを一目見たときから{br}好きになってしまったの{next}{end}",
-   "en": "",
+   "en": "\"I fell in love with you{br}the moment I saw you.\"{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4767",
@@ -128,10 +128,10 @@
     2911
    ],
    "jp": "なーんて{br}言われちゃったりなんかして{next}{end}",
-   "en": "",
+   "en": "Maybe she'll say{br}something like that.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E48D4",
@@ -150,10 +150,10 @@
     2913
    ],
    "jp": "それから{next}{end}",
-   "en": "",
+   "en": "And then...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4787",
@@ -161,10 +161,10 @@
     2914
    ],
    "jp": "私　こんなに人を好きになったのは{br}初めてよ{next}{end}",
-   "en": "",
+   "en": "\"I've never fallen for anyone{br}like this before.\"{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E47A5",
@@ -172,10 +172,10 @@
     2915
    ],
    "jp": "なんてことも　言われちゃったりなんか{br}しちゃったりして{next}{end}",
-   "en": "",
+   "en": "Maybe she'll even say{br}something like that.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E47C6",

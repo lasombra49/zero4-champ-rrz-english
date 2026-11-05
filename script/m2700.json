@@ -7,10 +7,10 @@
     2700
    ],
    "jp": "いって{dashL}{dashR}っ!!{br}何しやがんだ　くそじじい!!!{next}{end}",
-   "en": "",
+   "en": "OWWW!!{br}What was that for, you old coot?!!!{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3E8B",
@@ -18,10 +18,10 @@
     2701
    ],
    "jp": "ワシは　貴様のような{br}口のきき方も知らんガキは{br}大っきらいなんじゃ!!{page}はよ　帰れ!{br}そして二度と来るな!!{next}{end}",
-   "en": "",
+   "en": "I can't stand mouthy brats who{br}don't know how to talk to their{br}elders!!{page}Now get out!{br}And don't come back!!{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3ED3",
@@ -29,10 +29,10 @@
     2702
    ],
    "jp": "誰が来るかよ{br}このガンコじじい!{next}{end}",
-   "en": "",
+   "en": "Who'd wanna come back,{br}you stubborn old geezer!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3EEA",
@@ -40,10 +40,10 @@
     2703
    ],
    "jp": "くそう　いってーなあ・・・{br}あのじじいの手{br}鉄で　できてんじゃねえか?{page}まったく　ムカつくぜ・・・{next}{end}",
-   "en": "",
+   "en": "Ow, dammit, that hurts...{br}That old man's hands must be{br}made of iron...{page}He really bugs me...{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3F24",
@@ -51,10 +51,10 @@
     2704
    ],
    "jp": "うーん　やっぱりここしかねえなあ・・・{page}でも　あのじじい{br}相当のガンコもんみたいだしなあ・・・{page}もう一度行ったって{br}どうせ取り合ってくれないかも・・・{next}{end}",
-   "en": "",
+   "en": "Hmm... His place really is the only{br}one around...{page}But that old man looks like{br}one stubborn geezer...{page}Even if I went back, he'd probably{br}just throw me out again...{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3F7E",
@@ -62,10 +62,10 @@
     2705
    ],
    "jp": "・・・・・・・・・・{br}まてよ・・・{page}あの　じじい{br}なんでオレのこと{br}気に入らなかったんだろう・・・{page}オレ　何ひとつ{br}あのじじいに嫌われるようなこと{br}してねえよなあ・・・{page}・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{br}Wait a sec...{page}Why didn't that old man{br}like me...?{page}I didn't do a single thing{br}to make him hate me...{page}..........{next}{end}",
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3FED",
@@ -73,10 +73,10 @@
     2706
    ],
    "jp": "わかった!{br}あのじじい{br}オレのこと　試してやがるんだ!{page}一回　断られたからって{br}あきらめる様な奴には{br}チューンしない主義なんだ　きっと{next}{end}",
-   "en": "",
+   "en": "I got it! The old man was{br}testing me!{page}I bet it's a rule of his: he doesn't{br}tune for anybody who gives up after{br}getting turned down once.{next}{end}",
    "max": 84,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4041",
@@ -84,10 +84,10 @@
     2707
    ],
    "jp": "ということは{br}今日　もう一度行けば・・・{next}{end}",
-   "en": "",
+   "en": "Which means if I go back today...{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E405F",
@@ -95,10 +95,10 @@
     2708
    ],
    "jp": "うむ　近頃めずらしい若者じゃ{br}この間の無礼を許してくれい{br}もちろんチューンはさせてもらうぞ　タダで{next}{end}",
-   "en": "",
+   "en": "\"Hmm, you're a rare young man these{br}days. Forgive my rudeness. Of course{br}I'll tune your car. For free.\"{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E409E",
@@ -106,10 +106,10 @@
     2709
    ],
    "jp": "なんてことに{br}なっちゃうんだろうなあ　きっと{br}ウヒヒ{next}{end}",
-   "en": "",
+   "en": "That's how it'll go, I bet.{br}Heh heh heh.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E40BE",
@@ -117,10 +117,10 @@
     2710
    ],
    "jp": "よし　そうと決まれば　善は急げだ!{br}さっそく行こう{next}{end}",
-   "en": "",
+   "en": "Okay, no time like the present!{br}Let's go!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E40E0",
@@ -128,10 +128,10 @@
     2711
    ],
    "jp": "くっそう!!{br}いってえなあ!!!{page}何なんだよ　あのじじい!{br}取り付く島も　ありゃしねえ!{page}やめだ　やめだ{br}あんなとこ　こっちから願い下げだ{br}もう2度と行ってやるもんか!{next}{end}",
-   "en": "",
+   "en": "Dammit!!{br}That HURT!!!{page}What's his problem?!{br}He won't even listen!{page}Forget it, forget it! I don't want{br}his lousy shop! I'm never going{br}back there again!{next}{end}",
    "max": 102,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4146",
@@ -139,10 +139,10 @@
     2712
    ],
    "jp": "あんなムカつく　じじいの店なんて{br}絶対行かねえ!{next}{end}",
-   "en": "",
+   "en": "I'm never going to that old{br}crank's shop again!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4167",
@@ -150,10 +150,10 @@
     2713
    ],
    "jp": "なんとかチューンしなきゃ{br}いけないよなあ・・・{next}{end}",
-   "en": "",
+   "en": "But I've gotta get tuned{br}somehow...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4183",
@@ -161,10 +161,10 @@
     2714
    ],
    "jp": "あんな　じじいのいる店{br}行きたくねえけど・・・{br}他に無いよなあ　ショップ・・・{page}うーん　どうしよう・・・{br}あのじじいに頭下げるのなんて{br}絶対イヤだし・・・{next}{end}",
-   "en": "",
+   "en": "I don't wanna go to that old man's{br}shop, but... there's no other shop{br}around...{page}Hmm, what do I do...{br}There's no way I'm bowing{br}to that old geezer...{next}{end}",
    "max": 94,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E41E1",
@@ -172,10 +172,10 @@
     2715
    ],
    "jp": "しょうが無い{br}もう一度だけ　行ってみるか{next}{end}",
-   "en": "",
+   "en": "Oh, well.{br}I'll give it one more shot.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E41FE",
@@ -183,10 +183,10 @@
     2716
    ],
    "jp": "でも　もし今度{br}あのじじいに　ゲンコツされそうになったら{br}クロスカウンターを　おみまいしてやるぜ!{next}{end}",
-   "en": "",
+   "en": "But if he tries to bop me again,{br}I'll hit him with a cross counter!{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4237",
@@ -194,10 +194,10 @@
     2717
    ],
    "jp": "あ　あの・・・{next}{end}",
-   "en": "",
+   "en": "Uh, um...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4242",
@@ -205,10 +205,10 @@
     2718
    ],
    "jp": "お前か・・・{br}どの車を　チューンしたいのじゃ?{next}{end}",
-   "en": "",
+   "en": "Oh, it's you...{br}Which car you want tuned?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4260",
@@ -216,10 +216,10 @@
     2719
    ],
    "jp": "えっ?{next}{end}",
-   "en": "",
+   "en": "Huh?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4267",
@@ -227,10 +227,10 @@
     2720
    ],
    "jp": "チューンしてやるから{br}車を持って来い{next}{end}",
-   "en": "",
+   "en": "I'll tune it,{br}so bring your car in.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4281",
@@ -238,10 +238,10 @@
     2721
    ],
    "jp": "あ　はいはい{next}{end}",
-   "en": "",
+   "en": "Oh, sure, sure.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E428B",
@@ -249,10 +249,10 @@
     2722
    ],
    "jp": "いったい　どういう風の吹き回しだ?{next}{end}",
-   "en": "",
+   "en": "What's gotten into him all of a sudden?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E42A3",
@@ -260,10 +260,10 @@
     2723
    ],
    "jp": "ははーん　わかったぞ{br}このじいさん　どっからか　このオレが{br}ゼロヨンの元チャンプだって聞いたな{page}だから　オレのチューンをすれば{br}店の宣伝にもなるし{br}金も儲かるという一石二鳥って訳だ{next}{end}",
-   "en": "",
+   "en": "Ah-ha, I get it. The old man heard{br}somewhere that I'm the ex-Champ{br}of Zero-Yon.{page}So if he tunes my car, it's free{br}advertising for his shop, and he{br}makes money. Two birds, one stone.{next}{end}",
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4312",
@@ -271,10 +271,10 @@
     2724
    ],
    "jp": "そうか　そういう事か{br}だったら話は早い{next}{end}",
-   "en": "",
+   "en": "So that's how it is.{br}That makes it easy.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E432D",
@@ -282,10 +282,10 @@
     2725
    ],
    "jp": "じゃあ　じいさん{br}これから　よろしく頼むよ{br}くれぐれも　ていねいに扱ってくれ{next}{end}",
-   "en": "",
+   "en": "Okay, gramps.{br}Take good care of me from{br}now on. Handle with care.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E435B",
@@ -293,10 +293,10 @@
     2726
    ],
    "jp": "ぐえっ!!{next}{end}",
-   "en": "",
+   "en": "GACK!!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4364",
@@ -304,10 +304,10 @@
     2727
    ],
    "jp": "バカモン!　偉そうにするな!!{br}わしゃ　お前のようなクソガキは{br}大っきらいなんじゃ!!!{page}いいか　今度ナマイキな態度をとったら{br}出入り禁止にするからな{br}キモに命じとけ!!{next}{end}",
-   "en": "",
+   "en": "Blockhead! Don't get cocky!!{br}I can't stand snot-nosed brats{br}like you!!!{page}Listen. Mouth off to me again,{br}and you're banned from this shop.{br}Get that through your skull!!{next}{end}",
    "max": 106,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E43CE",
@@ -315,10 +315,10 @@
     2728
    ],
    "jp": "くっそう　油断したぜ{br}それにしても　何なんだ　このじじい{br}いってえなあ{next}{end}",
-   "en": "",
+   "en": "Dammit, I let my guard down.{br}What's with this old man?{br}That hurt...{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E43FA",
@@ -326,10 +326,10 @@
     2729
    ],
    "jp": "今日は何の用じゃ?{next}{end}",
-   "en": "",
+   "en": "What brings you here today?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E440B",
@@ -337,10 +337,10 @@
     2730
    ],
    "jp": "帰るのか?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Leaving?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4429",
@@ -348,10 +348,10 @@
     2731
    ],
    "jp": "じゃあ　また来るよ{next}{end}",
-   "en": "",
+   "en": "See you later.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4437",
@@ -359,10 +359,10 @@
     2732
    ],
    "jp": "他にやりたい{br}チューンは　あるか?{next}{end}",
-   "en": "",
+   "en": "Anything else you{br}want tuned?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E444E",
@@ -370,10 +370,10 @@
     2733
    ],
    "jp": "金がたりんぞ{next}{end}",
-   "en": "",
+   "en": "You're short on cash.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4459",
@@ -381,10 +381,10 @@
     2734
    ],
    "jp": "このパーツを買うか?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "You gonna buy this part?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E447C",
@@ -392,10 +392,10 @@
     2735
    ],
    "jp": "このパーツはそれ以上買えんぞ{next}{end}",
-   "en": "",
+   "en": "You can't buy any more of this part.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E4491",
@@ -403,10 +403,10 @@
     2736
    ],
    "jp": "他に欲しい{br}パーツは　あるか?{next}{end}",
-   "en": "",
+   "en": "Any other parts you want?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF770",

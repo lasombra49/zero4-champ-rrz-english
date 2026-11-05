@@ -436,10 +436,10 @@
     4439
    ],
    "jp": "速い奴はいたのか?{next}{end}",
-   "en": "",
+   "en": "Was anybody fast?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3B24",
@@ -447,10 +447,10 @@
     4440
    ],
    "jp": "今日　予選に来た奴の{br}ほとんどが　お前より速かったよ{next}{end}",
-   "en": "",
+   "en": "Most of the guys who showed up{br}today were faster than you.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3B4B",
@@ -458,10 +458,10 @@
     4441
    ],
    "jp": "なんだって?{next}{end}",
-   "en": "",
+   "en": "What?!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3B55",
@@ -469,10 +469,10 @@
     4442
    ],
    "jp": "それが　おかしいんだよ{br}今までウエットコースに{br}練習に来たこと無い奴ばかりなのに{next}{end}",
-   "en": "",
+   "en": "That's the weird part. None of them{br}ever came to practice on the{br}wet course before.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3B89",
@@ -480,10 +480,10 @@
     4443
    ],
    "jp": "いきなり走って　いいタイムが出せる程{br}やさしいコースじゃないんだけどなあ・・・{next}{end}",
-   "en": "",
+   "en": "It's not an easy enough course to{br}just show up and post good times...{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3BB8",
@@ -491,10 +491,10 @@
     4444
    ],
    "jp": "あいつらか・・・{next}{end}",
-   "en": "",
+   "en": "It's those guys...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3BC4",
@@ -502,10 +502,10 @@
     4445
    ],
    "jp": "まあとにかく{br}ウエットコースも始まったことだし{br}お前もがんばれよ{next}{end}",
-   "en": "",
+   "en": "Anyway, the wet course is up{br}and running now, so good luck.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3BEC",
@@ -513,10 +513,10 @@
     4446
    ],
    "jp": "ああ{br}電話サンキューな{next}{end}",
-   "en": "",
+   "en": "Yeah.{br}Thanks for calling.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3BFE",
@@ -524,10 +524,10 @@
     4447
    ],
    "jp": "3秒か・・・{br}こりゃ　やっかいだぞ・・・{next}{end}",
-   "en": "",
+   "en": "3 seconds...{br}This is gonna be tough...{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3C18",
@@ -535,10 +535,10 @@
     4448
    ],
    "jp": "今日は　もう　やめとくわ・・・{next}{end}",
-   "en": "",
+   "en": "I'm calling it a day...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3C2D",
@@ -546,10 +546,10 @@
     4449
    ],
    "jp": "そうか{br}調子が悪いときは　やらない方がいい{next}でも　ウエットコースの開催まで{br}あまり時間が無いぞ{next}{end}",
-   "en": "",
+   "en": "Okay. Better not to race{br}when you're off your game.{next}But the wet-course races{br}start pretty soon.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3C6C",
@@ -557,10 +557,10 @@
     4450
    ],
    "jp": "わかってる{br}じゃあな・・・{next}{end}",
-   "en": "",
+   "en": "I know.{br}See ya...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F44E3",

@@ -96,8 +96,11 @@ def wrap(sid, en):
     if lim is None:
         return en                                   # RPG windows: not measured yet, keep as authored
     _, maxw, maxl = lim
-    pages = []
-    for page in re.split(r"\{p\}|\{next\}", body):
+    pages, seps = [], []
+    parts = re.split(r"(\{p\}|\{next\}|\{page\})", body)
+    for k in range(1, len(parts), 2):        # keep the author's break code: {page} stays {page}
+        seps.append("{next}" if parts[k] == "{p}" else parts[k])
+    for pi, page in enumerate(parts[0::2]):
         lines = []
         for par in page.split("{br}"):
             if is_menu(par):
@@ -108,9 +111,12 @@ def wrap(sid, en):
                 if width(ln) > maxw:
                     raise ValueError(f"{sid}: '{ln}' is {width(ln)} px, box {maxw} px")
             lines += ls
-        for i in range(0, len(lines), maxl):
-            pages.append("{br}".join(lines[i:i + maxl]))
-    return "{next}".join(pages) + tail
+        chunk = ["{br}".join(lines[i:i + maxl]) for i in range(0, len(lines), maxl)]
+        pages.append("{next}".join(chunk))        # overflow pages of one authored page: {next}
+    out = pages[0]
+    for sep, page in zip(seps, pages[1:]):
+        out += sep + page
+    return out + tail
 
 
 if __name__ == "__main__":
