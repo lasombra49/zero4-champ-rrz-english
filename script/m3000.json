@@ -62,10 +62,10 @@
     3005
    ],
    "jp": "違うんです{br}弟は　別に頭が悪い訳じゃないんです{br}私よりもずっと成績はよかったんです{page}高校の時もずっと{br}私が　勉強を教わっていたし{br}まあ　学年は同じだったんですけど・・{page}あいつ家でも　全く勉強なんか{br}してなかったのに{br}東大間違いなしって言われてたんです{next}{end}",
-   "en": "",
+   "en": "No, it's not like that. My brother's{br}not dumb. His grades were way{br}better than mine.{page}All through high school, I was the{br}one getting help from him. Well,{br}we were in the same grade, but...{page}He never studied at home,{br}not once, and they said he was{br}a sure thing for Tokyo University.{next}{end}",
    "max": 165,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5399",
@@ -73,10 +73,10 @@
     3006
    ],
    "jp": "それで　どうして大学にいかなかったの?{next}{end}",
-   "en": "",
+   "en": "Then why didn't he go to college?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E53B2",
@@ -84,10 +84,10 @@
     3007
    ],
    "jp": "それが　受験の前の日に{br}しゃぶしゃぶ食べ放題に　行って{br}おなかこわして　受験できなかったんです{next}{end}",
-   "en": "",
+   "en": "The day before the exams,{br}he went to an all-you-can-eat{br}shabu-shabu place, got sick,{br}and missed the exams.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E53F1",
@@ -95,10 +95,10 @@
     3008
    ],
    "jp": "へえ　そう・・・{next}{end}",
-   "en": "",
+   "en": "I see...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E53FD",
@@ -106,10 +106,10 @@
     3009
    ],
    "jp": "ありがとう　いろいろ参考になったわ{next}{end}",
-   "en": "",
+   "en": "Thank you. That was very helpful.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5414",
@@ -117,10 +117,10 @@
     3010
    ],
    "jp": "あっ　ちょっと・・・{next}{end}",
-   "en": "",
+   "en": "Oh, wait...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5422",
@@ -128,10 +128,10 @@
     3011
    ],
    "jp": "と　いう訳なの{next}{end}",
-   "en": "",
+   "en": "And that's what happened.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E542E",
@@ -139,10 +139,10 @@
     3012
    ],
    "jp": "ふうん{next}{end}",
-   "en": "",
+   "en": "Huh.{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5435",
@@ -150,10 +150,10 @@
     3013
    ],
    "jp": "だから　きっと何か訳があって{br}あんたに近づいたのよ{page}あんたが　そんなにもてるわけ{br}無いじゃない{next}{end}",
-   "en": "",
+   "en": "So she must have some reason{br}for getting close to you.{page}There's no way you're THAT{br}popular with girls.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E546F",
@@ -161,10 +161,10 @@
     3014
    ],
    "jp": "うるせー{br}レイコさんは　そんな人じゃねえよ{next}{end}",
-   "en": "",
+   "en": "Shut up.{br}Reiko's not like that.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E548A",
@@ -172,10 +172,10 @@
     3015
    ],
    "jp": "きっと　オレに一目惚れして{br}オレに直接話をするのがはずかしいから{br}亜紀に　いろいろ聞きに行ったんだよ{next}{end}",
-   "en": "",
+   "en": "She fell for me at first sight,{br}and she was too shy to talk to me{br}directly, so she went and asked you.{next}{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E54CC",
@@ -183,10 +183,10 @@
     3016
    ],
    "jp": "どうして　私とあんたが兄弟だって{br}わかるのよ{page}彼女　あなたがゼロヨンやってるのも{br}知ってたのよ{br}それって　おかしいわ{next}{end}",
-   "en": "",
+   "en": "Then how did she know you{br}and I are related?{page}She even knew you race Zero-Yon.{br}Doesn't that seem weird to you?{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5514",
@@ -194,10 +194,10 @@
     3017
    ],
    "jp": "うっ　それは・・・{next}{end}",
-   "en": "",
+   "en": "Ugh, well...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5521",
@@ -205,10 +205,10 @@
     3018
    ],
    "jp": "それに　彼女みたいな美人が{br}あんたなんかに　一目惚れするわけ{br}無いでしょ{page}絶対におかしいわよ{next}{end}",
-   "en": "",
+   "en": "Besides, a beauty like her would{br}never fall for someone like you{br}at first sight.{page}Something's definitely fishy.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5560",
@@ -216,10 +216,10 @@
     3019
    ],
    "jp": "うるせえ　うるせえ{page}じゃあ聞くけどなあ{br}レイコさんが　オレに近づいて{br}いったい何の得があるってんだよ!{next}{end}",
-   "en": "",
+   "en": "Shut up, shut up!{page}Okay, then answer me this.{br}What would Reiko have to gain{br}by getting close to me?!{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E559E",
@@ -227,10 +227,10 @@
     3020
    ],
    "jp": "それは・・・{br}わからないけど・・・・{next}{end}",
-   "en": "",
+   "en": "Well...{br}I don't know, but....{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E55B5",
@@ -238,10 +238,10 @@
     3021
    ],
    "jp": "ほーら　見ろ{br}とにかくオレは　レイコさんを信じる{br}ほっといてくれ!!{next}{end}",
-   "en": "",
+   "en": "See? Anyway, I trust Reiko.{br}So butt out!!{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E55DF",
@@ -249,10 +249,10 @@
     3022
    ],
    "jp": "こんにちは{next}{end}",
-   "en": "",
+   "en": "Hello.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E55E8",
@@ -260,10 +260,10 @@
     3023
    ],
    "jp": "レイコさん　どうしたんだよ{br}急にいなくなっちゃって{next}{end}",
-   "en": "",
+   "en": "Reiko, what happened?{br}You just disappeared on me.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5607",
@@ -271,10 +271,10 @@
     3024
    ],
    "jp": "ご　ごめんなさい{br}あのとき急に気分が悪くなって・・・{next}{end}",
-   "en": "",
+   "en": "I-I'm sorry.{br}I suddenly felt sick...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E562A",
@@ -282,10 +282,10 @@
     3025
    ],
    "jp": "レイコさん{br}亜紀と知り合いだったんだってね{next}{end}",
-   "en": "",
+   "en": "Reiko. I hear you know Aki.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5648",
@@ -293,10 +293,10 @@
     3026
    ],
    "jp": "えっ　何のことかしら{br}そんな人　知らないわ{next}{end}",
-   "en": "",
+   "en": "Huh? What are you talking about?{br}I don't know anyone by that name.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5665",
@@ -304,10 +304,10 @@
     3027
    ],
    "jp": "とぼけてやがんな・・・{br}よーし　カマかけてやる{next}{end}",
-   "en": "",
+   "en": "She's playing dumb...{br}Okay. Time to bluff.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5681",
@@ -315,10 +315,10 @@
     3028
    ],
    "jp": "あの後　偶然亜紀にあったんだよ{page}亜紀のヤツ{br}中華街でレイコさんを見つけて{br}声をかけようと思ったらしいんだ{page}そしたらレイコさんの横に{br}自分の弟がいるだろ{page}だから　びっくりして声をかけそびれて{br}しばらく　後をつけてたらしいんだ{page}オレ達が　仲良く話しながら{br}歩いてるとこをね{next}{end}",
-   "en": "",
+   "en": "I ran into Aki after that.{page}She spotted you in Chinatown,{br}Reiko, and was going to say hi.{page}Then she saw her own brother{br}right next to you.{page}It threw her, so she didn't say{br}anything and followed us a while.{page}While we were walking along,{br}chatting away.{next}{end}",
    "max": 171,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E572C",
@@ -326,10 +326,10 @@
     3029
    ],
    "jp": "あっ　そ　そうなの・・・{br}あなたのお姉さん　亜紀さんっていうの{page}私　お姉さんの下の名前{br}知らなかったのよ{next}{end}",
-   "en": "",
+   "en": "Oh, i-is that so...{br}So your sister's name is Aki.{page}I didn't know your sister's{br}first name.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5770",
@@ -337,10 +337,10 @@
     3030
    ],
    "jp": "亜紀の大学の　先輩なんだってね{next}{end}",
-   "en": "",
+   "en": "I hear you were her senior at college.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5789",
@@ -348,10 +348,10 @@
     3031
    ],
    "jp": "そうなのよ　世の中ってせまいわね{next}{end}",
-   "en": "",
+   "en": "That's right. Small world, isn't it?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E579F",
@@ -359,10 +359,10 @@
     3032
    ],
    "jp": "で?{br}何が　目的なんだい?{next}{end}",
-   "en": "",
+   "en": "So?{br}What are you after?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E57B4",
@@ -370,10 +370,10 @@
     3033
    ],
    "jp": "目的って何のことかしら{br}私は　ただあなたを・・・{next}{end}",
-   "en": "",
+   "en": "After? What do you mean?{br}I just wanted you to...{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E57D5",
@@ -381,10 +381,10 @@
     3034
    ],
    "jp": "茶番は　もう終わりだ　レイコさん!{br}あんた亜紀に　いろいろオレのことを{br}聞き出していたそうじゃないか{next}{end}",
-   "en": "",
+   "en": "Cut the act, Reiko!{br}I hear you were pumping Aki{br}for all kinds of info about me.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5814",
@@ -392,10 +392,10 @@
     3035
    ],
    "jp": "それは　あなたに興味があったからよ{next}{end}",
-   "en": "",
+   "en": "That's because I was interested in you.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E582B",
@@ -403,10 +403,10 @@
     3036
    ],
    "jp": "ウソだ!{br}オレに興味があるんだったら{br}ゼロヨンが　何秒かなんて関係ないだろ{page}レイコさん{br}あんたは　オレに{br}一目惚れなんかしていない{page}何かの目的で　オレに近づいたんだ{br}そうだろ!{next}{end}",
-   "en": "",
+   "en": "Liar! If you were interested in me,{br}why would you care about my{br}Zero-Yon times?{page}Reiko, you didn't fall for me{br}at first sight.{page}You got close to me for some{br}reason. Admit it!{next}{end}",
    "max": 112,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E589B",
@@ -414,10 +414,10 @@
     3037
    ],
    "jp": "違うわ　私はただ・・・{page}・・・・・・・・・・{br}ただ　あなたに協力して{br}もらいたかっただけよ{next}{end}",
-   "en": "",
+   "en": "That's not true. I just...{page}..........{br}I just wanted you to help me.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E58D3",
@@ -425,10 +425,10 @@
     3038
    ],
    "jp": "やっぱり{next}{end}",
-   "en": "",
+   "en": "I knew it.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E58DB",
@@ -436,10 +436,10 @@
     3039
    ],
    "jp": "オロローン　神様のイジワル!{next}{end}",
-   "en": "",
+   "en": "Waaah! God, that's so mean!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E58EF",
@@ -447,10 +447,10 @@
     3040
    ],
    "jp": "本当のことを話しなよ{next}{end}",
-   "en": "",
+   "en": "Tell me the truth.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5900",
@@ -458,10 +458,10 @@
     3041
    ],
    "jp": "わかったわ{br}でも　ここじゃなんだから{br}場所を変えましょう{next}{end}",
-   "en": "",
+   "en": "All right. But not here.{br}Let's go somewhere else.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5925",
@@ -469,10 +469,10 @@
     3042
    ],
    "jp": "話を聞こうか{next}{end}",
-   "en": "",
+   "en": "Okay, let's hear it.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5931",
@@ -480,10 +480,10 @@
     3043
    ],
    "jp": "その前に　1つだけ約束して{br}この話を絶対に誰にも話さないって{next}{end}",
-   "en": "",
+   "en": "First, promise me one thing.{br}That you'll never tell anyone{br}what I'm about to tell you.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E595C",
@@ -491,10 +491,10 @@
     3044
    ],
    "jp": "わかったよ{br}約束するよ{next}{end}",
-   "en": "",
+   "en": "Okay.{br}I promise.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E596E",
@@ -502,10 +502,10 @@
     3045
    ],
    "jp": "・・・・・{br}私の父と母は{br}芸術大学で知り合ったわ{page}彫刻を専攻していた父が{br}ピアノ科の母に一目惚れしたの{page}父は母に彫刻のモデルに{br}なってくれるように頼んだわ{page}最初はイヤがっていた母も父のあまりの{br}熱心さに　ついに根負けして{br}モデルになることを引き受けたの{page}そのうち2人は愛し合うようになり{br}将来を誓い合った・・・{page}母の実家は仙台の名家で{br}相当の　お金持ちだったわ{page}1人娘の母は　溺愛され{br}何不自由なく育ったの{page}それにひきかえ　父は貧しい家に生まれ{br}幼い頃　両親を亡くして{page}親せきに　たらい回しにされ{br}やっかい者扱いを受けて育った{page}そんな父が　唯一心を許していたのが{br}中学校の美術の先生だったの{page}その先生は　彫刻が専門で{br}父はたちまち彫刻の　とりこになったわ{page}父には　その才能があり{br}数ヵのコンクールで　賞を取り{page}特待生扱いで高校　大学へと{br}進学することができたの{page}ある日　結婚を誓い合った父と母は{br}許しをもらいに　母の実家へと行った{page}母は　やさしい両親が{br}すぐに許してくれると思っていた{page}「お前の選んだ男なら{br}間違いはない」と{next}{end}",
-   "en": "",
+   "en": ".....{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first, but he{br}was so eager that she finally gave{br}in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted{br}on, and never wanted for anything.{page}My father, on the other hand, was{br}born poor, and lost his parents{br}when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to{br}was his junior high art teacher.{page}That teacher specialized in sculpture,{br}and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
    "max": 635,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5BE9",
@@ -513,10 +513,10 @@
     3046
    ],
    "jp": "ところが母の両親は激怒し{br}父に　ひどいことを言った{page}「お前みたいな　ろくで無しに{br}かわいい娘がやれるか」と{next}{end}",
-   "en": "",
+   "en": "But her parents were furious, and{br}said horrible things to my father.{page}\"How dare a good-for-nothing like you{br}ask for our precious daughter!\"{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5C2F",
@@ -524,10 +524,10 @@
     3047
    ],
    "jp": "そして父と母は　大学をやめ{br}駆け落ちしたの{page}2人は貧しかったけど{br}とても幸せだった{page}でも裕福に育った母には{br}とてもきびしい生活だったわ{page}母は私を身ごもり{br}私が生まれると同時に死んでしまった{page}父は泣きさけび　悲しみにくれたわ{br}多分　私がいなかったら{br}自殺してしまったに違いないでしょう{page}父は私をとても可愛がってくれたわ{br}お金になることなら　どんなことでもやり{br}私は何一つ不自由したことはなかった{page}父にとって　私は全てだった・・・{page}私が小学校1年生のとき{br}母の両親がやって来て{br}私を仙台の家に連れて行ったの{page}泣いてすがる父に　母の両親は{br}「お前が娘を殺したんだ」と言ったわ{page}「お前が娘に苦労をかけ{br}殺してしまったんだ」と{br}父には返す言葉はなかった・・・{page}私をうばわれた父にできることは{br}母の両親に認められる彫刻家になり{br}私を取り返すことだけだった{page}その日から父は鬼神のように{br}彫刻に打ち込んだわ{page}そして10年の歳月をかけ{br}その作品は完成したの{page}それは私を身ごもっていたときの{br}母の姿を模したものだった{page}その作品は美しく　それを発表すれば{br}確実に超一流の彫刻家としての{br}名声を得ることができるはずだったわ{next}{end}",
-   "en": "",
+   "en": "So my parents quit college{br}and eloped.{page}They were poor,{br}but very happy.{page}But for my mother, who had grown up{br}rich, it was a very hard life.{page}She became pregnant with me,{br}and died the moment I was born.{page}My father wept and grieved. If it{br}weren't for me, I'm sure he would{br}have taken his own life.{page}He doted on me. He'd do any work{br}that paid, and I never wanted{br}for anything.{page}I was everything to him...{page}When I was in first grade, my{br}mother's parents came and took me{br}away to their home in Sendai.{page}As my father wept and begged,{br}they told him, \"You killed{br}our daughter.\"{page}\"You made her suffer, and you{br}killed her.\" My father had nothing{br}to say to that...{page}All he could do, with me taken{br}from him, was become a sculptor{br}her parents would respect, and{br}win me back.{page}From that day on, he threw himself{br}into his sculpture like a man{br}possessed.{page}And after ten years,{br}the work was finished.{page}It was a statue of my mother,{br}while she was carrying me.{page}It was so beautiful that once he{br}showed it, he was sure to win fame{br}as a first-class sculptor.{next}{end}",
    "max": 665,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5EC8",
@@ -535,10 +535,10 @@
     3048
    ],
    "jp": "それくらい　その作品は素晴らしかった{next}{end}",
-   "en": "",
+   "en": "That's how wonderful it was.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5EE2",
@@ -546,10 +546,10 @@
     3049
    ],
    "jp": "でも作品は発表されなかった・・・{page}金田という男が{br}作品を奪い去ってしまったからよ{page}父と母が駆け落ちするときに借りた{br}お金のカタに奪われてしまったの{page}借りた数万円のお金は{br}数百万円にもなっていたわ{next}{end}",
-   "en": "",
+   "en": "But it was never shown...{page}Because a man named Kaneda{br}took it away.{page}He seized it as collateral for{br}the money my parents borrowed{br}when they eloped.{page}A loan of a few tens of thousands{br}of yen had grown to millions.{next}{end}",
    "max": 134,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5F68",
@@ -557,10 +557,10 @@
     3050
    ],
    "jp": "それでも父は返すと言った{br}必ず返すから　作品だけは{br}持って行かないでくれと懇願した{next}{end}",
-   "en": "",
+   "en": "Even so, my father said he'd pay.{br}He begged him: I'll pay it all back,{br}just don't take the statue.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E5FA2",
@@ -568,10 +568,10 @@
     3051
    ],
    "jp": "それなのに・・・{br}それなのに　金田は{br}父の作品を持ち去った{page}チンピラを使い{br}力づくで作品を奪ったのよ{page}父は　その時に受けた{br}暴行がもとで失明してしまった{page}光を失った父は　彫刻家としての{br}道もたたれ　失意のうちに{br}病院を抜け出し　車にはねられたわ{page}私がかけつけた時には{br}もう虫の息だった・・・{page}父は私が来たことを知ると{br}微笑みを浮かべ　涙を流しながら{br}死んでいったわ{next}{end}",
-   "en": "",
+   "en": "And yet...{br}And yet Kaneda took{br}my father's statue.{page}He sent his thugs{br}to take it by force.{page}The beating my father got{br}that day left him blind.{page}With his sight gone, his career as{br}a sculptor was over. In despair,{br}he slipped out of the hospital{br}and was hit by a car.{page}By the time I got there,{br}he was barely breathing...{page}When he knew I was there,{br}he smiled, and died with{br}tears running down his face.{next}{end}",
    "max": 247,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6099",
@@ -579,10 +579,10 @@
     3052
    ],
    "jp": "えぐっ　えぐっ{next}{end}",
-   "en": "",
+   "en": "Sob... sob...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E60A4",
@@ -590,10 +590,10 @@
     3053
    ],
    "jp": "その父の作品が{br}海外に売り飛ばされようとしているの{next}{end}",
-   "en": "",
+   "en": "Now my father's statue is about{br}to be sold off overseas.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E60C9",
@@ -601,10 +601,10 @@
     3054
    ],
    "jp": "今はまだ港においてあるんだけど{br}近いうちに　船に積み込まれて{br}出港してしまうわ{page}そうなってしまっては{br}もう2度と父の作品に{br}巡り会えなくなってしまう{page}{hero}君!{br}私に協力して!{next}{end}",
-   "en": "",
+   "en": "It's still at the wharf now, but{br}any day, it'll be loaded onto{br}a ship and sail away.{page}If that happens, I'll never see{br}my father's work again.{page}{hero}!{br}Please help me!{next}{end}",
    "max": 116,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E613D",
@@ -612,10 +612,10 @@
     3055
    ],
    "jp": "そりゃ　もちろん協力させてもらうけど{br}オレ　何をすればいいんだい?{next}{end}",
-   "en": "",
+   "en": "Of course I'll help.{br}But what do I have to do?{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6166",
@@ -623,10 +623,10 @@
     3056
    ],
    "jp": "その港は　高価な美術品とかを{br}運び出すところだから{br}とても警備が厳重なの{next}{end}",
-   "en": "",
+   "en": "That wharf ships out expensive art{br}and the like, so the security{br}is very tight.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E619C",
@@ -634,10 +634,10 @@
     3057
    ],
    "jp": "入口は2重のゲートになっていて{br}1つ目のゲートで　通行許可証を{br}提示しないと　絶対に入れないのよ{page}仮に　1つ目のゲートを強行突破{br}したとしても　その先の2つ目のゲートが{br}閉じてしまうようになっているの{next}{end}",
-   "en": "",
+   "en": "There's a double gate at the{br}entrance. Nobody gets through the{br}first gate without a pass.{page}Even if you crashed through the{br}first gate, the second gate beyond{br}it would close.{next}{end}",
    "max": 132,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6220",
@@ -645,10 +645,10 @@
     3058
    ],
    "jp": "だったら　ダメじゃん{next}{end}",
-   "en": "",
+   "en": "Then forget it.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E622E",
@@ -656,10 +656,10 @@
     3059
    ],
    "jp": "2つ目のゲートは{br}約400m先にあるんだけど{next}{end}",
-   "en": "",
+   "en": "The second gate is about{br}400 meters past the first.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E624C",
@@ -667,10 +667,10 @@
     3060
    ],
    "jp": "1つ目のゲートから緊急信号が{br}送られて　ゲートが閉まるまでに{br}約10秒のタイムラグがあるの{next}{end}",
-   "en": "",
+   "en": "When the first gate sends the alarm,{br}there's a lag of about 10 seconds{br}before the gates close.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6288",
@@ -678,10 +678,10 @@
     3061
    ],
    "jp": "400m先・・・{br}10秒・・・{next}{end}",
-   "en": "",
+   "en": "400 meters...{br}10 seconds...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E629E",
@@ -689,10 +689,10 @@
     3062
    ],
    "jp": "もしかして・・・{next}{end}",
-   "en": "",
+   "en": "Don't tell me...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E62AA",
@@ -700,10 +700,10 @@
     3063
    ],
    "jp": "おねがい　{hero}君!{br}400mを　10秒で走れるのは{br}あなたしかいないわ{next}{end}",
-   "en": "",
+   "en": "Please, {hero}!{br}You're the only one who can run{br}400 meters in 10 seconds.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E62D6",
@@ -711,10 +711,10 @@
     3064
    ],
    "jp": "でも　仮に港の中に入ったとして{br}その後　どうするんだい?{next}{end}",
-   "en": "",
+   "en": "But say we get inside the wharf.{br}Then what?{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E62FC",
@@ -722,10 +722,10 @@
     3065
    ],
    "jp": "まさか　彫刻を{br}盗み出そうってわけじゃ・・・{br}オレ　ドロボウはイヤだぜ{next}{end}",
-   "en": "",
+   "en": "You're not planning to steal{br}the statue, are you...?{br}I don't do burglary.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6329",
@@ -733,10 +733,10 @@
     3066
    ],
    "jp": "もちろんよ{br}そんなことはしないわ{page}私は母の実家で育てられたわ{br}おじい様も　おばあ様も{br}私をとても可愛がってくれた{page}お母さんの生前の写真も見せてくれた{br}でもそこにある写真は{br}お母さんが　学生の頃までなの{page}私はお母さんが　お父さんと{br}結婚した後の写真を{br}見たことがないのよ{page}父の彫刻は　お母さんが{br}私を身ごもっていたときのものよ{page}私はお母さんが　お父さんと結婚して{br}一生のうちで1番幸せだった時の姿を{br}この目に焼きつけておきたいの{page}おねがい　{hero}君!{br}私に　幸せだったときの{br}お母さんを見せて!{next}{end}",
-   "en": "",
+   "en": "Of course not.{br}I'd never do that.{page}I was raised by my mother's family.{br}My grandfather and grandmother{br}doted on me.{page}They showed me photos of my mother,{br}but only from when she was{br}a student.{page}I've never seen a picture of her{br}after she married my father.{page}My father's statue shows her{br}when she was carrying me.{page}I want to see my mother as she was{br}after she married my father, at the{br}happiest time of her life.{page}Please, {hero}!{br}Let me see my mother{br}when she was happy!{next}{end}",
    "max": 322,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E646B",
@@ -744,10 +744,10 @@
     3067
    ],
    "jp": "うっ　うっ　わかった{br}このオレにまかせろ{next}{end}",
-   "en": "",
+   "en": "Sniff... sniff... Okay.{br}Leave it to me.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6484",
@@ -755,10 +755,10 @@
     3068
    ],
    "jp": "じゃあ　計画を話すわね{next}{end}",
-   "en": "",
+   "en": "Then let me tell you the plan.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6496",
@@ -766,10 +766,10 @@
     3069
    ],
    "jp": "計画って・・・{next}{end}",
-   "en": "",
+   "en": "The plan...?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E64A3",
@@ -777,10 +777,10 @@
     3070
    ],
    "jp": "これを見て{next}{end}",
-   "en": "",
+   "en": "Look at this.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E64AD",
@@ -788,10 +788,10 @@
     3071
    ],
    "jp": "これは・・・?{next}{end}",
-   "en": "",
+   "en": "What's this...?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E64B8",
@@ -799,10 +799,10 @@
     3072
    ],
    "jp": "港の見取り図よ{next}{end}",
-   "en": "",
+   "en": "A map of the wharf.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E64C7",
@@ -810,10 +810,10 @@
     3073
    ],
    "jp": "なんと用意周到な・・・{next}{end}",
-   "en": "",
+   "en": "Boy, she came prepared...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E64DA",
@@ -821,10 +821,10 @@
     3074
    ],
    "jp": "いい?{br}これが第1ゲート{br}その横に監視小屋があるわ{page}ここのゲートは常に開いているのだけど{br}異常があると第2ゲートと同時に{br}閉まってしまうわ{page}ここが第2ゲートよ{br}第1ゲートから約400mあるわ{page}そして　この2つのゲートが閉まるのに{br}要する時間は　約10秒{page}第1ゲートを強行突破して{br}10秒以内に第2ゲートを通過すれば{br}港の中に入れるわ{next}{end}",
-   "en": "",
+   "en": "Listen.{br}This is the first gate, with{br}a guard shack next to it.{page}The gate's always open, but if{br}anything goes wrong, it closes{br}along with the second gate.{page}This is the second gate, about{br}400 meters from the first.{page}The two gates take about{br}10 seconds to close.{page}Crash the first gate, get through the{br}second within 10 seconds, and we're{br}inside the wharf.{next}{end}",
    "max": 219,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E65B5",
@@ -832,43 +832,43 @@
     3075
    ],
    "jp": "入った後はどうすんだい?{next}{end}",
-   "en": "",
+   "en": "And what do we do once we're in?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E65C7",
    "idx": [
     3076
    ],
-   "jp": "この港は　普段は米軍の軍港に{br}なっているところだから{br}警票の管轄外なの{page}だから入ってさえしまえば{br}後は　どうにでもなるわ{next}{end}",
-   "en": "",
+   "jp": "この港は　普段は米軍の軍港に{br}なっているところだから{br}警察の管轄外なの{page}だから入ってさえしまえば{br}後は　どうにでもなるわ{next}{end}",
+   "en": "This wharf is normally a U.S. Navy{br}port, so it's outside the police's{br}jurisdiction.{page}So once we're inside,{br}we can do whatever we like.{next}{end}",
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6619",
    "idx": [
     3077
    ],
-   "jp": "け　警票って・・・{br}警票が出てくるようなことなのかい?{next}{end}",
-   "en": "",
+   "jp": "け　警察って・・・{br}警察が出てくるようなことなのかい?{next}{end}",
+   "en": "P-police? Is this the kind{br}of thing the police get{br}involved in?{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E663E",
    "idx": [
     3078
    ],
-   "jp": "や　やあね{br}例えばよ　例えばの話{br}警票なんか出てくる訳ないでしょ{next}{end}",
-   "en": "",
+   "jp": "や　やあね{br}例えばよ　例えばの話{br}警察なんか出てくる訳ないでしょ{next}{end}",
+   "en": "Oh, d-don't be silly.{br}I only meant as an example.{br}The police won't come into it.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E666B",
@@ -876,10 +876,10 @@
     3079
    ],
    "jp": "それならいいけど・・・{next}{end}",
-   "en": "",
+   "en": "If you say so...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E667A",
@@ -887,10 +887,10 @@
     3080
    ],
    "jp": "じゃあ　話は決まったわ{br}さっそく今晩決行よ{next}{end}",
-   "en": "",
+   "en": "Then it's settled.{br}We'll do it tonight.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E669A",
@@ -898,10 +898,10 @@
     3081
    ],
    "jp": "えっ　今晩?{next}{end}",
-   "en": "",
+   "en": "Huh? Tonight?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E66A6",
@@ -909,10 +909,10 @@
     3082
    ],
    "jp": "そうよ　善は急げよ{br}もし成功したら　お礼にキスしてあげる{next}{end}",
-   "en": "",
+   "en": "That's right. No time like the present.{br}If it works, I'll give you a kiss{br}to thank you.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E66CC",
@@ -920,10 +920,10 @@
     3083
    ],
    "jp": "ほ　ほんとか?{br}絶対だな!{next}{end}",
-   "en": "",
+   "en": "R-really?{br}You promise?!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E66E0",
@@ -931,10 +931,10 @@
     3084
    ],
    "jp": "ほんとに　こんな車で{br}400m　10秒で走れるのかい?{next}{end}",
-   "en": "",
+   "en": "Can a car like this really{br}run 400 meters in 10 seconds?{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6703",
@@ -942,10 +942,10 @@
     3085
    ],
    "jp": "大丈夫よ　車の性能は保証するわ{next}{end}",
-   "en": "",
+   "en": "Don't worry. I guarantee this car.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E671E",
@@ -953,10 +953,10 @@
     3086
    ],
    "jp": "でも　このビュートって車{br}1300ccだろ{br}だったら　オレの車の方が・・・{next}{end}",
-   "en": "",
+   "en": "But this Viewt's a 1300cc car,{br}right? Then my car would be...{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E674C",
@@ -964,10 +964,10 @@
     3087
    ],
    "jp": "このビュートじゃないと意味がないのよ{page}それにこの車のエンジンは{br}RXー7のロータリーエンジンを{br}フルチューンして搭載してあるの{page}400馬力くらいは{br}あるんじゃないかしら{next}{end}",
-   "en": "",
+   "en": "It has to be this Viewt.{page}Besides, its engine is a fully tuned{br}RX-7 rotary.{page}It must make 400 horsepower{br}or so.{next}{end}",
    "max": 100,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E67B0",
@@ -975,10 +975,10 @@
     3088
    ],
    "jp": "そ　そりゃすげえ・・・{br}でも何で　レイコさんがこんな車を?{next}{end}",
-   "en": "",
+   "en": "Wh-whoa, that's crazy...{br}But why do you have a car like this,{br}Reiko?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E67D4",
@@ -986,10 +986,10 @@
     3089
    ],
    "jp": "仕事柄　こういうのも必要なのよ{next}{end}",
-   "en": "",
+   "en": "In my line of work, you need{br}things like this.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E67EC",
@@ -997,10 +997,10 @@
     3090
    ],
    "jp": "仕事って{br}レイコさん　輸入関係なんじゃあ・・・{next}{end}",
-   "en": "",
+   "en": "Work? Reiko, I thought you were{br}in the import business...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E680E",
@@ -1008,10 +1008,10 @@
     3091
    ],
    "jp": "えっ　そ　そうそう{br}輸入業って　時間がすべてでしょう{br}だから車は速い方がいいのよ{next}{end}",
-   "en": "",
+   "en": "Oh, r-right, right. In importing,{br}time is everything, you know?{br}So a fast car comes in handy.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6844",
@@ -1019,10 +1019,10 @@
     3092
    ],
    "jp": "へえ　そんなもんかねえ{next}{end}",
-   "en": "",
+   "en": "Huh. If you say so.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6853",
@@ -1030,10 +1030,10 @@
     3093
    ],
    "jp": "さあ　私達の番よ{next}{end}",
-   "en": "",
+   "en": "Okay, here's our turn.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E6862",
@@ -1041,10 +1041,10 @@
     3094
    ],
    "jp": "こんばんわ{next}{end}",
-   "en": "",
+   "en": "Good evening.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E686B",
