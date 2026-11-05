@@ -1,0 +1,14 @@
+# Title -> MINISTORY (title menu: STORY / VS / MINISTORY) -> first car -> start. With warp.lua MINI=n.
+500 -
+6 start
+120 -
+6 start
+150 -
+6 right
+30 -
+6 right
+30 -
+6 a
+300 -
+6 a
+200 -

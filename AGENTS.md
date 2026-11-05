@@ -12,14 +12,19 @@ base. Tools in `tools/` were copied from it and still target RR until each is po
   Inventory summary: `python3 -X utf8 tools/inventory.py`. Table: `python3 -X utf8 tools/re/mktbl.py` (from tbl/kanji.tsv).
 - Smoke (original): `MESEN=$PWD/tools/mesen/Mesen python3 -X utf8 "$(python3 tools/skill.py)/scripts/emu.py" "rom/Zero 4 Champ RR-Z (Japan).sfc" --out work/qa/smoke --frames 3600 --shot-every 300 --sheet`;
   opening dialogue: `--route tools/routes/opening.txt --mash 40 --frames 3200`.
-- Build / warp / release: ported from RR once the engine is done. RR's versions are in `tools/rr/` (reference only).
+- Warp (works on the original and any build, no ROM patch): `python3 -X utf8 tools/debug/warp.py list`, then
+  `warp.py NAME` (chNN chapter home, mNN mini story, s_EFxxxx scene, a friendly name from tools/debug/names.json,
+  or a segment id; `--fine` for text inside flag-driven blocks), `warp.py sweep` (every scene's sheet),
+  `warp.py regen` (chapter home states). Engine and limits: docs/re/events.md. Never ask the user to play to a scene.
+  Event scripts: `python3 -X utf8 tools/re/evdis.py stats|scenes|dis ADDR`.
+- Build / release: ported from RR once the engine is done. RR's versions are in `tools/rr/` (reference only).
 
 ## Fresh session setup (nothing copyrighted is in git; the user attaches these)
 - ROM -> `rom/Zero 4 Champ RR-Z (Japan).sfc` (SHA-1 in `rom.sha1`). No DSP chip: HiROM FastROM, 3 MB, battery SRAM.
 - RR ROM for engine comparison (optional) -> `rom/Zero 4 Champ RR (Japan) (Rev 1).sfc` (SHA-1 18d1a25f6d05cd1969745816d4cfb134e6474da7).
 - Mesen 2.2.1 Linux zip -> unzip into `tools/mesen/`; copy `tools/emu-config/mesen-settings.json` to `tools/mesen/settings.json`.
   Pass `MESEN=` since emu.py looks for Mesen.exe.
-- Asar 1.91 -> `tools/asar/asar` (Linux: `git clone --branch v1.91 https://github.com/RPGHacker/asar`, `cmake -S src -B b`,
+- Asar 1.91 (built 2026-11-05 on Linux from source; gcc/cmake are in the container) -> `tools/asar/asar` (Linux: `git clone --branch v1.91 https://github.com/RPGHacker/asar`, `cmake -S src -B b`,
   `cmake --build b`, copy `b/asar/bin/asar`).
 - Skill: clone github.com/minhnhattonthat/translate-retro-game (RR-Z started at e519c00, 2026-11-04) and point
   `TRANSLATE_SKILL` at its `skills/translate-retro-game` (or symlink it to the default path `tools/skill.py` prints).
