@@ -403,10 +403,10 @@
     4236
    ],
    "jp": "2時間くらい歩いただろうか・・・{wait}{br24}俺は　取り囲まれている気配を感じた{wait}{br24}しばらくは気付いてないフリで少しずつ早足になり・・{br24}そして全力で　走り出した!!{wait}{br24}よし　なんとか引き離しているようだ・・が　え?{wait}{br24}待ち伏せ?　しかも　お前は・・・{wait}{br24}「そこまでだな　ジョー・・では　死んでもらおう・・・」{wait}{br24}{end}",
-   "en": "",
+   "en": "I must have walked about two hours...{wait}{br}I sensed I was being surrounded.{wait}{br}For a while I pretended not to notice, picking up my pace little by little... then broke into a full run!!{wait}{br}Good, I seem to be pulling away... but huh?{wait}{br}An ambush? And you...{wait}{br}\"That's as far as you go, Joe... Now die...\"{wait}{br24}{end}",
    "max": 190,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D703C",
@@ -414,10 +414,10 @@
     4237
    ],
    "jp": "ダダダダダダダダダダダダダダダダ・・・・・・・・・{page}・・これは　夢じゃなかったのか・・・?{wait}{br24}俺は・・し　死ぬ・の・・か・・・・・・・・・{page}{end}",
-   "en": "",
+   "en": "Rat-a-tat-tat-tat-tat-tat-tat-tat.........{page}...So this wasn't a dream...?{wait}{br}Am I... going... to... die.........{page}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D708B",
@@ -425,10 +425,10 @@
     4238
    ],
    "jp": "半日をかけてジャングルを抜け{br24}俺は　奴らの基地に潜入した・・調子いいようだ{wait}{br24}一応　目標は最高幹部の暗殺だ・・・{wait}{br24}こういった組織は　だいたいの奴が自分のことだけを{br24}考えているし　たまには組織のために　がんばってる奴も{br24}いたりするが　やはり全体が見えているわけではない{wait}{br24}だからこそ　入り込んでしまえば　目立った行動を{br24}とらない限り　誰も　俺のことを疑ったりはしない{page}数日後　特殊部隊の奴が　地下牢に{br24}幽閉されているという話を聞いた俺は{br24}そいつに話を聞くために　地下牢へと向かった{wait}{br24}番人もあいさつ程度のチップで楽ヵ　通してくれた{wait}{br24}・・そこには　なつかしい顔があった{wait}{br24}「スマイリー?　お前　スマイリーじゃないか!?」{br24}俺は小声で言った{wait}{br24}さすがに　名前まで知っているのはマズイ・・{page}「!!　まさか　ジョーか?　しかし長話のヒマはないな{br24}　簡潔に言おう　ボガードが　ここの最高幹部だ」{br24}スマイリーも小声で言った{wait}{br24}「おかげで俺も　こうして生きてられるわけだが{br24}　とにかく　奴はもう　昔の奴じゃあない・・・{br24}　お前の手で　奴を殺してやってくれ!!」{wait}{br24}「ああ　わかった・・後で必ず助けにくる」{br24}{end}",
-   "en": "",
+   "en": "It took half a day to get through the jungle, and I slipped into their base... So far so good.{wait} Officially, the goal is to assassinate the top boss...{wait} In an outfit like this, most guys think only of themselves. Now and then one works hard for the organization, but even he doesn't see the whole picture.{wait}{p}That's why, once you're in, nobody suspects you as long as you don't stand out.{page}A few days later I heard a special forces man was locked in the dungeon, and I went down to talk to him.{wait} The guard let me through easily for a tip, like a howdy-do.{wait} ...And there was a familiar face.{wait} \"Smiley? Aren't you Smiley!?\" I said under my breath.{wait} Knowing his name would look bad, even here...{page}\"!! Joe? Can't be... No time to chat. I'll keep it short. Bogart is the top boss here,\" Smiley whispered.{wait}{br}\"That's why I'm still alive, but he's not the man he was... Kill him, with your own hands!!\"{wait}{br}\"All right... I'll come back for you, I swear.\"{br24}{end}",
    "max": 635,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7377",
@@ -436,10 +436,10 @@
     4239
    ],
    "jp": "・・とにかく任務は成功し　麻薬シンジケートは全滅{br24}俺はスマイリーと共に　アメリカへ戻った{wait}{br24}そしてボガードの家族のところへ　あいさつに行った{wait}{br24}もちろん　本当のことなんか言わない{br24}あいつは10年前に　正義の名のもとに死んだのだ{page}俺が日本に帰った後{br24}スマイリーも特殊部隊を引退した・・{wait}{br24}今では俺と同じように{br24}ごく当たり前の　平和な生活をしている{wait}{br24}そして俺は　平和っていいなあと心の底から思う・・{wait}{br24}だけど　忘れちゃいけない{wait}{br24}世界のどこかでは　今日も　誰かが{br24}この平和のために戦っているのだ・・・{page}{end}",
-   "en": "",
+   "en": "...Anyway, the mission succeeded, the drug syndicate was wiped out, and I went back to America with Smiley.{wait}{br}Then I went to pay my respects to Bogart's family.{wait}{br}Of course, I didn't tell them the truth. He died ten years ago, in the name of justice.{page}After I went home to Japan, Smiley retired from special forces too...{wait} Now, like me, he leads a perfectly ordinary, peaceful life.{wait} And I think, from the bottom of my heart, how good peace is...{wait} But we must never forget.{wait} Somewhere in the world, even today, someone is fighting for this peace...{page}{end}",
    "max": 329,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7306",
@@ -447,10 +447,10 @@
     4240
    ],
    "jp": "俺は　なんとかポーカーフェイスで地下牢を出た・・{page}その後のことは思い出したくもない・・{wait}{br24}麻薬シンジケートの　最高幹部とはいえ{br24}昔の親友を　俺はこの手で殺したのだ!!{wait}{br24}{end}",
-   "en": "",
+   "en": "Somehow I kept a poker face and left the dungeon...{page}I don't even want to remember what came after...{wait}{br}Top boss of a drug syndicate or not, I killed my old best friend with my own hands!!{wait}{br24}{end}",
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D6509",
@@ -645,10 +645,10 @@
     4258
    ],
    "jp": "うーん　今日は　いい天気だ{wait}{br24}まるで昨日の吹雪がウソのように晴れ渡っている{wait}{br24}こんな日は　屋上で日なたぼっこでもしてたいなあ・・・{wait}{br24}{end}",
-   "en": "",
+   "en": "Mmm, nice weather today.{wait}{br}Clear skies, as if yesterday's blizzard never happened.{wait}{br}On a day like this, I'd love to just bask in the sun on the roof...{wait}{br24}{end}",
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D7519",
@@ -656,10 +656,10 @@
     4259
    ],
    "jp": "プルルルル　プルルルル・・・{wait}{br24}げ　電話だ・・まさか仕事じゃあないだろうな・・・{wait}{br24}{end}",
-   "en": "",
+   "en": "Brrring, brrring...{wait}{br}Ugh, the phone... Don't tell me it's work...{wait}{br24}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D754D",
