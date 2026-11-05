@@ -998,10 +998,10 @@
     3291
    ],
    "jp": "1カ月も　どこに行っとったんじゃ{next}{end}",
-   "en": "",
+   "en": "Where have you been for a whole month?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDB1C",
@@ -1009,10 +1009,10 @@
     3292
    ],
    "jp": "1カ月ですと?{br}拙者は3年ぶりに戻ってきたのじゃが{next}{end}",
-   "en": "",
+   "en": "A month, you say?{br}For me it has been three years.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDB3F",
@@ -1020,10 +1020,10 @@
     3293
    ],
    "jp": "3週間だよ　じいさん達{br}ボケちまったんじゃねえのか?{next}{end}",
-   "en": "",
+   "en": "It's been three weeks, you two.{br}You going senile on me?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDB61",
@@ -1031,10 +1031,10 @@
     3294
    ],
    "jp": "1日で　しっぽ巻いて帰って来たお主が{br}偉そうに言うな{next}{end}",
-   "en": "",
+   "en": "Don't you talk big, when you came{br}running home with your tail between{br}your legs after one day.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDB87",
@@ -1042,10 +1042,10 @@
     3295
    ],
    "jp": "何　言ってんだよ{br}誰が1日で・・・{next}{end}",
-   "en": "",
+   "en": "What are you talking about?{br}Who came back after one day...{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDBA1",
@@ -1053,10 +1053,10 @@
     3296
    ],
    "jp": "そうか　わかったぞ!{br}下の世界と　この世界は{br}時間の流れ方が違うんだ{next}{end}",
-   "en": "",
+   "en": "Oh, I get it!{br}Time runs differently down in{br}that world and in this one!{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDBD3",
@@ -1064,10 +1064,10 @@
     3297
    ],
    "jp": "???{next}{end}",
-   "en": "",
+   "en": "???{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDBDA",
@@ -1075,10 +1075,10 @@
     3298
    ],
    "jp": "だから　じいさんが下の世界で過ごした{br}3年は　この世界の1カ月なんだよ{next}{end}",
-   "en": "",
+   "en": "So the three years Gramps spent{br}down there were one month up here.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDC0A",
@@ -1086,10 +1086,10 @@
     3299
    ],
    "jp": "まるで　浦島太郎じゃな{next}{end}",
-   "en": "",
+   "en": "Just like Rip Van Winkle.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

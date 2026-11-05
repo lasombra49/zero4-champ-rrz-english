@@ -7,10 +7,10 @@
     3400
    ],
    "jp": "何で　オレの来るのを待ってたの?{next}{end}",
-   "en": "",
+   "en": "So why were you waiting for me?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDFDC",
@@ -18,10 +18,10 @@
     3401
    ],
    "jp": "あっ　そうそう{br}いい仕事が入ったのよ{next}{end}",
-   "en": "",
+   "en": "Oh, right.{br}A great job came in.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDFF6",
@@ -29,10 +29,10 @@
     3402
    ],
    "jp": "何の仕事?{next}{end}",
-   "en": "",
+   "en": "What kind of job?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE002",
@@ -40,10 +40,10 @@
     3403
    ],
    "jp": "ある人物の身辺調査をするんだけど{br}そのギャラが破格なのよ{br}いわゆる　おいしい仕事ってやつね{next}{end}",
-   "en": "",
+   "en": "A background check on someone,{br}and the fee is out of this world.{br}What you'd call a sweet deal.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE03F",
@@ -51,10 +51,10 @@
     3404
    ],
    "jp": "へえ　当然オレのバイト代も高いんだろ{next}{end}",
-   "en": "",
+   "en": "Then my pay's big too, right?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE059",
@@ -62,10 +62,10 @@
     3405
    ],
    "jp": "もちろんよ　アガリは折半{br}この人物の調査をしてもらいたいの{next}{end}",
-   "en": "",
+   "en": "Of course. We split it fifty-fifty.{br}This is the man I want you{br}to look into.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDE42",
@@ -73,10 +73,10 @@
     3406
    ],
    "jp": "そうよ{br}今　電話しようと思ってたところ{next}{end}",
-   "en": "",
+   "en": "That's right.{br}I was just about to call you.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE081",
@@ -84,10 +84,10 @@
     3407
    ],
    "jp": "チャ　チャンプ!!!{next}{end}",
-   "en": "",
+   "en": "Th-the Champ!!!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE08F",
@@ -95,10 +95,10 @@
     3408
    ],
    "jp": "何か言った?{next}{end}",
-   "en": "",
+   "en": "Did you say something?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE09B",
@@ -106,10 +106,10 @@
     3409
    ],
    "jp": "い　いや別に・・・{next}{end}",
-   "en": "",
+   "en": "N-no, nothing...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE0A9",
@@ -117,10 +117,10 @@
     3410
    ],
    "jp": "チャンプのことは黙っといた方が{br}良さそうだな{next}{end}",
-   "en": "",
+   "en": "Maybe I'd better keep quiet{br}about the Champ.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE0C7",
@@ -128,10 +128,10 @@
     3411
    ],
    "jp": "どうして　依頼主は{br}この人のことを調べてるんだろう?{next}{end}",
-   "en": "",
+   "en": "Why does the client want{br}to dig into this guy?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE0EB",
@@ -139,10 +139,10 @@
     3412
    ],
    "jp": "さあね　探偵はそんなことに{br}首を突っ込んじゃいけないのよ{br}依頼されたことをやるだけ{next}{end}",
-   "en": "",
+   "en": "Who knows. A detective shouldn't{br}stick her nose into that.{br}We just do what we're hired for.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE121",
@@ -150,10 +150,10 @@
     3413
    ],
    "jp": "ただ　身辺調査の依頼理由で{br}1番多いのは{br}結婚前に行う　相手の素行調査よ{next}{end}",
-   "en": "",
+   "en": "Though the most common reason{br}for a background check is checking{br}up on someone before a marriage.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE15F",
@@ -161,10 +161,10 @@
     3414
    ],
    "jp": "でも　この依頼は違うわね{br}私のカンでは　何か別の理由があるわ{br}もっと危険な何かが・・・{next}{end}",
-   "en": "",
+   "en": "But this job is different.{br}My gut says there's another reason.{br}Something more dangerous...{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE19B",
@@ -172,10 +172,10 @@
     3415
    ],
    "jp": "危険な何か・・・{next}{end}",
-   "en": "",
+   "en": "Something dangerous...{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE1AA",
@@ -183,10 +183,10 @@
     3416
    ],
    "jp": "まあ　そんなに気にすることは無いわ{br}私達はただ{br}この男の調査をすればいいのよ{next}{end}",
-   "en": "",
+   "en": "Well, no need to worry about it.{br}All we have to do is{br}look into this man.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDE5E",
@@ -194,10 +194,10 @@
     3417
    ],
    "jp": "そんなに　オレに会いたかった?{next}{end}",
-   "en": "",
+   "en": "You wanted to see me that bad?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE1DD",
@@ -205,10 +205,10 @@
     3418
    ],
    "jp": "住所を調べといたわ{br}今はまだ家にいるはずよ{br}間違い電話のフリして確認しといたわ{next}{end}",
-   "en": "",
+   "en": "I found his address. He should{br}still be home. I checked by{br}pretending to dial a wrong number.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE215",
@@ -216,10 +216,10 @@
     3419
    ],
    "jp": "じゃあ　さっそく行ってくれるかしら{br}今日1日　この男を張ってちょうだい{br}そして　こと細かに報告して欲しいの{next}{end}",
-   "en": "",
+   "en": "So could you go right away?{br}Stake him out all day today,{br}and report every little detail.{next}{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE25A",
@@ -227,10 +227,10 @@
     3420
    ],
    "jp": "わかった{br}行ってくるぜ{next}{end}",
-   "en": "",
+   "en": "Got it.{br}I'm on my way.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE26B",
@@ -238,10 +238,10 @@
     3421
    ],
    "jp": "くれぐれも　気付かれないようにね{next}{end}",
-   "en": "",
+   "en": "Whatever you do, don't let him{br}notice you.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE281",
@@ -249,10 +249,10 @@
     3422
    ],
    "jp": "あそこだな・・・{br}思ったより　安っぽい家に{br}住んでるんだな{next}{end}",
-   "en": "",
+   "en": "That's the place...{br}He lives in a cheaper house{br}than I expected.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE2A8",
@@ -260,10 +260,10 @@
     3423
    ],
    "jp": "しかし　誰がチャンプの調査なんか{br}依頼したんだろう{next}{end}",
-   "en": "",
+   "en": "But who'd want someone to{br}investigate the Champ?{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE2CB",
@@ -271,10 +271,10 @@
     3424
    ],
    "jp": "レイコさんは　首を突っ込むなって{br}言ってたけど{br}やっぱ気になるよなあ・・・{next}{end}",
-   "en": "",
+   "en": "Reiko told me not to stick my nose{br}in, but I can't help wondering...{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE2FB",
@@ -282,10 +282,10 @@
     3425
    ],
    "jp": "う{dashL}{dashR}ん{br}いったい誰が・・・{next}{end}",
-   "en": "",
+   "en": "Hmmm...{br}Who could it be...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE30F",
@@ -293,10 +293,10 @@
     3426
    ],
    "jp": "おっ　出て来た!{next}{end}",
-   "en": "",
+   "en": "Oh, here he comes!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE31D",
@@ -304,10 +304,10 @@
     3427
    ],
    "jp": "出かけるみたいだな{br}よし　追跡だ{next}{end}",
-   "en": "",
+   "en": "Looks like he's going out.{br}All right, after him.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDE72",
@@ -315,10 +315,10 @@
     3428
    ],
    "jp": "ええ　とっても{next}{end}",
-   "en": "",
+   "en": "Yes, very much.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE335",
@@ -326,10 +326,10 @@
     3429
    ],
    "jp": "あれ?　ここは・・・{br}練馬オート!{next}{end}",
-   "en": "",
+   "en": "Huh? This is...{br}Nerima Auto!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE34D",
@@ -337,10 +337,10 @@
     3430
    ],
    "jp": "なんで　チャンプが練馬オートに・・・{next}{end}",
-   "en": "",
+   "en": "Why's the Champ going to{br}Nerima Auto...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE365",
@@ -348,10 +348,10 @@
     3431
    ],
    "jp": "くそう　あのじじい{br}オレには愛想笑い一つしなかったくせに{br}あんなに楽しそうに・・・{next}{end}",
-   "en": "",
+   "en": "Dang that old geezer. He never{br}even cracked a smile for me, and{br}now he's all laughs...{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE399",
@@ -359,10 +359,10 @@
     3432
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE3A7",
@@ -370,10 +370,10 @@
     3433
    ],
    "jp": "そうか　わかったぞ!{br}あのじじい{br}チャンプとグルになってやがったんだ!{next}{end}",
-   "en": "",
+   "en": "That's it, I get it!{br}That old geezer's been in cahoots{br}with the Champ!{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE3D0",
@@ -381,10 +381,10 @@
     3434
    ],
    "jp": "だから　サーキットに来て{br}オレの車のセッティングをしてくれる様に{br}頼んだときも　断ったんだ{next}{end}",
-   "en": "",
+   "en": "That's why he said no when I{br}asked him to come to the circuit{br}and set up my car!{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE408",
@@ -392,10 +392,10 @@
     3435
    ],
    "jp": "きっと　チューンも{br}手を抜いてたに違いない{next}{end}",
-   "en": "",
+   "en": "I bet he's been slacking{br}on my tune, too.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE425",
@@ -403,10 +403,10 @@
     3436
    ],
    "jp": "くっそう　汚ねえぜ・・・{next}{end}",
-   "en": "",
+   "en": "Dang it, that's dirty...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE436",
@@ -414,10 +414,10 @@
     3437
    ],
    "jp": "また　どこかに行くみたいだな{next}{end}",
-   "en": "",
+   "en": "Looks like he's going somewhere{br}else now.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE449",
@@ -425,10 +425,10 @@
     3438
    ],
    "jp": "なんだ　この家は・・・{next}{end}",
-   "en": "",
+   "en": "What is this house...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDE7D",
@@ -436,10 +436,10 @@
     3439
    ],
    "jp": "そうか・・・{br}ついにレイコさんも　気づいてくれたか{br}このオレの魅力に・・・{next}{end}",
-   "en": "",
+   "en": "So...{br}Reiko's finally noticed it, too.{br}My irresistible charm...{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE459",
@@ -447,10 +447,10 @@
     3440
    ],
    "jp": "うわっ!{br}な　なんだ　あの女{br}昼間っから{next}{end}",
-   "en": "",
+   "en": "Whoa!{br}Wh-who's that woman?{br}In broad daylight...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE476",
@@ -458,10 +458,10 @@
     3441
    ],
    "jp": "いい女だったなあ・・・{next}{end}",
-   "en": "",
+   "en": "She sure was a looker...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE486",
@@ -469,10 +469,10 @@
     3442
    ],
    "jp": "何なんだよ!　あいつは!!{br}佳代さんという人がいながら{br}あんな女と!!!{next}{end}",
-   "en": "",
+   "en": "What's with that guy?!{br}He's got Kayo, and he's{br}fooling around with that woman!!!{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE4B5",
@@ -480,10 +480,10 @@
     3443
    ],
    "jp": "なんて　うらやま・・・{br}いや　ひどい奴だ!{next}{end}",
-   "en": "",
+   "en": "How enviab... I mean,{br}what a rotten guy!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE4D0",
@@ -491,10 +491,10 @@
     3444
    ],
    "jp": "そろそろ　1時間たつな・・・{next}{end}",
-   "en": "",
+   "en": "It's been almost an hour...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE4E4",
@@ -502,10 +502,10 @@
     3445
    ],
    "jp": "おっ　出て来た{next}{end}",
-   "en": "",
+   "en": "Oh, here he comes.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE4F1",
@@ -513,10 +513,10 @@
     3446
    ],
    "jp": "なんだ?{br}顔をどうかしたのか・・・?{next}{end}",
-   "en": "",
+   "en": "What's he doing?{br}Something wrong with his face...?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE509",
@@ -524,10 +524,10 @@
     3447
    ],
    "jp": "キ　キスマークを　消してんだな!{br}くっそう　なんて奴だ!!{next}{end}",
-   "en": "",
+   "en": "He-he's wiping off lipstick!{br}Dang it, what a creep!!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE52D",
@@ -535,10 +535,10 @@
     3448
    ],
    "jp": "オレには　さんざん{br}偉そうなことを言っといて{br}自分は何なんだよ!{next}{end}",
-   "en": "",
+   "en": "He lectures me up and down,{br}and look at him!{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE558",
@@ -546,10 +546,10 @@
     3449
    ],
    "jp": "ったく　ムカつく野郎だぜ{next}{end}",
-   "en": "",
+   "en": "Man, that guy makes me sick.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDEAB",
@@ -557,10 +557,10 @@
     3450
    ],
    "jp": "さあ　レイコさん{br}思う存分　愛し合おう!{br}この胸に飛び込んでおいで!!{next}{end}",
-   "en": "",
+   "en": "Come on, Reiko.{br}Let's make love to our hearts'{br}content! Come to my arms!!{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE56A",
@@ -568,10 +568,10 @@
     3451
    ],
    "jp": "今度はどこに行きやがんだ?{next}{end}",
-   "en": "",
+   "en": "Where's he headed now?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE57E",
@@ -579,10 +579,10 @@
     3452
    ],
    "jp": "か　佳代さん{br}いつ見ても　キレイだなあ・・・{next}{end}",
-   "en": "",
+   "en": "K-Kayo...{br}She looks so pretty every time...{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE59C",
@@ -590,10 +590,10 @@
     3453
    ],
    "jp": "他の女と会ってて{br}遅刻しましたってかあ{br}ふざけた野郎だぜ{next}{end}",
-   "en": "",
+   "en": "\"Sorry I'm late, I was seeing{br}another woman.\" Yeah, right.{br}What a jerk.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE5C5",
@@ -601,10 +601,10 @@
     3454
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE5D3",
@@ -612,10 +612,10 @@
     3455
    ],
    "jp": "よおし　いいことを思いついたぜ{br}あんにゃろ　今に見てろ{next}{end}",
-   "en": "",
+   "en": "All right, I've got a great idea.{br}You just wait, buddy.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE5F6",
@@ -623,10 +623,10 @@
     3456
    ],
    "jp": "ちょっとお　これ本当なの?{next}{end}",
-   "en": "",
+   "en": "Hey now, is this really true?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE609",
@@ -634,10 +634,10 @@
     3457
    ],
    "jp": "ああ　本当さ{br}オレもびっくりしたよ{br}人は見かけによらないもんだなあってね{next}{end}",
-   "en": "",
+   "en": "Yep, it's true.{br}I was shocked, too. Goes to show{br}you can't judge a book by its cover.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE637",
@@ -645,10 +645,10 @@
     3458
    ],
    "jp": "ふーん{br}ちょっと好みのタイプだったのになあ{next}{end}",
-   "en": "",
+   "en": "Hmm...{br}And he was kind of my type, too.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE652",
@@ -656,10 +656,10 @@
     3459
    ],
    "jp": "まさか　チカンに下着泥棒{br}女装の趣味まであるとはねえ{next}{end}",
-   "en": "",
+   "en": "Who'd have thought he was a pervert,{br}a panty thief AND into wearing{br}women's clothes?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE679",
@@ -667,10 +667,10 @@
     3460
    ],
    "jp": "まあ　とにかくご苦労様{br}これ今日のギャラよ　はい10万円{next}{end}",
-   "en": "",
+   "en": "Well, anyway, good work.{br}Here's your fee for today.{br}100,000 yen.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDEDC",
@@ -678,10 +678,10 @@
     3461
    ],
    "jp": "何バカなこと言ってんのよ{br}私が　あなたを必要なのは{br}ビジネスについてだけよ{next}{end}",
-   "en": "",
+   "en": "Don't be stupid.{br}The only thing I need you{br}for is business.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE6A1",
@@ -689,10 +689,10 @@
     3462
    ],
    "jp": "サンキュー{next}{end}",
-   "en": "",
+   "en": "Thanks!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE6AA",
@@ -799,10 +799,10 @@
     3472
    ],
    "jp": "ガガガ{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}ン!{next}{end}",
-   "en": "",
+   "en": "CLAAANG!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE840",
@@ -832,10 +832,10 @@
     3475
    ],
    "jp": "バカなこと・・・・・{br}バカなことって言った・・・?{next}{end}",
-   "en": "",
+   "en": "Stupid.....{br}Did she just say stupid...?{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE5C8",

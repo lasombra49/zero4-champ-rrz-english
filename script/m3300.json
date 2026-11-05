@@ -7,10 +7,10 @@
     3300
    ],
    "jp": "そういうこと{next}{end}",
-   "en": "",
+   "en": "You got it.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDC27",
@@ -18,10 +18,10 @@
     3301
    ],
    "jp": "・・ってことは　この1カ月で{br}じいさんは3歳としをとったんだろ{next}{end}",
-   "en": "",
+   "en": "...Which means Gramps got three{br}years older this past month, right?{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDC4D",
@@ -29,10 +29,10 @@
     3302
    ],
    "jp": "だったら　ばあさんより{br}年上になったんじゃないのかい?{next}{end}",
-   "en": "",
+   "en": "So doesn't that make him{br}older than you now, Granny?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDC6F",
@@ -40,10 +40,10 @@
     3303
    ],
    "jp": "たしか　ばあさんの理想は{br}年上の男じゃなかったけ?{next}{end}",
-   "en": "",
+   "en": "And if I remember right, Granny,{br}your dream guy was an older man.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDC92",
@@ -51,10 +51,10 @@
     3304
    ],
    "jp": "ヒュー　ヒュー{br}熱いよ　お2人さん!{next}{end}",
-   "en": "",
+   "en": "Whoo-hoo!{br}You two lovebirds!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDCAB",
@@ -62,10 +62,10 @@
     3305
    ],
    "jp": "バ　バカモン!{br}何を言っとる{br}年寄りをからかうとは・・・{next}{end}",
-   "en": "",
+   "en": "Wh-why, you idiot!{br}What are you saying?{br}Teasing your elders like that...{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDCD1",
@@ -73,10 +73,10 @@
     3306
    ],
    "jp": "サユリ殿・・・{next}{end}",
-   "en": "",
+   "en": "Lady Sayuri...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDCDD",
@@ -84,10 +84,10 @@
     3307
    ],
    "jp": "じゃま者は　消えるよ{br}じゃあな　サイナラ!{next}{end}",
-   "en": "",
+   "en": "I'll get out of your way.{br}See ya! Bye-bye!{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDCF9",
@@ -95,10 +95,10 @@
     3308
    ],
    "jp": "コ　コラ　{hero}!!{next}{end}",
-   "en": "",
+   "en": "Wh-why, you... {hero}!!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDA22",
@@ -524,10 +524,10 @@
     3348
    ],
    "jp": "{clear16}{clear}ルミナスロードは{br}RPGのシステムを取り入れた{br}ざん新なパチンコ台です{next}中央のチャッカーに玉が入ると{br}ドラムが回転し　絵が3つそろうと{br}大当たりします{next}そろい方は{br}上中下段とナナメ2列の{br}5ラインです{next}大当たりするとアタッカーが16回開き{br}その間　中央のモニタに{br}RPGのストーリーが表示されます{next}その後　戦闘モードに入り{br}敵に勝つことができれば{br}連続して大当たり(連チャン)します{next}連チャンは最高3回続きます{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Luminous Road is a new kind{br}of pachinko machine with an{br}RPG system built in.{next}When a ball enters the center{br}chucker, the reels spin, and{br}three matching pictures hit.{next}There are five lines: the top,{br}middle and bottom rows, and{br}the two diagonals.{next}On a hit, the attacker opens{br}16 times, and the center{br}screen shows an RPG story.{next}Then it goes into battle mode.{br}Beat the enemy, and you get{br}another hit in a row.{next}You can get up to three{br}hits in a row.{next}{end}",
    "max": 272,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE5F9",
@@ -1030,10 +1030,10 @@
     3394
    ],
    "jp": "アラ　{hero}君{br}よく来たわ　待ってたのよ♡{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}!{br}Glad you came. I was waiting{br}for you!{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDE32",
@@ -1041,10 +1041,10 @@
     3395
    ],
    "jp": "えっ?　待ってた・・・{next}{end}",
-   "en": "",
+   "en": "Huh? Waiting for me...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDF3B",
@@ -1052,10 +1052,10 @@
     3396
    ],
    "jp": "ケケケケッ{br}そうだよ　オレはバカだよ{br}どうせ大バカだよ{next}{end}",
-   "en": "",
+   "en": "Heh heh heh heh!{br}That's right, I'm stupid!{br}Just a big, dumb idiot!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDF5D",
@@ -1063,10 +1063,10 @@
     3397
    ],
    "jp": "ケ{dashL}{dashM}{dashR}ッケッケ{br}うんこ　もらしてやる{dashL}{dashR}っ!!{next}{end}",
-   "en": "",
+   "en": "Heh heh heh!{br}I'm gonna go poop my pants!!{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDF7A",
@@ -1074,10 +1074,10 @@
     3398
    ],
    "jp": "・・・・・{br}あなたに彼女ができないわけ{br}よ{dashL}{dashM}{dashR}っく　わかったわ・・・{next}{end}",
-   "en": "",
+   "en": ".....{br}Now I understand perfectly{br}why you don't have a girlfriend...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDFA5",
@@ -1085,10 +1085,10 @@
     3399
    ],
    "jp": "真顔で　そんな・・・{br}ちょっとした　ジョークじゃん{next}{end}",
-   "en": "",
+   "en": "Don't look at me like that...{br}It was just a little joke.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
