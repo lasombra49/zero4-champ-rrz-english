@@ -89,8 +89,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      fixes applied straight to script/ (work/review/rpg_fixes*.tsv): Heal 3 (D15), Ryusa's voice, the bomb pun,
      the Absolute's 'only just', 0C5C17, shop tease; glossary aligned to the shipped terms (amulet, Master
      Scroll, demon-busting powder, Fighter in menus). Minors in docs/polish.md.
-     Next: the mini stories (word-wrap decision first: their Japanese wraps by character count), then
-     visual QA and the per-chapter story pass.
+     Mini stories under way (2026-11-05): prose is {br24}-lined (no engine wrap needed; textfit wraps
+     mini_prose 224 px x 8 with {br24}). Done: mini01 (61 segments, chunk files work/tl/mini01a-e.tsv applied
+     with fix.py). Next: mini02-mini04 the same way (chunks of ~12, refit.py + fix.py, commit per chunk),
+     then visual QA of a mini story (warp.py m00..m14) and the per-chapter story pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
