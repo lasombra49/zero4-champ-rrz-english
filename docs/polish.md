@@ -87,3 +87,4 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0EC9CC - keep the trailing "but": "You'll want to search for the setting that suits you best,"
 - [ ] 0EC497 - "Are you kidding? Gan-san's the one who..."
 - [ ] 0ECE67 - "But why would anyone send this..." (optional)
+- [ ] Announcer/staff "Mr. Akazawa" (0ED801-0ED8BB etc.): check against RR's system lines
