@@ -78,10 +78,17 @@ def marker(s):
     return f"{s['id']}{ctrl}{tail}"
 
 
-def put_table(rom, k, off):
+def put_table(rom, k, off, at=None):
     a = 0xC00000 | off
-    i = TABLE + 3 * k
+    i = TABLE + 3 * k if at is None else at
     rom[i:i + 3] = bytes([a & 0xFF, (a >> 8) & 0xFF, a >> 16])
+
+
+def put_extra(rom, newpos, writes):
+    """Rewrite the other pointer tables (inventory.EXTRA) with the segments' new places."""
+    for at, target in inventory.extra_entries():
+        put_table(rom, None, newpos[target], at=at)
+        writes.append([at, at + 3])
 
 
 def checksum(rom):
@@ -119,6 +126,7 @@ def build(mode):
             if e is not None:
                 put_table(rom, k, newpos[e])
         writes.append([TABLE, TABLE + 3 * COUNT])
+        put_extra(rom, newpos, writes)
         name = "identity.sfc"
     else:
         text_of = {"reloc-jp": lambda s: s["jp"], "marker": marker}.get(mode, lambda s: s["en"] or s["jp"])
@@ -147,10 +155,13 @@ def build(mode):
                 rom[pos:pos + len(b)] = b
                 pos += len(b)
         writes.append([FREE_START, pos])
+        (OUT).mkdir(exist_ok=True)
+        (OUT / "segs.json").write_text(json.dumps({f"{0xC00000 | p:06X}": f"{s:06X}" for s, p in newpos.items()}))
         for k, e in enumerate(entries):
             if e is not None:
                 put_table(rom, k, newpos[e])
         writes.append([TABLE, TABLE + 3 * COUNT])
+        put_extra(rom, newpos, writes)
         checksum(rom)
         writes.append([0xFFDC, 0xFFE0])
         name = {"reloc-jp": "reloc_jp.sfc", "marker": "marker.sfc"}.get(mode, "zero4rrz_en.sfc")

@@ -21,6 +21,22 @@ TABLE, COUNT = 0x0F4A41, 4510
 # Messages no table entry reaches (found by tools/re/textscan.py). Kept so the build can re-pack their regions;
 # translating them is optional.
 ORPHANS = [0x0C97BE, 0x0CD378]
+# Other pointer tables into the text (whole-ROM scan for 24-bit pointers to segment starts, 2026-11-05: the only
+# run of them outside the main table). (file offset, entries): car-picker prompts, read by $D0:C326 / C4C0 /
+# C5E2 with index $A0; entry 0 is null. The build rewrites them with the main table.
+EXTRA = [(0x0C06D2, 7)]
+
+
+def extra_entries():
+    """[(file offset of the pointer, target file offset)] for the EXTRA tables (null entries skipped)."""
+    out = []
+    for base, n in EXTRA:
+        for k in range(n):
+            i = base + 3 * k
+            p = int.from_bytes(ROM[i:i + 3], "little")
+            if p:
+                out.append((i, (p >> 16 & 0x3F) << 16 | (p & 0xFFFF)))
+    return out
 
 
 def entry(k):

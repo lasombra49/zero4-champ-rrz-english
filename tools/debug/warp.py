@@ -4,7 +4,7 @@
     python3 -X utf8 tools/debug/warp.py NAME [--rom R] [--frames N] [--mash N] [--out DIR] [--state-out F]
         NAME = ch00..ch18 (home screen of that chapter), a scene name (s_EF8E00 or a friendly name from
         tools/debug/names.json), or a message segment id (0E4910: the scene that shows it)
-    python3 -X utf8 tools/debug/warp.py sweep [--jobs N] [--only a,b] [--rom R --tag T]
+    python3 -X utf8 tools/debug/warp.py sweep [--jobs N] [--only a,b] [--rom R --tag T] [--script probe.lua]
         every scene -> work/qa/<T or warp>/<name>/sheet.png
     python3 -X utf8 tools/debug/warp.py regen [--rom R]             chapter home states -> work/states/chNN.mss
 
@@ -176,8 +176,10 @@ if __name__ == "__main__":
         names = only.split(",") if only else [k for k in t if k.startswith(("ch", "m", "s_"))]
         rom = Path(opt(a, "--rom", str(ORIG)))
         base = ROOT / "work" / "qa" / opt(a, "--tag", "warp")
+        extra = ["--script", opt(a, "--script")] if "--script" in a else []
         with ThreadPoolExecutor(opt(a, "--jobs", 6, int)) as ex:
-            for n, (ok, out, _) in zip(names, ex.map(lambda n: run(n, t, rom=rom, out=base / n), names)):
+            for n, (ok, out, _) in zip(names, ex.map(lambda n: run(n, t, rom=rom, out=base / n, extra=extra),
+                                                     names)):
                 print(f"{'ok ' if ok else 'NO '} {n}  {out}/sheet.png")
     elif a[0] == "regen":
         rom = Path(opt(a, "--rom", str(ORIG)))
