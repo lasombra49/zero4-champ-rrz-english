@@ -93,8 +93,8 @@ def wrap(sid, en):
     tail = tail.group(0) if tail else ""
     body = en[:len(en) - len(tail)] if tail else en
     # a trailing {next} before {end} belongs to the tail; strip a final page break of the body
-    if lim is None:
-        return en                                   # RPG windows: not measured yet, keep as authored
+    if lim is None:                                 # unmeasured RPG window: keep as authored, place {x:N}
+        return "{br}".join(expand_x(p) if XTOK.search(p) else p for p in body.split("{br}")) + tail
     _, maxw, maxl = lim
     pages, seps = [], []
     parts = re.split(r"(\{p\}|\{next\}|\{page\})", body)
