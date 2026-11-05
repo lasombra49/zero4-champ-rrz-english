@@ -1052,10 +1052,10 @@
     895
    ],
    "jp": "オレンジャ{end}",
-   "en": "",
+   "en": "Oranger{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DCA",
@@ -1063,10 +1063,10 @@
     896
    ],
    "jp": "かぼちゃ仮面{end}",
-   "en": "",
+   "en": "Pumpkin Mask{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DD4",
@@ -1074,10 +1074,10 @@
     897
    ],
    "jp": "ジバッカ{end}",
-   "en": "",
+   "en": "Jibakka{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DDA",
@@ -1085,10 +1085,10 @@
     898
    ],
    "jp": "フーグ{end}",
-   "en": "",
+   "en": "Foog{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DDF",
@@ -1096,10 +1096,10 @@
     899
    ],
    "jp": "八岐大蛇{end}",
-   "en": "",
+   "en": "Orochi{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

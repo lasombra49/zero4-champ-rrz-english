@@ -403,10 +403,10 @@
     1536
    ],
    "jp": "スーパーEFI{end}",
-   "en": "",
+   "en": "Super EFI{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E0F",
@@ -414,10 +414,10 @@
     1537
    ],
    "jp": "魔法の鍵{end}",
-   "en": "",
+   "en": "Magic Key{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E18",
@@ -425,10 +425,10 @@
     1538
    ],
    "jp": "ジェットエンジン{end}",
-   "en": "",
+   "en": "Jet Engine{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E22",
@@ -436,10 +436,10 @@
     1539
    ],
    "jp": "演歌CD{end}",
-   "en": "",
+   "en": "Enka CD{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E2A",
@@ -447,10 +447,10 @@
     1540
    ],
    "jp": "不幸のCD{end}",
-   "en": "",
+   "en": "Misery CD{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E33",
@@ -458,10 +458,10 @@
     1541
    ],
    "jp": "中華CD{end}",
-   "en": "",
+   "en": "Chinese CD{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E3B",
@@ -469,10 +469,10 @@
     1542
    ],
    "jp": "パチンコCD{end}",
-   "en": "",
+   "en": "Pachinko CD{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E43",
@@ -480,10 +480,10 @@
     1543
    ],
    "jp": "サイレントCD{end}",
-   "en": "",
+   "en": "Silent CD{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E4C",
@@ -491,10 +491,10 @@
     1544
    ],
    "jp": "ドラ集めの鈴{end}",
-   "en": "",
+   "en": "Dora Bell{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E56",
@@ -502,10 +502,10 @@
     1545
    ],
    "jp": "一色のお札{end}",
-   "en": "",
+   "en": "Flush Charm{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E60",
@@ -513,10 +513,10 @@
     1546
    ],
    "jp": "刻子のお守り{end}",
-   "en": "",
+   "en": "Triplet Charm{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E6B",
@@ -524,10 +524,10 @@
     1547
    ],
    "jp": "ヤオチュウキラー{end}",
-   "en": "",
+   "en": "Terminal Killer{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E75",
@@ -535,10 +535,10 @@
     1548
    ],
    "jp": "ツモの気合い{end}",
-   "en": "",
+   "en": "Self-Draw Spirit{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E7F",
@@ -546,10 +546,10 @@
     1549
    ],
    "jp": "釘師の目{end}",
-   "en": "",
+   "en": "Nailsmith's Eye{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E88",
@@ -557,10 +557,10 @@
     1550
    ],
    "jp": "パチプロの腕{end}",
-   "en": "",
+   "en": "Pro's Touch{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E91",
@@ -568,10 +568,10 @@
     1551
    ],
    "jp": "ゴト師の技{end}",
-   "en": "",
+   "en": "Cheater's Trick{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E9A",
@@ -579,10 +579,10 @@
     1552
    ],
    "jp": "メモ1{end}",
-   "en": "",
+   "en": "Memo 1{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1E9F",
@@ -590,10 +590,10 @@
     1553
    ],
    "jp": "メモ2{end}",
-   "en": "",
+   "en": "Memo 2{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EA4",
@@ -601,10 +601,10 @@
     1554
    ],
    "jp": "温度計{end}",
-   "en": "",
+   "en": "Thermometer{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EAC",
@@ -624,10 +624,10 @@
     1567
    ],
    "jp": "マニアな一品{end}",
-   "en": "",
+   "en": "Collector's Item{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EB6",
@@ -635,10 +635,10 @@
     1568
    ],
    "jp": "こわいお面{end}",
-   "en": "",
+   "en": "Scary Mask{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EBE",
@@ -646,10 +646,10 @@
     1569
    ],
    "jp": "かわいいお面{end}",
-   "en": "",
+   "en": "Cute Mask{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EC7",
@@ -657,10 +657,10 @@
     1570
    ],
    "jp": "免許皆伝の書{end}",
-   "en": "",
+   "en": "Master Scroll{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1ED4",
@@ -668,10 +668,10 @@
     1571
    ],
    "jp": "古びた書物{end}",
-   "en": "",
+   "en": "Old Book{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EDE",
@@ -680,10 +680,10 @@
     1573
    ],
    "jp": "魔除け{end}",
-   "en": "",
+   "en": "Amulet{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EE5",
@@ -691,10 +691,10 @@
     1574
    ],
    "jp": "時空の魔除け{end}",
-   "en": "",
+   "en": "Time Amulet{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EF1",
@@ -702,10 +702,10 @@
     1575
    ],
    "jp": "封印の鍵{end}",
-   "en": "",
+   "en": "Seal Key{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1EFA",
@@ -736,10 +736,10 @@
     1599
    ],
    "jp": "テストレーサー{end}",
-   "en": "",
+   "en": "Test Racer{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

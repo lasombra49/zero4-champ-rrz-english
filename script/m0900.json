@@ -7,10 +7,10 @@
     900
    ],
    "jp": "アッシャ{end}",
-   "en": "",
+   "en": "Asha{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DEF",
@@ -18,10 +18,10 @@
     901
    ],
    "jp": "バクザーン{end}",
-   "en": "",
+   "en": "Bakuzan{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DF6",
@@ -29,10 +29,10 @@
     902
    ],
    "jp": "土転び{end}",
-   "en": "",
+   "en": "Dirt Roller{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1DFD",
@@ -48,10 +48,10 @@
     911
    ],
    "jp": "だみーエネミー{end}",
-   "en": "",
+   "en": "Dummy Enemy{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6D12",

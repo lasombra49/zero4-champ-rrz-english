@@ -7,10 +7,10 @@
     1600
    ],
    "jp": "回復の薬{end}",
-   "en": "",
+   "en": "Potion{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F0C",
@@ -18,10 +18,10 @@
     1601
    ],
    "jp": "長寿の薬{end}",
-   "en": "",
+   "en": "Life Pills{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F15",
@@ -29,10 +29,10 @@
     1602
    ],
    "jp": "奇跡の薬{end}",
-   "en": "",
+   "en": "Miracle Drug{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F1E",
@@ -40,10 +40,10 @@
     1603
    ],
    "jp": "魔法の小ビン{end}",
-   "en": "",
+   "en": "Magic Vial S{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F29",
@@ -51,10 +51,10 @@
     1604
    ],
    "jp": "魔法の大ビン{end}",
-   "en": "",
+   "en": "Magic Vial L{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F34",
@@ -62,10 +62,10 @@
     1605
    ],
    "jp": "エリクサー{end}",
-   "en": "",
+   "en": "Elixir{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F3B",
@@ -73,10 +73,10 @@
     1606
    ],
    "jp": "治療の薬{end}",
-   "en": "",
+   "en": "Remedy{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F44",
@@ -84,10 +84,10 @@
     1607
    ],
    "jp": "爆弾{end}",
-   "en": "",
+   "en": "Bomb{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F4A",
@@ -95,10 +95,10 @@
     1608
    ],
    "jp": "プラチナのさかずき{end}",
-   "en": "",
+   "en": "Platinum Cup{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F55",
@@ -108,10 +108,10 @@
     1611
    ],
    "jp": "ダイヤのさかずき{end}",
-   "en": "",
+   "en": "Diamond Cup{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F5F",
@@ -119,10 +119,10 @@
     1612
    ],
    "jp": "秘石{end}",
-   "en": "",
+   "en": "Secret Gem{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F65",
@@ -130,10 +130,10 @@
     1613
    ],
    "jp": "超爆弾{end}",
-   "en": "",
+   "en": "Mega Bomb{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F6D",
@@ -141,10 +141,10 @@
     1614
    ],
    "jp": "銀のさかずき{end}",
-   "en": "",
+   "en": "Silver Cup{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F76",
@@ -152,10 +152,10 @@
     1615
    ],
    "jp": "金のさかずき{end}",
-   "en": "",
+   "en": "Gold Cup{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F7F",
@@ -163,10 +163,10 @@
     1616
    ],
    "jp": "10000ギル{end}",
-   "en": "",
+   "en": "10,000 gil{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F88",
@@ -174,10 +174,10 @@
     1617
    ],
    "jp": "30000ギル{end}",
-   "en": "",
+   "en": "30,000 gil{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F91",
@@ -185,10 +185,10 @@
     1618
    ],
    "jp": "50000ギル{end}",
-   "en": "",
+   "en": "50,000 gil{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1F9A",
@@ -196,10 +196,10 @@
     1619
    ],
    "jp": "100000ギル{end}",
-   "en": "",
+   "en": "100,000 gil{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FA4",
@@ -207,10 +207,10 @@
     1620
    ],
    "jp": "200000ギル{end}",
-   "en": "",
+   "en": "200,000 gil{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FAE",
@@ -218,10 +218,10 @@
     1621
    ],
    "jp": "300000ギル{end}",
-   "en": "",
+   "en": "300,000 gil{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FB8",
@@ -229,10 +229,10 @@
     1622
    ],
    "jp": "500000ギル{end}",
-   "en": "",
+   "en": "500,000 gil{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FC2",
@@ -240,10 +240,10 @@
     1623
    ],
    "jp": "750000ギル{end}",
-   "en": "",
+   "en": "750,000 gil{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FCC",
@@ -251,10 +251,10 @@
     1624
    ],
    "jp": "1000000ギル{end}",
-   "en": "",
+   "en": "1,000,000 gil{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FD7",
@@ -262,10 +262,10 @@
     1625
    ],
    "jp": "2000000ギル{end}",
-   "en": "",
+   "en": "2,000,000 gil{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FE2",
@@ -273,10 +273,10 @@
     1626
    ],
    "jp": "3000000ギル{end}",
-   "en": "",
+   "en": "3,000,000 gil{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FED",
@@ -284,10 +284,10 @@
     1627
    ],
    "jp": "4000000ギル{end}",
-   "en": "",
+   "en": "4,000,000 gil{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1FF8",
@@ -295,10 +295,10 @@
     1628
    ],
    "jp": "5000000ギル{end}",
-   "en": "",
+   "en": "5,000,000 gil{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2003",
@@ -306,10 +306,10 @@
     1629
    ],
    "jp": "6000000ギル{end}",
-   "en": "",
+   "en": "6,000,000 gil{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C200E",
@@ -350,10 +350,10 @@
     1663
    ],
    "jp": "お金{end}",
-   "en": "",
+   "en": "Money{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2013",
@@ -361,10 +361,10 @@
     1664
    ],
    "jp": "スカンダナイフ{end}",
-   "en": "",
+   "en": "Skanda Knife{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C201C",
@@ -372,10 +372,10 @@
     1665
    ],
    "jp": "カーリーナイフ{end}",
-   "en": "",
+   "en": "Kali Knife{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2025",
@@ -383,10 +383,10 @@
     1666
    ],
    "jp": "風の御札{end}",
-   "en": "",
+   "en": "Wind Talisman{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C202E",
@@ -394,10 +394,10 @@
     1667
    ],
    "jp": "炎の御札{end}",
-   "en": "",
+   "en": "Fire Talisman{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2037",
@@ -405,10 +405,10 @@
     1668
    ],
    "jp": "ヴァジュラの御札{end}",
-   "en": "",
+   "en": "Vajra Talisman{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2043",
@@ -416,10 +416,10 @@
     1669
    ],
    "jp": "ルドラの御札{end}",
-   "en": "",
+   "en": "Rudra Talisman{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C204D",
@@ -427,10 +427,10 @@
     1670
    ],
    "jp": "スーリヤの御札{end}",
-   "en": "",
+   "en": "Surya Talisman{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2058",
@@ -438,10 +438,10 @@
     1671
    ],
    "jp": "最後の御札{end}",
-   "en": "",
+   "en": "Last Talisman{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2063",
@@ -449,10 +449,10 @@
     1672
    ],
    "jp": "ライトニング{end}",
-   "en": "",
+   "en": "Lightning{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C206B",
@@ -460,10 +460,10 @@
     1673
    ],
    "jp": "究極の手裏剣{end}",
-   "en": "",
+   "en": "Ultima Star{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2078",
@@ -471,10 +471,10 @@
     1674
    ],
    "jp": "鋼鉄の剣{end}",
-   "en": "",
+   "en": "Steel Sword{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2081",
@@ -482,10 +482,10 @@
     1675
    ],
    "jp": "禁呪の御札{end}",
-   "en": "",
+   "en": "Taboo Talisman{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C208C",
@@ -493,10 +493,10 @@
     1676
    ],
    "jp": "瞬光の手裏剣{end}",
-   "en": "",
+   "en": "Flash Star{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2099",
@@ -504,10 +504,10 @@
     1677
    ],
    "jp": "シノビの手裏剣{end}",
-   "en": "",
+   "en": "Shinobi Star{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20A5",
@@ -515,10 +515,10 @@
     1678
    ],
    "jp": "サックの手裏剣{end}",
-   "en": "",
+   "en": "Sak's Star{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20B1",
@@ -526,10 +526,10 @@
     1679
    ],
    "jp": "ラーマの手裏剣{end}",
-   "en": "",
+   "en": "Rama Star{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20BD",
@@ -537,10 +537,10 @@
     1680
    ],
    "jp": "ダーツナイフ{end}",
-   "en": "",
+   "en": "Dart Knife{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20C5",
@@ -548,10 +548,10 @@
     1681
    ],
    "jp": "スカッドナイフ{end}",
-   "en": "",
+   "en": "Scud Knife{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20CE",
@@ -559,10 +559,10 @@
     1682
    ],
    "jp": "リンガナイフ{end}",
-   "en": "",
+   "en": "Linga Knife{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20D6",
@@ -570,10 +570,10 @@
     1683
    ],
    "jp": "チャクラムナイフ{end}",
-   "en": "",
+   "en": "Chakram{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20E0",
@@ -581,10 +581,10 @@
     1684
    ],
    "jp": "鋼鉄の斧{end}",
-   "en": "",
+   "en": "Steel Axe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20E9",
@@ -592,10 +592,10 @@
     1685
    ],
    "jp": "魔界の斧{end}",
-   "en": "",
+   "en": "Hell Axe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20F2",
@@ -603,10 +603,10 @@
     1686
    ],
    "jp": "鬼神の斧{end}",
-   "en": "",
+   "en": "Fiend Axe{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C20FB",
@@ -614,10 +614,10 @@
     1687
    ],
    "jp": "ヴァラーハの斧{end}",
-   "en": "",
+   "en": "Varaha Axe{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2105",
