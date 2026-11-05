@@ -50,12 +50,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
      the Japanese has {page} (lint compares codes), {p} for a new page break, {x:N} from the export's
      [choices] hint; menu lines are checked against the box width (textfit). Lint: {k102} (a circled mark,
      0EE961) is allowed; 0F21D6 (the "play Zero4 Champ RR" plug) is on the allow list.
-     Choices made in main19-29 to confirm in review: price lists show ball prices as a bare number ("00",
-     no unit: "00 balls" overflows 152 px); the prize-counter ball count is a bare {num32}; map labels
-     "Reiko's", "Wet Laps", "Ice Laps" (68 px panel); Stealth district choice "1st..4th" (40 px slots);
-     villain threats against Yayoi kept menacing but not explicit (0F1C18/0F1C2F, 0F2730, 0F35CE).
+     User rulings 2026-11-05: ball prices and the prize-counter count end in a drawn pachinko-ball mark
+     `{ball}` (blank kanji slot 006 at $CF:906C, drawn by tools/mkfont.py KANJI_ART; 12 px; seen in-game on a
+     test build); the menu panel is 70 px (remeasured), so the map shows "Wet Practice" / "Ice Practice";
+     the villains' sexual undertone toward Yayoi is kept as in the Japanese (0F1C18, 0F1C2F, 0F2730, 0F35CE).
+     Still to settle: "Reiko's" for レイコの事務所 ("Reiko's Office" is 72 px); Stealth district choice
+     "1st..4th" (40 px slots; N-chome elsewhere).
      To check in visual QA: Gan-san's 0E3E8B showed the hero's portrait in one warp capture; the {k102}
-     glyph in the English build; price-list alignment of "00 yen" after the number.
+     glyph in the English build; price-list alignment of "00 yen" / "00{ball}" after the number (the
+     shop/map/prize menus can't be reached by warp yet: menu input from a warped home state is ignored).
      Next: a review pass of the main story per the skill (reviewer subagents need the user's go-ahead),
      then the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
      Japanese wraps by character count).

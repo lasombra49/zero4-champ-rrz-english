@@ -18,7 +18,7 @@ import boxes  # noqa: E402
 
 TAIL = re.compile(r"(?:\{[a-z0-9]+\})+$")
 SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 96,   # names: 6 letters
-             "{sp4}": 4, "{sp6}": 6}
+             "{sp4}": 4, "{sp6}": 6, "{ball}": 12}           # {ball}: drawn kanji slot (tools/mkfont.py)
 XTOK = re.compile(r"\{x:(\d+)\}")
 FW = "　"            # full-width space, code 86: 8 px
 

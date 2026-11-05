@@ -78,7 +78,8 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
   segments seen); each box measured with ruler lines (`build.py --try`, digits 7 px, "1" 6 px), limit = text
   origin to the inside of the frame:
   dialogue 68,169: 178 px x 3 · no portrait 12,169: 234 px x 3 · parts shop 72,169: 174 px x 3 · save prompt
-  68,185: 178 px x 1 · menu panel 178,10: 68 px x 6 rows · price lists 10,16: 152 px incl. the price column ·
+  68,185: 178 px x 1 · menu panel 178,10: 70 px x 6 rows (was 68; remeasured 2026-11-05 on the English home menu: interior ends at x 247,
+  so 70 px of advance puts the last ink at x 246) · price lists 10,16: 152 px incl. the price column ·
   mini-story prose 16,20: ~224 px · mini-story title 64,80: ~176 px x 1.
   No box clips: text past the frame draws over it, and the 256 px bitmap wraps, so a too-long menu or list line
   reappears at the left edge of the screen.

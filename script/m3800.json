@@ -766,7 +766,7 @@
     3869
    ],
    "jp": "あんたの娘は　まだネンネみたいだしな{next}{end}",
-   "en": "Your girl seems awful innocent.{next}{end}",
+   "en": "Your girl still seems pretty innocent.{next}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"
@@ -777,7 +777,7 @@
     3870
    ],
    "jp": "自殺しなきゃいいんだが・・・{next}{end}",
-   "en": "Hope she could live with it after...{next}{end}",
+   "en": "Hope she doesn't kill herself after...{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -821,7 +821,7 @@
     3874
    ],
    "jp": "いいんですか{br}娘さん　うちの若い者に大人気ですよ{br}いい体してるってね{next}{end}",
-   "en": "You sure? Your daughter's real{br}popular with my boys. Say she's{br}got a nice figure.{next}{end}",
+   "en": "You sure? Your daughter's real{br}popular with my boys. Say she's{br}got a nice body.{next}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"

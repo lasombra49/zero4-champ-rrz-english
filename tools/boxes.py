@@ -22,7 +22,7 @@ BOXES = {
     "12,169": ("dialogue_noportrait", 234, 3),
     "72,169": ("shop_prompt", 174, 3),
     "68,185": ("save_prompt", 178, 1),
-    "178,10": ("menu_panel", 68, 6),
+    "178,10": ("menu_panel", 70, 6),      # interior ends at x 247; 70 px = ink to x 246 (advance has +1)
     "10,16": ("price_list", 152, 9),
     "16,20": ("mini_prose", 224, 9),
     "16,19": ("mini_prose", 224, 9),

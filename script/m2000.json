@@ -942,7 +942,7 @@
     2085
    ],
    "jp": "{col24}演歌CD　　　　　　　　　00コ{br}{end}",
-   "en": "{col24}Enka CD{x:112}00{br}{end}",
+   "en": "{col24}Enka CD{x:112}00{ball}{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -953,7 +953,7 @@
     2086
    ],
    "jp": "{col24}不幸のCD　　　　　　　　00コ{br}{end}",
-   "en": "{col24}Misery CD{x:112}00{br}{end}",
+   "en": "{col24}Misery CD{x:112}00{ball}{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     2087
    ],
    "jp": "{col24}中華CD　　　　　　　　　00コ{br}{end}",
-   "en": "{col24}Chinese CD{x:112}00{br}{end}",
+   "en": "{col24}Chinese CD{x:112}00{ball}{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -975,7 +975,7 @@
     2088
    ],
    "jp": "{col24}パチンコCD　　　　　　　　00コ{br}{end}",
-   "en": "{col24}Pachinko CD{x:112}00{br}{end}",
+   "en": "{col24}Pachinko CD{x:112}00{ball}{br}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"
@@ -986,7 +986,7 @@
     2089
    ],
    "jp": "{col24}サイレントCD　　　　　　　00コ{br}{end}",
-   "en": "{col24}Silent CD{x:112}00{br}{end}",
+   "en": "{col24}Silent CD{x:112}00{ball}{br}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"
@@ -997,7 +997,7 @@
     2090
    ],
    "jp": "{col24}温度計{sp4}　　　　　　　　　00コ{br}{end}",
-   "en": "{col24}Thermometer{x:112}00{br}{end}",
+   "en": "{col24}Thermometer{x:112}00{ball}{br}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
@@ -1019,7 +1019,7 @@
     2092
    ],
    "jp": "{col24}かわいいお面{sp4}　　　　　　　00コ{br}{end}",
-   "en": "{col24}Cute Mask{x:112}00{br}{end}",
+   "en": "{col24}Cute Mask{x:112}00{ball}{br}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -1052,7 +1052,7 @@
     2095
    ],
    "jp": "{col24}銀のさかずき{sp4}　　　　　　　00コ{br}{end}",
-   "en": "{col24}Silver Cup{x:112}00{br}{end}",
+   "en": "{col24}Silver Cup{x:112}00{ball}{br}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -1063,7 +1063,7 @@
     2096
    ],
    "jp": "{col24}金のさかずき{sp4}　　　　　　　00コ{br}{end}",
-   "en": "{col24}Gold Cup{x:112}00{br}{end}",
+   "en": "{col24}Gold Cup{x:112}00{ball}{br}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
