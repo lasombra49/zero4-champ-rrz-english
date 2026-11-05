@@ -84,3 +84,6 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0EB8DC - Makoto softer: "That's not it! But..."
 - [ ] 0EB6D5 - "Hey, you!" (optional)
 - [ ] staff "Mr. Akazawa" vs friends' "Akazawa": check the convention holds everywhere
+- [ ] 0EC9CC - keep the trailing "but": "You'll want to search for the setting that suits you best,"
+- [ ] 0EC497 - "Are you kidding? Gan-san's the one who..."
+- [ ] 0ECE67 - "But why would anyone send this..." (optional)
