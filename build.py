@@ -142,7 +142,8 @@ def build(mode):
             for s in u:
                 seg = script[f"{s['start']:06X}"]
                 if mode == "en" and seg["en"]:
-                    blob.append((s, en_table().encode(seg["en"])))
+                    import textfit            # wrap authored English to the segment's box (tools/boxes.json)
+                    blob.append((s, en_table().encode(textfit.wrap(f"{s['start']:06X}", seg["en"]))))
                 else:
                     blob.append((s, inventory.JP.encode(text_of(seg))))
             n = sum(len(b) for _, b in blob)

@@ -128,6 +128,21 @@ Read before translating any batch. Binding spellings are in `glossary.md`; this 
 | Miyoko Toyoda (mini story) | 1995 kogal speech (系, みたいなー, ちょー, って感じ?) | Valley-girl-ish "like, totally" register (1995-safe: "like", "totally", "so not") |
 | Lisa (mini story) | imperious party girl | bossy, cutting; narrator seethes in asides |
 
+### Approved pilot (the opening, ch00; user OK 2026-11-05) - match this register
+| JP | EN | device |
+|---|---|---|
+| サンキュー　じゃあ　オレ　もう行くわ | Thanks. Well, guess I'll get going. | hero: clipped, casual |
+| おふくろ　何　泣いてんだよ　引っ越すったって　車で1時間だぜ | Mom, what're you crying for? It's only an hour away by car. | おふくろ -> "Mom" to her face; contractions |
+| 亜紀　オヤジによろしく言っといてくれ | Aki, tell the old man I said bye. | オヤジ -> "the old man" |
+| あんたも　がんばんなさいよ / 死ぬんじゃないよーっ! | Don't screw it up out there. / And don't you dare die on us! | Aki: bossy-sarcastic sister, over the top |
+| ズルッ | WHOA! | pratfall sound as a capitalised shout |
+| 押さないで　押さないで　キスは順番で　させてあげるから | No pushing, no pushing! You'll all get a kiss. Form a line! | the hero's swagger at its peak |
+| あなたには失望したわ　さよなら | You've let me down. Goodbye. | Mayumi: cold, short |
+| そのうち戻ってくるだろ　女の子ならたくさんいるし・・・ | She'll come crawling back. Plenty of other girls around... | |
+| 何よ　あんたに用は無いのよ!　このヘタクソ!!! | What? Nobody wants YOU! You lousy driver!!! | ヘタクソ = "lousy driver" (the racing insult); caps for stress |
+| ありゃきっと　家の方角が悪かったに違いない | It's gotta be that house. It faced an unlucky direction. | keep the Japanese superstition, no "feng shui" |
+Write paragraphs: the build wraps to the box (tools/textfit.py); use {p} only where a page break is a beat.
+
 ## Names and address (decisions D1, D2)
 - Western order, given name first: "{c05} Akazawa", "Aki Akazawa", "Daisuke Fujiwara", "Mayumi Matsunaga".
 - Honorifics dropped. 〜君/〜くん/〜さん -> name alone; 〜ちゃん -> name alone (or a pet form only if the line

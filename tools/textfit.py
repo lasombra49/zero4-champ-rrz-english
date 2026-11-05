@@ -1,0 +1,95 @@
+"""Wrap authored English to the segment's measured text box (tools/boxes.json, docs/re/text.md "Width gate").
+
+Authored English (script/*.json `en`): words, splices ({hero} {num} ...), {br} forced line break, {p} or {next}
+page break, ending with the Japanese segment's trailing codes (e.g. {next}{end}). wrap() returns the text the
+build encodes: lines broken at spaces to the box's pixel width, pages of at most the box's line count joined
+with {next}. A paragraph never ends on a one-word line when the word can move down (balance).
+
+    python3 -X utf8 tools/textfit.py SEGID "English text"     prints the wrapped lines with widths
+"""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT))
+import boxes  # noqa: E402
+
+TAIL = re.compile(r"(?:\{[a-z0-9]+\})+$")
+SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 96}   # names: 6 letters
+_T = {}
+
+
+def _tables():
+    if not _T:
+        import build
+        _T["tab"] = build.en_table()            # regenerates build/vwf_tables.asm with the font
+        t = (ROOT / "build" / "vwf_tables.asm").read_text().split("vwf_adv:")[1]
+        _T["adv"] = [int(x, 16) for x in re.findall(r"\$([0-9A-Fa-f]{2})", t)]
+    return _T["tab"], _T["adv"]
+
+
+def width(s):
+    tab, adv = _tables()
+    px = 0
+    for part in re.split(r"(\{[a-z0-9]+\})", s):
+        if not part:
+            continue
+        if part.startswith("{"):
+            px += SPLICE_PX.get(part, 0)
+            continue
+        for b in tab.encode(part):
+            px += adv[b] if b >= 7 else 0
+    return px
+
+
+def _lines(par, maxw):
+    words, out, cur = par.split(" "), [], ""
+    for w in words:
+        t = f"{cur} {w}" if cur else w
+        if cur and width(t) > maxw:
+            out.append(cur); cur = w
+        else:
+            cur = t
+    if cur:
+        out.append(cur)
+    if len(out) >= 2 and " " not in out[-1] and " " in out[-2]:          # balance a one-word last line
+        head, last = out[-2].rsplit(" ", 1)
+        if width(f"{last} {out[-1]}") <= maxw:
+            out[-2:] = [head, f"{last} {out[-1]}"]
+    return out
+
+
+def wrap(sid, en):
+    """Authored English -> encoded form with {br}/{next}; raises ValueError when a word can't fit."""
+    lim = boxes.limits(sid)
+    tail = TAIL.search(en)
+    tail = tail.group(0) if tail else ""
+    body = en[:len(en) - len(tail)] if tail else en
+    # a trailing {next} before {end} belongs to the tail; strip a final page break of the body
+    if lim is None:
+        return en                                   # RPG windows: not measured yet, keep as authored
+    _, maxw, maxl = lim
+    pages = []
+    for page in re.split(r"\{p\}|\{next\}", body):
+        lines = []
+        for par in page.split("{br}"):
+            ls = _lines(par.strip(), maxw) if par.strip() else [""]
+            for ln in ls:
+                if width(ln) > maxw:
+                    raise ValueError(f"{sid}: '{ln}' is {width(ln)} px, box {maxw} px")
+            lines += ls
+        for i in range(0, len(lines), maxl):
+            pages.append("{br}".join(lines[i:i + maxl]))
+    return "{next}".join(pages) + tail
+
+
+if __name__ == "__main__":
+    sid, txt = sys.argv[1], sys.argv[2]
+    w = wrap(sid, txt)
+    print(boxes.limits(sid))
+    for page in TAIL.sub("", w).split("{next}"):
+        for ln in page.split("{br}"):
+            print(f"{width(ln):4d}  {ln}")
+        print("  --")

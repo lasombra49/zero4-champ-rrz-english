@@ -57,18 +57,11 @@ def check(sid, jp, en, tab, adv):
     except Exception as e:  # noqa: BLE001
         errs.append(f"not encodable: {e}")
         return errs
-    lim = boxes.limits(sid)
-    if lim:
-        name, px, lines = lim
-        body = TAIL.sub("", en)
-        for page in body.split("{next}"):
-            ls = page.split("{br}")
-            if len(ls) > lines:
-                errs.append(f"{len(ls)} lines on a page ({name}: {lines})")
-            for ln in ls:
-                w = width(ln, tab, adv)
-                if w > px:
-                    errs.append(f"{w} px > {px} ({name}): {ln!r}")
+    import textfit                       # the build wraps to the box; only an unbreakable run can fail
+    try:
+        textfit.wrap(sid, en)
+    except ValueError as e:
+        errs.append(str(e))
     return errs
 
 
