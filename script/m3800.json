@@ -7,10 +7,10 @@
     3800
    ],
    "jp": "当然この依頼　受けるよな{br}レイコさん{next}{end}",
-   "en": "",
+   "en": "So of course you'll take{br}the job, right, Reiko?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F13E9",
@@ -18,10 +18,10 @@
     3801
    ],
    "jp": "もちろんよ{br}そう思って　いろいろ調べといたわ{next}{end}",
-   "en": "",
+   "en": "Of course. I figured as much,{br}so I've already done some digging.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1406",
@@ -29,10 +29,10 @@
     3802
    ],
    "jp": "ったく　調子いいよなあ・・・{next}{end}",
-   "en": "",
+   "en": "Jeez, talk about convenient...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F141A",
@@ -40,10 +40,10 @@
     3803
    ],
    "jp": "何か言った?{next}{end}",
-   "en": "",
+   "en": "Did you say something?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1426",
@@ -51,10 +51,10 @@
     3804
    ],
    "jp": "いや　なんにも{next}{end}",
-   "en": "",
+   "en": "Nope, nothing.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1105",
@@ -62,10 +62,10 @@
     3805
    ],
    "jp": "どうしてだ?{next}{end}",
-   "en": "",
+   "en": "Why?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1431",
@@ -73,10 +73,10 @@
     3806
    ],
    "jp": "で　どこまで調べたんだい?{next}{end}",
-   "en": "",
+   "en": "So how much have you found out?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1443",
@@ -84,10 +84,10 @@
     3807
    ],
    "jp": "まこと君の妹さんを誘拐した男と{br}チャンプの調査の依頼主とは{br}同一人物なのよ{next}{end}",
-   "en": "",
+   "en": "The man who kidnapped Makoto's{br}sister and the client who wanted{br}the Champ investigated are the same.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F147C",
@@ -95,10 +95,10 @@
     3808
    ],
    "jp": "ということは?{next}{end}",
-   "en": "",
+   "en": "Meaning?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1487",
@@ -106,10 +106,10 @@
     3809
    ],
    "jp": "頬にキズがある男よ{br}まこと君に誘拐犯の特徴を聞いて{br}ピンと来たの{next}{end}",
-   "en": "",
+   "en": "A man with a scar on his cheek.{br}When Makoto described the{br}kidnapper, it clicked.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F14B7",
@@ -117,10 +117,10 @@
     3810
    ],
    "jp": "調査依頼のときに聞いた{br}連絡先のおかげで{br}妹さんを助け出せたってわけ{next}{end}",
-   "en": "",
+   "en": "The contact number he gave me{br}when he hired me is how we{br}rescued the sister.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F14EA",
@@ -128,10 +128,10 @@
     3811
    ],
    "jp": "そうか{br}だから　あんな短時間で{br}妹さんを見つけることができたのか{next}{end}",
-   "en": "",
+   "en": "I see.{br}So that's how you found her{br}so fast.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1515",
@@ -139,10 +139,10 @@
     3812
    ],
    "jp": "で　その男って何者なんだい?{next}{end}",
-   "en": "",
+   "en": "So who is this guy?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F152A",
@@ -150,10 +150,10 @@
     3813
    ],
    "jp": "お金さえ払えば{br}殺人だろうが誘拐だろうが{br}何でもやる　そのスジのプロよ{next}{end}",
-   "en": "",
+   "en": "A pro. As long as you pay, he'll{br}do anything, even kidnapping{br}or murder.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F155A",
@@ -161,10 +161,10 @@
     3814
    ],
    "jp": "多分{br}ゼロヨン賭博の組織が雇ったのね{next}{end}",
-   "en": "",
+   "en": "The Zero-Yon gambling ring{br}probably hired him.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1578",
@@ -172,10 +172,10 @@
     3815
    ],
    "jp": "そもそも　ゼロヨンで{br}賭博が行われてるっていうのは{br}確かなの?{next}{end}",
-   "en": "",
+   "en": "Are you sure there really is{br}gambling on Zero-Yon in{br}the first place?{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F110F",
@@ -183,10 +183,10 @@
     3816
    ],
    "jp": "この店は今　営業時間外だ{br}中にいること自体おかしい{next}{end}",
-   "en": "",
+   "en": "This shop's closed right now.{br}Being inside at all is strange.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F15A1",
@@ -194,10 +194,10 @@
     3817
    ],
    "jp": "ええ　それは間違いないわ{br}暴力団がらみの　かなり大きな組織よ{next}{end}",
-   "en": "",
+   "en": "Yes, no doubt about it.{br}A pretty big ring, with ties{br}to the yakuza.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F15CC",
@@ -205,10 +205,10 @@
     3818
    ],
    "jp": "1回のレースで　数億円ものお金が{br}動くそうよ{next}{end}",
-   "en": "",
+   "en": "They say hundreds of millions{br}of yen change hands in a{br}single race.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F15ED",
@@ -216,10 +216,10 @@
     3819
    ],
    "jp": "その為に　レーサーを脅して八百長を{br}やらせていたりも　したらしいの{br}その証拠も入手してあるわ{next}{end}",
-   "en": "",
+   "en": "They've even threatened racers{br}into throwing races for it.{br}I've got the evidence, too.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F162A",
@@ -227,10 +227,10 @@
     3820
    ],
    "jp": "一体どうやって{br}そんなこと調べたんだい?{next}{end}",
-   "en": "",
+   "en": "How on earth did you find{br}all that out?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1646",
@@ -238,10 +238,10 @@
     3821
    ],
    "jp": "私のお色気なら{br}いくらでも口を割らせることはできるわ{next}{end}",
-   "en": "",
+   "en": "With my sex appeal, I can get{br}anyone to talk.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F166A",
@@ -249,10 +249,10 @@
     3822
    ],
    "jp": "よく　そのペチャパイに{br}引っかかる男がいたね{next}{end}",
-   "en": "",
+   "en": "Amazing anybody fell for that{br}flat chest of yours.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1687",
@@ -260,10 +260,10 @@
     3823
    ],
    "jp": "ハガ　ハガ・・・{next}{end}",
-   "en": "",
+   "en": "Ack... ack...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1693",
@@ -271,10 +271,10 @@
     3824
    ],
    "jp": "女は胸だけが全てじゃ無いわよ!{next}{end}",
-   "en": "",
+   "en": "There's more to a woman{br}than her chest!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F16AA",
@@ -282,10 +282,10 @@
     3825
    ],
    "jp": "親父は・・・{br}親父は組織と関係があるんですか?{next}{end}",
-   "en": "",
+   "en": "Is my father...{br}Is my father involved{br}with the ring?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F16CE",
@@ -293,10 +293,10 @@
     3826
    ],
    "jp": "わからないわ{br}でも　組織に情報を流してる奴が{br}いることは確かよ{next}{end}",
-   "en": "",
+   "en": "I don't know. But someone is{br}definitely leaking information{br}to the ring.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1137",
@@ -304,10 +304,10 @@
     3827
    ],
    "jp": "しばらく　隠れて様子を見よう{next}{end}",
-   "en": "",
+   "en": "Let's hide and watch for a while.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F16FA",
@@ -315,10 +315,10 @@
     3828
    ],
    "jp": "それが　お父さんかどうかはまだ・・・{br}それを調べる為にここにやって来たのよ{next}{end}",
-   "en": "",
+   "en": "Whether it's your father, I don't{br}know yet... That's what I came{br}here to find out.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1728",
@@ -326,10 +326,10 @@
     3829
    ],
    "jp": "あっ　誰か入ってったぞ{br}中で何やってんだろ{next}{end}",
-   "en": "",
+   "en": "Hey, somebody just went in.{br}What's going on in there?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1746",
@@ -337,10 +337,10 @@
     3830
    ],
    "jp": "見てみる?{next}{end}",
-   "en": "",
+   "en": "Want to take a look?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1750",
@@ -425,10 +425,10 @@
     3838
    ],
    "jp": "あそこに誰かいるぞ{next}{end}",
-   "en": "",
+   "en": "Somebody's over there.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1817",
@@ -546,10 +546,10 @@
     3849
    ],
    "jp": "え?{next}{end}",
-   "en": "",
+   "en": "Huh?{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1978",
@@ -667,10 +667,10 @@
     3860
    ],
    "jp": "ほら　あそこ{next}{end}",
-   "en": "",
+   "en": "Look, over there.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1B3B",

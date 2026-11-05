@@ -84,10 +84,10 @@
     3707
    ],
    "jp": "何だ?　知り合いか?{next}{end}",
-   "en": "",
+   "en": "What? You know her?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1F6C",
@@ -205,10 +205,10 @@
     3718
    ],
    "jp": "ああ　オレのバイトしてる{br}探偵事務所の社長だ{next}{end}",
-   "en": "",
+   "en": "Yeah. She runs the detective{br}agency where I work part-time.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2019",
@@ -326,10 +326,10 @@
     3729
    ],
    "jp": "手ぇ　振ってみよ{next}{end}",
-   "en": "",
+   "en": "I'll give her a wave.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F20FF",
@@ -447,10 +447,10 @@
     3740
    ],
    "jp": "気がついたみたいだ{next}{end}",
-   "en": "",
+   "en": "Looks like she noticed.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2202",
@@ -568,10 +568,10 @@
     3751
    ],
    "jp": "{hero}君　何やってんのよ{next}{end}",
-   "en": "",
+   "en": "{hero}, what are you doing here?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F22F4",
@@ -689,10 +689,10 @@
     3762
    ],
    "jp": "そりゃ　こっちのセリフだ{next}{end}",
-   "en": "",
+   "en": "I could ask you the same thing.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2421",
@@ -810,10 +810,10 @@
     3773
    ],
    "jp": "私は仕事よ{br}この人は?{next}{end}",
-   "en": "",
+   "en": "I'm working.{br}Who's this?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2538",
@@ -920,10 +920,10 @@
     3783
    ],
    "jp": "こんなとこで何やってんだろう{br}呼んでくるよ{next}{end}",
-   "en": "",
+   "en": "What's he doing here?{br}I'll go get him.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F121A",
@@ -931,10 +931,10 @@
     3784
    ],
    "jp": "友達の大輔{next}{end}",
-   "en": "",
+   "en": "My friend Daisuke.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1227",
@@ -942,10 +942,10 @@
     3785
    ],
    "jp": "藤原大輔です　よろしく{next}{end}",
-   "en": "",
+   "en": "Daisuke Fujiwara. Nice to meet you.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F123A",
@@ -953,10 +953,10 @@
     3786
    ],
    "jp": "藤原?{br}藤原ってあの{next}{end}",
-   "en": "",
+   "en": "Fujiwara?{br}You mean THE Fujiwara?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F124D",
@@ -964,10 +964,10 @@
     3787
    ],
    "jp": "藤原コンツェルンの御曹子さ{next}{end}",
-   "en": "",
+   "en": "Heir to the Fujiwara Group.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1263",
@@ -975,10 +975,10 @@
     3788
    ],
    "jp": "じゃあ　藤原大作氏の息子さん?{next}{end}",
-   "en": "",
+   "en": "Then you're Daisaku Fujiwara's son?{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F127D",
@@ -986,10 +986,10 @@
     3789
    ],
    "jp": "そうだけど{br}何でレイコさんが大輔の親父さんを?{next}{end}",
-   "en": "",
+   "en": "Yeah, but how come Reiko{br}knows Daisuke's dad?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F129E",
@@ -997,10 +997,10 @@
     3790
    ],
    "jp": "や　やあねえ　藤原コンツェルンといえば{br}日本では有数の財閥じゃないの{br}誰でも知ってるわよ{next}{end}",
-   "en": "",
+   "en": "Oh, d-don't be silly. The Fujiwara{br}Group is one of the biggest{br}names in Japan. Everybody knows.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F12DA",
@@ -1008,10 +1008,10 @@
     3791
    ],
    "jp": "何か　隠してやがんな{br}よ{dashL}{dashR}し{next}{end}",
-   "en": "",
+   "en": "She's hiding something.{br}All riiight...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F12F0",
@@ -1019,10 +1019,10 @@
     3792
    ],
    "jp": "実はね　レイコさんも知っての通り{br}大輔の親父さんは{br}ゼロヨンレースの主催者なんだ{next}{end}",
-   "en": "",
+   "en": "See, Reiko, as you know,{br}Daisuke's dad is the organizer{br}of the Zero-Yon races.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1328",
@@ -1030,10 +1030,10 @@
     3793
    ],
    "jp": "え?　ええ{next}{end}",
-   "en": "",
+   "en": "Huh? Y-yes.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F10FB",
@@ -1041,10 +1041,10 @@
     3794
    ],
    "jp": "まあ　待て{next}{end}",
-   "en": "",
+   "en": "Hold on.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1331",
@@ -1052,10 +1052,10 @@
     3795
    ],
    "jp": "今回　親父さんが組織がらみの{br}賭博の疑いがあるってんでレイコさんに{br}調査を依頼したいって言うんだ{next}{end}",
-   "en": "",
+   "en": "And now his dad's suspected of{br}organized gambling, so Daisuke{br}wants to hire you, Reiko, to look into it.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1375",
@@ -1063,10 +1063,10 @@
     3796
    ],
    "jp": "なっ　そうだよな　大輔{next}{end}",
-   "en": "",
+   "en": "Right, Daisuke?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1386",
@@ -1074,10 +1074,10 @@
     3797
    ],
    "jp": "あ　ああ{next}{end}",
-   "en": "",
+   "en": "Uh, y-yeah.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F138E",
@@ -1085,10 +1085,10 @@
     3798
    ],
    "jp": "大輔の家は知っての通り大財閥だ{br}調査料だってケチケチしないぜ{br}なあ　大輔{next}{end}",
-   "en": "",
+   "en": "As you know, Daisuke's family{br}is loaded. They won't be cheap{br}with the fee. Right, Daisuke?{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F13C5",
@@ -1096,10 +1096,10 @@
     3799
    ],
    "jp": "う　うん{next}{end}",
-   "en": "",
+   "en": "S-sure.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

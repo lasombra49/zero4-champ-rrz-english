@@ -799,10 +799,10 @@
     3672
    ],
    "jp": "あれかな・・・{next}{end}",
-   "en": "",
+   "en": "Is that it...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F10C9",
@@ -810,10 +810,10 @@
     3673
    ],
    "jp": "あっ　あの車　親父のアリストだ{next}{end}",
-   "en": "",
+   "en": "Hey, that car! That's my{br}father's Aristo.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F116B",
@@ -821,10 +821,10 @@
     3674
    ],
    "jp": "ほんとだ{br}何やってんだろう・・・{next}{end}",
-   "en": "",
+   "en": "You're right.{br}What are they doing...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1C43",
@@ -942,10 +942,10 @@
     3685
    ],
    "jp": "レイコさん?{next}{end}",
-   "en": "",
+   "en": "Reiko?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1D59",
@@ -1063,10 +1063,10 @@
     3696
    ],
    "jp": "レイコさんだ!{next}{end}",
-   "en": "",
+   "en": "It's Reiko!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1E64",

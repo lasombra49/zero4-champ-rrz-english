@@ -513,10 +513,10 @@
     3551
    ],
    "jp": "おーい　やよいー!{next}{end}",
-   "en": "",
+   "en": "Hey, Yayoi!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0DAC",
@@ -524,10 +524,10 @@
     3552
    ],
    "jp": "はい　お兄さま{next}{end}",
-   "en": "",
+   "en": "Yes, brother?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0DB8",
@@ -535,10 +535,10 @@
     3553
    ],
    "jp": "き　君は{next}{end}",
-   "en": "",
+   "en": "Y-you're...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0DC1",
@@ -546,10 +546,10 @@
     3554
    ],
    "jp": "あっ{br}あのときは　どうもありがとうございました{br}ちゃんとお礼も申しませんで{next}{end}",
-   "en": "",
+   "en": "Oh!{br}Thank you so much for that day.{br}I never properly thanked you.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0DEE",
@@ -557,10 +557,10 @@
     3555
    ],
    "jp": "お兄さま{br}この方が　あのとき助けてくれたんです{next}{end}",
-   "en": "",
+   "en": "Brother,{br}this is the one who saved me{br}that day.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0E0D",
@@ -568,10 +568,10 @@
     3556
    ],
    "jp": "そうか{br}やよいがおそわれた時に助けてくれたのは{br}{hero}だったのか{next}{end}",
-   "en": "",
+   "en": "I see.{br}So the one who saved Yayoi when{br}she was attacked was {hero}.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0E34",
@@ -579,10 +579,10 @@
     3557
    ],
    "jp": "オレからも礼を言わせてもらうよ{br}どうもありがとう{next}{end}",
-   "en": "",
+   "en": "Let me thank you, too.{br}Thank you very much.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0E53",
@@ -590,10 +590,10 @@
     3558
    ],
    "jp": "いや　大したことじゃないよ{next}{end}",
-   "en": "",
+   "en": "Nah, it was nothing.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0E65",
@@ -601,10 +601,10 @@
     3559
    ],
    "jp": "あの　可愛いコちゃんが{br}大輔の妹だったとはなあ・・・{br}世の中せまいぜ{next}{end}",
-   "en": "",
+   "en": "Who knew that cutie was{br}Daisuke's little sister...{br}Small world.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0E94",
@@ -612,10 +612,10 @@
     3560
    ],
    "jp": "やよいは　あのとき{br}お前の親父のせいで　大損したから{br}責任を取れと　言われたそうなんだ{next}{end}",
-   "en": "",
+   "en": "Back then, they told Yayoi her{br}father cost them a fortune, and{br}that she had to make up for it.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0176",
@@ -634,10 +634,10 @@
     3562
    ],
    "jp": "う{dashL}{dashR}ん{br}こりゃ　本人に聞くのが{br}1番早そうだな{next}{end}",
-   "en": "",
+   "en": "Hmmm...{br}Looks like the fastest way is{br}to ask the man himself.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0EF1",
@@ -645,10 +645,10 @@
     3563
    ],
    "jp": "あんまり気は進まないけど{br}やっぱり　それしかないか・・・{next}{end}",
-   "en": "",
+   "en": "I don't really want to, but{br}I guess that's the only way...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0F14",
@@ -656,10 +656,10 @@
     3564
    ],
    "jp": "やよい　親父は?{next}{end}",
-   "en": "",
+   "en": "Yayoi, where's Father?{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0F22",
@@ -667,10 +667,10 @@
     3565
    ],
    "jp": "さっき　出かけて行ったんですけど{br}ちょっと変なんです{next}{end}",
-   "en": "",
+   "en": "He went out a little while ago,{br}but he was acting strange.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0F44",
@@ -678,10 +678,10 @@
     3566
    ],
    "jp": "どうした?{next}{end}",
-   "en": "",
+   "en": "How so?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0F4D",
@@ -689,10 +689,10 @@
     3567
    ],
    "jp": "あわてて帰って来るなり書斎に入って{br}書斎から出て来たかと思ったら{next}{end}",
-   "en": "",
+   "en": "He came rushing home and went{br}into his study, and when he{br}came out again,{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0F7C",
@@ -700,10 +700,10 @@
     3568
    ],
    "jp": "私に変なことを言って{br}外出してしまったんです{next}{end}",
-   "en": "",
+   "en": "he said something strange{br}to me, and went out.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0F9C",
@@ -711,10 +711,10 @@
     3569
    ],
    "jp": "変なことって?{br}何て言ったんだ{next}{end}",
-   "en": "",
+   "en": "Something strange?{br}What did he say?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0FB3",
@@ -722,10 +722,10 @@
     3570
    ],
    "jp": "それが・・・{br}今日から　しばらくの間{br}外出してはいけないって・・・{next}{end}",
-   "en": "",
+   "en": "Well...{br}that starting today, I'm not{br}to go out for a while...{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0FDF",
@@ -733,10 +733,10 @@
     3571
    ],
    "jp": "それから{br}夜は窓に鍵をかけて{br}2階の寝室で休めって言ってました{next}{end}",
-   "en": "",
+   "en": "And he said to lock the windows{br}at night, and to sleep in the{br}upstairs bedroom.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F01A4",
@@ -755,10 +755,10 @@
     3573
    ],
    "jp": "こりゃ　何かあるな{next}{end}",
-   "en": "",
+   "en": "Something's definitely up.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F101A",
@@ -766,10 +766,10 @@
     3574
    ],
    "jp": "親父さんは書斎にこもって{br}何をやって　いたんだろう{next}{end}",
-   "en": "",
+   "en": "What was your dad doing,{br}shut up in his study?{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F103D",
@@ -777,10 +777,10 @@
     3575
    ],
    "jp": "私が呼ばれたときには{br}電話を切った直後だったみたいです{br}表まで声が聞こえましたから{next}{end}",
-   "en": "",
+   "en": "When he called me, I think he'd{br}just hung up the phone. I could{br}hear his voice out front.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1076",
@@ -788,10 +788,10 @@
     3576
    ],
    "jp": "親父さんの書斎って{br}どこにあるんだい?{next}{end}",
-   "en": "",
+   "en": "Where's your dad's study?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1092",
@@ -799,10 +799,10 @@
     3577
    ],
    "jp": "2階の突き当たりだ{next}{end}",
-   "en": "",
+   "en": "At the end of the hall upstairs.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F10A2",
@@ -810,10 +810,10 @@
     3578
    ],
    "jp": "見せてもらって　いいかな{next}{end}",
-   "en": "",
+   "en": "Mind if I take a look?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F10B3",
@@ -821,10 +821,10 @@
     3579
    ],
    "jp": "ああ　こっちだ{next}{end}",
-   "en": "",
+   "en": "Sure, this way.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F01B7",
