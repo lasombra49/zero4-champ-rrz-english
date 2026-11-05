@@ -67,6 +67,14 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
   the font sheet, the hook stays the same.
 - English space: no ASCII space glyph; `86` is the full-width space that menus use for alignment (keep it 8 px).
   An English space needs its own code (an unused glyph slot) with a narrow advance.
+- Font (tools/mkfont.py, D7 as RR): the game's Latin glyphs cropped in place (left table all 0, advance = ink +
+  1, about 5.6 px a character on average), drawn marks in codes the script never uses: space DB (4 px), comma
+  55, apostrophe B7, quote C9, hyphen CA, period 82 redrawn as one pixel. tbl/en.tbl = jp.tbl + ASCII.
+  `build.py --try ID=text` puts spike lines into the English build.
+- Width gate, first measurement (2026-11-05, chapter-4 home, work/qa/en_try): dialogue box text from x 68 to
+  about 246 = **176 px per line, 3 lines** (~31 characters); text past it draws over the frame (no clipping).
+  Still to measure: the home menu panel (x ~176-248, 6 rows), shop / dealer lists, yes/no prompts, the RPG
+  windows, mini-story full-screen text, car descriptions.
 
 ## Next
 - Exact table length (code bound), messages reached another way (menus, names, graphics text), event VM.

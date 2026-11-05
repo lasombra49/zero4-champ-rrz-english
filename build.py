@@ -28,7 +28,19 @@ ORIG = inventory.ROM_PATH
 TABLE, COUNT = inventory.TABLE, inventory.COUNT
 FREE_START, FREE_END = 0x300000, 0x3FF000      # banks $F0-$FF; $FF:F000+ = engine code (asm/)
 ASAR = ROOT / "tools" / "asar" / "asar"
-ENGINE = ["vwf.asm"]                           # applied to the marker and English builds
+ENGINE = ["gen/font.asm", "vwf.asm"]           # applied to the marker and English builds (tools/mkfont.py)
+_EN = []
+
+
+def en_table():
+    """tbl/en.tbl (jp.tbl + the English VWF font's ASCII), regenerated with the font by tools/mkfont.py."""
+    if not _EN:
+        import subprocess
+        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "mkfont.py")], check=True,
+                       capture_output=True)
+        from tbl import Table
+        _EN.append(Table.load(ROOT / "tbl" / "en.tbl"))
+    return _EN[0]
 OUT = ROOT / "build"
 
 
@@ -84,6 +96,11 @@ def build(mode):
     orig = ORIG.read_bytes()
     entries, segs = inventory.build()
     script = load_script()
+    a = sys.argv
+    for i, x in enumerate(a):          # --try ID=English text  (spike lines, English build only)
+        if x == "--try" and i + 1 < len(a):
+            sid, _, txt = a[i + 1].partition("=")
+            script[sid] = dict(script[sid], en=txt)
     writes = []
     if mode == "identity":
         rom = bytearray(orig)
@@ -115,7 +132,11 @@ def build(mode):
                 continue                      # no pointer reaches it: dropped with its old region
             blob = []
             for s in u:
-                blob.append((s, inventory.JP.encode(text_of(script[f"{s['start']:06X}"]))))
+                seg = script[f"{s['start']:06X}"]
+                if mode == "en" and seg["en"]:
+                    blob.append((s, en_table().encode(seg["en"])))
+                else:
+                    blob.append((s, inventory.JP.encode(text_of(seg))))
             n = sum(len(b) for _, b in blob)
             if (pos & 0xFFFF) + n > 0x10000:
                 pos = (pos | 0xFFFF) + 1
@@ -137,9 +158,8 @@ def build(mode):
     OUT.mkdir(exist_ok=True)
     (OUT / name).write_bytes(rom)
     if mode in ("marker", "en") and "--no-engine" not in sys.argv:
+        en_table()                            # (re)generates asm/gen/font.asm and build/vwf_tables.asm
         import subprocess
-        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "vwf.py")], check=True,
-                       capture_output=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
                                capture_output=True, text=True)
