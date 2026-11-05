@@ -62,10 +62,10 @@
     2405
    ],
    "jp": "チューンしないのに{br}練馬オートに行っても意味ないですよ{br}あそこはチューンの腕がいいんだから{next}{end}",
-   "en": "",
+   "en": "If you're not getting a tune, there's{br}no point going to Nerima Auto.{br}Their tuning is what they're good at.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC40D",
@@ -73,10 +73,10 @@
     2406
    ],
    "jp": "それに　赤沢さんなら{br}知ってると思ったんですよ{br}超有名な店だし{next}{end}",
-   "en": "",
+   "en": "Besides, I figured you'd know{br}about it. It's a super-famous shop.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC43A",
@@ -84,10 +84,10 @@
     2407
    ],
    "jp": "そんなに有名なのか?{next}{end}",
-   "en": "",
+   "en": "It's that famous?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC44A",
@@ -95,10 +95,10 @@
     2408
    ],
    "jp": "そりゃそうですよ{br}練馬オートのガンさんっていったら{br}ゼロヨン界の神様みたいなもんですから{next}{end}",
-   "en": "",
+   "en": "Of course! Gan-san of Nerima Auto{br}is practically a god in the{br}Zero-Yon world.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC481",
@@ -106,10 +106,10 @@
     2409
    ],
    "jp": "へえ　そんなにすごいのか　あのじじい{next}{end}",
-   "en": "",
+   "en": "Huh. That old geezer's that big?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC497",
@@ -117,10 +117,10 @@
     2410
    ],
    "jp": "すごいも何も{br}いまのチャンプに　チューニングのいろはを{br}たたき込んだのが　ガンさんなんですから{next}{end}",
-   "en": "",
+   "en": "Big? Gan-san's the one who{br}drilled the basics of tuning{br}into the current Champ!{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC4CE",
@@ -128,10 +128,10 @@
     2411
    ],
    "jp": "やっぱり　そうか{next}{end}",
-   "en": "",
+   "en": "I knew it.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC4DA",
@@ -139,10 +139,10 @@
     2412
    ],
    "jp": "それだけじゃ無いですよ{br}その前のチャンプがのってた車も{br}ガンさんのチューンしたものだったし{next}{end}",
-   "en": "",
+   "en": "And that's not all. The car the{br}Champ before him drove was{br}tuned by Gan-san, too.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC510",
@@ -150,10 +150,10 @@
     2413
    ],
    "jp": "それよりさらに前{br}10年近くも　チャンプだった人なんて{br}ガンさんの息子なんだから{next}{end}",
-   "en": "",
+   "en": "And before that, the guy who{br}was Champ for almost ten years{br}was Gan-san's own son!{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC544",
@@ -161,10 +161,10 @@
     2414
    ],
    "jp": "な　なんと!{next}{end}",
-   "en": "",
+   "en": "Wh-what?!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC2E0",
@@ -183,10 +183,10 @@
     2416
    ],
    "jp": "知らなかったんすかあ{br}ゼロヨンやってるもんなら{br}常識っすよお{next}{end}",
-   "en": "",
+   "en": "You didn't know? Everybody{br}who races Zero-Yon knows that.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC575",
@@ -194,10 +194,10 @@
     2417
    ],
    "jp": "じゃあ　なんでお前や他の連中は{br}練馬オートに行って{br}チューンしてもらわねえんだよ{next}{end}",
-   "en": "",
+   "en": "Then why don't you and the others{br}go get tuned at Nerima Auto?{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC5AA",
@@ -205,10 +205,10 @@
     2418
    ],
    "jp": "そりゃ　ボクだってやってもらいたいですよ{br}でも　やってもらえないんですよ{next}{end}",
-   "en": "",
+   "en": "Believe me, I'd love to.{br}But he won't do it.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC5D3",
@@ -216,10 +216,10 @@
     2419
    ],
    "jp": "あのガンさんって人{br}自分の気に入った相手しか{br}絶対にチューンしてくれないんですから{next}{end}",
-   "en": "",
+   "en": "Gan-san only tunes for people{br}he likes. Nobody else, ever.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC60B",
@@ -227,10 +227,10 @@
     2420
    ],
    "jp": "そうだったのか{br}だからオレのときも・・・{next}{end}",
-   "en": "",
+   "en": "So that's how it is.{br}That's why with me...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC624",
@@ -238,10 +238,10 @@
     2421
    ],
    "jp": "え?{br}赤沢さんも練馬オート行ったんすか?{next}{end}",
-   "en": "",
+   "en": "Huh?{br}You went to Nerima Auto too?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC642",
@@ -249,10 +249,10 @@
     2422
    ],
    "jp": "ち　違うよ　何でオレが行くんだよ{next}{end}",
-   "en": "",
+   "en": "N-no! Why would I go there?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC659",
@@ -260,10 +260,10 @@
     2423
    ],
    "jp": "そうっすよねえ{next}{end}",
-   "en": "",
+   "en": "Yeah, of course.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC664",
@@ -271,10 +271,10 @@
     2424
    ],
    "jp": "そんなに　あのおやじ{br}客を選ぶのか?{next}{end}",
-   "en": "",
+   "en": "Is that old man really{br}that picky about customers?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC67D",
@@ -282,10 +282,10 @@
     2425
    ],
    "jp": "選ぶなんてもんじゃないっすよ{br}100人行って{br}1人やってもらえるかどうかですから{next}{end}",
-   "en": "",
+   "en": "Picky doesn't begin to cover it.{br}A hundred people go, and maybe{br}one gets a tune.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC2F3",
@@ -304,10 +304,10 @@
     2427
    ],
    "jp": "そんなに・・・{next}{end}",
-   "en": "",
+   "en": "That many...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC6BA",
@@ -315,10 +315,10 @@
     2428
    ],
    "jp": "何でオレのときは{br}あっさりチューンしてくれたんだろう?{next}{end}",
-   "en": "",
+   "en": "Then why'd he tune my car{br}so easily?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC6DB",
@@ -326,10 +326,10 @@
     2429
    ],
    "jp": "チャンプとガンさんの{br}つき合いは長いのか?{next}{end}",
-   "en": "",
+   "en": "Have the Champ and Gan-san{br}known each other long?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC6F7",
@@ -337,10 +337,10 @@
     2430
    ],
    "jp": "ええ{br}チャンプがゼロヨン始めたときからだから{br}かなり長いっすね{next}{end}",
-   "en": "",
+   "en": "Yeah. Ever since the Champ{br}started Zero-Yon, so pretty long.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC71E",
@@ -348,10 +348,10 @@
     2431
    ],
    "jp": "でも　あの2人の場合{br}長いとか　短いとかの{br}間柄じゃないっすからね{next}{end}",
-   "en": "",
+   "en": "But with those two, it's not{br}really about how long.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC74C",
@@ -359,10 +359,10 @@
     2432
    ],
    "jp": "何だよそれ{next}{end}",
-   "en": "",
+   "en": "What do you mean?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC756",
@@ -370,10 +370,10 @@
     2433
    ],
    "jp": "昔　ガンさんの息子がチャンプだった頃{br}2人は実の親子なのに{br}仲たがいしてたんです{next}{end}",
-   "en": "",
+   "en": "Back when Gan-san's son was Champ,{br}the two of them weren't speaking,{br}even though they're father and son.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC78D",
@@ -381,10 +381,10 @@
     2434
    ],
    "jp": "その2人を　仲直りさせたのが{br}チャンプなんですよ{next}{end}",
-   "en": "",
+   "en": "And the one who got them{br}to make up was the Champ.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC7AD",
@@ -392,10 +392,10 @@
     2435
    ],
    "jp": "詳しいことは　知りませんけど{br}とにかくガンさんが　唯一心を{br}許してるのが　チャンプだって話ですよ{next}{end}",
-   "en": "",
+   "en": "I don't know the details, but{br}they say the Champ's the only one{br}Gan-san really trusts.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC7EA",
@@ -403,10 +403,10 @@
     2436
    ],
    "jp": "そうか・・・{next}{end}",
-   "en": "",
+   "en": "I see...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC309",
@@ -425,10 +425,10 @@
     2438
    ],
    "jp": "いろいろ教えてくれて{br}サンキューな{next}{end}",
-   "en": "",
+   "en": "Thanks for filling me in.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC80B",
@@ -436,10 +436,10 @@
     2439
    ],
    "jp": "いえ　お役に立ててうれしいです{next}{end}",
-   "en": "",
+   "en": "No problem. Glad I could help.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC820",
@@ -447,10 +447,10 @@
     2440
    ],
    "jp": "そうか{br}2人の間はそんなに親密だったのか・・・{next}{end}",
-   "en": "",
+   "en": "So those two are that close...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC840",
@@ -458,10 +458,10 @@
     2441
    ],
    "jp": "じゃあ　チャンプのライバルであるオレに{br}あのおやじが　冷たいのは当然か{next}{end}",
-   "en": "",
+   "en": "Then of course the old man's cold{br}to me, the Champ's rival.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC86B",
@@ -469,10 +469,10 @@
     2442
    ],
    "jp": "でも何で{br}オレの車をチューンしてくれるんだろう{next}{end}",
-   "en": "",
+   "en": "But then why's he tuning my car?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC889",
@@ -480,10 +480,10 @@
     2443
    ],
    "jp": "どう見ても　あのおやじが{br}チューンの手を抜いているようには{br}見えないけどなあ・・・{next}{end}",
-   "en": "",
+   "en": "No matter how I look at it, the old{br}man doesn't seem to be slacking{br}on my tune...{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC8BC",
@@ -491,10 +491,10 @@
     2444
    ],
    "jp": "今まで　オレの車をチューンしてくれた{br}人の中では　ダントツに1番だ{br}それは　オレにもわかる{next}{end}",
-   "en": "",
+   "en": "Of everybody who's ever tuned{br}my car, he's the best by a mile.{br}Even I can tell that.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC8F4",
@@ -502,10 +502,10 @@
     2445
    ],
    "jp": "でも　何で・・・{next}{end}",
-   "en": "",
+   "en": "But why...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC901",
@@ -513,10 +513,10 @@
     2446
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC90F",
@@ -524,10 +524,10 @@
     2447
    ],
    "jp": "考えても　しょうがない{br}本人に聞いてみるのが1番だな{next}{end}",
-   "en": "",
+   "en": "No use thinking about it.{br}Best to ask him myself.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC320",
@@ -557,10 +557,10 @@
     2450
    ],
    "jp": "知ってますよ{br}ゼロヨン仲間じゃ　有名ですから{next}{end}",
-   "en": "",
+   "en": "Sure I do.{br}It's famous among Zero-Yon racers.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC37F",
@@ -568,10 +568,10 @@
     2451
    ],
    "jp": "なにい{br}オレが前　聞いたときには{br}教えてくれなかったじゃねえか{next}{end}",
-   "en": "",
+   "en": "What?! When I asked you before,{br}you didn't tell me about it!{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC3A7",
@@ -579,10 +579,10 @@
     2452
    ],
    "jp": "だって　赤沢さん{br}チューンは自分でやってるって{br}言ったじゃないですか{next}{end}",
-   "en": "",
+   "en": "But Akazawa, you said you{br}did your own tuning.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC933",
@@ -590,10 +590,10 @@
     2453
    ],
    "jp": "スーパーEFIのセッティング方法{next}{end}",
-   "en": "",
+   "en": "How to Set Up the Super EFI{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC949",
@@ -601,10 +601,10 @@
     2454
    ],
    "jp": "スーパーEFIには{br}A・B・Cのスライドスイッチがあり{br}それぞれに0ー9までの数字がついている{next}{end}",
-   "en": "",
+   "en": "The Super EFI has three slide{br}switches, A, B and C, each{br}numbered 0 to 9.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC980",
@@ -612,10 +612,10 @@
     2455
    ],
    "jp": "Aのスイッチは百の位{br}Bは十の位{br}Cは一の位を表す{next}{end}",
-   "en": "",
+   "en": "Switch A is the hundreds digit,{br}B the tens, and C the ones.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC9A6",
@@ -623,10 +623,10 @@
     2456
    ],
    "jp": "つまり　000ー999までの{br}1000通りの組み合わせがある{next}{end}",
-   "en": "",
+   "en": "That makes 1000 combinations,{br}from 000 to 999.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC9CC",
@@ -634,10 +634,10 @@
     2457
    ],
    "jp": "その中で　自分の好みのものを{br}探し出せばよいのだが{next}{end}",
-   "en": "",
+   "en": "Find the one that suits you{br}among them.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EC9F0",
@@ -645,10 +645,10 @@
     2458
    ],
    "jp": "ゼロヨンの場合は　MAXパワーが{br}一番大きいものが最も適している{next}{end}",
-   "en": "",
+   "en": "For Zero-Yon, the one with the{br}highest MAX power works best.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECA1C",
@@ -656,10 +656,10 @@
     2459
    ],
    "jp": "セッティングは「車を見る」で行い{br}スライドスイッチを合わせた後　必ず{br}Aボタンを押し決定しなくてはならない{next}{end}",
-   "en": "",
+   "en": "Set it up under \"Look at Car.\"{br}After setting the switches, you{br}must press A to confirm.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECA60",
@@ -667,10 +667,10 @@
     2460
    ],
    "jp": "Aボタンを押し忘れると{br}セッティングは行われない{next}{end}",
-   "en": "",
+   "en": "If you forget to press A,{br}the setting is not applied.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECA80",
@@ -678,10 +678,10 @@
     2461
    ],
    "jp": "スーパーEFIは始め　000に{br}合わせてある　000はスーパーEFIを{br}取り付けてないときと同じである{next}{end}",
-   "en": "",
+   "en": "The Super EFI starts at 000.{br}000 is the same as having{br}no Super EFI at all.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECABE",
@@ -689,10 +689,10 @@
     2462
    ],
    "jp": "そんなもの読んでる場合じゃない{next}{end}",
-   "en": "",
+   "en": "No time to read that now.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECAD4",
@@ -700,10 +700,10 @@
     2463
    ],
    "jp": "スーパーEFIのセッティング方法2{next}{end}",
-   "en": "",
+   "en": "How to Set Up the Super EFI 2{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECAEB",
@@ -711,10 +711,10 @@
     2464
    ],
    "jp": "スーパーEFIのセッティングは{br}その時の気温に左右される{next}{end}",
-   "en": "",
+   "en": "The Super EFI setting depends{br}on the air temperature.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD13",
@@ -722,10 +722,10 @@
     2465
    ],
    "jp": "そんなもの読んでる場合じゃない{next}{end}",
-   "en": "",
+   "en": "No time to read that now.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECB11",
@@ -733,10 +733,10 @@
     2466
    ],
    "jp": "つまり　アイスコース等の{br}極度に気温の低いコースでは{br}セッティングが　大幅に異なってくる{next}{end}",
-   "en": "",
+   "en": "So on very cold courses, like{br}the ice course, the setting{br}will be quite different.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECB4C",
@@ -744,10 +744,10 @@
     2467
    ],
    "jp": "通常の状態でのセッティングは{br}気温25度のときを想定してある為{next}{end}",
-   "en": "",
+   "en": "The normal setting assumes{br}an air temperature of 25 degrees.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECB7A",
@@ -755,10 +755,10 @@
     2468
    ],
    "jp": "気温が低いときは　それに合わせて{br}調整をやり直す必要がある{next}{end}",
-   "en": "",
+   "en": "When it's colder, the setting{br}must be readjusted to match.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECBA5",
@@ -766,10 +766,10 @@
     2469
    ],
    "jp": "基本的には　気温が1度下がると{br}スーパーEFIの調整が{br}10下がったのと同じになってしまうので{next}{end}",
-   "en": "",
+   "en": "As a rule, each degree colder{br}acts like turning the Super EFI{br}setting down by 10,{next}{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECBE5",
@@ -777,10 +777,10 @@
     2470
    ],
    "jp": "その分を再調整しなくてはならない{br}通常のときに450で{br}最も良いセッティングがでた場合{next}{end}",
-   "en": "",
+   "en": "so add that much back.{br}If the best setting under normal{br}conditions is 450,{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECC20",
@@ -788,10 +788,10 @@
     2471
    ],
    "jp": "気温が20度のとき同じパワーを{br}得る為には　5度下がった分の50を{br}加え　500に調整しなくてはならない{next}{end}",
-   "en": "",
+   "en": "then at 20 degrees, to get the{br}same power, add 50 for the{br}5 degrees and set it to 500.{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECC66",
@@ -799,10 +799,10 @@
     2472
    ],
    "jp": "気温が10度のときは　通常より{br}15度低いので150を加えて600に{br}5度の時は650に合わせることになる{next}EFIの数値が999を超える場合{br}ベストのセッティングは{br}探し直さなければならない{next}{end}",
-   "en": "",
+   "en": "At 10 degrees, 15 below normal,{br}add 150 for 600. At 5 degrees,{br}set it to 650.{next}If the value would pass 999,{br}you must search for the best{br}setting again.{next}{end}",
    "max": 122,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECCE0",
@@ -810,10 +810,10 @@
     2473
    ],
    "jp": "そうすることにより　アイスコースでも{br}他のコースと同様の{br}パワーを得ることができる{next}{end}",
-   "en": "",
+   "en": "This way, you'll get the same{br}power on the ice course as on{br}the other courses.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD29",
@@ -821,10 +821,10 @@
     2474
    ],
    "jp": "は{dashL}{dashR}い{next}{end}",
-   "en": "",
+   "en": "Coming!{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECDD5",
@@ -832,10 +832,10 @@
     2475
    ],
    "jp": "EFIって聞いたことあるな{br}何だっけな{next}{end}",
-   "en": "",
+   "en": "I've heard of EFI.{br}What was it again...{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECDEF",
@@ -843,10 +843,10 @@
     2476
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECDFD",
@@ -854,10 +854,10 @@
     2477
    ],
    "jp": "そうだ{br}エレクトリック・フューエル・{br}インジェクションの略だ!{next}{end}",
-   "en": "",
+   "en": "That's it!{br}It stands for Electronic Fuel{br}Injection!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECE23",
@@ -865,10 +865,10 @@
     2478
    ],
    "jp": "訳すと　電子制御燃焼噴射装置{br}今の高性能車のほとんどが{br}使用してる　重要なパーツだな{next}{end}",
-   "en": "",
+   "en": "A computer-controlled fuel{br}injection system. It's a key part{br}in most high-performance cars.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECE67",
@@ -876,10 +876,10 @@
     2479
    ],
    "jp": "でも　何でこんなものを・・・{next}{end}",
-   "en": "",
+   "en": "But why would I need one...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECE7A",
@@ -887,10 +887,10 @@
     2480
    ],
    "jp": "CPUチューンして{br}コンピュータの情報を書き換えれば{br}いいはずなのに{next}{end}",
-   "en": "",
+   "en": "An ECU tune that rewrites{br}the computer's data should{br}do the job...{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECEA6",
@@ -898,10 +898,10 @@
     2481
    ],
    "jp": "スーパーEFIか・・・{br}誰がこんな紙を入れたんだろう{next}{end}",
-   "en": "",
+   "en": "A Super EFI, huh...{br}Who left this note?{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECEC8",
@@ -909,10 +909,10 @@
     2482
    ],
    "jp": "・・・・・だまされてみるか{next}{end}",
-   "en": "",
+   "en": "..... Guess I'll play along.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD31",
@@ -920,10 +920,10 @@
     2483
    ],
    "jp": "どちら様ですか{next}{end}",
-   "en": "",
+   "en": "Who is it?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD3D",
@@ -931,10 +931,10 @@
     2484
    ],
    "jp": "あれ　誰もいないな{br}イタズラか?{next}{end}",
-   "en": "",
+   "en": "Huh? Nobody's here.{br}A prank?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD53",
@@ -942,10 +942,10 @@
     2485
    ],
    "jp": "ん?{br}何だこりゃ・・・{next}{end}",
-   "en": "",
+   "en": "Hm?{br}What's this...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD64",
@@ -953,10 +953,10 @@
     2486
    ],
    "jp": "手紙みたいだな{br}どれどれ{next}{end}",
-   "en": "",
+   "en": "Looks like a letter.{br}Let's see...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD77",
@@ -964,10 +964,10 @@
     2487
    ],
    "jp": "「藤春商会の{br}スーパーEFIを手に入れろ」{next}{end}",
-   "en": "",
+   "en": "\"Get the Super EFI from{br}Fujiharu & Co.\"{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECD97",
@@ -975,10 +975,10 @@
     2488
    ],
    "jp": "なんだこりゃ{next}{end}",
-   "en": "",
+   "en": "What's this about?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECDA1",
@@ -986,10 +986,10 @@
     2489
    ],
    "jp": "藤春商会ってとこの{br}住所も書いてあるな・・・{next}{end}",
-   "en": "",
+   "en": "It even has the address of{br}this Fujiharu & Co. place...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECDC3",
@@ -997,10 +997,10 @@
     2490
    ],
    "jp": "スーパーEFIって　何だろ{next}{end}",
-   "en": "",
+   "en": "What's a Super EFI, anyway?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECED9",
@@ -1008,10 +1008,10 @@
     2491
    ],
    "jp": "スーパーEFIってのを{br}取り付けたのはいいけど{br}使い方がわかんねえなあ・・・{next}{end}",
-   "en": "",
+   "en": "I've got this Super EFI thing{br}installed, but I have no idea{br}how to use it...{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECF09",
@@ -1019,10 +1019,10 @@
     2492
    ],
    "jp": "とりあえず{br}いろいろと　いじくってみるか{next}{end}",
-   "en": "",
+   "en": "Well, I'll just mess around{br}with it for now.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECF22",
@@ -1030,10 +1030,10 @@
     2493
    ],
    "jp": "あっ　またあのメモだ{next}{end}",
-   "en": "",
+   "en": "Hey, another one of those notes.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECF30",
@@ -1041,10 +1041,10 @@
     2494
    ],
    "jp": "どれどれ{next}{end}",
-   "en": "",
+   "en": "Let's see...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECF38",
@@ -1052,10 +1052,10 @@
     2495
    ],
    "jp": "だ　誰がこんなメモを・・・{br}ありがたいけど　気味わりいなあ{next}{end}",
-   "en": "",
+   "en": "Wh-who keeps leaving these notes...{br}I'm grateful, but it's kinda creepy.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECF5D",
@@ -1063,10 +1063,10 @@
     2496
    ],
    "jp": "とりあえず　このメモは取っておくか{br}後でまた読むこともあるだろう{next}{end}",
-   "en": "",
+   "en": "I'll hang on to this note.{br}I might need to read it again.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECF85",
@@ -1074,10 +1074,10 @@
     2497
    ],
    "jp": "なんか　あのスーパーEFIって{br}良くわかんねえなあ{next}{end}",
-   "en": "",
+   "en": "I don't really get{br}this Super EFI thing...{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED09E",

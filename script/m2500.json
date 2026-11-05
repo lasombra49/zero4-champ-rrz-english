@@ -95,10 +95,10 @@
     2508
    ],
    "jp": "パワーは上がってるみたいだけど{br}アイスコースじゃ　今いちみたいだし{next}{end}",
-   "en": "",
+   "en": "The power seems to be up, but on{br}the ice course it's not so hot.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED196",
@@ -216,10 +216,10 @@
     2519
    ],
    "jp": "もう一度　セッティングし直してみるか{next}{end}",
-   "en": "",
+   "en": "Maybe I'll try redoing the setup.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED26D",
