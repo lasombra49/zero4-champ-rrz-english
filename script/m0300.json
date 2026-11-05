@@ -282,10 +282,10 @@
     325
    ],
    "jp": "{clear}{nowait}{col24}　　　　　　　パーツを買う{br}{br}　　　　　　　チューンする{end}",
-   "en": "",
+   "en": "{clear}{nowait}{col24}{x:56}Buy parts{br}{br}{x:56}Tune a car{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5AE8",

@@ -805,10 +805,10 @@
     182
    ],
    "jp": "帰るのかい?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Heading out?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E08B9",
@@ -816,10 +816,10 @@
     183
    ],
    "jp": "金がたりないよ{next}{end}",
-   "en": "",
+   "en": "You're short on cash.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E08C5",
@@ -827,10 +827,10 @@
     184
    ],
    "jp": "また来てくれよ{next}{end}",
-   "en": "",
+   "en": "Come again, okay?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E08D1",
@@ -838,10 +838,10 @@
     185
    ],
    "jp": "このパーツを買うかい?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Gonna buy this part?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E08F5",
@@ -849,10 +849,10 @@
     186
    ],
    "jp": "このパーツはそれ以上買えないよ{next}{end}",
-   "en": "",
+   "en": "Can't sell you any more of this part.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E090B",
@@ -860,10 +860,10 @@
     187
    ],
    "jp": "ここか・・・{br}けっこう広いな{next}{end}",
-   "en": "",
+   "en": "So this is it...{br}Pretty big place.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E091F",
@@ -871,10 +871,10 @@
     188
    ],
    "jp": "いらっしゃい{next}{end}",
-   "en": "",
+   "en": "Hey there!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0929",
@@ -882,10 +882,10 @@
     189
    ],
    "jp": "ゲッ　こいつが店員か{next}{end}",
-   "en": "",
+   "en": "Ugh, THIS guy works here?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0939",
@@ -893,10 +893,10 @@
     190
    ],
    "jp": "あ　あのさ{br}オレ　ゼロヨンやってんだけど{br}チューニングパーツ　どんなのがある?{next}{end}",
-   "en": "",
+   "en": "Uh, hey.{br}I race Zero-Yon. What kind{br}of tuning parts have you got?{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0966",
@@ -904,10 +904,10 @@
     191
    ],
    "jp": "ゼロヨンか・・・{br}よくあんな　金のかかるレースやってるね{br}まあ　気持ちはわかるけどね{next}うちは　パーツ専門店だから{br}ゼロヨンだろうと　何だろうと{br}品揃えには自信があるよ{next}だから　パーツに関しては{br}安心していいけど・・・{next}{end}",
-   "en": "",
+   "en": "Zero-Yon, huh... How do you guys{br}afford a sport that pricey?{br}Not that I don't get it.{next}We're a parts store, so Zero-Yon{br}or whatever else, we've got{br}it all in stock.{next}So as far as parts go,{br}you're in good hands. But...{next}{end}",
    "max": 133,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E09EB",
@@ -915,10 +915,10 @@
     192
    ],
    "jp": "けど・・・?{next}{end}",
-   "en": "",
+   "en": "But...?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E09F5",
@@ -926,10 +926,10 @@
     193
    ],
    "jp": "ここだけの話さあ{br}チューナーの腕は　あんまり良くないんだ{next}でも　遊びでやってるぶんには　大丈夫{br}なにも　日本一目指してる訳じゃ{br}ないんだろ{next}{end}",
-   "en": "",
+   "en": "Just between us,{br}our tuners aren't so hot.{next}But for racing just for fun, you're{br}fine. It's not like you're out to be{br}the best in Japan, right?{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0A4F",
@@ -937,10 +937,10 @@
     194
    ],
    "jp": "オ　オレのこと知らないのか・・・{next}{end}",
-   "en": "",
+   "en": "H-he doesn't know who I am...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0A64",
@@ -948,10 +948,10 @@
     195
    ],
    "jp": "まあ　わかんないことがあったら{br}なんでも　気軽に聞いてくれよ{br}相談に乗るからさ{next}{end}",
-   "en": "",
+   "en": "Anyway, if you're ever stuck,{br}just ask me anything.{br}I'll help you out.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0A97",
@@ -959,10 +959,10 @@
     196
    ],
    "jp": "へえ{br}こいつ　思ったより　いい奴だな{next}{end}",
-   "en": "",
+   "en": "Huh. This guy's nicer{br}than he looks.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C24B5",

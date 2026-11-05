@@ -854,10 +854,10 @@
     477
    ],
    "jp": "もう少し　草レースで鍛えた方が{br}いいような　気もするけど・・・{next}でも　いいか{br}この間　負けたのだって{br}何かの間違いだろうし{next}{end}",
-   "en": "",
+   "en": "Maybe I oughta toughen up in{br}the street races some more...{next}Nah, forget it. Losing last time{br}had to be some kind of fluke.{next}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0B26",
@@ -865,10 +865,10 @@
     478
    ],
    "jp": "よし　電話しよう!{next}{end}",
-   "en": "",
+   "en": "Okay, time to call!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0B35",
@@ -876,10 +876,10 @@
     479
    ],
    "jp": "はい　ゼロヨン事務局です{next}{end}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0B48",
@@ -887,10 +887,10 @@
     480
    ],
    "jp": "ランキング2位の赤沢だけど{next}{end}",
-   "en": "",
+   "en": "It's Akazawa, ranked No. 2.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0B5C",
@@ -898,10 +898,10 @@
     481
    ],
    "jp": "あ　赤沢さんですか{br}チャンプに挑戦するんですね{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Oh, Mr. Akazawa.{br}You want to challenge the Champ?{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0B8C",
@@ -909,10 +909,10 @@
     482
    ],
    "jp": "そうですか{br}では当日　直接サーキットの方に{br}お越しください{next}{end}",
-   "en": "",
+   "en": "I see. Then on race day, please{br}come straight to the circuit.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0BB5",
@@ -920,10 +920,10 @@
     483
    ],
    "jp": "えっ　違うんですか{br}では　どういったご用件でしょう{next}{end}",
-   "en": "",
+   "en": "Oh, you don't?{br}Then how can I help you?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0BD6",
@@ -931,10 +931,10 @@
     484
    ],
    "jp": "い　いや{br}別に用ってほどのもんじゃ・・・{br}そうだ　今度いっしょに映画でも{next}{end}",
-   "en": "",
+   "en": "W-well, it's nothing much...{br}Hey, how about we catch{br}a movie sometime?{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0C06",
@@ -942,10 +942,10 @@
     485
    ],
    "jp": "では{br}チャンプに挑戦することが決まったら{br}電話してください{next}{end}",
-   "en": "",
+   "en": "Well then. Please call us once{br}you've decided to challenge{br}the Champ.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0C2E",
@@ -953,10 +953,10 @@
     486
    ],
    "jp": "ちえっ　冷てえなあ{next}{end}",
-   "en": "",
+   "en": "Tch. Cold.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E2B8C",

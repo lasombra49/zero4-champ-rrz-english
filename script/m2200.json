@@ -227,10 +227,10 @@
     2220
    ],
    "jp": "う{dashL}{dashR}ん{br}やっぱり　サーキットはいいなあ{next}なんかこう{br}心が引きしまる感じがするよな{next}この間は　ミスっちまって負けたけど{br}今日は大丈夫だ{br}絶対チャンプに返り咲いてやるぜ!{next}あっ　チャンプだ{next}{end}",
-   "en": "",
+   "en": "Ahhh...{br}Man, I love the circuit.{next}Something about it really{br}gets you fired up.{next}I slipped up and lost last time,{br}but today's my day.{br}I'm taking my title back!{next}Oh, it's the Champ.{next}{end}",
    "max": 118,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0CB2",
@@ -238,10 +238,10 @@
     2221
    ],
    "jp": "おはよっす{next}{end}",
-   "en": "",
+   "en": "Mornin'!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0CBB",
@@ -249,10 +249,10 @@
     2222
    ],
    "jp": "ああ　赤沢君{br}今日は　よろしく{next}{end}",
-   "en": "",
+   "en": "Ah, Akazawa.{br}Let's have a good one today.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0CD4",
@@ -260,10 +260,10 @@
     2223
    ],
    "jp": "お久しぶりね{next}{end}",
-   "en": "",
+   "en": "Long time, no see.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0CDF",
@@ -271,10 +271,10 @@
     2224
    ],
    "jp": "かよさん・・・{next}あいかわらず　きれいだなあ・・・{next}{end}",
-   "en": "",
+   "en": "Kayo...{next}Gorgeous as ever...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0CFC",
@@ -282,10 +282,10 @@
     2225
    ],
    "jp": "2人とも　がんばってね{br}観客席で応援してるわ{next}{end}",
-   "en": "",
+   "en": "Good luck, both of you.{br}I'll be cheering in the stands.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0D1D",
@@ -293,10 +293,10 @@
     2226
    ],
    "jp": "いいなあ{dashL}{dashR}　かよさん・・・{next}{end}",
-   "en": "",
+   "en": "Man... Kayo...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0D2F",
@@ -304,10 +304,10 @@
     2227
    ],
    "jp": "チャンプはあんなきれいな彼女を{br}どこで見つけたんですか?{next}{end}",
-   "en": "",
+   "en": "Where'd you find a girlfriend{br}that pretty, Champ?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0D53",
@@ -315,10 +315,10 @@
     2228
    ],
    "jp": "ああ　偶然知り合ったんだよ{br}昔バイトしてたゲーセンで{next}{end}",
-   "en": "",
+   "en": "Oh, we met by chance.{br}At the arcade I used to work at.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0D77",
@@ -326,10 +326,10 @@
     2229
    ],
    "jp": "えっ　ゲーセンで?{br}彼女　ゲームやるようには{br}見えないけどなあ・・・{next}{end}",
-   "en": "",
+   "en": "Huh? At an arcade?{br}She sure doesn't look like{br}the video game type...{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0DA2",
@@ -337,10 +337,10 @@
     2230
    ],
    "jp": "ゲームじゃなくて　クレーンゲームの{br}ぬいぐるみが　目当てだったんだよ{next}それをオレが取ってあげたってわけさ{next}{end}",
-   "en": "",
+   "en": "Not the games. She was after a{br}stuffed animal in the crane game.{next}So I won it for her.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0DDF",
@@ -348,10 +348,10 @@
     2231
    ],
    "jp": "へえ　ゲーセンかあ・・・{next}{end}",
-   "en": "",
+   "en": "Huh. An arcade...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0DEF",
@@ -359,10 +359,10 @@
     2232
    ],
    "jp": "とにかく今日は　お互いがんばろうぜ{br}いいレースをして{br}お客さんにも喜んでもらおう{next}{end}",
-   "en": "",
+   "en": "Anyway, let's both do our best{br}today. Let's give the fans{br}a race worth watching.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0E22",
@@ -370,10 +370,10 @@
     2233
    ],
    "jp": "そうですね{next}{end}",
-   "en": "",
+   "en": "You bet.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0E2B",
@@ -381,10 +381,10 @@
     2234
    ],
    "jp": "かよさん　いいよなあ・・・・{br}あんな彼女が欲しいなあ・・・・{next}{end}",
-   "en": "",
+   "en": "Man, Kayo is something else....{br}I want a girlfriend like her....{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0E51",
@@ -392,10 +392,10 @@
     2235
    ],
    "jp": "赤沢さん{next}{end}",
-   "en": "",
+   "en": "Akazawa!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0E5B",
@@ -403,10 +403,10 @@
     2236
    ],
    "jp": "よお　まことじゃないか{br}応援に来てくれたのか{next}{end}",
-   "en": "",
+   "en": "Hey, Makoto!{br}You came to cheer me on?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0E79",
@@ -414,10 +414,10 @@
     2237
    ],
    "jp": "はい　今日はがんばってください{next}{end}",
-   "en": "",
+   "en": "Yeah! Good luck today!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0E8E",
@@ -425,10 +425,10 @@
     2238
    ],
    "jp": "まかしとけ{br}今日は　体調もいいし{br}絶対　勝つぜ!{next}{end}",
-   "en": "",
+   "en": "Leave it to me.{br}I'm feeling great today.{br}I can't lose!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0EB3",
@@ -436,10 +436,10 @@
     2239
    ],
    "jp": "でも赤沢さん{br}油断しちゃ　ダメですよ{next}あのチャンプの実力は本物です{br}歴代のチャンプの中でも{br}群を抜いています{next}チャンプが　この間出したタイムは{br}ゼロヨン史上{br}世界最速タイムなんです{next}赤沢さんのベストより約1秒速い{next}{end}",
-   "en": "",
+   "en": "But don't get careless.{next}The Champ is the real deal.{br}He's head and shoulders above{br}every Champ before him.{next}The time he ran the other day{br}is the fastest in Zero-Yon{br}history, anywhere in the world.{next}About one second faster than{br}your best.{next}{end}",
    "max": 144,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0F43",
@@ -447,10 +447,10 @@
     2240
    ],
    "jp": "なんだって!{br}1秒っていったら{br}50m以上の差じゃないか{next}そんなに速いのか{br}あのチャンプ・・・{next}{end}",
-   "en": "",
+   "en": "What?!{br}One second? That's a gap of{br}over 50 meters!{next}He's that fast?{br}The Champ...{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0F7F",
@@ -458,10 +458,10 @@
     2241
    ],
    "jp": "まあでも{br}赤沢さんなら大丈夫ですよ{br}手を抜かないで走れば{next}{end}",
-   "en": "",
+   "en": "Then again, you'll be fine,{br}Akazawa. As long as you{br}don't slack off.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0FA9",
@@ -469,10 +469,10 @@
     2242
    ],
    "jp": "ま　まあな・・・{next}{end}",
-   "en": "",
+   "en": "Y-yeah, sure...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0FB5",
@@ -480,10 +480,10 @@
     2243
    ],
    "jp": "じゃあ　がんばってください{br}観客席で応援してます{next}{end}",
-   "en": "",
+   "en": "Well, good luck!{br}I'll be cheering in the stands.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0FD7",
@@ -491,10 +491,10 @@
     2244
    ],
    "jp": "1秒か・・・{br}やべえなあ{next}{end}",
-   "en": "",
+   "en": "One second...{br}I'm in trouble...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0FE9",
@@ -502,10 +502,10 @@
     2245
    ],
    "jp": "赤沢さん{br}そろそろスタートラインについてください{br}チャンプの用意は　いいようです{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa, please take{br}your place at the starting line.{br}The Champ is ready.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E101B",
@@ -513,10 +513,10 @@
     2246
    ],
    "jp": "うっしゃ{br}うだうだしてても始まらねえ{br}いっちょ　いったるか!{next}{end}",
-   "en": "",
+   "en": "All right!{br}Moping won't get me anywhere.{br}Let's do this!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1040",
@@ -524,10 +524,10 @@
     2247
    ],
    "jp": "ま　負けた・・・{br}完敗だ・・・{next}{end}",
-   "en": "",
+   "en": "I l-lost...{br}He crushed me...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1057",
@@ -535,10 +535,10 @@
     2248
    ],
    "jp": "くっ　くそう{br}これほど　実力の差があるとは・・・{next}{end}",
-   "en": "",
+   "en": "D-dammit...{br}I didn't think the gap was{br}THIS big...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1077",
@@ -546,10 +546,10 @@
     2249
    ],
    "jp": "よお　{hero}{br}残念だったな{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{br}Tough break.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E108A",
@@ -557,10 +557,10 @@
     2250
    ],
    "jp": "大輔か・・・{br}なぐさめは　よしてくれ{next}{end}",
-   "en": "",
+   "en": "Daisuke...{br}Spare me the pep talk.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E10A3",
@@ -568,10 +568,10 @@
     2251
    ],
    "jp": "しょうがないさ{br}チャンプとはキャリアが違う{br}彼は間違いなく　世界一だ{next}この間　勝ったのだって{br}まゆみちゃんのチューンのおかげだろ{next}{end}",
-   "en": "",
+   "en": "Can't be helped. The Champ's got{br}way more experience. He's the best{br}in the world, no question.{next}And you only won last time{br}thanks to Mayumi's tune, right?{next}{end}",
    "max": 81,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E10F4",
@@ -579,10 +579,10 @@
     2252
    ],
    "jp": "うっ・・・{br}あんな女の話なんかするな{next}{end}",
-   "en": "",
+   "en": "Ugh...{br}Don't talk to me about her.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E110D",
@@ -590,10 +590,10 @@
     2253
    ],
    "jp": "まだ何の連絡も無いのか・・・{next}だいたい　お前が{br}チャンプになったからっていって{br}デレデレしてるから愛想つかされたんだろ{next}{end}",
-   "en": "",
+   "en": "Still no word from her, huh...{next}You got all full of yourself{br}once you were Champ. That's why{br}she gave up on you, isn't it?{next}{end}",
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1156",
@@ -601,10 +601,10 @@
     2254
    ],
    "jp": "うるせえ　うるせえ　だまってろ!{br}まゆみなんかの力を借りなくても{br}オレ1人でチャンプに勝ってみせらあ{next}{end}",
-   "en": "",
+   "en": "Shut up, shut up, shut up!{br}I don't need Mayumi's help.{br}I'll beat the Champ on my own!{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1192",
@@ -612,10 +612,10 @@
     2255
    ],
    "jp": "ああ　そうかよ!{br}あいかわらず強情な奴だ{br}好きにしろよ!{next}{end}",
-   "en": "",
+   "en": "Oh, fine!{br}Stubborn as ever.{br}Suit yourself!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E11B8",
@@ -623,10 +623,10 @@
     2256
    ],
    "jp": "・・・・・・・・・・{next}まゆみ・・・{br}帰ってきてくれえ{next}{end}",
-   "en": "",
+   "en": "..........{next}Mayumi...{br}Come baaack...{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E11D9",
@@ -634,10 +634,10 @@
     2257
    ],
    "jp": "くそう　何か調子出ねえなあ・・・{next}チャンプには負けちゃうしなあ・・・{next}それというのも{br}あの　まゆみのバカタレのせいだ!{br}ったく　ムカつくぜ{next}{end}",
-   "en": "",
+   "en": "Dammit, I'm just off my game...{next}And I lost to the Champ...{next}And it's all that idiot{br}Mayumi's fault!{br}She really bugs me!{next}{end}",
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E122B",
@@ -645,10 +645,10 @@
     2258
    ],
    "jp": "でもあいつ　顔はかわいいんだよなあ{br}スタイルもいいし・・・{br}チューンの腕もピカ一だったし・・・{next}{end}",
-   "en": "",
+   "en": "But she IS cute...{br}Great figure, too...{br}And her tuning was top-notch...{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1263",
@@ -656,10 +656,10 @@
     2259
    ],
    "jp": "いかん　いかん{br}あいつはオレを裏切ったんだ{br}とんでもない奴だ!{next}あいつより　かわいい彼女をつくって{br}見返してやる!!{br}そうだ　それが一番だ!{next}{end}",
-   "en": "",
+   "en": "No, no, no!{br}She betrayed me.{br}She's terrible!{next}I'll get a girlfriend cuter{br}than her and show her!!{br}Yeah, that's the ticket!{next}{end}",
    "max": 88,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E12BB",
@@ -667,10 +667,10 @@
     2260
    ],
    "jp": "どこかに素敵な女の子{br}いないかなあ・・・{next}例えば{br}チャンプの彼女の　かよさんのような・・{next}{end}",
-   "en": "",
+   "en": "Isn't there some nice girl{br}out there for me...{next}Like the Champ's girlfriend,{br}Kayo, for instance...{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E12F5",
@@ -678,10 +678,10 @@
     2261
    ],
    "jp": "そうだ　ゲーセンだ!{next}ゲーセンでバイトして{br}素敵な彼女を見つけよう!{next}{end}",
-   "en": "",
+   "en": "I know! An arcade!{next}I'll get a job at an arcade{br}and find a nice girlfriend!{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFA98",

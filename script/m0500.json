@@ -161,10 +161,10 @@
     514
    ],
    "jp": "よし　電話だ{next}{end}",
-   "en": "",
+   "en": "Okay, time to call.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E132E",
@@ -172,10 +172,10 @@
     515
    ],
    "jp": "はい　ゼロヨン事務局です{next}{end}",
-   "en": "",
+   "en": "Hello, Zero-Yon office.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1341",
@@ -183,10 +183,10 @@
     516
    ],
    "jp": "ランキング2位の赤沢ですけど{br}チャンプに挑戦したいんで{br}日程を組んでください{next}{end}",
-   "en": "",
+   "en": "It's Akazawa, ranked No. 2.{br}I'd like to challenge the Champ.{br}Please set a date.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1375",
@@ -194,10 +194,10 @@
     517
    ],
    "jp": "あの・・・{br}たいへん申し上げにくいんですが{next}{end}",
-   "en": "",
+   "en": "Um...{br}This is very hard for me to say...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1391",
@@ -205,10 +205,10 @@
     518
    ],
    "jp": "何ですか?{next}{end}",
-   "en": "",
+   "en": "What is it?{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E139B",
@@ -216,10 +216,10 @@
     519
    ],
    "jp": "赤沢さんは{br}チャンプへの挑戦権を{br}失ってしまいました{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa, you've lost{br}your right to challenge{br}the Champ.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E13C1",
@@ -227,10 +227,10 @@
     520
    ],
    "jp": "何だって!{br}そりゃどういうことだ!?{next}{end}",
-   "en": "",
+   "en": "What?!{br}What's that supposed to mean?!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E13D9",
@@ -238,10 +238,10 @@
     521
    ],
    "jp": "オレは日本ランキング2位なんだぜ!{br}そのオレがなぜ{br}チャンプに挑戦できないんだよ!!{next}{end}",
-   "en": "",
+   "en": "I'm ranked No. 2 in Japan!{br}So how come I can't{br}challenge the Champ?!{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E140E",
@@ -249,10 +249,10 @@
     522
    ],
    "jp": "基本的に　2位の選手は{br}1位の選手　つまりチャンプに{br}挑戦することができます{next}ただし　2つの場合{br}その挑戦権を失ってしまうんです{next}{end}",
-   "en": "",
+   "en": "As a rule, the No. 2 racer may{br}challenge the No. 1 racer,{br}meaning the Champ.{next}However, there are two cases{br}in which that right is lost.{next}{end}",
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1467",
@@ -260,10 +260,10 @@
     523
    ],
    "jp": "2つの場合?{next}{end}",
-   "en": "",
+   "en": "Two cases?{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1473",
@@ -271,10 +271,10 @@
     524
    ],
    "jp": "1つはランキングが落ちてしまった場合{next}{end}",
-   "en": "",
+   "en": "One is if your ranking drops.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E148C",
@@ -282,10 +282,10 @@
     525
    ],
    "jp": "ふむふむ{next}{end}",
-   "en": "",
+   "en": "Uh-huh...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1494",
@@ -293,10 +293,10 @@
     526
    ],
    "jp": "そしてもう1つはゼロヨン委員会で{br}審議した結果による決定です{br}赤沢さんの場合は　これに当たります{next}{end}",
-   "en": "",
+   "en": "The other is by a ruling after{br}a review by the Zero-Yon{br}Committee. That's your case.{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E14D8",
@@ -304,10 +304,10 @@
     527
    ],
    "jp": "どういうことだ?{br}なんで委員会とやらが{br}そんなこと決めるんだよ!{next}{end}",
-   "en": "",
+   "en": "What's that mean?{br}Why does some committee{br}get to decide that?!{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1502",
@@ -315,10 +315,10 @@
     528
    ],
    "jp": "それは・・・{next}このあいだ　赤沢さんとチャンプとの{br}日本一決定戦がありましたよね{next}{end}",
-   "en": "",
+   "en": "Well...{next}You recently raced the Champ{br}in the Japan title match, right?{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1537",
@@ -326,10 +326,10 @@
     529
    ],
    "jp": "ああ{next}{end}",
-   "en": "",
+   "en": "Yeah.{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E153D",
@@ -337,10 +337,10 @@
     530
    ],
    "jp": "あのレースを見た結果{br}赤沢さんとチャンプとの実力差が{br}あまりにも大きいんじゃないかって・・・{next}{end}",
-   "en": "",
+   "en": "After watching that race, they{br}felt the gap between you and{br}the Champ was just too big...{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E157A",
@@ -348,10 +348,10 @@
     531
    ],
    "jp": "そ　そんなことねえよ!{next}{end}",
-   "en": "",
+   "en": "Th-that's not true!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1589",
@@ -359,10 +359,10 @@
     532
    ],
    "jp": "でも　実際{br}チャンプは日本新記録を出したのに{br}赤沢さんはベスト10以下なんです{next}{end}",
-   "en": "",
+   "en": "But in fact, the Champ set{br}a new Japanese record, while{br}you weren't even in the top 10.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E15C2",
@@ -370,10 +370,10 @@
     533
    ],
    "jp": "う・・・{next}{end}",
-   "en": "",
+   "en": "Ugh...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E15CA",
@@ -381,10 +381,10 @@
     534
    ],
    "jp": "ですから{br}赤沢さんには　もう一度{br}Aクラスでレースをしてもらって{next}そこで優勝できたら{br}チャンプへの挑戦権を復活させようって{br}決まったんです{next}{end}",
-   "en": "",
+   "en": "So it was decided that you{br}would race in Class A again,{next}and if you win there, your right{br}to challenge the Champ{br}will be restored.{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1624",
@@ -392,10 +392,10 @@
     535
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1666",
