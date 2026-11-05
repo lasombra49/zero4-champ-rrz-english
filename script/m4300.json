@@ -128,10 +128,10 @@
     4311
    ],
    "jp": "「よし　次は準決勝じゃ!!　しかし　もう十分に{br24}　宣伝効果はあったみたいじゃな・・・」{br24}盛り上がる村長コールに　村長は満足げだ{wait}{br24}しかしランディは言った{br24}「ココマデ　来タラ　優勝シマショウ!!」{wait}{br24}「・・そうじゃな　ここまで来たら優勝じゃ!!」{wait}{br24}村長は気をひきしめた{page}{end}",
-   "en": "",
+   "en": "\"All right, the semifinal's next!! But it looks like we've gotten plenty of publicity already...\" The mayor was pleased with the swelling chant of \"Mayor!\"{wait}{br24}But Randy said, \"We come this far, let's win!!\"{wait}{br24}\"...You're right.{p}We've come this far, so we win!!\"{wait}{br24}The mayor steeled himself.{page}{end}",
    "max": 175,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC792",
@@ -139,10 +139,10 @@
     4312
    ],
    "jp": "「まさか本当に　ここまで来れるとは思いもせんかった{br24}　ランディ・・さんきゅうべりいまっちじゃ」{wait}{br24}村長のへたくそな英語に　ランディは笑って答えた{br24}「Youre　welcome.」{wait}{br24}「よ・よえ・・か?」{br24}ちょっと　村長には難しすぎたようだ{wait}{br24}・・そして2人はいろんなことを思い出していた{wait}{br24}長い長い1ヶ月が終わる・・さあ決勝だ!!{page}{end}",
-   "en": "",
+   "en": "\"I never dreamed we'd really make it this far... Randy, sankyu beri machi.\"{wait}{br24}Randy laughed at the mayor's clumsy English. \"You're welcome.\"{wait}{br24}\"Yo... yore... what?\"{p}It seemed a bit too hard for the mayor.{wait}{br24}...And the two of them thought back on so many things.{wait}{br24}A long, long month was ending... Now for the final!!{page}{end}",
    "max": 202,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC85C",
@@ -150,10 +150,10 @@
     4313
    ],
    "jp": "「ああ・・ワシャ負けてしもうた・・・」{br24}村長の体中から　これまでの疲れが　あふれ出した{wait}{br24}そしてゆっくりとピットに戻り・・村長は驚いた{br24}「なななんじゃ?　この人だかりは!?」{wait}{br24}「・・ミンナぷれすノ人達　村長サンニ{br24}　いんたびゅー　シタイト言ッテイル・・」{br24}ランディは　うれしそうに言った{page}「村長サンハ　れーすニハ負ケタケレド{br24}　勝負ニハ　勝ッタヨ・・ヨカッタネ」{br24}ランディの目に涙が浮かぶ{wait}{br24}「そうか・・そうか・・・{br24}　これでワシも胸をはって楽南島に帰れるわい」{wait}{br24}うれしそうな村長を祝福するかのように{br24}フラッシュが光りつづける・・・{page}{end}",
-   "en": "",
+   "en": "\"Oh... I lost...\" All the fatigue of the past month poured out of the mayor's body.{wait}{br24}Then he slowly went back to the pit... and was amazed. \"Wh-wh-what's this? All these people!?\"{wait}{br24}\"...They all press people. They say, they want to interview Mayor...,\" Randy said happily.{page}\"Mayor, you lose the race, but you win the battle... I'm glad.\" Tears welled up in Randy's eyes.{wait}{br24}\"I see... I see... Now I can go back to Rakunan Island with my head held high.\"{wait}{br24}As if to celebrate the happy mayor, the flashbulbs kept popping...{page}{end}",
    "max": 326,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC9A2",
@@ -161,10 +161,10 @@
     4314
    ],
    "jp": "こうして小さな楽南島は{br24}九州1・2を争う　リゾート島となった・・・{page}{end}",
-   "en": "",
+   "en": "And so little Rakunan Island became one of the top resort islands in Kyushu...{page}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DCA92",
@@ -172,10 +172,10 @@
     4315
    ],
    "jp": "・・・あのレースから1年{br24}楽南島は　一大リゾート島として全国に知れ渡り{br24}2000人だった島民は　3000人に増えた{wait}{br24}そして村長・・いや　南波杉作69歳は{br24}四半世紀に渡って続けた{br24}村長の職を　後進に譲った・・・{page}そして　あの旧滑走路で{br24}今日も　2台のマシンが　爆走する・・・{wait}{br24}「村長サン　No・・九州ちゃんぷ!!{br24}　次ノ大会ハ　コノ　元ふろりだ州ちゃんぷガ{br24}　イタダクヨ!!」{wait}{br24}「なんの!!　返り討ちにしてくれるわ!!」{wait}{br24}また暑い・・熱い夏が始まる・・・{page}{end}",
-   "en": "",
+   "en": "...A year after that race. Rakunan Island became known nationwide as a major resort island, and its 2,000 people grew to 3,000.{wait}{br24}And the mayor... no, Sugisaku Nanba, 69, handed the post he'd held for a quarter century to a younger man...{page}And on that old runway, two cars still roar today...{wait}{br24}\"Mayor... no, Kyushu Champ!! Next meet, this ex-Florida champ takes it!!\"{wait}{br24}\"Not a chance!! I'll send you packing!!\"{wait}{br24}Another hot... red-hot summer begins...{page}{end}",
    "max": 309,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC9D0",
@@ -183,10 +183,10 @@
     4316
    ],
    "jp": "「やった　優勝・・優勝じゃランディ!!」{br24}「スゴイ・・スゴイヨ　村長サン!!」{wait}{br24}サーキット中から　地鳴りのような歓声が上がる{br24}「杉作!!　杉作!!　杉作!!　杉作・・・」{br24}しかし　緊張の糸が切れた村長は{br24}これまでの疲れからか　そのまま眠り込んでしまった{wait}{br24}その寝顔は　まるで少年のようだった・・・{page}{end}",
-   "en": "",
+   "en": "\"We did it, we won... we won, Randy!!\" \"Amazing... amazing, Mayor!!\"{wait}{br24}A roar like an earthquake rose from all over the circuit. \"Sugisaku!! Sugisaku!! Sugisaku!! Sugisaku...\" But the mayor, the tension finally snapped, perhaps from all his fatigue, fell fast asleep right there.{wait}{br24}His sleeping face was just like a boy's...{page}{end}",
    "max": 194,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DBB28",
@@ -249,10 +249,10 @@
     4322
    ],
    "jp": "よし　勝ったぞ!!　このまま4連勝で決めたる!!{wait}{br24}「ウールーフ　ウールーフ・・パパラパ　パパラパ・・・」{br24}ギャラリーも　ニュースターの登場に　盛り上がってるぜ{wait}{br24}「今のレース　いかがでした?　解説の矢野さん」{br24}「そおですね・・いわゆる嵐堂くん　ノッてますね!!」{br24}「まったく　これでペテン師でさえなきゃ・・くーーーっ」{wait}{br24}それは秘密にしとけっ!!{br24}しかも　考えたのは　お前らだろ・・・{page}{end}",
-   "en": "",
+   "en": "All right, I won!! I'll win four straight and wrap this up!!{wait}{br24}\"Woooolf, woooolf... Honk honk honk, honk honk honk...\" The gallery's going wild over the new star.{wait}{br24}\"How was that race, Mr. Yano, our commentator?\" \"Well... in a word, Arashido is on a roll!!\"{p}\"Really, if only he weren't such a con man... Whoaaa.\"{wait}{br24}Keep that a secret!! Besides, you guys thought it up...{page}{end}",
    "max": 227,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DD31C",
@@ -260,10 +260,10 @@
     4323
    ],
    "jp": "幕張・横須賀と遠征組に勝ったはいいが{br24}この勝ち抜け方法だと　奴らは　敗者復活のために{br24}俺に負けて欲しいんだよな・・つまり　この勝負からは{br24}絶っ対に　友情は生まれねーな・・サイテーだ・・・{wait}{br24}「おや　嵐堂くん　悩んでますよ　罪悪感ですかね?」{br24}「噂まではともかく　クジの仕込みはマズかったですね」{wait}{br24}ちっがーーーうっ!!　しかも　それに関しては　俺{br24}反対したろ?　とにかく　その辺は秘密にしよう・・・{page}{end}",
-   "en": "",
+   "en": "I beat the out-of-towners from Makuhari and Yokosuka, but with this format, they want me to lose so they get another shot... In other words, no friendship's ever gonna come out of this... What a mess...{wait}{br24}\"Oh, Arashido looks troubled. A guilty conscience?\"{p}\"The rumor's one thing, but rigging the draw was a bad move.\"{wait}{br24}Wroooong!! And I was against that one, wasn't I? Anyway, let's keep all that a secret...{page}{end}",
    "max": 256,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DD41C",
@@ -271,10 +271,10 @@
     4324
    ],
    "jp": "さすがに平和島は　レベルが高いな・・危なかったぜ{wait}{br24}「いやーーー　本当に危なかったですね・・我ヵも{br24}　こんな　解説のまねごとしてる場合じゃないですな・・」{br24}「んじゃ　ゴッドとの決戦に向けてウルフコーール!!」{br24}「ウールーフ　あそーれ　ウールーフ　あよいしょ・・・」{wait}{br24}やってるやってる・・ともかく　次　勝てば終わりだ!!{br24}相手は　横浜のゴッドか・・マシンはNSXーR{br24}金持ちボンボン系の奴か?　・・・・・え?{page}「げげっ!!　てめえは尾張のウルフ!!!」{br24}そーゆー　お前は　浜松のジーザス・・・{br24}最近　見ねえと思ったら　こんなところに　いやがったか{wait}{br24}「ウルフって名前を聞いてイヤーーな予感は{br24}　してたんだが・・・こんなところで会うとはな!!」{wait}{br24}お前こそ　また勝手に最速　名乗ってんか・・・{br24}前は確か　中部最速を名乗って俺に負けたんだよな{wait}{br24}「じゃかしい!!　あの頃はお互いバイクだっただろ!!」{page}確かに・・しかもゼロヨンですら　なかったからなあ・・{br24}まったく参考にはならん・・・ま　いっか{br24}こんなとこで　なつかしい奴に会えてうれしいぜっ!!{wait}{br24}「お前・・少し性格　変わったろ?　丸くなった・・」{br24}そうなんよ　最近　太っちゃって・・ってちがーーーうっ{br24}マ　マズイ・・本当に性格　変わってるよ{wait}{br24}「・・・はあ・・何にしても　今回は俺がいただくぞ」{br24}望むところだぜっ!!!{page}{end}",
-   "en": "",
+   "en": "Heiwajima sure is a high level... That was close.{wait}{br24}\"Wow, that really was close... We shouldn't be playing commentator at a time like this...\" \"OK, a Wolf chant for the showdown with God!!\" \"Woooolf, heave-ho, woooolf, heave-ho...\"{wait}{br24}There they go...{p}Anyway, one more win and it's over!! The opponent's the Yokohama God, huh... In an NSX-R. Some rich-kid type? ...Huh?{page}\"Yikes!! You're the Owari Wolf!!!\" And you're... the Hamamatsu Jesus... I hadn't seen you lately, so this is where you've been.{wait}{br24}\"When I heard the name Wolf, I got a baaad feeling... Fancy meeting you here!!\"{wait}{br24}Look who's talking, calling yourself the fastest again...{p}Last time you called yourself the fastest in Chubu and lost to me.{wait}{br24}\"Shaddap!! Back then we were both on motorcycles!!\"{page}True... and it wasn't even Zero-Yon... It proves nothing at all... Oh, well. I'm glad to see an old face here!!{wait}{br24}\"You... your personality changed a little, didn't it? You've gotten softer...\" Yeah, I've gone soft around the middle lately... Wroooong!! Uh-oh...{p}my personality really has changed.{wait}{br24}\"...Sigh... Anyway, this time it's mine.\" Bring it on!!!{page}{end}",
    "max": 703,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DD6DB",
@@ -304,10 +304,10 @@
     4327
    ],
    "jp": "「速えーーっ!!　誰よ　あいつ・・?」{br24}「見ろよ　尾張ナンバーだぜ?　遠征かあ・・?」{wait}{br24}「結構　全国の強い奴を求めて　旅してるとか」{br24}「バーーーカ!　今どき　そんな奴いるかよ・・・」{wait}{br24}ギャラリーどもは　好き勝手　言ってやがる{br24}しゃべってるくらいなら　ゼロヨンで勝負しろよ・・・{wait}{br24}まあいい・・俺は昨日　愛知から引っ越してきた{br24}嵐堂士郎　人呼んで・・尾張のウルフ!!!{page}「ぎゃーーっはっは・・尾張のウルフだってよ!!」{br24}「すっげーーーっ!!　そりゃ強えーはずだよ!!」{wait}{br24}何なんだよ　こいつらは・・ギャラリーのくせにっ!!{br24}まあいい　こっちは新入りだ　ここは押さえておこう・・・{wait}{br24}「ここは川崎だからさ　今後は川崎のウルフだな!!」{br24}「くーーーっ!!　川崎のウルフ・・しびれるーーっ!!」{br24}「ぎゃーーっはっはっは!!　サイコーーーーーっっ!!!」{wait}{br24}・・こいつら　いつかシメたる・・俺は心に誓った{page}2週間もすると　俺も　この川崎になじんできた{br24}みんなも最初に思ってたほど　悪い奴らじゃあない{wait}{br24}「なんだよ　お前　俺らのこと悪者だと思ってたんか?」{br24}「ウルフさん　非道い・・非道いわ・・くーーーっ!!」{br24}ま　相変わらずではあるが・・・{wait}{br24}ともあれ　ここらにはゼロヨンで俺よりも速い奴はいない{br24}・・と思っていたのだが　意外な事実が判明した!!{page}「ここらで　マジにゼロヨンやってる奴らは{br24}　みんな　横浜か　平和島の方に行ってるよ・・」{br24}「そーそー　他にも湾岸じゃあ　幕張や横須賀にも{br24}　かなり速い奴らが　集まってるらしいぜ」{wait}{br24}しまった・・そういうことだったか・・・{wait}{br24}その後　いろいろ聞いた結果　湾岸の各地区は{br24}敵対してる・・ってほどじゃないが　仲は良くないらしい{page}特に　1ヶ月前に　横浜のゴッドとかいう奴が{br24}湾岸最速を名乗ってからは　各地区のトップが{br24}「勝手に名乗るんじゃねえ」と怒ってるらしい{wait}{br24}・・その通りだ　湾岸最速は　この俺様だ!!{wait}{br24}数日後　湾岸中に　どこからか　こんな噂が流れた{br24}「月末の土曜　深夜2時から　横浜のゴッドと{br24}　平和島のギースが　湾岸最速を賭けて{br24}　勝負するらしい・・場所は　真ん中の川崎だ!!」{page}そしてその晩は　やってきた　2人の対決を見るために{br24}集まったギャラリーは　総勢1000人以上!!{wait}{br24}さらに「2人だけで湾岸最速を決めんじゃねえぞ」と{br24}勝負に乱入してきた　幕張の将　横須賀のDJ{wait}{br24}そして噂の2人だ・・が　2人とも　そんな約束をした{br24}覚えはないという　あたりまえだ　俺らが流したんだから{wait}{br24}しかし　みんな　やる気満ヵだ!!{br24}ホント　お祭り好きな奴らだぜ・・俺もその1人だがな{page}俺は　用意しておいた拡声器で　思い切り怒鳴った{br24}「これから　湾岸最速グランプリを　行うぜっ!!」{wait}{br24}参加者は　俺を含めて5人　ルールは　他の4人に{br24}4連勝することだ・・そして順番を決めるクジを引いた{br24}・・第1戦は　俺と幕張の将!!　もちろん仕込みだ{wait}{br24}「ウールーフ　ウールーフ・・・しびれるーーーっ!!」{br24}奴らの声援が熱い・・昔の俺ならムカついてただろう{wait}{br24}そして戦いの火ぶたは　切って落とされた!!{page}{end}",
-   "en": "",
+   "en": "\"He's fast!! Who is that guy...?\" \"Look, Owari plates. Here on tour...?\"{wait}{br24}\"Maybe he travels the country looking for strong guys to beat.\" \"Dummy! Nobody does that these days...\"{wait}{br24}The gallery's saying whatever they like.{p}If you've got time to talk, race me at Zero-Yon...{wait}{br24}Whatever... I moved here from Aichi yesterday. Shiro Arashido, a.k.a.... the Owari Wolf!!!{page}\"Bwaaahahaha... the Owari Wolf, he says!!\" \"Sooo cool!! No wonder he's fast!!\"{wait}{br24}What's with these guys... They're just the gallery!! Whatever. I'm the new guy here, so I'll hold back...{wait}{br24}\"This is Kawasaki, so from now on you're the Kawasaki Wolf!!\" \"Whoaaa!! The Kawasaki Wolf... that gives me chills!!\"{p}\"Bwaaahahahaha!! The beeeest!!!\"{wait}{br24}...Someday I'm gonna pound these guys... I swore to myself.{page}After two weeks, I'd settled in here in Kawasaki. The guys weren't as bad as I'd thought at first.{wait}{br24}\"What, you thought we were bad guys?\" \"Wolf, how cruel... how cruel... Whoaaa!!\" Well, they're still the same...{wait}{br24}Anyway, nobody around here was faster than me at Zero-Yon...{p}Or so I thought, until a surprising fact came out!!{page}\"The guys who do Zero-Yon for real around here all go to Yokohama or Heiwajima...\" \"Yeah, yeah. And elsewhere on the bay, really fast guys gather at Makuhari and Yokosuka, too.\"{wait}{br24}Dang... so that's how it is...{wait}{br24}After asking around, I learned the bay areas aren't exactly at war...{p}but they don't get along.{page}Especially since a month ago, when some guy called the Yokohama God claimed to be the fastest on the bay, the top dogs of every area are mad: \"Who said you could call yourself that?\"{wait}{br24}...They're right.{p}The fastest on the bay is me!!{wait}{br24}A few days later, a rumor spread all over the bay from out of nowhere: \"Last Saturday of the month, from 2 a.m., the Yokohama God and Heiwajima's Geese race for fastest on the bay... In Kawasaki, right in the middle!!\"{page}And that night came. The gallery gathered to see the two face off: over 1,000 people!!{wait}{br24}Then, crashing the party with \"Don't decide fastest on the bay between just you two,\" came Makuhari's Shogun and Yokosuka's DJ.{wait}{br24}And the two from the rumor...{p}but both say they don't remember making any such promise. Naturally. We started the rumor.{wait}{br24}But they're all fired up!! What a bunch of party animals... I'm one of them, of course.{page}With the bullhorn I'd brought, I yelled as loud as I could, \"We're about to hold the Fastest on the Bay Grand Prix!!\"{wait}{br24}Five entrants, me included. The rule: win four in a row against the other four... Then we drew lots for the order. ...First race: me and Makuhari's Shogun!!{p}Rigged, of course.{wait}{br24}\"Woooolf, woooolf... That gives me chills!!\" Their cheering's hot... The old me would've been ticked off.{wait}{br24}And so the battle began!!{page}{end}",
    "max": 1650,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE41D",
