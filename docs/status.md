@@ -71,7 +71,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
      RPG windows measured (2026-11-05, docs/re/text.md "RPG windows"); build fix: the bank-$CC 16-bit
      pointer table (items, enemies, spells, item and car descriptions) is now packed in bank $CC (was junk in
      the English build, also the main game's item menu). Map label "Reiko's" kept (user didn't pick).
-     Next: the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
+     RPG translation started: rpg01 done (Daisanji intro, Demon Eye, gil; 2721 segments translated in all),
+     checked in-game (field box, battle bar). rpg02 onward has the RPG's UI screens (status, equip, party
+     creation, item header: labels placed with full-width spaces -> author with {x:N}, now expanded in
+     unmeasured windows too) and enemy / item / spell names (near table; keep names about <= 90 px: battle
+     bar "{sub58} appeared!", command box 98 px). Look at each screen (Y menu from work/states/rpg_b1.mss)
+     before writing its labels. Next: the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
      Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
