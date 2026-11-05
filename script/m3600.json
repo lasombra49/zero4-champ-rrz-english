@@ -832,10 +832,10 @@
     3675
    ],
    "jp": "やめろ!{br}やめてくれ!{next}{end}",
-   "en": "",
+   "en": "Stop!{br}Please, stop!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1C53",
@@ -843,10 +843,10 @@
     3676
    ],
    "jp": "優秀なガードマンでも雇って{br}24時間　娘をガードさせるかい?{next}{end}",
-   "en": "",
+   "en": "Gonna hire some top-notch{br}bodyguards to watch her{br}24 hours a day?{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1C7C",
@@ -854,10 +854,10 @@
     3677
    ],
    "jp": "俺達は別に急がねえ{br}1年でも　2年でも　10年でも{br}あんたの娘を付けねらってやるよ{next}{end}",
-   "en": "",
+   "en": "We're in no hurry.{br}One year, two years, ten years,{br}we'll be watching your girl.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1CB4",
@@ -865,10 +865,10 @@
     3678
    ],
    "jp": "いつまで　守りとおせるかな{next}{end}",
-   "en": "",
+   "en": "How long can you keep her safe?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1CC6",
@@ -876,10 +876,10 @@
     3679
    ],
    "jp": "・・・娘にだけは　手を出さないでくれ{next}{end}",
-   "en": "",
+   "en": "...Just leave my daughter alone.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1CDF",
@@ -887,10 +887,10 @@
     3680
    ],
    "jp": "すべて　あんたの返事にかかってる{next}{end}",
-   "en": "",
+   "en": "That's all up to your answer.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1CF5",
@@ -898,10 +898,10 @@
     3681
    ],
    "jp": "くっそう!!{br}ブッ殺してやる!!!{next}{end}",
-   "en": "",
+   "en": "Dammit!!{br}I'll kill him!!!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1D0C",
@@ -909,10 +909,10 @@
     3682
    ],
    "jp": "待て　大輔!{br}早まるな{next}{end}",
-   "en": "",
+   "en": "Wait, Daisuke!{br}Don't do anything rash!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1D20",
@@ -920,10 +920,10 @@
     3683
    ],
    "jp": "はなせ　{hero}!{br}あいつ　やよいを!!{next}{end}",
-   "en": "",
+   "en": "Let go, {hero}!{br}He's after Yayoi!!{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1D37",
@@ -931,10 +931,10 @@
     3684
    ],
    "jp": "今あいつをやってもムダだ!{br}他の奴が出てくるだけだ{next}{end}",
-   "en": "",
+   "en": "Getting him now won't do any good!{br}Somebody else will just take{br}his place!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1181",
@@ -953,10 +953,10 @@
     3686
    ],
    "jp": "そうよ{br}今は作戦をたてるのよ{br}やよいちゃんは私達が守るわ{next}{end}",
-   "en": "",
+   "en": "That's right.{br}Right now we need a plan.{br}We'll protect Yayoi.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1D81",
@@ -964,10 +964,10 @@
     3687
    ],
    "jp": "なっ　大輔　今は早まるな{next}{end}",
-   "en": "",
+   "en": "Come on, Daisuke.{br}Don't do anything rash.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1D95",
@@ -975,10 +975,10 @@
     3688
    ],
    "jp": "・・・・・わかった{next}{end}",
-   "en": "",
+   "en": ".....All right.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1DA2",
@@ -986,10 +986,10 @@
     3689
    ],
    "jp": "それにしても　ひでえ話だ{br}あいつら許せねえ{next}{end}",
-   "en": "",
+   "en": "Still, what a rotten deal.{br}I can't forgive those guys.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1DBE",
@@ -997,10 +997,10 @@
     3690
    ],
    "jp": "私も聞いてて吐き気がしたわ{next}{end}",
-   "en": "",
+   "en": "Listening to that made me sick.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1DD3",
@@ -1008,10 +1008,10 @@
     3691
    ],
    "jp": "レイコさん{br}あいつら　どうしよう{next}{end}",
-   "en": "",
+   "en": "Reiko,{br}what do we do about them?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1DE8",
@@ -1019,10 +1019,10 @@
     3692
    ],
    "jp": "組織全体を壊滅させる方法を{br}考えなくちゃダメね{next}{end}",
-   "en": "",
+   "en": "We have to come up with a way{br}to take down the whole ring.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1E0D",
@@ -1030,10 +1030,10 @@
     3693
    ],
    "jp": "今日のところは帰りましょ{next}{end}",
-   "en": "",
+   "en": "Let's go home for today.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1E20",
@@ -1041,10 +1041,10 @@
     3694
    ],
    "jp": "レイコさん!{next}{end}",
-   "en": "",
+   "en": "Reiko!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1E2A",
@@ -1052,10 +1052,10 @@
     3695
    ],
    "jp": "ここにいたってしょうがないわ{br}お父さんにも余計なこと言っちゃダメよ{br}何も知らないフリしててね{next}{end}",
-   "en": "",
+   "en": "There's no point staying here.{br}And don't say anything to your{br}father. Act like you know nothing.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F118B",
@@ -1074,10 +1074,10 @@
     3697
    ],
    "jp": "はあ・・・{next}{end}",
-   "en": "",
+   "en": "Okay...{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1E6D",
@@ -1085,10 +1085,10 @@
     3698
    ],
    "jp": "{hero}君{br}あなた　大輔さんを送った後{br}事務所まで来てちょうだい{next}{end}",
-   "en": "",
+   "en": "{hero}, after you{br}take Daisuke home, come{br}by the office.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1E9A",
@@ -1096,10 +1096,10 @@
     3699
    ],
    "jp": "了解{next}{end}",
-   "en": "",
+   "en": "Roger.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

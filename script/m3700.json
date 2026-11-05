@@ -7,10 +7,10 @@
     3700
    ],
    "jp": "送って来たよ{next}{end}",
-   "en": "",
+   "en": "I took him home.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1EAE",
@@ -18,10 +18,10 @@
     3701
    ],
    "jp": "あなたも成長したわね{next}{end}",
-   "en": "",
+   "en": "You've grown up, you know.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1EBE",
@@ -29,10 +29,10 @@
     3702
    ],
    "jp": "何が{next}{end}",
-   "en": "",
+   "en": "How?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1EC5",
@@ -40,10 +40,10 @@
     3703
    ],
    "jp": "さっき　乗り込んで行こうとした{br}大輔君を止めたじゃないの{next}{end}",
-   "en": "",
+   "en": "Back there, you stopped Daisuke{br}when he tried to charge in.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1EED",
@@ -51,10 +51,10 @@
     3704
    ],
    "jp": "少し前までの　あなただったら{br}先頭きって飛び出してって{br}あの男をブン殴ってたんじゃない?{next}{end}",
-   "en": "",
+   "en": "Not long ago, you'd have been{br}the first one through the door,{br}punching that guy's lights out.{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1F27",
@@ -62,10 +62,10 @@
     3705
    ],
    "jp": "オレも大人になったってことかな{next}{end}",
-   "en": "",
+   "en": "Guess that means I've matured.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1F3C",
@@ -73,10 +73,10 @@
     3706
    ],
    "jp": "短気　短足　単細胞のあなたも{br}少しは考えるってことを覚えたのかしら{next}{end}",
-   "en": "",
+   "en": "Hot-headed, short-legged and{br}simple-minded as you are, maybe{br}you've learned to think a little.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1196",
@@ -95,10 +95,10 @@
     3708
    ],
    "jp": "な　なんか{br}えらい言われ方だな{next}{end}",
-   "en": "",
+   "en": "G-gee, that's{br}some way to put it.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1F82",
@@ -106,10 +106,10 @@
     3709
    ],
    "jp": "ほめてるのよ{next}{end}",
-   "en": "",
+   "en": "It's a compliment.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1F8C",
@@ -117,10 +117,10 @@
     3710
    ],
    "jp": "どこがやねん!{next}{end}",
-   "en": "",
+   "en": "How is THAT a compliment?!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1F97",
@@ -128,10 +128,10 @@
     3711
    ],
    "jp": "とまあ{br}関西芸人の突っ込みはこれくらいにして{next}{end}",
-   "en": "",
+   "en": "Anyway,{br}enough of the comedy routine.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1FB8",
@@ -139,10 +139,10 @@
     3712
    ],
    "jp": "どうする?　レイコさん{next}{end}",
-   "en": "",
+   "en": "What do we do, Reiko?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1FC7",
@@ -150,10 +150,10 @@
     3713
    ],
    "jp": "そうねえ{next}{end}",
-   "en": "",
+   "en": "Let's see...{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1FCF",
@@ -161,10 +161,10 @@
     3714
    ],
    "jp": "よし　それで行こう!{next}{end}",
-   "en": "",
+   "en": "All right, let's do it!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1FDE",
@@ -172,10 +172,10 @@
     3715
    ],
    "jp": "本当にそんなことできるの?{next}{end}",
-   "en": "",
+   "en": "Can you really pull that off?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F1FF1",
@@ -183,10 +183,10 @@
     3716
    ],
    "jp": "まあ　まかしといてよ{br}じゃあさっそく行って来るよ{next}{end}",
-   "en": "",
+   "en": "Just leave it to me.{br}I'll get right on it.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2010",
@@ -194,10 +194,10 @@
     3717
    ],
    "jp": "こんにちは{next}{end}",
-   "en": "",
+   "en": "Hello.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F11A7",
@@ -216,10 +216,10 @@
     3719
    ],
    "jp": "ふっ　藤原さん!{next}{end}",
-   "en": "",
+   "en": "M-Mr. Fujiwara!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2027",
@@ -227,10 +227,10 @@
     3720
    ],
    "jp": "大輔の父親の大作です{br}息子がお世話になったそうで{next}{end}",
-   "en": "",
+   "en": "I'm Daisaku, Daisuke's father.{br}I hear you've been a great{br}help to my son.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F204E",
@@ -238,10 +238,10 @@
     3721
    ],
    "jp": "そんな　とんでもない{next}{end}",
-   "en": "",
+   "en": "Oh, not at all.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F205C",
@@ -249,10 +249,10 @@
     3722
    ],
    "jp": "さあ　どうぞ{br}お座りください{next}{end}",
-   "en": "",
+   "en": "Here, please,{br}have a seat.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2070",
@@ -260,10 +260,10 @@
     3723
    ],
    "jp": "ありがとう{next}{end}",
-   "en": "",
+   "en": "Thank you.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2079",
@@ -271,10 +271,10 @@
     3724
    ],
    "jp": "大変なことになりまして・・・{next}{end}",
-   "en": "",
+   "en": "Things have taken a terrible turn...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F208D",
@@ -282,10 +282,10 @@
     3725
    ],
    "jp": "お察ししますわ{br}私どもも最大限の協力をします{next}{end}",
-   "en": "",
+   "en": "I understand completely.{br}We'll do everything we can to help.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F20AF",
@@ -293,10 +293,10 @@
     3726
    ],
    "jp": "そうですか{br}では　さっそくお願いがあるのですが{next}{end}",
-   "en": "",
+   "en": "I see.{br}Then I have a request to{br}make right away.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F20CC",
@@ -304,10 +304,10 @@
     3727
    ],
    "jp": "なんなりと　おっしゃってください{next}{end}",
-   "en": "",
+   "en": "Ask me anything.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F20E0",
@@ -315,10 +315,10 @@
     3728
    ],
    "jp": "実は私{br}下着のコレクションをしておりましてな{next}{end}",
-   "en": "",
+   "en": "The truth is,{br}I collect ladies' underwear.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F11C9",
@@ -337,10 +337,10 @@
     3730
    ],
    "jp": "レイコさんのパンチーを{br}ゆずっていただきたい{br}できればブラジャーも{next}{end}",
-   "en": "",
+   "en": "I'd like you to let me have{br}your panties, Reiko.{br}And your bra, if possible.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2126",
@@ -348,10 +348,10 @@
     3731
    ],
    "jp": "は?{next}{end}",
-   "en": "",
+   "en": "Excuse me?{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F212C",
@@ -359,10 +359,10 @@
     3732
    ],
    "jp": "いや　金にいとめはつけませんよ{next}{end}",
-   "en": "",
+   "en": "Oh, money is no object.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F2140",
