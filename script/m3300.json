@@ -744,7 +744,7 @@
     3368
    ],
    "jp": "{clear}その薬は十分あるでしょ{br}それとも　そぉんなにその薬が好き?{wait}{end}",
-   "en": "{clear}You have plenty of that medicine.{br}Or do you just love it that much?{wait}{end}",
+   "en": "{clear}You have plenty of that medicine.{br}Or do you just love it sooo much?{wait}{end}",
    "max": 41,
    "notes": "",
    "status": "translated"

@@ -157,3 +157,7 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0C6BA1 - "Well, I'll go see her, then."
 - [ ] 0C7437 - "could hit harder than a grown man"
 - [ ] 0C7B69 - "has at least not been a 'god'"
+- [ ] 0CE48F - Sasuke: "Never been flung to a place like this before."
+- [ ] 0CE10E/0CE09F/0CE181 - Granny's lines a touch more old-timer (optional)
+- [ ] 0CE81F/0CE8C9/0CE924 - the woman shopkeeper's lines more playful
+- [ ] 0CEA8C - restore "it's worth the price" if it fits
