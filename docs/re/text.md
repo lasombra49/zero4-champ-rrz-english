@@ -85,8 +85,22 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
   reappears at the left edge of the screen.
 - Mini-story prose has no line breaks in the Japanese: the engine wraps by character count. English needs a
   word-wrap (engine) or pre-wrapped lines from the build: decide before translating the mini stories.
-- Not measured yet: the RPG's own windows (dungeon, towns, battle, status; text region $CC:xxxx and below),
-  car descriptions on the dealer screen (seen in the no-portrait box), item / car names in lists.
+- RPG windows (2026-11-05): the RPG draws with the same text VM. Way in: `warp.py 0C6BA1 --fine` (Sayuri sends
+  the hero down; the run ends on the first dungeon floor; state work/states/rpg_b1.mss), then
+  tools/routes/rpg_explore.txt (random walk, Y menu, battles) with tools/lua/boxshot.lua on the ORIGINAL ROM
+  (log ptr = segment id; `boxes.py rpg` merges work/qa/rpg/*/log.txt). Y opens the status menu, B closes.
+  Boxes: field dialogue 10,170 = 236 px x 3 (ruler) · battle bar 16,14 = 228 px x 1 (ruler) · battle
+  command / spell 144,14 ~98 px · menu title 192,12 ~52 px · status labels 16,42 / 16,106 ~34 px · status
+  values 64,42 / 64,58 ~50 px · item screen header 24,14 (labels at fixed spaces). Defaults (boxes.py): RPG
+  segments with {next}/{page} -> field box; RPG-region messages the event VM shows (Daisanji scenes) -> the
+  portrait dialogue box; car descriptions -> dealer box 12,169; names and labels unmeasured (None, 814).
+  Not measured: item descriptions (Items menu 説明; needs items in the inventory), shops, towns, spell lists.
+- **Bank-$CC near table** (found by the survey: enemy names drew as junk in the relocated build): $CC:0000-
+  $06D1 holds 873 16-bit pointers that code reads with `LDA $CC:xxxx,x` and draws with the bank fixed to $CC
+  ($E1:3098 enemy names -> $58/$5A, then {sub58}). Sub-tables: $0000 battle commands, $0006 spells, $0100
+  items (also the main game's item menu), $0300 item descriptions, $0500 enemies, $0600 a padded table, $06B2
+  car descriptions. inventory.NEAR / build.put_near: their targets are packed back into bank $CC
+  (0C06E7-0CEF86, freed by relocation) and the entries rewritten; verified in battle (enemy name, command).
 
 ## Next
 - Exact table length (code bound), messages reached another way (menus, names, graphics text), event VM.

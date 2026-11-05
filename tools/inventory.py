@@ -25,6 +25,20 @@ ORPHANS = [0x0C97BE, 0x0CD378]
 # run of them outside the main table). (file offset, entries): car-picker prompts, read by $D0:C326 / C4C0 /
 # C5E2 with index $A0; entry 0 is null. The build rewrites them with the main table.
 EXTRA = [(0x0C06D2, 7)]
+# 16-bit pointer table at $CC:0000-$06D1 (873 entries, bank $CC implied: code reads it with LDA $CC:xxxx,x and
+# sets the bank to $CC itself, e.g. $E1:3098 enemy names). Sub-tables found 2026-11-05 by the RPG survey:
+# $CC:0000 battle commands, $0006 spells, $0100 items (also the main game's item menu), $0300 item
+# descriptions, $0500 enemies, $0600 a padded table, $06B2 car descriptions. Their targets must stay in bank
+# $CC: the build packs them there (from NEAR_SPACE) and rewrites these entries.
+NEAR = (0x0C0000, 873)
+NEAR_SPACE = (0x0C06E7, 0x0CEF86)     # the bank-$CC text regions (freed by relocation)
+
+
+def near_entries():
+    """[(file offset of the 16-bit pointer, target file offset)] for the bank-$CC table."""
+    base, n = NEAR
+    return [(base + 2 * k, 0x0C0000 | int.from_bytes(ROM[base + 2 * k:base + 2 * k + 2], "little"))
+            for k in range(n)]
 
 
 def extra_entries():

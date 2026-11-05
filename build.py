@@ -91,6 +91,16 @@ def put_extra(rom, newpos, writes):
         writes.append([at, at + 3])
 
 
+def put_near(rom, newpos, writes):
+    """Rewrite the bank-$CC 16-bit pointer table (inventory.NEAR); its targets were packed into bank $CC."""
+    for at, target in inventory.near_entries():
+        p = newpos[target]
+        assert p >> 16 == 0x0C, f"near target {target:06X} placed outside bank $CC ({p:06X})"
+        rom[at:at + 2] = (p & 0xFFFF).to_bytes(2, "little")
+    base, n = inventory.NEAR
+    writes.append([base, base + 2 * n])
+
+
 def checksum(rom):
     rom[0xFFDC:0xFFE0] = b"\xff\xff\x00\x00"
     s = sum(rom[:0x400000 if len(rom) > 0x300000 else len(rom)]) & 0xFFFF
@@ -127,6 +137,7 @@ def build(mode):
                 put_table(rom, k, newpos[e])
         writes.append([TABLE, TABLE + 3 * COUNT])
         put_extra(rom, newpos, writes)
+        put_near(rom, newpos, writes)
         name = "identity.sfc"
     else:
         text_of = {"reloc-jp": lambda s: s["jp"], "marker": marker}.get(mode, lambda s: s["en"] or s["jp"])
@@ -135,6 +146,8 @@ def build(mode):
             rom[start:end] = b"\xff" * (end - start)
             writes.append([start, end])
         pos, newpos = FREE_START, {}
+        near = {t for _, t in inventory.near_entries()}
+        ncc, cc_end = inventory.NEAR_SPACE
         for u in units(segs):
             if all(s["orphan"] for s in u):
                 continue                      # no pointer reaches it: dropped with its old region
@@ -147,6 +160,14 @@ def build(mode):
                 else:
                     blob.append((s, inventory.JP.encode(text_of(seg))))
             n = sum(len(b) for _, b in blob)
+            if any(s["start"] in near for s in u):      # 16-bit pointers reach it: stays in bank $CC
+                if ncc + n > cc_end:
+                    sys.exit("bank $CC full (near-table text)")
+                for s, b in blob:
+                    newpos[s["start"]] = ncc
+                    rom[ncc:ncc + len(b)] = b
+                    ncc += len(b)
+                continue
             if (pos & 0xFFFF) + n > 0x10000:
                 pos = (pos | 0xFFFF) + 1
             if pos + n > FREE_END:
@@ -163,6 +184,7 @@ def build(mode):
                 put_table(rom, k, newpos[e])
         writes.append([TABLE, TABLE + 3 * COUNT])
         put_extra(rom, newpos, writes)
+        put_near(rom, newpos, writes)
         checksum(rom)
         writes.append([0xFFDC, 0xFFE0])
         name = {"reloc-jp": "reloc_jp.sfc", "marker": "marker.sfc"}.get(mode, "zero4rrz_en.sfc")

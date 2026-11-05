@@ -68,6 +68,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
      短気短足単細胞 triple as "Short-fused, short-legged and short on brains"; wrong addressee 0EF2E2,
      0F41FA, 0E899E. 124 Minors in `docs/polish.md` for the polish pass (incl. "cell phone" vs 1995 wording,
      staff "Mr. Akazawa"). Still owed before release: the per-chapter story pass (skill §Review).
+     RPG windows measured (2026-11-05, docs/re/text.md "RPG windows"); build fix: the bank-$CC 16-bit
+     pointer table (items, enemies, spells, item and car descriptions) is now packed in bank $CC (was junk in
+     the English build, also the main game's item menu). Map label "Reiko's" kept (user didn't pick).
      Next: the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
      Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
