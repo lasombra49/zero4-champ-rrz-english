@@ -170,7 +170,7 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 邪気 | miasma | |
 | ギル / ギルガメ | gil / Gilgame | jar of gil; keep the TV-show pun in a note |
 | 魔除け / 時空の魔除け | amulet / Time Amulet | |
-| 免許皆伝の書 | Scroll of Mastery | lets a character become a Ninja |
+| 免許皆伝の書 | Master Scroll | lets a character become a Ninja |
 | 秘伝の書 / 古びた書物 | the Secret Book / an old book | |
 | 超爆弾 / 超破魔の火薬 | Super Bomb / super demon-busting powder (破魔の火薬 = demon-busting powder) | |
 | 戦士 / 武術家 / 僧侶 / 妖術師 / 侍 / 忍者 | Warrior / Martial Artist / Priest / Sorcerer / Samurai / Ninja | menus (value box ~50 px): 武術家 = "Fighter"; equipment lines: Hr Wr Pr So Fi Sa Ni |

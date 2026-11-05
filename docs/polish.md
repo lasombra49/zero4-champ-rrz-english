@@ -161,3 +161,13 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0CE10E/0CE09F/0CE181 - Granny's lines a touch more old-timer (optional)
 - [ ] 0CE81F/0CE8C9/0CE924 - the woman shopkeeper's lines more playful
 - [ ] 0CEA8C - restore "it's worth the price" if it fits
+- [ ] 0CB35A - "Roman...?" (no stutter)
+- [ ] 0CBEAE - Ahriman "FOOL... YOU... FOOL..."
+- [ ] 0CC686 - dialect slip joke: "Ah... I mean, I reckon I'll... er, I intend to."
+- [ ] 0CC7E4/0CC84D - Grand Elder old-man voice
+- [ ] 0CCB8B - "aura" -> "miasma"
+- [ ] 0CD011/0CD0AE - Sages' voice, "whether this world is destroyed"
+- [ ] 0CD9D8 - "Some of you are still unconscious."
+- [ ] 0CDB1E - "Yeeess, Granny..."
+- [ ] 0CDA99 - Mudo: "My apologies..."
+- [ ] 0CDE69/0CDEAC - "Sayuri's my name, boy." / "Ah, how nostalgic..."
