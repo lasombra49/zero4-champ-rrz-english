@@ -7,10 +7,10 @@
     1300
    ],
    "jp": "じゃあ　このオレは　ハナっから{br}ダメってことじゃねえか{br}それなのに　なんで呼んだんだよ!{next}{end}",
-   "en": "",
+   "en": "So I never had a chance from{br}the start! Then why the heck{br}did you call me?!{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0E9A",
@@ -18,10 +18,10 @@
     1301
    ],
    "jp": "そ　それは・・・{br}お前なら　妖魔の眼を開眼できると{br}思ったのだ・・・{next}{end}",
-   "en": "",
+   "en": "W-well...{br}I thought you could open{br}the Demon Eye...{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0EC9",
@@ -29,10 +29,10 @@
     1302
    ],
    "jp": "妖魔の眼?　なんだそりゃ{next}{end}",
-   "en": "",
+   "en": "The Demon Eye? What's that?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0EDC",
@@ -40,10 +40,10 @@
     1303
    ],
    "jp": "まあ早い話が　ある程度の実力を{br}持った者が　てっとり早く{br}妖魔と戦えるようになるものだ{next}{end}",
-   "en": "",
+   "en": "To put it simply, it lets one{br}with some skill learn to fight{br}demons in a hurry.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0F19",
@@ -51,10 +51,10 @@
     1304
    ],
    "jp": "なんだよ　そんなんがあるんだったら{br}オレにもやってくれよ{next}{end}",
-   "en": "",
+   "en": "Hey, if there's something like{br}that, do it to me, too!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0F3A",
@@ -62,10 +62,10 @@
     1305
    ],
    "jp": "い　いや　それには{br}お師匠様の力が必要なんだが・・・{next}{end}",
-   "en": "",
+   "en": "W-well, for that{br}we need my master's power...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0F5F",
@@ -73,10 +73,10 @@
     1306
    ],
    "jp": "ばあさん　頼むよ!{br}オレに　妖魔の眼を開眼させてくれ!{next}{end}",
-   "en": "",
+   "en": "Granny, please!{br}Open my Demon Eye!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0F85",
@@ -84,10 +84,10 @@
     1307
    ],
    "jp": "このまま　あの忍者野郎に{br}バカにされっぱなしってのは{br}がまんならねえ!{next}{end}",
-   "en": "",
+   "en": "I can't stand getting made a{br}fool of by that ninja creep{br}like this!{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0FB2",
@@ -95,10 +95,10 @@
     1308
    ],
    "jp": "おお　サスケに会ったのか!{next}{end}",
-   "en": "",
+   "en": "Oh! So you met Sasuke!{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0FC4",
@@ -106,10 +106,10 @@
     1309
    ],
    "jp": "あいつ　サスケってのか{br}わかりやすい名前だな・・・{br}いったい　何者なんだい?{next}{end}",
-   "en": "",
+   "en": "So he's called Sasuke.{br}Real obvious name for a ninja...{br}Who is he, anyway?{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0FF4",
@@ -117,10 +117,10 @@
     1310
    ],
    "jp": "あいつはな　地底の妖魔を倒し{br}賞金をかせいでおるのじゃ{next}{end}",
-   "en": "",
+   "en": "That one slays the demons{br}down below and collects{br}bounties for them.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C101B",
@@ -128,10 +128,10 @@
     1311
    ],
    "jp": "なに?　妖魔を倒すと金になるのか!!{br}だったら　なおさら　このオレに{br}妖魔の眼を開眼させてくれよ!!{next}{end}",
-   "en": "",
+   "en": "What? You get money for{br}killing demons?! Then all the more{br}reason to open my Demon Eye!!{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C105C",
@@ -139,10 +139,10 @@
     1312
    ],
    "jp": "現金な奴じゃな{br}金になると聞いたとたんに{br}精神力が上がりおった{next}{end}",
-   "en": "",
+   "en": "Mercenary, aren't you?{br}The second you heard \"money,\"{br}your spirit shot up.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C108A",
@@ -150,10 +150,10 @@
     1313
    ],
    "jp": "これなら　妖魔の眼を開眼することが{br}できるかもしれん{next}{end}",
-   "en": "",
+   "en": "With this, he may be able{br}to open the Demon Eye.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C10AE",
@@ -161,10 +161,10 @@
     1314
    ],
    "jp": "でしょでしょ{br}もうオレ　がんばっちゃう!{next}{end}",
-   "en": "",
+   "en": "Right, right?{br}I'll give it all I've got!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C10C7",
@@ -172,10 +172,10 @@
     1315
    ],
    "jp": "じゃが　妖魔の眼を開眼すると{br}今の　お主の強さは無くなるぞ{br}それでも　いいのか?{next}{end}",
-   "en": "",
+   "en": "But open the Demon Eye, and{br}you lose all the strength you{br}have now. Is that all right?{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C10FE",
@@ -183,10 +183,10 @@
     1316
    ],
    "jp": "レベル1からやりなおしってことだな{br}うーん・・・{br}・・・・・{next}{end}",
-   "en": "",
+   "en": "Back to Level 1, huh?{br}Hmmm...{br}.....{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1122",
@@ -194,10 +194,10 @@
     1317
    ],
    "jp": "いいだろう　やってくれ!{next}{end}",
-   "en": "",
+   "en": "All right. Do it!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1132",
@@ -205,10 +205,10 @@
     1318
    ],
    "jp": "そうか　ではいくぞ・・・{br}きえええ{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}いっっ!!!!!{next}{end}",
-   "en": "",
+   "en": "Very well. Here goes...{br}Kiyeeeeeeeeeeeeeeh!!!!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1158",
@@ -216,10 +216,10 @@
     1319
    ],
    "jp": "・・・終わったぞ{br}これで妖魔と戦えるはずじゃ{next}{end}",
-   "en": "",
+   "en": "...It's done.{br}Now you should be able to{br}fight demons.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1177",
@@ -227,10 +227,10 @@
     1320
    ],
    "jp": "それから賞金のことじゃが{br}妖魔を倒すと「ギル」という{br}エネルギーのかたまりを出すことがある{next}{end}",
-   "en": "",
+   "en": "Now, about the bounty. Beat a{br}demon, and sometimes it gives off{br}a lump of energy called \"gil.\"{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C11B0",
@@ -238,10 +238,10 @@
     1321
    ],
    "jp": "そのギルを　現金でワシが買い取ろう{br}1ギル1円じゃ{next}{end}",
-   "en": "",
+   "en": "I'll buy that gil from you{br}for cash. 1 gil = 1 yen.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C11D3",
@@ -249,10 +249,10 @@
     1322
    ],
    "jp": "妖魔を倒す以外にも　フロアを{br}クリアすることでも　ギルは手に入る{br}フロアクリアボーナスといったところじゃ{next}{end}",
-   "en": "",
+   "en": "Besides beating demons, you also{br}get gil for clearing a floor. A floor{br}clear bonus, you might say.{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1214",
@@ -260,10 +260,10 @@
     1323
    ],
    "jp": "フロアをクリアするには　とにかく{br}すべての場所を歩き回ることじゃ{br}マップが黄色くなったら　クリアじゃ{next}{end}",
-   "en": "",
+   "en": "To clear a floor, just walk{br}everywhere on it. When the map{br}turns yellow, it's cleared.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1252",
@@ -271,10 +271,10 @@
     1324
    ],
    "jp": "そら　このカメをやろう{br}持っていれば　自動的にギルが{br}たまっていくはずじゃ{next}{end}",
-   "en": "",
+   "en": "Here, take this jar.{br}Keep it with you, and gil should{br}collect in it on its own.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1281",
@@ -282,10 +282,10 @@
     1325
    ],
    "jp": "ちなみに　ギルを入れるカメじゃから{br}「ギルガメ」と呼んでおる{br}決して　Hな番組じゃないぞよ{next}{end}",
-   "en": "",
+   "en": "By the way, since it's a jar for{br}gil, we call it the \"Gilgame.\"{br}It's NOT a naughty TV show!{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C12B9",
@@ -293,10 +293,10 @@
     1326
    ],
    "jp": "ばあさん　いろいろとありがとう{next}{end}",
-   "en": "",
+   "en": "Thanks for everything, Granny.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C12CC",
@@ -304,10 +304,10 @@
     1327
    ],
    "jp": "あ　あれ?{br}体が重てえ・・・{next}{end}",
-   "en": "",
+   "en": "H-huh?{br}My body feels so heavy...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C12E1",
@@ -315,10 +315,10 @@
     1328
    ],
    "jp": "ふおっふおっ{br}妖魔の眼を開眼した時に{br}お主は体力を使い果たしたのじゃ{next}{end}",
-   "en": "",
+   "en": "Ho ho ho!{br}Opening the Demon Eye used{br}up all your strength.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1314",
@@ -326,10 +326,10 @@
     1329
    ],
    "jp": "今日は家に帰って　ゆっくり休むが良い{next}{end}",
-   "en": "",
+   "en": "Go home today and get{br}some good rest.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1330",
@@ -337,10 +337,10 @@
     1330
    ],
    "jp": "ああ　そうするわ{br}さいなら・・・{next}{end}",
-   "en": "",
+   "en": "Yeah, I'll do that.{br}Bye-bye...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1345",
@@ -348,10 +348,10 @@
     1331
    ],
    "jp": "こんにちは!{next}{end}",
-   "en": "",
+   "en": "Hello!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C134F",
@@ -359,10 +359,10 @@
     1332
    ],
    "jp": "おお　{hero}か{br}よく来たな{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}Welcome.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C62",

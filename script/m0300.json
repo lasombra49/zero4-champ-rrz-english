@@ -549,10 +549,10 @@
     352
    ],
    "jp": "{sub58}が現れた!{page7}{end}",
-   "en": "",
+   "en": "{sub58} appeared!{page7}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C136D",
@@ -560,10 +560,10 @@
     353
    ],
    "jp": "戦いに勝った!{page7}{end}",
-   "en": "",
+   "en": "You won the battle!{page7}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C137A",

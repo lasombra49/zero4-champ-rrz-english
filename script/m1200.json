@@ -230,10 +230,10 @@
     1245
    ],
    "jp": "ここが大惨寺か・・・{br}なんか　しん気くせえところだなあ・・・{next}{end}",
-   "en": "",
+   "en": "So this is Daisanji Temple...{br}Kinda gloomy place, huh...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C070E",
@@ -241,10 +241,10 @@
     1246
    ],
    "jp": "おお　{hero}ではないか{br}探しておったぞ{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}!{br}I have been looking for you.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0726",
@@ -252,10 +252,10 @@
     1247
    ],
    "jp": "いやあ　ゴメンゴメン{br}引っ越ししててさ{br}まだ誰にも連絡してないんだ{next}{end}",
-   "en": "",
+   "en": "Sorry, sorry.{br}I was moving, and I haven't{br}told anybody yet.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0752",
@@ -263,10 +263,10 @@
     1248
    ],
    "jp": "で　オレに用って何?{br}銀玉おやじから　聞いたんだけど{next}{end}",
-   "en": "",
+   "en": "So what do you want with me?{br}Silver Ball Pops told me.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0776",
@@ -274,10 +274,10 @@
     1249
    ],
    "jp": "いや　実はな{br}困ったことになってしまって・・・{br}とりあえず　お師匠様に会ってくれんか{next}{end}",
-   "en": "",
+   "en": "Well, the truth is, we are in{br}a terrible fix... For now, would{br}you meet my master?{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C07AC",
@@ -285,10 +285,10 @@
     1250
    ],
    "jp": "え?　お師匠様?{next}{end}",
-   "en": "",
+   "en": "Huh? Your master?{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C07BB",
@@ -296,10 +296,10 @@
     1251
    ],
    "jp": "とにかく　来てくれ{next}{end}",
-   "en": "",
+   "en": "Just come with me.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C07C9",
@@ -307,10 +307,10 @@
     1252
    ],
    "jp": "お師匠様{br}赤沢{hero}を連れてまいりました{next}{end}",
-   "en": "",
+   "en": "Master,{br}I have brought {hero} Akazawa.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C07E7",
@@ -318,10 +318,10 @@
     1253
    ],
    "jp": "お師匠様?　このばばあが?{next}{end}",
-   "en": "",
+   "en": "Your master? This old bag?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C07FB",
@@ -329,10 +329,10 @@
     1254
    ],
    "jp": "{hero}!　口をつつしめ!{br}このお方はな・・・{next}{end}",
-   "en": "",
+   "en": "{hero}! Watch your tongue!{br}This lady is...{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0817",
@@ -340,10 +340,10 @@
     1255
    ],
    "jp": "まぁよい{br}お主が赤沢か{br}ふむ　いい目をしておるが・・・{next}{end}",
-   "en": "",
+   "en": "Never mind.{br}So you're Akazawa.{br}Hmm. Good eyes, but...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C083C",
@@ -351,10 +351,10 @@
     1256
    ],
    "jp": "・・・・・・・・・・{br}・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{br}..........{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0856",
@@ -362,10 +362,10 @@
     1257
    ],
    "jp": "な　なんだよ　ばあさん{br}変な目で見るなよ　気色わるい・・・{next}{end}",
-   "en": "",
+   "en": "Wh-what, Granny?{br}Quit giving me that look.{br}It's creepy...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C087D",
@@ -373,10 +373,10 @@
     1258
    ],
    "jp": "無道よ　せっかくじゃが{br}こやつには　まだ無理のようじゃ{next}{end}",
-   "en": "",
+   "en": "Mudo, I'm sorry to say it, but{br}this one isn't up to it yet.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C08A1",
@@ -384,10 +384,10 @@
     1259
    ],
    "jp": "赤沢とやら　すまんかったの{br}もう帰っていいぞ{next}{end}",
-   "en": "",
+   "en": "Sorry for the trouble, Akazawa.{br}You may go home now.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C08BF",
@@ -395,10 +395,10 @@
     1260
    ],
    "jp": "お師匠様!　{hero}はこう見えても{br}腕は確かです{br}1度お試しになっては・・・{next}{end}",
-   "en": "",
+   "en": "Master! {hero} may not look it,{br}but his skills are real. Won't{br}you at least test him...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C08F1",
@@ -406,10 +406,10 @@
     1261
    ],
    "jp": "無道よ　ワシの見る目が{br}間違っておると言うのか?{next}{end}",
-   "en": "",
+   "en": "Mudo, are you saying{br}my eyes deceive me?{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0915",
@@ -417,10 +417,10 @@
     1262
    ],
    "jp": "い　いえ　決してそのような・・・{br}申し訳ございません{next}{end}",
-   "en": "",
+   "en": "N-no, never would I...{br}I beg your pardon.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0937",
@@ -428,10 +428,10 @@
     1263
    ],
    "jp": "{hero}　すまなかった{br}今日のことは　忘れてくれ{next}{end}",
-   "en": "",
+   "en": "{hero}, I am sorry.{br}Please forget about today.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0955",
@@ -439,10 +439,10 @@
     1264
    ],
    "jp": "おいばばあ　てめえ一体　何様だよ{br}人が黙って聞いてりゃ　偉そうに!{br}何がオレに無理だってんだよ{next}{end}",
-   "en": "",
+   "en": "Hey, old bag, just who do you think{br}you are? I keep quiet, and you act{br}all high and mighty! Not up to WHAT?!{next}{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0995",
@@ -450,10 +450,10 @@
     1265
    ],
    "jp": "{hero}!　やめろ{br}お師匠様に失礼な口を聞くな!{next}{end}",
-   "en": "",
+   "en": "{hero}! Stop!{br}Do not speak so rudely{br}to my master!{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C09B7",
@@ -461,10 +461,10 @@
     1266
    ],
    "jp": "無道!　お前も情けねえぞ{br}こんなばばあに　何ペコペコしてんだよ{br}みっともねえ{next}{end}",
-   "en": "",
+   "en": "Mudo! You're pathetic, too!{br}Bowing and scraping to an old bag{br}like her. It's embarrassing!{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C09E8",
@@ -472,10 +472,10 @@
     1267
    ],
    "jp": "ふぉっふぉっ　元気がいいのお{br}ワシに失礼があったら　あやまろう{br}すまんかったの{next}{end}",
-   "en": "",
+   "en": "Ho ho ho! Full of spirit, aren't{br}you? If I was rude to you, I{br}apologize. Forgive me.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0A19",
@@ -483,10 +483,10 @@
     1268
    ],
    "jp": "い　いや　わかりゃいいんだけどよ・・・{br}それにしても　いったい何なんだよ{br}無道　説明してくれ!{next}{end}",
-   "en": "",
+   "en": "W-well, as long as you get it...{br}But what's this all about, anyway?{br}Mudo, explain!{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0A53",
@@ -494,10 +494,10 @@
     1269
    ],
    "jp": "いや　それが・・・{br}お師匠様・・・{next}{end}",
-   "en": "",
+   "en": "Well, that is...{br}Master...{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0A6C",
@@ -505,10 +505,10 @@
     1270
    ],
    "jp": "いいじゃろう{br}無道　話してやれ{next}{end}",
-   "en": "",
+   "en": "Very well.{br}Mudo, tell him.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0A83",
@@ -516,10 +516,10 @@
     1271
    ],
    "jp": "それがな・・・{br}言っても　信じてくれんとはおもうんだが{next}{end}",
-   "en": "",
+   "en": "Well...{br}I doubt you will believe me,{br}but...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0AA5",
@@ -527,10 +527,10 @@
     1272
    ],
    "jp": "いいから話せって{next}{end}",
-   "en": "",
+   "en": "Just spit it out.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0AB2",
@@ -538,10 +538,10 @@
     1273
    ],
    "jp": "実はな・・・{br}地底の穴から　大量の妖魔が{br}湧き出してきたのだ{next}{end}",
-   "en": "",
+   "en": "The truth is...{br}a horde of demons has come{br}pouring out of a pit in the earth.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0AE0",
@@ -549,10 +549,10 @@
     1274
    ],
    "jp": "妖魔って?{next}{end}",
-   "en": "",
+   "en": "Demons?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0AEB",
@@ -560,10 +560,10 @@
     1275
    ],
    "jp": "妖怪変化やちみもうりょうだ{next}{end}",
-   "en": "",
+   "en": "Spooks and goblins. Fiends{br}of every kind.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0B00",
@@ -571,10 +571,10 @@
     1276
    ],
    "jp": "ちみもうりょうって　化け物のことだろ{br}これレーシングゲームだよね・・・{next}{end}",
-   "en": "",
+   "en": "Spooks and goblins? You mean{br}monsters? This is a racing game,{br}right...?{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0B2A",
@@ -582,10 +582,10 @@
     1277
    ],
    "jp": "真面目に聞け!{br}今はお師匠様が結界をはって{br}妖魔が地上に出るのを防いでおるのだ{next}{end}",
-   "en": "",
+   "en": "Listen seriously!{br}My master has put up a barrier to{br}keep the demons from the surface.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0B67",
@@ -593,10 +593,10 @@
     1278
    ],
    "jp": "つまり　このオレに妖魔を{br}退治して欲しいってんだろ{next}{end}",
-   "en": "",
+   "en": "In other words, you want{br}me to wipe out the demons.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0B8A",
@@ -604,10 +604,10 @@
     1279
    ],
    "jp": "うむ{br}お前なら　大丈夫だと思ったんだが{next}{end}",
-   "en": "",
+   "en": "Yes.{br}I thought you could handle it.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0BA7",
@@ -615,10 +615,10 @@
     1280
    ],
    "jp": "で?　妖魔ってのは強いのか?{next}{end}",
-   "en": "",
+   "en": "So? Are these demons tough?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0BBC",
@@ -626,10 +626,10 @@
     1281
    ],
    "jp": "いや　現在地上に上がってくる妖魔は{br}下っぱの弱い奴だけだ{next}{end}",
-   "en": "",
+   "en": "No. The only demons coming up{br}to the surface now are weak{br}small fry.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0BE7",
@@ -637,10 +637,10 @@
     1282
    ],
    "jp": "まあ　こんなばあさんの結界が{br}破れないんじゃ　大したことないだろ{next}{end}",
-   "en": "",
+   "en": "Well, if they can't even break{br}an old lady's barrier, they{br}can't be much.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0C10",
@@ -648,10 +648,10 @@
     1283
    ],
    "jp": "ところで　その地底の穴ってのは{br}ばあさんの後ろにある　あれかい?{next}{end}",
-   "en": "",
+   "en": "By the way, that pit in the earth,{br}is it that thing behind Granny?{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0C39",
@@ -659,10 +659,10 @@
     1284
    ],
    "jp": "ああ　そうだが・・・{next}{end}",
-   "en": "",
+   "en": "Yes, but...{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0C47",
@@ -670,10 +670,10 @@
     1285
    ],
    "jp": "じゃあ　ちょっくら　見てくるよ{br}ばあさんにバカにされっぱなしってのも{br}ムカつくし・・・{next}{end}",
-   "en": "",
+   "en": "Then I'll go take a quick look.{br}Getting looked down on by an old{br}lady really ticks me off...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0C79",
@@ -681,10 +681,10 @@
     1286
    ],
    "jp": "おい　{hero}!{br}やめろ!　危険だ!!{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}!{br}Stop! It's dangerous!!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0C91",
@@ -692,10 +692,10 @@
     1287
    ],
    "jp": "まあよい　行かしてやれ{next}{end}",
-   "en": "",
+   "en": "Never mind. Let him go.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0CA1",
@@ -703,10 +703,10 @@
     1288
    ],
    "jp": "助太刀いたす!!{page7}{end}",
-   "en": "",
+   "en": "I shall lend my sword!!{page7}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0CB0",
@@ -714,10 +714,10 @@
     1289
    ],
    "jp": "ここは素人が入ってくる所ではござらん{br}帰られよ{page}",
-   "en": "",
+   "en": "This is no place for an amateur.{br}Go home.{page}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0CCF",
@@ -725,10 +725,10 @@
     1290
    ],
    "jp": "では　御免っ!!{next}{end}",
-   "en": "",
+   "en": "Then, farewell!!{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0CDD",
@@ -736,10 +736,10 @@
     1291
    ],
    "jp": "ふう　あぶねえ　あぶねえ{br}死ぬところだったぜ・・・{next}{end}",
-   "en": "",
+   "en": "Whew, that was close, that was close.{br}I almost bought the farm...{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0CFC",
@@ -747,10 +747,10 @@
     1292
    ],
    "jp": "どうじゃった?{br}ババアの結界も破れんような{br}弱い妖魔と戦った感想は{next}{end}",
-   "en": "",
+   "en": "Well?{br}How did you like fighting demons{br}too weak to break an old lady's barrier?{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0D2C",
@@ -758,10 +758,10 @@
     1293
    ],
    "jp": "そ　それが・・・{next}{end}",
-   "en": "",
+   "en": "W-well...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0D38",
@@ -769,10 +769,10 @@
     1294
    ],
    "jp": "ふおっふおっ{br}ワシの見る目は確かじゃったようじゃの{br}わかったら　はよ帰れ{next}{end}",
-   "en": "",
+   "en": "Ho ho ho!{br}Looks like these old eyes were{br}right. Now run along home.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0D66",
@@ -780,10 +780,10 @@
     1295
    ],
    "jp": "ぐぐぐ・・・{br}無道!　教えてくれ!!{br}なんで　オレの攻撃が通用しないんだ!{next}{end}",
-   "en": "",
+   "en": "Grrr...{br}Mudo! Tell me!!{br}Why don't my attacks work?!{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0D98",
@@ -791,10 +791,10 @@
     1296
    ],
    "jp": "それは仕方のないことなのだ{br}なぜならば　妖魔というのは{br}この世の生き物ではない{next}{end}",
-   "en": "",
+   "en": "It cannot be helped.{br}You see, demons are not{br}creatures of this world.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0DCC",
@@ -802,10 +802,10 @@
     1297
    ],
    "jp": "普通に攻撃していても　当たりはせぬ{br}妖魔を倒すには　そのための修行を{br}つまねばならんのだ{next}{end}",
-   "en": "",
+   "en": "Attack them normally, and you{br}will never hit. To defeat demons,{br}one must train for it.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0E08",
@@ -813,10 +813,10 @@
     1298
    ],
    "jp": "思い出してみろ　以前お前と共に{br}戦っていたときのことを{next}{end}",
-   "en": "",
+   "en": "Remember the days when{br}you and I fought together.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C0E2F",
@@ -824,10 +824,10 @@
     1299
    ],
    "jp": "ワシだけが　妖魔系の術を{br}おぼえていっただろう{br}あれは　その修行を積んでいたからなのだ{next}{end}",
-   "en": "",
+   "en": "I was the only one who learned{br}the demon arts, was I not? That{br}was because I had that training.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
