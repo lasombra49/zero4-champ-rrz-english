@@ -382,10 +382,10 @@
     3235
    ],
    "jp": "その喫茶店は　森の中にあった{wait}{br24}表には　赤いゼロワンが停まっていた{wait}{br24}ボクが　そのとなりに車を停めると{br24}ちょうど　彼女が店から出てくるところだった{page}ボクは　木もれ日の中{br24}丸1年ぶりに　彼女との再会を果たした{wait}{br24}彼女はこの1年の間で　さらに美しくなっていた{wait}{br24}ボクの回りだけ　時間が止まり{br24}あれだけ騒がしかった　せみの鳴き声も{br24}ボクには　聞こえなかった{page}ボクが　ぼう然と立ち尽くしていると{br24}驚いたことに　彼女から声をかけてきた{wait}{br24}「あなたね　最近売り出し中の{br24}　ゼロワンっていうのは」{wait}{br24}ボクは　彼女の言っている意味を理解するのに{br24}少し時間が　かかったが{br24}とりあえず　そうだと返事をした{page}彼女は　ボクのゼロワンを見ると{br24}「まだ新車なのね」と言った{wait}{br24}ボクは　男の言ったことを思い出し　唐突に彼女に{br24}「ボクと勝負してください」と言った{wait}{br24}彼女は　少し驚いたように　ボクの顔を見ると{br24}軽く　ほほ笑んだ{page}「あなたに勝ったら　何でも言うことを{br24}　きいてもらえるんですよね」{br24}ボクが言うと　彼女は突然　厳しい表情になり{br24}はき捨てるように言った{page}「そういうことだったの　残念だわ{br24}　いいわよ　何でも言うことを　きいてあげる{br24}　そのかわり　私が勝ったら　あなたには{br24}　芦ノ湖1周マラソンしてもらうわ」{page}「わかりました」{br24}ボクが　間ぱつ入れずに返事をすると　彼女は{br24}「あなた　芦ノ湖1周が何キロあるのか知ってるの?」{br24}　20キロ以上あるのよ」と言った{wait}{br24}ボクが　構わないと言うと{br24}彼女はうなずき　ゼロワンに飛び乗った{page}「コースは　パークウェイの料金所から{br24}　椿ラインを抜けて戻ってくるルートよ」{page}{end}",
-   "en": "",
+   "en": "The cafe was in the woods.{wait}{br}A red Zero1 was parked out front.{wait}{br}As I pulled up next to it, she was just coming out of the cafe.{page}There, in the dappled sunlight, I met her again after a whole year.{wait}{br}In that year she had grown even more beautiful.{wait}{br}Time stood still around me, and even the cicadas, so loud a moment ago, went silent for me.{page}As I stood there dumbstruck, to my surprise, she spoke first.{wait}{br}\"So you're the Zero1 everyone's been talking about lately.\"{wait}{br}It took me a moment to understand what she meant, but I said yes anyway.{page}She looked at my Zero1 and said, \"It's still brand new.\"{wait}{br}Remembering what the man had told me, I blurted out, \"Please race me.\"{wait}{br}She looked at my face, a little surprised, and smiled faintly.{page}\"If I beat you, you'll do anything I say, right?\"{br}When I said that, her face suddenly went stern, and she spat out her words.{page}\"So that's what this is. What a shame. Fine, I'll do anything you say. But if I win, you run a marathon all the way around Lake Ashi.\"{page}\"Deal,\" I answered without a moment's pause.{br}\"Do you even know how far it is around Lake Ashi? It's over 20 kilometers.\"{wait}{br}When I said I didn't care, she nodded and jumped into her Zero1.{page}\"The course runs from the Parkway toll gate, out along the Tsubaki Line and back.\"{page}{end}",
    "max": 873,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D4F41",
@@ -393,10 +393,10 @@
     3236
    ],
    "jp": "料金所に着くと　どこから聞きつけたのか{br24}20人位の　ギャラリーが集まっていた{wait}{br24}さっきの男が　スタートの合図をすることになった{br24}{end}",
-   "en": "",
+   "en": "When we got to the toll gate, about twenty spectators had gathered, who knows how they'd heard.{wait}{br}The man from before was going to give the starting signal.{br24}{end}",
    "max": 81,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D4F92",
@@ -404,10 +404,10 @@
     3237
    ],
    "jp": "「いいかい?{br24}　用意・・・　スタート!!」{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Ready?{br}Set... GO!!\"{wait}{br24}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D4FB0",
@@ -415,10 +415,10 @@
     3238
    ],
    "jp": "男が手を　おろすと{br24}2台のゼロワンは　一斉にスタートした{page}車が同じだけに　互角の勝負になると思っていた{br24}が　しかし　彼女のゼロワンは{br24}あっという間に　ボクの視界から　消えてしまった{wait}{br24}コーナリングスピードが　全く違う{wait}{br24}ボクが　料金所に戻ると{br24}彼女は車から降り　一休みしているところだった{wait}{br24}ボクは彼女に　手も足も出なかったのだ{page}「約束は　守ってもらうわよ」彼女は言った{br24}ボクは　うなずき　上半身　裸になって{br24}芦ノ湖を走りだした{wait}{br24}日差しは　容赦なく照りつけ　ボクは{br24}3分の2を走ったところで　意識を失ってしまった{page}{end}",
-   "en": "",
+   "en": "The man dropped his hand, and the two Zero1s took off together.{page}Same car, so I'd figured it would be an even match. But her Zero1 vanished from my sight in no time.{wait}{br}Her cornering speed was in another league.{wait}{br}When I got back to the toll gate, she was out of her car, taking a break.{wait}{br}I hadn't stood a chance against her.{page}\"You'll keep your promise,\" she said.{br}I nodded, stripped to the waist, and started running around Lake Ashi.{wait}{br}The sun beat down without mercy, and two-thirds of the way around, I passed out.{page}{end}",
    "max": 336,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5100",
@@ -426,10 +426,10 @@
     3239
    ],
    "jp": "気がつくと　ボクは森の中の喫茶店にいた{wait}{br24}「大丈夫?」彼女は心配そうに　声をかけた{wait}{br24}「残りを走らなきゃ」ボクが言うと　彼女は{br24}「もう　いいわよ」と言って{br24}アイスコーヒーを出してくれた{page}「もう1度　勝負してください!」{br24}ボクが頭を下げると　彼女は{br24}「いいけど　あなたの腕じゃムリよ{br24}　もっと練習してから来なさい」と言った{wait}{br24}確かに　その通りだ　今のボクでは{br24}100万回走ったって　彼女には勝てないだろう{page}そのとき　ボクの頭に名案が浮かんだ{wait}{br24}「ゼロヨン・・・　ゼロヨンで勝負してください」{wait}{br24}「ゼロヨン?　ゼロワンで　ゼロヨンやるの?{br24}　なんだか冗談みたいね」{wait}{br24}我ながら　いいアイデアだ　コーナリングがなければ{br24}彼女とボクの腕の差は　無いに等しいハズだ{page}彼女はボクの考えを　見透かしたようだった{wait}{br24}「まっすぐ走るだけなら　勝てると{br24}　思ってるかもしれないけど{br24}　ゼロヨンは　そんなに甘いもんじゃないわよ」{wait}{br24}そう言われても　ボクには引き下がることはできない{br24}勝負の日時を決め　彼女と別れた{page}{end}",
-   "en": "",
+   "en": "When I came to, I was in the cafe in the woods.{wait}{br}\"Are you okay?\" she asked, worried.{wait}{br}\"I have to run the rest,\" I said, and she told me, \"Forget it,\" and brought me an iced coffee.{page}\"Please race me again!\"{br}When I bowed my head, she said, \"Fine, but you're no match for me. Go practice more first.\"{wait}{br}She was right. As I was now, I could race her a million times and never win.{page}Just then, a great idea came to me.{wait}{br}\"Zero-Yon... Race me in Zero-Yon.\"{wait}{br}\"Zero-Yon? Zero-Yon in a Zero1? Sounds like a joke.\"{wait}{br}Even I thought it was a good idea. With no corners, the gap between our skills should be next to nothing.{page}She seemed to see right through me.{wait}{br}\"You might think you can win if all we do is drive straight, but Zero-Yon isn't that easy.\"{wait}{br}Even so, I couldn't back down. We set a day and time for the race and parted.{page}{end}",
    "max": 556,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D532C",
@@ -437,10 +437,10 @@
     3240
    ],
    "jp": "3日後の夜　ボクと彼女は{br24}人気のない　港の倉庫街で落ち合った{wait}{br24}「いいこと　勝負は1回よ」{br24}ボクと彼女は　スタートラインについた{page}{end}",
-   "en": "",
+   "en": "Three nights later, she and I met in a deserted warehouse district by the harbor.{wait}{br}\"Listen, one race only.\"{br}She and I took our places at the starting line.{page}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5386",
@@ -448,10 +448,10 @@
     3241
    ],
    "jp": "ボクは負けてしまった{br24}コーナリングだけでなく　ギアチェンジも{br24}彼女の方が数段上のようだ{page}{end}",
-   "en": "",
+   "en": "I lost.{br}Not just in the corners. She was leagues ahead of me in shifting, too.{page}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D53BE",
@@ -459,10 +459,10 @@
     3242
    ],
    "jp": "ボクは翌日　芦ノ湖を1周走った{wait}{br24}午前中に走ったので　今度は何とか倒れずに{br24}走り切ることができた{wait}{br24}{end}",
-   "en": "",
+   "en": "The next day, I ran once around Lake Ashi.{wait}{br}I ran in the morning, so this time I managed to finish without passing out.{wait}{br24}{end}",
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5407",
@@ -470,10 +470,10 @@
     3243
    ],
    "jp": "そして　喫茶店に行き　彼女に再戦を申し込んだ{wait}{br24}彼女は　あきれながらも{br24}何度でも受けてくれると言った{page}{end}",
-   "en": "",
+   "en": "Then I went to the cafe and asked her for a rematch.{wait}{br}Though she was amazed, she said she'd take me on as many times as I liked.{page}{end}",
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5450",
@@ -481,10 +481,10 @@
     3244
    ],
    "jp": "ボクは　アルバイトのお金を　つぎ込み{br24}ゼロワンを　チューンした{page}{end}",
-   "en": "",
+   "en": "I poured my part-time pay into tuning the Zero1.{page}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5476",
@@ -492,10 +492,10 @@
     3245
    ],
    "jp": "そして　2度目の勝負の日がやってきた{page}{end}",
-   "en": "",
+   "en": "And the day of the second race came.{page}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5491",
@@ -503,10 +503,10 @@
     3246
    ],
    "jp": "ボクは　また負けてしまった{page}{end}",
-   "en": "",
+   "en": "I lost again.{page}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D54A3",
