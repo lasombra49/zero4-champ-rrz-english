@@ -7,10 +7,10 @@
     300
    ],
    "jp": "電磁場{end}",
-   "en": "",
+   "en": "EM Field{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2788",
@@ -18,10 +18,10 @@
     301
    ],
    "jp": "爆弾を投げた{end}",
-   "en": "",
+   "en": "Threw a Bomb{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2793",
@@ -29,10 +29,10 @@
     302
    ],
    "jp": "妖魔召還{end}",
-   "en": "",
+   "en": "Summon Demon{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C279D",
@@ -40,10 +40,10 @@
     303
    ],
    "jp": "時空震を起こした{end}",
-   "en": "",
+   "en": "Timequake{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27AB",
@@ -51,10 +51,10 @@
     304
    ],
    "jp": "ブルセラアタック{end}",
-   "en": "",
+   "en": "Uniform Attack{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27B5",
@@ -62,10 +62,10 @@
     305
    ],
    "jp": "究極の尻文字{end}",
-   "en": "",
+   "en": "Butt Writing{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27C2",
@@ -73,10 +73,10 @@
     306
    ],
    "jp": "ローリング裏拳{end}",
-   "en": "",
+   "en": "Rolling Backfist{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27CD",
@@ -84,10 +84,10 @@
     307
    ],
    "jp": "いけーっ{end}",
-   "en": "",
+   "en": "Go!!{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27D3",
@@ -95,10 +95,10 @@
     308
    ],
    "jp": "もう1回いけーっ{end}",
-   "en": "",
+   "en": "Once more!!{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27DE",
@@ -106,10 +106,10 @@
     309
    ],
    "jp": "厨房の炎{end}",
-   "en": "",
+   "en": "Kitchen Fire{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27E7",
@@ -117,10 +117,10 @@
     310
    ],
    "jp": "すげー千切り{end}",
-   "en": "",
+   "en": "Mad Slicing{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27F1",
@@ -128,10 +128,10 @@
     311
    ],
    "jp": "邪気放散{end}",
-   "en": "",
+   "en": "Miasma Burst{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C27FB",
@@ -139,10 +139,10 @@
     312
    ],
    "jp": "超回復{end}",
-   "en": "",
+   "en": "Super Heal{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2803",
@@ -150,10 +150,10 @@
     313
    ],
    "jp": "極雷空間!!{end}",
-   "en": "",
+   "en": "Thunder Zone!!{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C280F",
@@ -161,10 +161,10 @@
     314
    ],
    "jp": "極炎空間!!{end}",
-   "en": "",
+   "en": "Flame Zone!!{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C281B",
@@ -172,10 +172,10 @@
     315
    ],
    "jp": "神回復{end}",
-   "en": "",
+   "en": "Divine Heal{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2823",
@@ -183,10 +183,10 @@
     316
    ],
    "jp": "!!!!!{end}",
-   "en": "",
+   "en": "!!!!!{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C282A",
@@ -194,10 +194,10 @@
     317
    ],
    "jp": "ヘル{end}",
-   "en": "",
+   "en": "Hell{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C282E",
@@ -205,10 +205,10 @@
     318
    ],
    "jp": "ヘヴン{end}",
-   "en": "",
+   "en": "Heaven{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2833",
@@ -216,10 +216,10 @@
     319
    ],
    "jp": "邪気発散{end}",
-   "en": "",
+   "en": "Miasma Wave{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C283D",
@@ -227,10 +227,10 @@
     320
    ],
    "jp": "再形成{end}",
-   "en": "",
+   "en": "Re-form{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2845",
@@ -238,10 +238,10 @@
     321
    ],
    "jp": "回復{end}",
-   "en": "",
+   "en": "Heal{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C284B",
@@ -249,10 +249,10 @@
     322
    ],
    "jp": "百裂斬っ!!{end}",
-   "en": "",
+   "en": "100 Slashes!!{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2856",
@@ -260,10 +260,10 @@
     323
    ],
    "jp": "スピードアップ{end}",
-   "en": "",
+   "en": "Speed Up{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C285F",
@@ -271,10 +271,10 @@
     324
    ],
    "jp": "私は戦いたくない・・・{end}",
-   "en": "",
+   "en": "I don't want to fight...{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0AB0",

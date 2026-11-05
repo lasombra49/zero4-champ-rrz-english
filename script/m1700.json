@@ -1020,10 +1020,10 @@
     1793
    ],
    "jp": "手に入れたすべての鍵が束になっています{end}",
-   "en": "",
+   "en": "All the keys you've found, on one ring.{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2887",
@@ -1031,10 +1031,10 @@
     1794
    ],
    "jp": "レース中　LRボタンを同時に押すと{br}ジェットエンジンで走り出します{end}",
-   "en": "",
+   "en": "During a race, press L and R together{br}to fire up the jet engine.{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C28B1",
@@ -1042,10 +1042,10 @@
     1795
    ],
    "jp": "部屋の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music in your room.{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C28C3",
@@ -1053,10 +1053,10 @@
     1796
    ],
    "jp": "部屋の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music in your room.{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C28D5",
@@ -1064,10 +1064,10 @@
     1797
    ],
    "jp": "部屋の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music in your room.{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C28E7",
@@ -1075,10 +1075,10 @@
     1798
    ],
    "jp": "部屋の音楽が変わります{end}",
-   "en": "",
+   "en": "Changes the music in your room.{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C28F9",
@@ -1086,10 +1086,10 @@
     1799
    ],
    "jp": "レース中の音楽が止まり　エンジン音だけになります{end}",
-   "en": "",
+   "en": "Cuts the race music. Engine sound only.{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

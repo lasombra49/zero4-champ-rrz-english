@@ -7,10 +7,10 @@
     1800
    ],
    "jp": "ドラが来やすくなります{end}",
-   "en": "",
+   "en": "Dora tiles come your way more often.{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2926",
@@ -18,10 +18,10 @@
     1801
    ],
    "jp": "配牌で一色系の手が来やすくなります{end}",
-   "en": "",
+   "en": "Your opening hand leans to flushes.{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2940",
@@ -29,10 +29,10 @@
     1802
    ],
    "jp": "配牌で刻子系の手が来やすくなります{end}",
-   "en": "",
+   "en": "Your opening hand leans to triplets.{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C295A",
@@ -40,10 +40,10 @@
     1803
    ],
    "jp": "配牌でタンヤオ系の手が来やすくなります{end}",
-   "en": "",
+   "en": "Your opening hand leans to all simples.{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2974",
@@ -51,10 +51,10 @@
     1804
    ],
    "jp": "麻雀でツモアガリする確率が上がります{end}",
-   "en": "",
+   "en": "Better odds of winning on a self-draw.{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C298D",
@@ -62,10 +62,10 @@
     1805
    ],
    "jp": "良く出るパチンコの台を識別できるようになります{end}",
-   "en": "",
+   "en": "Lets you spot the hot pachinko machines.{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C29AB",
@@ -73,10 +73,10 @@
     1806
    ],
    "jp": "パチンコ台に玉が良く入るようになります{end}",
-   "en": "",
+   "en": "Balls go into the pockets more often.{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C29C4",
@@ -84,10 +84,10 @@
     1807
    ],
    "jp": "パチンコで大当たりしたときに玉が{br}たくさん出るようになります{end}",
-   "en": "",
+   "en": "On a pachinko jackpot, you{br}get lots more balls.{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C29E9",
@@ -95,10 +95,10 @@
     1808
    ],
    "jp": "スーパーEFIのセッティングの仕方が書いてあります{end}",
-   "en": "",
+   "en": "Explains how to set up the Super EFI.{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2A07",
@@ -106,10 +106,10 @@
     1809
    ],
    "jp": "スーパーEFIのセッティングの仕方が書いてあります{end}",
-   "en": "",
+   "en": "Explains how to set up the Super EFI.{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2A25",
@@ -117,10 +117,10 @@
     1810
    ],
    "jp": "気温を知ることができます{end}",
-   "en": "",
+   "en": "Tells you the air temperature.{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2A36",
@@ -140,10 +140,10 @@
     1823
    ],
    "jp": "ファンなら一度は夢見るナニな一品です{br}決してナニには使わないで下さい{end}",
-   "en": "",
+   "en": "A certain item every fan dreams of.{br}Do NOT use it for a certain thing.{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2A64",
@@ -151,10 +151,10 @@
     1824
    ],
    "jp": "敵の出現率が低くなります{end}",
-   "en": "",
+   "en": "Enemies appear less often.{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2A77",
@@ -162,10 +162,10 @@
     1825
    ],
    "jp": "敵の出現率が高くなります{end}",
-   "en": "",
+   "en": "Enemies appear more often.{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2A8A",
@@ -173,10 +173,10 @@
     1826
    ],
    "jp": "忍者への{br}転職に必要な巻き物です{end}",
-   "en": "",
+   "en": "The scroll you need to{br}become a Ninja.{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2AA5",
@@ -184,10 +184,10 @@
     1827
    ],
    "jp": "ボロボロになった古い書物です{br}何が書いてあるか　まったく読めません{end}",
-   "en": "",
+   "en": "A tattered old book.{br}You can't read a word of it.{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2ACF",
@@ -196,10 +196,10 @@
     1829
    ],
    "jp": "強力な「邪気」から身を守ります{br}絶壁の洞窟に入るのに必要です{end}",
-   "en": "",
+   "en": "Protects you from powerful miasma.{br}Needed to enter the Cliff Cave.{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2AFD",
@@ -207,10 +207,10 @@
     1830
    ],
    "jp": "より強力な魔除けです{br}時空の狭間に入るのに必要です{end}",
-   "en": "",
+   "en": "A stronger amulet. Needed to{br}enter the Rift in Time.{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2B24",
@@ -218,10 +218,10 @@
     1831
    ],
    "jp": "破壊神を封じた　時空の狭間の{br}封印を解き　中に入ることができます{end}",
-   "en": "",
+   "en": "Breaks the seal on the Rift in Time,{br}the prison of the God of Destruction.{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2B54",
@@ -252,10 +252,10 @@
     1855
    ],
    "jp": "Tサトウ/Kスズキ/Hソノダ/Hナグモ{br}Tナミキ/Nフチガミ/Jミカミ/Kヨシダ{end}",
-   "en": "",
+   "en": "T.Sato/K.Suzuki/H.Sonoda/H.Nagumo{br}T.Namiki/N.Fuchigami/J.Mikami/K.Yoshida{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2B7F",
@@ -263,10 +263,10 @@
     1856
    ],
    "jp": "HPを少しだけ回復します{end}",
-   "en": "",
+   "en": "Restores a little HP.{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2B90",
@@ -274,10 +274,10 @@
     1857
    ],
    "jp": "HPをかなり回復します{end}",
-   "en": "",
+   "en": "Restores a lot of HP.{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2B9F",
@@ -285,10 +285,10 @@
     1858
    ],
    "jp": "HPを最大まで回復します{end}",
-   "en": "",
+   "en": "Fully restores HP.{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2BB1",
@@ -296,10 +296,10 @@
     1859
    ],
    "jp": "MPを少しだけ回復します{end}",
-   "en": "",
+   "en": "Restores a little MP.{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2BC2",
@@ -307,10 +307,10 @@
     1860
    ],
    "jp": "MPをかなり回復します{end}",
-   "en": "",
+   "en": "Restores a lot of MP.{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2BD1",
@@ -318,10 +318,10 @@
     1861
    ],
    "jp": "HPとMPを完全に回復します{br}また失神した人を復活させます{end}",
-   "en": "",
+   "en": "Fully restores HP and MP,{br}and revives the fainted.{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2BFA",
@@ -330,10 +330,10 @@
     1863
    ],
    "jp": "壊れる壁や岩を破壊します{end}",
-   "en": "",
+   "en": "Blows up breakable walls and rocks.{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2C0D",
@@ -341,10 +341,10 @@
     1864
    ],
    "jp": "純プラチナ製のさかずきです{br}とんでもなく高価なものです{end}",
-   "en": "",
+   "en": "A cup of pure platinum.{br}Outrageously valuable.{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2C2F",
@@ -354,10 +354,10 @@
     1867
    ],
    "jp": "純ダイヤモンド製のさかずきです{br}信じられないほど高価なものです{end}",
-   "en": "",
+   "en": "A cup of pure diamond.{br}Unbelievably valuable.{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2C56",
@@ -365,10 +365,10 @@
     1868
    ],
    "jp": "何か価値がありそうな不思議な石です{end}",
-   "en": "",
+   "en": "A strange stone. Looks valuable.{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2C70",
@@ -376,10 +376,10 @@
     1869
    ],
    "jp": "超破魔の火薬で作った爆弾です{br}爆弾一万個分の破壊力です{end}",
-   "en": "",
+   "en": "A bomb of super demon-busting powder.{br}As strong as 10,000 bombs.{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2C9F",
@@ -387,10 +387,10 @@
     1870
    ],
    "jp": "純銀製のさかずきです　かなり高価なものです{end}",
-   "en": "",
+   "en": "A cup of pure silver. Quite valuable.{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2CBB",
@@ -398,10 +398,10 @@
     1871
    ],
    "jp": "純金製のさかずきです　とても高価なものです{end}",
-   "en": "",
+   "en": "A cup of pure gold. Very valuable.{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2CD7",
@@ -456,10 +456,10 @@
     1919
    ],
    "jp": "お金説明{end}",
-   "en": "",
+   "en": "Money.{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

@@ -833,10 +833,10 @@
     296
    ],
    "jp": "火龍召還{end}",
-   "en": "",
+   "en": "Fire Dragon{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C275E",
@@ -844,10 +844,10 @@
     297
    ],
    "jp": "のびのびのびのび{end}",
-   "en": "",
+   "en": "Stretchy-stretch{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2768",
@@ -855,10 +855,10 @@
     298
    ],
    "jp": "うにうにうにうに{end}",
-   "en": "",
+   "en": "Squirm-squirm{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C2772",
@@ -866,10 +866,10 @@
     299
    ],
    "jp": "げしょげしょげしょげしょ{end}",
-   "en": "",
+   "en": "Stomp-stomp-stomp{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
