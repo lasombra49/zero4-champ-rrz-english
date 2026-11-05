@@ -4,7 +4,8 @@
     python3 -X utf8 tools/debug/warp.py NAME [--rom R] [--frames N] [--mash N] [--out DIR] [--state-out F]
         NAME = ch00..ch18 (home screen of that chapter), a scene name (s_EF8E00 or a friendly name from
         tools/debug/names.json), or a message segment id (0E4910: the scene that shows it)
-    python3 -X utf8 tools/debug/warp.py sweep [--jobs N] [--only a,b]   every scene -> work/qa/warp/<name>/sheet.png
+    python3 -X utf8 tools/debug/warp.py sweep [--jobs N] [--only a,b] [--rom R --tag T]
+        every scene -> work/qa/<T or warp>/<name>/sheet.png
     python3 -X utf8 tools/debug/warp.py regen [--rom R]             chapter home states -> work/states/chNN.mss
 
 How: cold boot through title / new game / name entry (tools/routes/opening.txt); tools/debug/warp.lua sets the
@@ -172,9 +173,11 @@ if __name__ == "__main__":
             print(f"{k:12s} {where} {lab} {len(v['msgs']):4d} msgs  {' '.join(v['msgs'][:3])}")
     elif a[0] == "sweep":
         only = opt(a, "--only")
-        names = only.split(",") if only else [k for k in t if k.startswith(("ch", "s_"))]
+        names = only.split(",") if only else [k for k in t if k.startswith(("ch", "m", "s_"))]
+        rom = Path(opt(a, "--rom", str(ORIG)))
+        base = ROOT / "work" / "qa" / opt(a, "--tag", "warp")
         with ThreadPoolExecutor(opt(a, "--jobs", 6, int)) as ex:
-            for n, (ok, out, _) in zip(names, ex.map(lambda n: run(n, t), names)):
+            for n, (ok, out, _) in zip(names, ex.map(lambda n: run(n, t, rom=rom, out=base / n), names)):
                 print(f"{'ok ' if ok else 'NO '} {n}  {out}/sheet.png")
     elif a[0] == "regen":
         rom = Path(opt(a, "--rom", str(ORIG)))
