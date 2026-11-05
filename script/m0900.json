@@ -290,10 +290,10 @@
     933
    ],
    "jp": "この世界は現在　4つの町から成っておる{wait}{br}農耕の町ファーミア　宗教の町レリジオン{br}古代の町アンシア　そして妖術都市ユニバスじゃ{page}さらに　世界の中心　全世界を見渡せる位置に{br}絶対者の塔が　そびえ立っておる{br}岩山の頂上にあり　普通は近づくこともできん{page}そして　三賢者とよばれるじじいが各地におる{br}自分で言うのもなんじゃが　ワシが　北の賢者じゃ{page}あとは自分の目で確かめることじゃな{next}{end}",
-   "en": "",
+   "en": "Right now this world has four towns.{wait} Farmia, the farming town. Religion, the town of faith. Ancia, the ancient town.{p}And Unibus, the city of sorcery.{page}And at the center of the world, where it looks out over all of it, stands the Tower of the Absolute.{p}It sits atop a rocky crag, and normally no one can even get near.{page}Then there are three old codgers called the Three Sages, scattered about. I hate to say it myself, but I'm the North Sage.{page}The rest you'll have to see with your own eyes.{next}{end}",
    "max": 257,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7E9D",
@@ -301,10 +301,10 @@
     934
    ],
    "jp": "この世界と　異世界とのつながりが{br}初めて確認されたのは400年程前じゃ{page}そのときは　確か「エド」という世界から来た{br}「サムライ」という種族の若者が現れたのじゃ{br}彼はこの世界に剣術というものをひろめた{page}それから　しばらくの間　当時の絶対者によって{br}異世界に行く試みがなされたのじゃが{br}一部の妖魔以外は決して行くことは出来んかった{page}それゆえワシには　お前がどうすれば{br}その異世界に帰れるのかはわからん{br}ひょっとすると帰ることはできんかもしれん・・・{page}ただ・・今の絶対者であれば{br}その方法を完成しとるかもしれんぞ{br}なにしろ　研究熱心な男じゃからな{page}ちなみに　その「サムライ」には「妖魔の眼」がなく{br}最初は我ヵの言葉が理解出来んかったはずじゃ{wait}{br}お前は・・さらに別の世界の種族なのか・・・?{next}{end}",
-   "en": "",
+   "en": "The first time a link between this world and the other world was confirmed was about 400 years ago.{page}Back then, a young man appeared from a world called \"Edo,\" of a people called \"samurai.\"{p}He spread the art of the sword in this world.{page}For a time after that, the Absolute of the day tried to reach the other world, but no one but a few demons ever could.{page}So I don't know how you could get back to that other world. Perhaps you never can...{page}But... the present Absolute might have perfected a way. He's a man who loves his research.{page}By the way, that \"samurai\" had no \"Demon Eye,\" so at first he couldn't understand our words.{wait} Are you...{p}a people from yet another world...?{next}{end}",
    "max": 445,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C805A",
@@ -312,10 +312,10 @@
     935
    ],
    "jp": "お前の目的は「強くなること」じゃったな{br}ならば　人の話をよく聞き　よく考えて行動するのじゃ{br}もしかしたら　お前こそ伝説の・・・{page}いや　それはいいとしよう{br}とりあえず　西の賢者には　連絡をしておこう{br}会えば必ず　よい助言をしてくれるはずじゃ{page}では　達者でな・・・{next}{end}",
-   "en": "",
+   "en": "Your goal was \"to get stronger,\" wasn't it? Then listen well to others, think hard, and act. Perhaps you are the one in the legend...{page}No, never mind that. For now, I'll send word to the West Sage. When you meet him, he's sure to give you good advice.{page}Well, take care of yourself...{next}{end}",
    "max": 164,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C80FE",
@@ -323,10 +323,10 @@
     936
    ],
    "jp": "すごいやっ!!　みんな　強いんだね{br}さすがは「サムライ」の世界のヒトたちだ{br}・・・・・・・・・・・・・・・・・・・・{page}え{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}ん　こわかったよお{br}早く　ファーミアに帰りたいよおっっ!!{next}{end}",
-   "en": "",
+   "en": "Wow!! You're all so strong! Just what you'd expect from people from the \"samurai\" world. ..........{page}Waaaaaaaah, I was so scared! I wanna go home to Farmia!!{next}{end}",
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C79EC",
@@ -345,10 +345,10 @@
     938
    ],
    "jp": "北の賢者から連絡を受けておる{br}お前が{hero}じゃな?　ワシが西の賢者じゃ{br}うむ　確かに奇妙な「気」を感じるわい・・・{next}{end}",
-   "en": "",
+   "en": "I got word from the North Sage. You're {hero}, then? I'm the West Sage.{p}Hmm, I certainly sense a strange \"aura\" about you...{next}{end}",
    "max": 77,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9011",
@@ -356,10 +356,10 @@
     939
    ],
    "jp": "約500年前　絶対者が大戦で敗れる以前は{br}絶対者イコール神じゃった・・・{page}しかし絶対者が神でなくなってからは{br}誰が選ばれるかまったく読めない絶対者を選んでいる{br}さらに上の存在がいるという説が出来たのじゃ{page}その神を崇めて　すべての人間が幸せになろう・・{br}と始まったのが今の宗教の原型じゃ{page}今では大僧正を中心に組織としてまとまっておるが{br}逆に一部の人間の占有物になっている{br}気がしなくもないがの・・・{next}{end}",
-   "en": "",
+   "en": "About 500 years ago, before the Absolute lost the great war, the Absolute was God...{page}But once the Absolute was no longer a god, a belief arose in a higher being that chooses each Absolute, whoever it may be.{page}Worship that god, and all people will find happiness... That was the start of the faith we have today.{page}Now it's organized around the High Priest, though sometimes I can't help feeling it's become the property of a few...{next}{end}",
    "max": 271,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9120",
@@ -367,10 +367,10 @@
     940
    ],
    "jp": "妖魔とは妖術によって創り出された生物のことじゃ{br}はじめは農作業と建造のために使われておったんじゃが{br}今では多種多様化しておる{page}特に妖魔が進化したのが{br}500年前の絶対者との大戦の頃と{br}300年前の別世界へ行く試みがなされていた頃じゃ{page}最近では我ヵ人間と同レベルの{br}頭脳を持った妖魔も創り出されるようになった{br}もちろん　ほとんどの妖魔は何も考えとらんがの・・・{next}{end}",
-   "en": "",
+   "en": "Demons are creatures made by sorcery. At first they were used for farming and building, but now there are all sorts.{page}Demons evolved most around the great war with the Absolute 500 years ago, and 300 years ago,{p}when people tried to reach the other world.{page}These days they even make demons as smart as we humans. Of course, most demons don't think at all...{next}{end}",
    "max": 249,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9219",
@@ -378,10 +378,10 @@
     941
    ],
    "jp": "お前も　その「時空の扉」から来たのじゃが{br}まあ　気を失っていたから覚えておるまい{br}そこから　安全なファーミアに運ばれたわけじゃ{page}ともかく　ここから北西の方角にある{br}浮島の中心にその扉は存在する・・・{br}お前が来た後で封印されてしまったがな{page}まあ　今は不安定な状態ということで{br}仕方がないのじゃが　初めて扉が発見されたときは{br}それはもう　すごい騒ぎじゃったらしいぞ{page}なにしろ　この世界とは別の世界が{br}あるというんじゃからな・・すごいことじゃ{wait}{br}とにかく　異世界に行くための実験は進められた{page}なんらかの条件が満たされれば　異世界に行ける{wait}{br}しかし結局　その条件を満たしたのは{br}ヒトではなく　すべてが妖魔じゃった・・・{page}300年程前に　お前の世界に{br}妖魔が現れたという記録はないか?{br}大した数ではなかったから　わからんかもしれんがのう{page}まあ　当時のことは　僧院遺跡にあるという{br}「秘伝の書」に　詳しく書かれているらしい{wait}{br}それが悪しき妖魔の手に渡ったら最悪じゃな{next}{end}",
-   "en": "",
+   "en": "You came through that \"Gate of Time\" yourself, but you were out cold, so you won't remember.{p}From there you were carried to safe Farmia.{page}Anyway, the gate lies at the center of the floating island to the northwest... Though it was sealed after you came.{page}Well, it can't be helped, being unstable as it is now, but when the gate was first found, it caused quite a stir, they say.{page}After all, it meant there was a world besides this one... Amazing.{wait} So experiments to reach the other world went ahead.{page}If certain conditions were met, one could reach the other world.{wait}{p}But in the end, the ones who met them were never people, only demons...{page}Is there any record of demons appearing in your world about 300 years ago? There weren't many, so you may not know.{page}Well, they say the \"Secret Book\" in the Monastery Ruins tells all about those days.{wait}{p}If it fell into the hands of evil demons, that would be the worst.{next}{end}",
    "max": 551,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9440",
@@ -389,10 +389,10 @@
     942
    ],
    "jp": "北の賢者の言う通り　妙な「気」を持った男じゃの{br}お前が　この世界で何の役割を果たすのか{br}楽しみにしとるよ・・・{next}{end}",
-   "en": "",
+   "en": "Just as the North Sage said, you have a strange \"aura.\" I look forward to seeing what part you play in this world...{next}{end}",
    "max": 78,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C96A8",
@@ -400,10 +400,10 @@
     943
    ],
    "jp": "・・ちょうどいいところに来たな{page}どこにも「秘伝の書」がなくて{br}むしゃくしゃしていたところだ{br}貴様にうらみはないが　死んでもらおう!!{next}{end}",
-   "en": "",
+   "en": "...You came at just the right time.{page}The \"Secret Book\" isn't anywhere, and I'm in a foul mood. I've got nothing against you, but you're going to die!!{next}{end}",
    "max": 80,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C96F8",
@@ -411,10 +411,10 @@
     944
    ],
    "jp": "ぐふっ・・ま・まさかこんな所で死ぬとはな・・・{page}せっかくバカな人間達をだまして{br}ここまで　来たというのに・・・{page}わ　我らも異世界へ・・・がはっ!!{next}{end}",
-   "en": "",
+   "en": "Urgh... T-to think I'd die in a place like this...{page}After fooling those stupid humans to get this far...{page}W-we too... to the other world... gahh!!{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB041",
@@ -422,10 +422,10 @@
     945
    ],
    "jp": "良くここまで来たな・・・{br}しかし　そう簡単に{br}絶対者様のところに行かせるわけにはいかん!!{next}{end}",
-   "en": "",
+   "en": "You've done well to come this far... But I won't let you reach the Absolute so easily!!{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB07D",
@@ -433,10 +433,10 @@
     946
    ],
    "jp": "くっ・・確かに強いな・・・{br}この勝負　お預けだっ!!{next}{end}",
-   "en": "",
+   "en": "Ugh... You're strong, all right... We'll settle this another time!!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB0A1",

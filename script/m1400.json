@@ -645,10 +645,10 @@
     1458
    ],
    "jp": "・・初めて見る顔でんなあ{br}あんさん　ここがなんだか　わかって来はった?{br}いーや　知ってるはずない!!{next}{end}",
-   "en": "",
+   "en": "...Well, now, a new face! Pal, do you know what this place is? Nah, how could ya!!{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C94CB",
@@ -656,10 +656,10 @@
     1459
    ],
    "jp": "わては秘石商　世界中の秘石を集めとります{br}その前は　あんてぃーくな武器を扱っとりましたが{br}まぁ秘石の方に興味が移りましてな・・・{page}今では秘石を集めてくれた人に{br}あんてぃーくな武器をお譲りしてますねん{page}あんてぃーくとはいっても大戦時のもんばかりやから{br}最近のちゃらちゅらした武器よりも{br}よーっぽど使えまっせ!{page}秘石と武器をいちいち交換はしまへん{br}8。16。24。32。48。64枚目を持ってきた時に{br}それぞれに見合った武器をお譲りしますわ{page}ちなみに持ってきた秘石はすべて渡してもらいまっせ{br}渡したくないなら持ってこないことや{wait}{br}見せびらかすようなマネは　絶対　許しまへん{next}{end}",
-   "en": "",
+   "en": "I'm a gem dealer, collectin' secret gems from all over the world.{p}Used to deal in antique weapons, but my interest kinda moved over to gems...{page}So these days, I give antique weapons to folks who collect gems for me.{page}Antique, sure, but they're all from the great war, so they're a whole lot handier than the flimsy junk they make nowadays!{page}I don't trade weapon for gem one at a time.{p}When you bring me your 8th, 16th, 24th, 32nd, 48th and 64th gem, I'll give you a weapon worth each one.{page}And by the way, every gem you bring me, you hand over. If you don't wanna part with 'em, don't bring 'em.{wait}{p}No showin' 'em off, ever. Got it?{next}{end}",
    "max": 362,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9635",
@@ -667,10 +667,10 @@
     1460
    ],
    "jp": "おお　{hero}はん　よう来なさった{br}説明　聞きまっか?{br}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Hey, {hero}, glad you came! Wanna hear how it works?{br}{x:88}Yes{x:128}No{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEC3B",
@@ -700,10 +700,10 @@
     1463
    ],
    "jp": "おお　ストーンマスターの{hero}はん!{br}元気にしてまっか?{br}また何か集める時は　声かけますわ・・ほな!!{next}{end}",
-   "en": "",
+   "en": "Hey, {hero} the Stone Master! How ya doin'? Next time I'm collectin' somethin', I'll give ya a holler... See ya!!{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8250",
@@ -711,10 +711,10 @@
     1464
    ],
    "jp": "おお　お主は異世界から来た者じゃな{wait}{br}突然　お主が失神状態で{br}ここに現れたときにはびっくりしたぞ・・・{page}そうか　元気になったのか{br}よかった　よかった・・・{page}しかし残念じゃが{br}今　時空の状態が非常に不安定でな・・{wait}{br}お主を通すわけにはいかんのじゃ{next}{end}",
-   "en": "",
+   "en": "Ah, you're the one from the other world.{wait} I was startled when you suddenly appeared here out cold...{page}So you're well again. Good, good...{page}But I'm sorry to say the state of time and space is very unstable right now...{wait} I can't let you through.{next}{end}",
    "max": 165,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB02E",
@@ -722,10 +722,10 @@
     1465
    ],
    "jp": "堅く　閉ざされている・・・{next}{end}",
-   "en": "",
+   "en": "It's shut tight...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA4B8",

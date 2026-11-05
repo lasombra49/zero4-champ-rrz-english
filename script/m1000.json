@@ -85,10 +85,10 @@
     1007
    ],
    "jp": "はなしは　聞いただ{br}おとうとが　世話になっただな{br}オラからも　礼を言うだよ{page}ここから先の妖魔は　とても強いだ{br}気を付けて　行ってくれ{next}{end}",
-   "en": "",
+   "en": "I heard all about it. You done a lot for my little brother. Let me thank you, too.{page}The demons past here are mighty strong. Take care now.{next}{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7181",
@@ -305,10 +305,10 @@
     1028
    ],
    "jp": "オラのおとうとの妖魔は　町にばんの力持ちだ!!{br}だから大工仕事や作物運ぶのは　おとうとの仕事だ{page}オラの妖魔は　町いちばんの力持ちだ!!{br}だからこの橋の番は　オラの仕事だ{page}知らないやつを通すわけには　いかねえだ!!{next}{end}",
-   "en": "",
+   "en": "My little brother's demon is the second-strongest in town!! So carpentry and haulin' crops is his job.{page}My demon is the strongest in town!! So guardin' this bridge is my job.{page}I can't let no stranger through!!{next}{end}",
    "max": 139,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8FEC",

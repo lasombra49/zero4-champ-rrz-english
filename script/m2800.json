@@ -282,10 +282,10 @@
     2825
    ],
    "jp": "今は我ヵにとって大切な時期{br}あやしい者を通すわけには行かない{wait}{br}戻られよ{next}{end}",
-   "en": "",
+   "en": "This is a crucial time for us. I can't let anyone suspicious pass.{wait} Go back.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9787",
@@ -293,10 +293,10 @@
     2826
    ],
    "jp": "ブルボン僧正から聞いておる{br}お前は我ヵにとって重要な人物のようだ{wait}{br}通られよ{next}{end}",
-   "en": "",
+   "en": "Priest Bourbon told me about you. It seems you're important to us.{wait} You may pass.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8A7E",
@@ -304,10 +304,10 @@
     2828
    ],
    "jp": "かつて浮島での実験が　ひんぱんに行われていた頃は{br}巨大な僧院があって　僧侶も今の3倍はいたらしい{wait}{br}しかし今では　遺跡として残っているのみだ{page}そこにあるといわれる「秘伝の書」には{br}失われた「時空の術」の数ヵがのっているらしい{wait}{br}しかし遺跡には　多くの守護妖魔がいて危険なのだ{next}{end}",
-   "en": "",
+   "en": "Back when experiments on the floating island were common, there was a huge monastery,{p}with three times as many priests as now.{wait}{p}But now only the ruins remain.{page}They say the \"Secret Book\" there holds many of the lost \"time arts.\"{wait}{p}But the ruins are full of guardian demons, so it's dangerous.{next}{end}",
    "max": 183,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8B35",
@@ -315,10 +315,10 @@
     2829
    ],
    "jp": "ここだけの話だが{br}ブルボン僧正様は　妖術使いをやとって{br}「秘伝の書」を取りに行かせているらしい{page}それが　いいことなのか　悪いことなのか{br}私にはわからないが　とにかく僧正様を信じよう{next}{end}",
-   "en": "",
+   "en": "Just between us, I hear Priest Bourbon has hired a sorcerer to go get the \"Secret Book.\"{page}I can't tell whether that's good or bad, but I'll trust in the Priest.{next}{end}",
    "max": 116,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8BA9",
@@ -326,10 +326,10 @@
     2830
    ],
    "jp": "アンシアは　南にある森の中の町だ{br}あの辺りは　野生化した妖魔も{br}かなり手強いという話だ・・気を付けて行けよ{next}{end}",
-   "en": "",
+   "en": "Ancia is a town in the forest to the south. They say the wild demons around there are pretty tough... Be careful.{next}{end}",
    "max": 75,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEC23",
@@ -348,10 +348,10 @@
     2832
    ],
    "jp": "違う違う・・ライアンの考え方は全然違う!{br}大僧正様がいない今こそ　我ヵが・・・{br}まあいい　そのうちわかるときがくるだろう{next}{end}",
-   "en": "",
+   "en": "No, no... Ryan has it all wrong! Now, with the High Priest gone, is when we... Well, never mind.{p}The day will come when he understands.{next}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C82F5",
@@ -359,10 +359,10 @@
     2833
    ],
    "jp": "大僧正様は　どこの馬の骨ともわからん奴と{br}絶対者様を　説得に行ってしまった・・・{br}しかし我ヵには　他にやるべきことがあるのではないか?{next}{end}",
-   "en": "",
+   "en": "The High Priest has gone off with some nobody to talk the Absolute around...{p}But isn't there something else we ought to be doing?{next}{end}",
    "max": 89,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C839D",
@@ -370,10 +370,10 @@
     2834
    ],
    "jp": "大僧正様が長期不在することで{br}我ヵが　うろたえていては　一般の人ヵはどうする?{wait}{br}そんな思いから　つい気がはやってしまったようだ{page}迷惑をかけたな・・・{wait}{br}「秘伝の書」を手に入れて{br}人ヵをより良く導きたかったのだ{page}しかし「秘伝の書」はなかったのだろう?{br}一体　どこに・・・{wait}{br}ん?　その「古びた書物」は・・・?{page}まさにそれだ!!　それこそが「秘伝の書」!!{br}一体　それをどこで見つけた!?{page}なになに?{br}異世界でバクザーンと戦ったときに・・{wait}{br}バクザーンと戦ったのか!?{page}バクザーンといえば元ヵは絶対者様の・・{wait}{br}まあいいとしよう{page}とにかく「秘伝の書」があったことは{br}我ヵだけの秘密にしてくれ{page}ライアンの言う通り{br}その書物は諸刃の剣・・慎重に扱いたいのだ{page}「時空の扉」のことは　大僧正様に聞いて欲しい{wait}{br}大僧正様は　ランドルフという青年と{br}アンシアの大長老様のところへ向かったはずだ{page}・・ありがとう{br}本当に世話になったな{next}{end}",
-   "en": "",
+   "en": "With the High Priest away so long, if we lose our heads, what will the common folk do?{wait}{p}Thinking that, I let my zeal run away with me.{page}I've caused you trouble...{wait} I wanted the \"Secret Book\" so I could guide the people better.{page}But the \"Secret Book\" wasn't there, was it? Where on earth...{wait} Hm? That \"old book\"...?{page}That's it!! That's the very \"Secret Book\"!! Where did you find it?!{page}What's that? When you fought Bakuzan in the other world...{wait} You fought Bakuzan?!{page}Bakuzan was once the Absolute's...{wait} Well, never mind.{page}Anyway, please keep it a secret between us that the \"Secret Book\" was found.{page}As Ryan says, that book is a double-edged sword... I want to handle it with care.{page}As for the \"Gate of Time,\" ask the High Priest.{wait}{p}He should have gone with a young man named Randolph to see the Grand Elder of Ancia.{page}...Thank you. You've truly done a lot for us.{next}{end}",
    "max": 530,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C85AF",
@@ -381,10 +381,10 @@
     2835
    ],
    "jp": "大僧正様が長期不在することで{br}我ヵが　うろたえていては　一般の人ヵはどうする?{wait}{br}そんな思いから　つい気がはやってしまったようだ{page}迷惑をかけたな・・・{page}「時空の扉」のことは　大僧正様に聞いて欲しい{wait}{br}大僧正様は　ランドルフという青年と{br}アンシアの大長老様のところへ向かったはずだ{page}南へ行けるようにとりはからっておこう{next}{end}",
-   "en": "",
+   "en": "With the High Priest away so long, if we lose our heads, what will the common folk do?{wait}{p}Thinking that, I let my zeal run away with me.{page}I've caused you trouble...{page}As for the \"Gate of Time,\" ask the High Priest.{wait}{p}He should have gone with a young man named Randolph to see the Grand Elder of Ancia.{page}I'll arrange it so you can go south.{next}{end}",
    "max": 209,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8728",
@@ -392,10 +392,10 @@
     2836
    ],
    "jp": "「秘伝の書」は諸刃の剣{br}間違った使い方をすれば必ず災いをもたらします{page}大僧正様がいない今は決断のときではない{br}ブルボン僧正は　なにか良からぬことを{br}考えているんじゃあ・・・?{page}いや　そんなことはない{br}そんなことはない・・はず・・だが・・・{next}{end}",
-   "en": "",
+   "en": "The \"Secret Book\" is a double-edged sword. Used wrongly, it is sure to bring disaster.{page}With the High Priest gone, this is no time for decisions. Is Priest Bourbon plotting something bad...?{page}No, surely not. Surely not... I hope... but...{next}{end}",
    "max": 152,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8680",
@@ -403,10 +403,10 @@
     2837
    ],
    "jp": "大僧正様は{br}絶対者様に抗議するために町を空けています{page}確かに　最近の絶対者様のふるまいは{br}目に余るものがあります{page}あなた方も「時空の扉」を封印されてしまって{br}さぞかし　お困りでしょう{page}「秘伝の書」さえあれば{br}封印を解けるかもしれないのですが・・・{next}{end}",
-   "en": "",
+   "en": "The High Priest has left town to protest to the Absolute.{page}It's true the Absolute's behavior lately is too much to overlook.{page}And you must be in quite a fix with the \"Gate of Time\" sealed.{page}If only we had the \"Secret Book,\" we might be able to break the seal...{next}{end}",
    "max": 168,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C87C0",
@@ -414,10 +414,10 @@
     2838
    ],
    "jp": "人ヵのためには　何に文句を言うでなく{br}神に祈り　自分に出来ることからしていくべきでした{page}これからは　ブルボン僧正とうまくやっていきますよ{page}行動派のブルボン僧正と慎重派の私は{br}うまくバランスが取れれば{br}きっと　いいコンビになれるはずです{page}お互いに話し合って{br}大僧正様の留守を守ります{next}{end}",
-   "en": "",
+   "en": "For the people's sake, rather than complain, we should have prayed to God and started with what we could do.{page}From now on, I'll work well with Priest Bourbon.{page}Bourbon is a man of action and I'm a cautious one. If we strike a good balance, I'm sure we'll make a fine pair.{page}We'll talk things over and keep watch while the High Priest is away.{next}{end}",
    "max": 184,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8878",
@@ -425,10 +425,10 @@
     2839
    ],
    "jp": "レリジオンへようこそ　ここで神に祈りを捧げれば{br}必ず幸せになれる　と言われています・・・{br}あ　あなたは異世界のヒトですね?{page}絶対者様によって{br}「時空の扉」が封印されたそうです{br}なんでも　状態が不安定とかで・・・{next}{end}",
-   "en": "",
+   "en": "Welcome to Religion. They say that if you pray to God here, you're sure to find happiness...{p}Oh, you're from the other world, aren't you?{page}They say the Absolute has sealed the \"Gate of Time.\" Something about it being unstable...{next}{end}",
    "max": 137,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8901",
@@ -436,10 +436,10 @@
     2840
    ],
    "jp": "最近　妙な妖術師が　町に出入りするのですが{br}どう見ても神に祈りを捧げているとは思えません{br}一体　何をしに来ているのでしょうか・・・?{next}{end}",
-   "en": "",
+   "en": "Lately, a strange sorcerer comes in and out of town, but he doesn't look like he's praying to God at all.{p}What on earth is he here for...?{next}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C895B",
@@ -447,10 +447,10 @@
     2841
    ],
    "jp": "西の賢者様の話は　聞いたのですか?{br}まだならば　この近辺にいる間に{br}聞いておいた方が　いいですよ{next}{end}",
-   "en": "",
+   "en": "Have you heard what the West Sage has to say? If not, you'd better hear it while you're in the area.{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C899C",
@@ -458,10 +458,10 @@
     2842
    ],
    "jp": "レリジオンへようこそ　ここで神に祈りを捧げれば{br}必ず幸せになれる　と言われています{next}{end}",
-   "en": "",
+   "en": "Welcome to Religion. They say that if you pray to God here, you're sure to find happiness.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C89D0",
@@ -469,10 +469,10 @@
     2843
    ],
    "jp": "大僧正様の留守の間に{br}ブルボン僧正様とライアン僧正様の仲が{br}どんどん　険悪になっている気がする{page}西の賢者様は　この手の問題には{br}手を貸してくれない人だし・・困った困った{next}{end}",
-   "en": "",
+   "en": "With the High Priest away, it feels like Priest Bourbon and Priest Ryan get more and more at odds.{page}And the West Sage is the type who won't help with this sort of problem... What a mess.{next}{end}",
    "max": 121,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8A49",
@@ -480,10 +480,10 @@
     2844
    ],
    "jp": "ブルボン僧正様とライアン僧正様の仲が{br}うまくいっているようだ・・・よかったよかった{next}{end}",
-   "en": "",
+   "en": "Looks like Priest Bourbon and Priest Ryan are getting along now... What a relief.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8BF4",
@@ -491,10 +491,10 @@
     2845
    ],
    "jp": "わては　世界をまたにかける大貿易商ですねん{br}こう見えても　オヤジの代からゆずり受けた{br}運送型の妖魔を　5匹も使いこなしておるんやで{page}けどな　「秘伝の書」ちゅうヤツには{br}別世界に行く方法が　書いてあるちゅう話や{page}別世界なんかと貿易でけたら{br}そりゃもう　すばらしいやろなあ・・・{next}{end}",
-   "en": "",
+   "en": "Me, I'm a big-time trader, doin' business all over the world! Don't let the looks fool ya.{p}I run five haulin' demons I got from my old man!{page}But listen, they say this \"Secret Book\" thing tells how to go to other worlds.{page}If I could trade with other worlds, now wouldn't that be somethin'...{next}{end}",
    "max": 179,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8CA7",
@@ -502,10 +502,10 @@
     2846
    ],
    "jp": "最近　妙な妖術師が{br}この町に出入りしてるちゅう話やね{page}けど　わてが連れてきたわけでも{br}ましてやブルボン僧正に紹介したわけでもないで{page}偶然　手に入れた「僧院遺跡の鍵」のコピーを{br}渡したなんてことは　絶対にあらへん・・・{page}ホ　ホンマやで!!{next}{end}",
-   "en": "",
+   "en": "They say a strange sorcerer's been comin' and goin' in this town lately.{page}But I didn't bring him here, and I sure didn't introduce him to Priest Bourbon.{page}And I absolutely did NOT give him a copy of the \"Monastery Ruins Key\" I just happened to get my hands on...{page}H-honest!!{next}{end}",
    "max": 155,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8D42",
@@ -513,10 +513,10 @@
     2847
    ],
    "jp": "あの妖術師が{br}妖魔の化けたもんやったとはなあ・・・{page}あいつな{br}「秘伝の書」を手に入れたいなら手伝う・・{br}とか言うから　ついついブルボン僧正に紹介してしもた{page}そやけど　まあ大したことにならんで良かった{br}ホンマ　あんさんのおかげや{page}わても地道に努力して{br}ぎょうさん　ええ商品運んで{br}みんなに喜んでもらうわ{next}{end}",
-   "en": "",
+   "en": "Who'd have thought that sorcerer was a demon in disguise...{page}See, he said he'd help if anybody wanted the \"Secret Book\"... so I went and introduced him to Priest Bourbon.{page}Well, good thing it didn't turn into a big deal. I owe it all to you, pal!{page}Me, I'll keep pluggin' away, haulin' lots of good stuff, and makin' folks happy!{next}{end}",
    "max": 191,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8E01",
@@ -524,10 +524,10 @@
     2848
    ],
    "jp": "ここ数年の絶対者様の行いには{br}どうも納得がいかん{page}妙な妖魔を大量にばらまいてみたり{br}自分の姿の像を町中に置いてみたり・・{br}お前　そうは思わないか?{next}{end}",
-   "en": "",
+   "en": "I can't make sense of what the Absolute's been doing these past few years.{page}Scattering strange demons by the bucketful, putting statues of himself all over town... Don't you think so?{next}{end}",
    "max": 104,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8E69",
@@ -535,10 +535,10 @@
     2849
    ],
    "jp": "なんでも3年くらい前から{br}サックと呼ばれる謎の男がアンシアを中心に{br}動き回っているらしい・・・{page}一体　何者なんだろう?{br}やけに強いという　うわさだが・・・{next}{end}",
-   "en": "",
+   "en": "I hear that for the last three years or so, a mystery man called Sak has been on the move, mostly around Ancia...{page}Who on earth is he? Rumor has it he's awfully strong...{next}{end}",
    "max": 99,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8ECC",
@@ -546,10 +546,10 @@
     2850
    ],
    "jp": "みんな　なんで　くだらないことで怒るだ?{page}妖魔が多いのは困るだが{br}絶対者様の像がいっぱいあるのは{br}オラ　にぎやかでいいと思うだがな{page}ああ　早くケガを直して{br}のどかなファーミアに　帰りてえだよ・・・{next}{end}",
-   "en": "",
+   "en": "How come everybody gets mad over silly stuff?{page}All them demons is a problem, but I think havin' lots of the Absolute's statues around makes it lively.{page}Oh, I wanna heal up quick and go home to sleepy old Farmia...{next}{end}",
    "max": 121,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8F45",
@@ -557,10 +557,10 @@
     2851
    ],
    "jp": "もうすぐファーミアに帰れそうだ・・{br}でもレリジオンも慣れれば　なかなかいい町だな{br}神様に祈ってると心が落ち着くだよ{next}{end}",
-   "en": "",
+   "en": "Looks like I can go home to Farmia soon... But once you get used to it, Religion's a right nice town.{p}Prayin' to God settles the heart.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8FDA",
@@ -568,10 +568,10 @@
     2852
    ],
    "jp": "・・で　何について聞きたいのじゃ?{br}{br}　　宗教のこと　　妖魔のこと　　時空の扉のこと{end}",
-   "en": "",
+   "en": "...So, what would you like to know about?{br}{br}{x:16}Religion{x:80}Demons{x:144}The Gate{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1BAB",

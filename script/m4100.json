@@ -975,10 +975,10 @@
     4190
    ],
    "jp": "何?!　もうすでに会っていたか・・・{br}なんと!!!　ブリトラまで倒しなさったと・・・{br}噂以上の方だな{next}{end}",
-   "en": "",
+   "en": "What?! You've already met him... And what's this!!! You even beat Vritra... You're more than the rumors say.{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9BDF",
@@ -986,10 +986,10 @@
     4191
    ],
    "jp": "剣士ランドルフと大僧正様{br}そして　我らが最強の妖術師ブライアンが{br}全員　絶対者の塔に行っている{page}力を貸していただきたい　頼みます{next}{end}",
-   "en": "",
+   "en": "Randolph the swordsman, the High Priest, and Brian, our strongest sorcerer, have all gone to the Tower of the Absolute.{page}Please lend us your strength. I beg you.{next}{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9F95",
@@ -997,10 +997,10 @@
     4192
    ],
    "jp": "バクジーには会えましたか?{page}絶壁の洞窟は危険な場所です{br}気を付けてください{page}クリーク教授によろしく{next}{end}",
-   "en": "",
+   "en": "Did you meet Bakuji?{page}The Cliff Cave is a dangerous place. Please be careful.{page}Give my regards to Professor Creek.{next}{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9D48",
@@ -1008,10 +1008,10 @@
     4193
    ],
    "jp": "約100年前　3人の天才妖術師によって{br}妖術学校が作られたときは{br}大草原の中に　この校舎のみが建っていました{page}それが今では{br}世界最大の都市になりました{page}しかし十数年前{br}突然3人は　ほこらにこもってしまったのです{page}まあ　こちらから出向けば相談には乗ってくれますが{br}それでも妖術の進歩は10年は遅れています{page}今のところは　私　ライス教授と{br}絶壁の洞窟に行っているクリーク教授で{br}なんとかきりもりしてはいます{page}しかし早く彼らに帰ってきてもらいたいものです{next}{end}",
-   "en": "",
+   "en": "About 100 years ago, when three genius sorcerers founded the School of Sorcery,{p}this building stood alone in the middle of a great plain.{page}Now it's the biggest city in the world.{page}But a dozen-odd years ago, the three suddenly shut themselves away in shrines.{page}Well, if you go to them, they'll give advice, but sorcery has fallen at least 10 years behind.{page}For now, I, Professor Rice, and Professor Creek, who's gone to the Cliff Cave, are managing somehow.{page}But I do wish they'd come back soon.{next}{end}",
    "max": 300,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9E74",
@@ -1019,10 +1019,10 @@
     4194
    ],
    "jp": "なに?　「超破魔の爆薬」が欲しいですと?{br}それを作れる唯一の妖魔　バクジーは{br}今　クリーク教授と一緒に絶壁の洞窟にいるはず{page}ただ　あの洞窟に長くいると気が狂うということで{br}一般の人は　立入禁止なのですが・・・{page}とりあえず{br}クリーク教授と同じ「魔除け」を渡しましょう{br}たぶん大丈夫なはずです{page}しかし油断は禁物{br}なにしろ当時　最高傑作と言われていた妖魔{br}バクザーンが狂ってしまった洞窟なのですから・・・{page}「魔除け」を手に入れた!!{next}{end}",
-   "en": "",
+   "en": "What? You want \"super demon-busting powder\"?{p}The only demon that can make it, Bakuji, should be in the Cliff Cave with Professor Creek right now.{page}But they say staying long in that cave drives you mad, so it's off limits to the public...{page}For now, I'll give you the same \"amulet\" as Professor Creek's. You should be fine.{page}But don't let your guard down. That's the very cave where Bakuzan, called the greatest demon of its day, went mad...{page}You got the Amulet!!{next}{end}",
    "max": 289,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9FDA",
@@ -1030,10 +1030,10 @@
     4195
    ],
    "jp": "絶対者の塔は世界の中心　この町の北西です{page}しかし　まわりじゅうを険しい岩山に囲まれ{br}正門も　堅く閉ざされているという話です{page}一体　どうやって中に入るのでしょう?{br}え?　「超爆弾」を使う?{br}あれは魔法の壁を壊すための・・・{page}!!{br}まさか　魔法の壁でできた岩山があるのか・・?{next}{end}",
-   "en": "",
+   "en": "The Tower of the Absolute is at the center of the world, northwest of this town.{page}But they say it's ringed by steep crags, and its main gate is shut tight.{page}How on earth would you get in? What? Use the \"Super Bomb\"? That's for breaking magic walls...{page}!! Don't tell me there's a crag made of magic wall...?{next}{end}",
    "max": 184,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA092",
@@ -1041,10 +1041,10 @@
     4196
    ],
    "jp": "私は妖魔を創り出すための妖術を研究しています{page}今は絶対者のみが妖魔を創り出していますが{br}いつか　我ヵも創り出せるようになるはずです{page}事実　有名なバクザーンやバクジーを創るときには{br}三賢者が　大きく関わっていたという話です{next}{end}",
-   "en": "",
+   "en": "I study the sorcery used to create demons.{page}Right now only the Absolute creates demons, but someday we should be able to as well.{page}In fact, they say the Three Sages had a big hand in creating the famous Bakuzan and Bakuji.{next}{end}",
    "max": 149,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA127",
@@ -1052,10 +1052,10 @@
     4197
    ],
    "jp": "絶壁の洞窟の発見と調査には{br}「破魔の爆薬」の力が必要不可欠でした{br}そこで絶対者は　妖魔バクザーンを創った{page}しかし洞窟で　なにかが起こり{br}バクザーンは　突発的に悪しき妖魔に{br}変化してしまうようになった{page}絶対者もしばらくの間{br}塔にこもりっぱなしになった{page}それ以来{br}一般人はあの洞窟に立入禁止なのです{page}ただ当時　下っ端として{br}洞窟調査に参加していたクリーク教授のみが{br}今でも調査を続けています{next}{end}",
-   "en": "",
+   "en": "Finding and exploring the Cliff Cave required the power of \"demon-busting powder.\" So the Absolute created the demon Bakuzan.{page}But something happened in the cave, and Bakuzan began to turn into an evil demon without warning.{page}The Absolute, too, shut himself up in his tower for a while.{page}Ever since, that cave has been off limits to the public.{page}Only Professor Creek, who took part in the cave survey back then as an underling, still keeps up the research.{next}{end}",
    "max": 276,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA23B",
@@ -1063,10 +1063,10 @@
     4198
    ],
    "jp": "基本的に妖魔というのは{br}力があるかわりに　あまり頭が良くありません{page}頭が良くて　力もあれば{br}必ず悪しきことを考えるからです{page}だから頭のいい妖魔を創るには{br}細心の注意が必要なのです{page}今までの成功例は　たった2つしかありません{br}バクザーンとバクジー{br}この2体は　すばらしい妖魔です{page}ただし　あのような妖魔が大量に創られ{br}世にあふれたら　今度は我ヵが　なんのために{br}存在するかが　わからなくなってしまうでしょう{next}{end}",
-   "en": "",
+   "en": "As a rule, demons have strength but not much in the way of brains.{page}Because anything with both brains and strength is sure to think evil thoughts.{page}So making a smart demon takes the utmost care.{page}There have been only two successes so far. Bakuzan and Bakuji. Those two are wonderful demons.{page}But if demons like that were made in great numbers and filled the world, we would no longer know what we ourselves exist for.{next}{end}",
    "max": 259,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA33E",
@@ -1074,10 +1074,10 @@
     4199
    ],
    "jp": "オラは　ファーミアで食べ物の管理をしてただが{br}氷の術があれば　食べ物がくさらないらしいだよ{page}けど　まだまだマスターできそうもねえ・・{wait}{br}がんばるべ!!{next}{end}",
-   "en": "",
+   "en": "I used to look after the food in Farmia, and they say with the ice art, food don't go bad.{page}But I ain't nowhere near masterin' it...{wait} Gotta keep at it!!{next}{end}",
    "max": 91,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

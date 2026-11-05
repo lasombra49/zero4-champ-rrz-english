@@ -7,10 +7,10 @@
     4200
    ],
    "jp": "オラは　ファーミアで食べ物の管理をしてただが{br}氷の術があれば　食べ物がくさらないらしいだよ{page}もうすぐマスターできそうだ・・{wait}{br}がんばるべ!!{next}{end}",
-   "en": "",
+   "en": "I used to look after the food in Farmia, and they say with the ice art, food don't go bad.{page}I'm just about to master it...{wait} Gotta keep at it!!{next}{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA3EF",
@@ -18,10 +18,10 @@
     4201
    ],
    "jp": "ついに　氷の術をマスターしただよ!!{wait}{br}しただが　この程度の氷の術じゃあ{br}全然　役に立たねえだよ・・がんばるべ!!{next}{end}",
-   "en": "",
+   "en": "I finally mastered the ice art!!{wait} But an ice art this puny ain't no use at all... Gotta keep at it!!{next}{end}",
    "max": 74,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA439",
@@ -29,10 +29,10 @@
     4202
    ],
    "jp": "町中にある絶対者の像{br}あれってただの像じゃないみたいなんですよ{br}なにか「気」のようなものを発しているようなんです{next}{end}",
-   "en": "",
+   "en": "Those statues of the Absolute all over town... they don't seem like just statues. They seem to give off some kind of \"aura.\"{next}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA480",
@@ -40,10 +40,10 @@
     4203
    ],
    "jp": "人間に害を及ぼす妖魔というのは昔からいたんです{br}しかし　それは人間が放置したがために野生化した{br}いわば人間のせいで　そうなってしまった妖魔でした{page}でも今の妖魔たちは　明らかに違う・・{br}むしろ戦わなければ　まったく害はないのですが{br}いつか必ず害をなしそうな「気」を持っているのです{next}{end}",
-   "en": "",
+   "en": "There have always been demons that harm people. But those went wild because people abandoned them.{p}Demons that ended up that way through our own fault.{page}But today's demons are clearly different...{p}If you don't fight them, they do no harm at all, yet they carry an \"aura\" that's sure to cause harm someday.{next}{end}",
    "max": 177,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA531",
@@ -51,10 +51,10 @@
     4204
    ],
    "jp": "ライス教授もクリーク教授も　ただのおっさんにしか{br}見えないかもしれませんが　いちおう妖術の教授ですから{br}本当は　それなりにすごい人らしいんですよ{page}でも　やっぱり　ただのおっさんに見えますよね{next}{end}",
-   "en": "",
+   "en": "Professor Rice and Professor Creek may look like ordinary middle-aged guys, but they ARE professors of sorcery,{p}so I hear they're actually pretty amazing.{page}But they still look like ordinary middle-aged guys, don't they?{next}{end}",
    "max": 115,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA5A4",
@@ -62,10 +62,10 @@
     4205
    ],
    "jp": "私はレジスタンスのリーダー　ローマンだ{br}本来は剣士だが　妖術も少ヵたしなんでいる{br}君の噂も聞いているよ　かなりやるらしいな{page}目下　最強の敵{br}妖魔ブリトラが　イーストウッドの洞窟にいる{page}しかし　妖術師ブライアンを欠く我ヵでは{br}奴を倒すには　いたらないのだ{page}頼む!　君の力で奴を倒してくれ!!{next}{end}",
-   "en": "",
+   "en": "I am Roman, leader of the resistance. I'm a swordsman by trade, but I dabble a little in sorcery too. I've heard about you.{p}Quite good, they say.{page}Our strongest foe right now, the demon Vritra, is in the Eastwood Cave.{page}But without Brian the sorcerer, we can't beat him.{page}Please! Use your strength to beat him!!{next}{end}",
    "max": 187,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA65F",
@@ -73,10 +73,10 @@
     4206
    ],
    "jp": "おお　ブリトラを倒してくれたのか!!{br}心から　お礼を言うよ　ありがとう・・・{page}絶対者の塔に向かった3人が{br}誰も帰ってこない今　君の力はとても重要だ{page}いやなら断ってくれてもかまわないが{br}現状を打破するために{br}できれば絶対者の塔に向かって欲しい{page}どうだ?　引き受けてくれるか?{br}{br}　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Oh, you beat Vritra for us!! You have my heartfelt thanks...{page}With none of the three who went to the Tower of the Absolute coming back, your strength is very important now.{page}You may refuse if you like, but to break this deadlock, I'd like you to head to the Tower of the Absolute.{page}Well? Will you take it on?{br}{br}{x:80}Yes{x:120}No{end}",
    "max": 197,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA7CF",
@@ -84,10 +84,10 @@
     4207
    ],
    "jp": "闇の五将の噂は　聞いているか?{br}{br}　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Have you heard the rumors about the Five Dark Generals?{br}{br}{x:80}Yes{x:120}No{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA8D4",
@@ -95,10 +95,10 @@
     4208
    ],
    "jp": "ブリトラ!!　奴は倒さねば{br}必ずこの世界に災いをもたらす妖魔だ{br}オレがこの手で倒してみせるぞっ!!{page}なーんて　ボクが倒せるような相手だったら{br}ローマンさんだって苦労してないですよね{page}まあ　アンシアの民の恥には{br}ならないよう　がんばりますよ{next}{end}",
-   "en": "",
+   "en": "Vritra!! If we don't slay him, that demon is sure to bring disaster on this world. I'll beat him with my own hands!!{page}...Yeah, right. If I could beat him, Roman wouldn't be having such a hard time.{page}Well, I'll do my best not to shame the people of Ancia.{next}{end}",
    "max": 146,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA966",
@@ -106,10 +106,10 @@
     4209
    ],
    "jp": "あのブリトラをあっさり倒したとか{br}いやー　さすがですねー　強いですねー・・・{page}これからは{hero}さんと呼ばせていただきます!{page}で　早速ですが　{hero}さん!!{br}「闇の五将」に対抗して何かチーム組みましょうよ{br}「光の二将」なんて・・え?　ダメ?{next}{end}",
-   "en": "",
+   "en": "I hear you beat that Vritra just like that. Wow, you're really something, so strong...{page}From now on, I'll call you Sir {hero}!{page}And right off the bat, Sir {hero}!! Let's form a team to take on the \"Five Dark Generals\"! Like \"the Two Light Generals\"...{p}Huh? No?{next}{end}",
    "max": 141,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA9F3",
@@ -117,10 +117,10 @@
     4210
    ],
    "jp": "どうせ　この男は大したことを話さないだろう{wait}{br}・・とか　思ってるかもしれませんが　まあ聞いてください{page}絶対者の塔の地下には昔　町があったらしいんです{wait}{br}理想郷を創る目的で建立され{br}まあ　今では放棄されているらしいんですが・・・{page}で　その地下の町には{br}秘密の抜け道みたいなものがあったらしいのです{page}どうです　ちょっとした情報でしょ?{next}{end}",
-   "en": "",
+   "en": "You're probably thinking this guy won't have anything important to say anyway.{wait} But hear me out.{page}They say there used to be a town under the Tower of the Absolute.{wait}{p}It was built to make a utopia, but it's abandoned now, they say...{page}And that underground town seems to have had a kind of secret passage.{page}How about that? Not bad info, huh?{next}{end}",
    "max": 211,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA724",
@@ -128,10 +128,10 @@
     4211
    ],
    "jp": "何!?　よく聞こえんな・・・{br}{br}　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "What!? I couldn't quite hear you...{br}{br}{x:80}Yes{x:120}No{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA74C",
@@ -139,10 +139,10 @@
     4212
    ],
    "jp": "そうか　向かってくれるか!!{br}そう言ってくれると思っていたよ{br}しかし　まずは塔の周りの岩山をなんとかせねばな{page}もし　その方法を知らないのであれば{br}南の賢者様に　会うといい{br}たぶんいい方法を　教えてくれるはずだ{next}{end}",
-   "en": "",
+   "en": "So you'll go!! I knew you'd say that. But first we must do something about the crags around the tower.{page}If you don't know how, go see the South Sage. He should be able to tell you a good way.{next}{end}",
    "max": 131,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA7FB",
@@ -150,10 +150,10 @@
     4213
    ],
    "jp": "絶対者の塔には　闇の五将というのがいるらしい{page}塔に向かった者たちが{br}誰も帰ってこないところをみると{br}かなり手強いんだろうなあ{page}私も一度　手合わせしてみたいものだが{br}私がこの町を離れるわけには　いかないからな・・・{next}{end}",
-   "en": "",
+   "en": "They say there are Five Dark Generals in the Tower of the Absolute.{page}Seeing that no one who went to the tower has come back, they must be pretty tough.{page}I'd like to cross swords with them myself, but I can't leave this town...{next}{end}",
    "max": 137,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CA884",
@@ -161,10 +161,10 @@
     4214
    ],
    "jp": "そうか　彼らは強烈に手強いらしいからな{page}特に　剣と魔法を両方使う{br}私と同じタイプのヤツが最強らしい{page}気をつけろよ{next}{end}",
-   "en": "",
+   "en": "I see. They're supposed to be fearsomely tough.{page}Especially the one who uses both sword and magic, my type. They say he's the strongest.{page}Be careful.{next}{end}",
    "max": 80,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE870",

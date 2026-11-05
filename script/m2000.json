@@ -865,10 +865,10 @@
     2078
    ],
    "jp": "北と西の賢者から　話は聞いておる{br}ワシが三賢者の最後の1人・・南の賢者じゃ{wait}{br}長らく留守にしていて　すまんかったの{page}さて・・ブリトラを倒したそうじゃな{br}大したもんじゃ・・・{page}この世界には伝説があっての{br}「世界に邪気が満ちるとき　勇者現る」{page}勇者というのは　金や名誉のためでなく{br}ただ世界のためだけに巨大な敵と戦わねばならん{page}もしも　お主に　それができるというなら{br}絶対者に　会いに行くことじゃ{page}ランドルフやブライアン　そして大僧正も{br}そうして絶対者に会いに行ったのじゃ{page}・・・では良く聞きなさい{page}絶対者の塔は岩山に囲まれておる{wait}{br}しかし1カ所だけ「超破魔の火薬」で{br}壊せる岩山があるのじゃ・・・{page}なぜなら　そこだけは妖術で創られた岩山だからじゃ{page}「超破魔の火薬」は　バクジーだけが持っておる{wait}{br}その件に関して　詳しいことは{br}ユニバスにいるライス教授に聞け{next}{end}",
-   "en": "",
+   "en": "I've heard about you from the North and West Sages. I'm the last of the Three Sages... the South Sage.{wait}{p}Sorry I was away so long.{page}Now... I hear you beat Vritra. Quite a feat...{page}This world has a legend. \"When miasma fills the world, a hero shall appear.\"{page}A hero must fight a mighty foe not for money or glory, but only for the world's sake.{page}If you can do that, go and meet the Absolute.{page}Randolph, Brian, and the High Priest all went to meet the Absolute that way.{page}...Now listen well.{page}The Tower of the Absolute is ringed by crags.{wait}{p}But in one spot, there's a crag you can break with \"super demon-busting powder\"...{page}Because that one crag alone was made by sorcery.{page}Only Bakuji has \"super demon-busting powder.\"{wait} For the details, ask Professor Rice in Unibus.{next}{end}",
    "max": 496,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CACB6",
@@ -876,10 +876,10 @@
     2079
    ],
    "jp": "もうここに用はないはず・・・{br}急げ!!　急ぐのじゃ!!{next}{end}",
-   "en": "",
+   "en": "You should have no more business here... Hurry!! Hurry now!!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CACD9",
@@ -887,10 +887,10 @@
     2080
    ],
    "jp": "この洞窟には　絶対になにか秘密がある{page}絶対者様は　調査を打ち切ったが{br}「魔除け」をする条件で　私のみ調査を続けている{page}しかし絶対者様が取り付けた{br}その扉の奥だけは　私さえも立入禁止なのだ{page}まさかとは思うが　絶対者様は{br}なにか良からぬことを考えてるのではないか・・・{next}{end}",
-   "en": "",
+   "en": "There's definitely some secret to this cave.{page}The Absolute called off the research, but on condition that I carry an \"amulet,\" I alone keep at it.{page}But beyond that door the Absolute put in, even I am forbidden to go.{page}I hate to think it, but could the Absolute be plotting something bad...?{next}{end}",
    "max": 184,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CAD91",
@@ -898,10 +898,10 @@
     2081
    ],
    "jp": "私の名はバクジー　絶対者様と共に{br}この洞窟を発見した　バクザーンの弟分です{page}え?　兄を・・兄を知っているのですか!?{br}兄は　いちばん最初に洞窟に入ったため{br}すべての邪気を一身に受けて　狂ってしまったはず・・{page}・・・・・・・・・・・・・・・・・・・・・・・・・・・・{page}そうですか　そんなことが・・・{page}きっと兄は　死に場所を探していたんでしょう{br}そしてこの世界には　自分の死に場所がないことも{br}わかっていたんだと思います{page}兄の最後をみとってくれてありがとう{br}兄が狂ったまま死んだのではないというのが{br}最高の救いです・・・{page}で「超破魔の火薬」で作った{br}「超爆弾」が欲しいんでしたね　それはいいのですが{br}「超爆弾」は本当に本当に本っ当ーに危険です{page}だから1つだけ渡します{br}万が一　新たなものが必要になったときは{br}また　来てください{page}「超爆弾」を手に入れた!!{next}{end}",
-   "en": "",
+   "en": "My name is Bakuji. I'm the younger brother of Bakuzan, who found this cave with the Absolute.{page}What? You... you know my brother?!{p}My brother went into the cave first, so he took in all the miasma and must have gone mad...{page}............................{page}I see. So that's what happened...{page}My brother must have been looking for a place to die. And I think he knew there was no place for him to die in this world.{page}Thank you for being with my brother at the end. Knowing he didn't die still mad is the greatest comfort...{page}Now, you wanted a \"Super Bomb\" made with \"super demon-busting powder.\"{p}That's fine, but a \"Super Bomb\" is really, truly, REALLY dangerous.{page}So I'll give you just one. If by any chance you need another, come back.{page}You got the Super Bomb!!{next}{end}",
    "max": 481,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CAFBA",
@@ -909,10 +909,10 @@
     2082
    ],
    "jp": "「超爆弾」をあげるのはいいですが{br}これは　本当に本当に　危険です{br}本当に本当に　注意して使ってください{page}「超爆弾」を手に入れた!!{next}{end}",
-   "en": "",
+   "en": "I can give you a \"Super Bomb,\" but it's really, truly dangerous. Please, really, truly, use it with care.{page}You got the Super Bomb!!{next}{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CAF72",
@@ -920,10 +920,10 @@
     2083
    ],
    "jp": "「超爆弾」を2つ持つのは{br}本当に本当に本っ当{dashL}{dashM}{dashR}に　危険です{br}だから　それを使ったら　また来てください{next}{end}",
-   "en": "",
+   "en": "Carrying two \"Super Bombs\" is really, truly, REEEALLY dangerous. So come back after you've used it.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB017",
@@ -931,10 +931,10 @@
     2084
    ],
    "jp": "厳重に閉ざされているようだ・・・{next}{end}",
-   "en": "",
+   "en": "It seems to be sealed up tight...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF425",

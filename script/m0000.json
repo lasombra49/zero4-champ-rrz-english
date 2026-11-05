@@ -7,10 +7,10 @@
     0
    ],
    "jp": "剣士ランドルフと大僧正様{br}そして　我らが最強の妖術師ブライアンが{br}全員　絶対者の塔に行ってしまっている{page}今のユニバスは　完全に戦力不足なのだ{page}本当は彼らが　戦わずに{br}絶対者を説得できれば　それがいちばんなのだが{br}そう　うまくも行かないだろう{page}よろしく頼む{br}ユニバスは　この町のほぼ真東だ{next}{end}",
-   "en": "",
+   "en": "Randolph the swordsman, the High Priest, and Brian, our strongest sorcerer,{p}have all gone off to the Tower of the Absolute.{page}Unibus is badly short of fighters right now.{page}Ideally they could talk the Absolute around without a fight,{p}but it probably won't go that smoothly.{page}Please, we're counting on you. Unibus is almost due east of this town.{next}{end}",
    "max": 195,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9CFF",
@@ -18,10 +18,10 @@
     1
    ],
    "jp": "この先は{br}一般人　立入禁止だ{next}{end}",
-   "en": "",
+   "en": "No civilians beyond this point.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9B7C",
@@ -29,10 +29,10 @@
     2
    ],
    "jp": "何?!　もうすでに会っていたか・・・{br}噂どうりの方だな{next}{end}",
-   "en": "",
+   "en": "What?! You've already met him... You're just as the rumors say.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9D1A",
@@ -40,10 +40,10 @@
     3
    ],
    "jp": "「魔除け」を持っているからといって{br}油断は禁物　気をつけて行けよ{next}{end}",
-   "en": "",
+   "en": "Just because you have an \"amulet\" doesn't mean you can relax. Be careful.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9808",
@@ -51,10 +51,10 @@
     4
    ],
    "jp": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": ".............................{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC044",
@@ -73,10 +73,10 @@
     6
    ],
    "jp": "絶対者の周りには「闇の五将」という{br}とてつもない達人衆が　いるらしい・・・{page}しかし　我ヵにも　強力な助っ人がいる{wait}{br}謎の男サック　彼は本当に強いぞ!!{br}ただ　正体がわからないのが　少ヵ不安だがな{page}今は　砂漠の洞窟に行って特訓をしているはずだ{br}あの洞窟には　いにしえの妖魔が{br}大量に封印されていて　特訓にはもってこいだ{page}しかし　とにかくムチャに強い妖魔が多いから{br}死にたくなかったら近づかないことだな{next}{end}",
-   "en": "",
+   "en": "They say the Absolute has a band of fearsome masters around him, the \"Five Dark Generals\"...{page}But we've got a strong ally, too.{wait} The mystery man Sak. He's really strong!!{p}Only, not knowing who he is makes me a little uneasy.{page}He should be training in the Desert Cave now. Lots of ancient demons are sealed in that cave, so it's perfect for training.{page}But there are tons of crazy-strong demons there, so stay away if you don't want to die.{next}{end}",
    "max": 263,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9930",
@@ -84,10 +84,10 @@
     7
    ],
    "jp": "大長老様は　ずっとめい想に入られたままだ{page}ユニバスの妖術師と　レジスタンスを結成するにあたり{br}ぜひとも参加していただきたかったのだが・・・{page}しかし　かつての大戦で　悪しき絶対者を倒した{br}修行者の子孫たる我らと　ユニバスの妖術師が{br}手を組んだのだ・・絶対者なぞ恐るるに足りん!!{next}{end}",
-   "en": "",
+   "en": "The Grand Elder has been in meditation all this time.{page}We so wanted him to join when we formed the resistance with the sorcerers of Unibus...{page}But we, descendants of the trainees who beat the evil Absolute in the great war,{p}have joined hands with the sorcerers of Unibus...{p}The Absolute is nothing to fear!!{next}{end}",
    "max": 183,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C99E7",
@@ -95,10 +95,10 @@
     8
    ],
    "jp": "これ以上　絶対者の独裁を許すわけにはいかん!!{br}我ヵ　アンシアの民は　立ち上がったのだ!!{page}レジスタンス万歳!!　我らに勝利を!!{wait}{br}そして　すべての人ヵに平和と幸福を!!!!{next}{end}",
-   "en": "",
+   "en": "We can't let the Absolute's tyranny go on any longer!! We people of Ancia have risen up!!{page}Long live the resistance!! Victory to us!!{wait} And peace and happiness to all people!!!!{next}{end}",
    "max": 118,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9A5D",
@@ -106,10 +106,10 @@
     9
    ],
    "jp": "ここアンシアの町は　1000年近い昔に{br}絶対者になるための修行者たちが作った町だ{page}そして　かつての大戦では{br}レジスタンスの本拠地だったという・・・{page}しかし　悪人が絶対者になったこと{br}その絶対者が自分たちに敗れ去ったことで{br}修行では絶対者になれないことがわかった{page}そして町は　すたれていった・・・ということだ{next}{end}",
-   "en": "",
+   "en": "This town of Ancia was built nearly 1000 years ago by trainees seeking to become the Absolute.{page}And in the great war, they say it was the resistance's base...{page}But when a wicked man became the Absolute, and that Absolute was beaten by them,{p}they learned training can't make you the Absolute.{page}And the town fell into decline... so the story goes.{next}{end}",
    "max": 199,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9B24",
@@ -117,10 +117,10 @@
     10
    ],
    "jp": "君の活躍の噂は{br}私の故郷　ユニバスにも届いているよ{page}そこで頼みがある{wait}{br}ユニバスに行ってレジスタンスのリーダー{br}ローマンに会って欲しい{next}{end}",
-   "en": "",
+   "en": "Word of your deeds has reached even my hometown, Unibus.{page}So I have a favor to ask.{wait} Go to Unibus and meet Roman, leader of the resistance.{next}{end}",
    "max": 88,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEC09",
