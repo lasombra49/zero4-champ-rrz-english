@@ -44,6 +44,10 @@ Read before translating any batch. Binding spellings are in `glossary.md`; this 
   tuner (Mayumi) → the real Champ returns. Missing the title in time gives the bad ending: Akazawa becomes a
   mechanic (整備士), which the script sets up early (014675 ff.).
 - RR-Z: see the RR-Z section below and `docs/synopsis.md` (plot, reveals, RPG, mini stories).
+- **Gan-san** (ガンさん) of Nerima Auto is not in RR but comes from the PC Engine games, where he tuned the Champ's
+  car (atwiki story summary; not checked against the PCE games). RR-Z adds: he taught the Champ to tune, tuned the
+  champion before him, and his own son was Champ for nearly ten years. Players of the PCE games know him; the hero
+  doesn't, which is the joke of Makoto's "everybody knows that".
 
 ## Setting (Yokohama, as the script names it)
 - The city is Yokohama in all but name. Real places keep their real names: Motomachi (元町), Chinatown (中華街),
@@ -82,8 +86,7 @@ Read before translating any batch. Binding spellings are in `glossary.md`; this 
 - Period English moves to 1995, still pre-internet: cell phones (携帯電話), pagers-era answering machines (留守電),
   "Hello Dial" (NTT's directory service: "information" / "directory assistance"), CCD camera, bug. "My bad" is
   still out (terms.json).
-- Pop-culture jokes to keep as jokes (name the real thing in English where a 1995 reader would know it, otherwise
-  swap for an equivalent and note it): Street Fighter II "Shoryuken!", Lupin III "Fu-u-ujiko-cha-a-an!",
+- Pop-culture jokes keep their real references (D25), in the best-known 1990s English form where one exists: Street Fighter II "Shoryuken!", Lupin III "Fu-u-ujiko-cha-a-an!",
   Sailor Moon "In the name of the Moon, I'll punish you!", ドッキリカメラ (a hidden-camera prank show: "Candid
   Camera"), トイレの花子さん (Hanako of the toilet, a school ghost; used as a distraction at the gate and in a
   mini-story title), 浦島太郎 (Urashima Taro / "Rip Van Winkle"), ギルガメ (Gilgamesh Night, a late-night
@@ -114,11 +117,11 @@ Read before translating any batch. Binding spellings are in `glossary.md`; this 
 | Tomie (barber, RR) | named only | |
 | Zero-Yon office / race staff | polite service Japanese | polite clerk ("Zero-Yon office", as RR) |
 | Sayuri (RPG, Mudo's master) | old woman: ワシ, ～じゃ, ふぉっふぉっ, 阿弥陀様の御加護 | sharp, teasing old granny; tender in the letter; flustered about Sasuke |
-| Sasuke / Sack (RPG ninja) | 拙者, ござる, 御免, 助太刀いたす | old-fashioned ninja, archaic-lite like Mudo's row; no "thee/thou" |
+| Sasuke / Sak (RPG ninja) | 拙者, ござる, 御免, 助太刀いたす | old-fashioned ninja, archaic-lite like Mudo's row; no "thee/thou" |
 | Mudo (RPG) | as RR: samurai/monk (ワシ, ～のだ, お師匠様) | as RR, stiff; deferential to Sayuri |
-| Silver Ball Pops | RR-Z: Kansai (でんな, もうかりまっか, ワイ, ～したってや) | sad-sack pachinko dad with a broad "fast-talking hustler" accent; same English device as other Kansai speakers |
+| Silver Ball Pops | RR-Z: Kansai (でんな, もうかりまっか, ワイ, ～したってや) | sad-sack pachinko dad in fast-talking salesman patter ("How's business? Raking it in?"), D26; same device as the other friendly Kansai speakers |
 | Farmia folk (RPG) | rural だ/だべ/オラ | country folk ("ain't", "reckon"), light; not Southern caricature |
-| Merchant, gem dealer (RPG) | Kansai merchant (～でんな, わて, まいどおおきに, ホンマ) | the Kansai device; salesman patter |
+| Merchant, gem dealer (RPG) | Kansai merchant (～でんな, わて, まいどおおきに, ホンマ) | fast-talking salesman patter (D26), not a US regional accent |
 | Absolute, sages, Roman, priests | noble / sage speech | plain fantasy-RPG English of the period |
 | Bakuzan / Ahriman (katakana broken speech) | カタカナ with ・ between syllables | broken capitals with dots/pauses ("YOU... ARE... IN... THE WAY") |
 | Tomo-chan (mini story) | baby talk, third person (トモちゃん), ～なの, プンプン | ditzy, refers to herself as "Tomo-chan" |

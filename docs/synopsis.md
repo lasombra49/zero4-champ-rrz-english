@@ -101,27 +101,27 @@ the sources; where they disagree it is noted. Ids are segment ids (`script/*.jso
 ## The RPG under Daisanji (大惨寺, Mudo's temple)
 - Entry: Silver Ball Pops (now Kansai-speaking: でんな, もうかりまっか, ワイ) at the pachinko parlor says Mudo is
   looking for him (0ED599). At Daisanji, Mudo's master is the old woman **Sayuri** (さゆり, "Granny"), who keeps a
-  barrier over a pit spewing **yoma** (妖魔). A ninja, **Sasuke**, saves the hero, who learns ordinary attacks
-  can't hurt yoma: Sayuri opens his **Eye of the Yoma** (妖魔の眼), resetting him to Lv 1. Yoma drop **gil**,
+  barrier over a pit spewing **demons** (妖魔, D22). A ninja, **Sasuke**, saves the hero, who learns ordinary
+  attacks can't hurt demons: Sayuri opens his **Demon Eye** (妖魔の眼), resetting him to Lv 1. Demons drop **gil**,
   bought at 1 gil = 1 yen; the jar is the **Gilgame** ("not the naughty TV show": Gilgamesh Night, 1991-98).
   Fourth-wall line: "Demons? This is a racing game, right?" (0C0B00). Party of 3 with created characters; jobs
   Warrior, Martial Artist, Priest, Sorcerer, later Samurai and Ninja (Sasuke's 免許皆伝の書).
-- Dungeon story: the creature at the pit's bottom is a gentle intelligent yoma who loses control; Sasuke uses his
+- Dungeon story: the creature at the pit's bottom is a gentle intelligent demon who loses control; Sasuke uses his
   forbidden "Setsuna" art and vanishes, presumed dead; the creature begs to be killed (choice). Sayuri, 2 years
   older than Sasuke (she likes older men; he proposed when she was 20 and he 18), grieves and goes to B16.
-- **Other world** (B17 → the Gate of Time-Space): towns **Farmia** (farming; dialect だ/だべ), **Religion**
+- **Other world** (B17 → the Gate of Time): towns **Farmia** (farming; dialect だ/だべ), **Religion**
   (レリジオン, priests), **Ancia** (ancient, the resistance), **Unibus** (sorcery city, school of sorcery); the
   **Tower of the Absolute** (絶対者の塔) at the centre; the **Three Sages** (north, west, south). A merchant and
   the gem dealer (秘石商, 64 gems → "Stone Master") speak Kansai. Currency gil only. Time runs faster there
   (3 years below = 1 month above: the Urashima Taro joke).
 - Plot: the **Absolute** (第21代絶対者 ライデン・リーダー) seems to have turned evil: statues everywhere, strong
-  yoma released. The resistance (leader **Roman**) sends the hero to the Tower. The **Five Dark Generals** (闇の五将)
+  demons released. The resistance (leader **Roman**) sends the hero to the Tower. The **Five Dark Generals** (闇の五将)
   turn out to be the heroes who went to persuade him: Randolph the samurai, Brian the sorcerer, the High Priest
   (Hai Seiko), a gimmick run by Ancia's Grand Elder, and Roman himself ("Oguri Roman"). Running gag: only three of
   the "five" ever show up ("Are there really five?" "That's... a secret!"). The Absolute is playing villain on
-  purpose: the statues seal the miasma of **Ahriman, God of Destruction**, sealed in the **Rift of Time-Space**
-  (時空の狭間), whose miasma drove the yoma **Bakuzan** mad (the creature the hero killed). Bakuzan's brother
-  **Bakuji** sacrifices himself to break Ahriman's barrier. After Ahriman: the mysterious **Sack** (サック) of
+  purpose: the statues seal the miasma of **Ahriman, God of Destruction**, sealed in the **Rift in Time**
+  (時空の狭間), whose miasma drove the demon **Bakuzan** mad (the creature the hero killed). Bakuzan's brother
+  **Bakuji** sacrifices himself to break Ahriman's barrier. After Ahriman: the mysterious **Sak** (サック) of
   Ancia is Sasuke, alive and three years older; back home Sasuke is now older than Sayuri ("Woo-hoo, hot stuff,
   you two!").
 - **The cast are Japanese racehorses** (the dev team's joke; keep them recognisable): Randolph ← Symboli Rudolf,

@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1 (recon) done. Story research done (2026-11-05). Next: the user's answers to the open questions
-  below, then phase 2 (debug tool).
+- **Phase:** 1 (recon) done. Story research done and its questions ruled (D21-D26, 2026-11-05). Next: phase 2
+  (debug tool).
 - **Done:**
   - Repo seeded from the RR translation (commit 5cae514 there): glossary, style reference, decisions D1-D20,
     subagent types and briefs. RR's game-specific tools moved to `tools/rr/` (reference only).
@@ -21,31 +21,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Story research (2026-11-05): the whole script read in address order (main story 0DF000-0F4A29, RPG
     0C0000-0CEFFF, mini stories 0D0000-0DF755) + Japanese sources -> `docs/synopsis.md` (10-chapter plot,
     reveals, RPG plot, mini-story list), RR-Z section in `docs/style-reference.md` (era, jokes, voice table for
-    ~30 speakers), RR-Z additions in `glossary.md` (rows marked (?) wait on the user). Work dump:
-    `work/read/clean.txt` (regenerate: see the synopsis header; not in git).
+    ~30 speakers), RR-Z additions in `glossary.md`. Work dump: `work/read/clean.txt` (regenerate: see the
+    synopsis header; not in git).
+  - User rulings D21-D26 (Gan-san, demons, horse names as read, Religion / Sak, real pop-culture references,
+    salesman patter for friendly Kansai speakers) in glossary, style reference, synopsis and `tools/terms.json`
+    (honorific rule now skips Gan-san / Tomo-chan; bans "yoma" and "Sack"; requires the new key names).
 - **Next:**
-  1. The user answers the open questions (below), then fix the (?) glossary rows and add the agreed names to
-     `tools/terms.json` "require". Survey items left for phase 2: confirm each row's screen; the strings drawn
-     with the small fonts (G6, G15, G16, G20); pin 削 in sys1 #86; map each mini-story title to its car.
-  2. Debug tool (phase 2): warp to scenes; the event VM ($E1:3B87 message opcode, picture opcode -> $E1:5AF6 ->
+  1. Debug tool (phase 2). Survey items left for it: confirm each graphics row's screen; the strings drawn with
+     the small fonts (G6, G15, G16, G20); pin 削 in sys1 #86; map each mini-story title to its car. Tool: warp to scenes; the event VM ($E1:3B87 message opcode, picture opcode -> $E1:5AF6 ->
      $80:F636) and story flags. Then confirm each survey row's screen with a zoomed shot.
-  3. Identity build + marker build (phases 3, 5): relocation of the 6 regions, English font / VWF spike.
+  2. Identity build + marker build (phases 3, 5): relocation of the 6 regions, English font / VWF spike.
 - **Opening route:** `tools/routes/opening.txt` with `--mash 40` (title -> new game -> name entry -> dialogue).
 - **Session tools (not in git):** Shinonome 12 = sparse clone of github.com/9fans/plan9port font/shinonome;
   kuromoji = clone of github.com/takuyaa/kuromoji.js (pip/npm registries were unreachable on 2026-11-04).
 - **Open bugs:** none.
 - **Repo:** github.com/lasombra49/zero4-champ-rrz-english (private).
-- **Waiting on the user (open questions, 2026-11-05):**
-  1. ガンさん: "Gan" (D1, honorific dropped) or keep "Gan-san" as a fixed nickname (like "Pops")?
-  2. 妖魔: "yoma" (keeps the flavour; RR's RPG had no 妖魔) or "demons"? 妖魔の眼 follows the choice.
-  3. RPG racehorse names: spell them as the horses' English names (Symboli Rudolf -> "Rudolf"? the katakana is
-     ランドルフ "Randolph") or as the katakana reads? Proposed: as read (Randolph, Brian, Ryan, Bourbon, Rice,
-     Creek, Hai Seiko, Oguri Roman) with the horse joke kept by the names themselves.
-  4. レリジオン: "Religion" (literal, the joke is a town called Religion) or "Religio"? サック: "Sack" or "Sak"?
-  5. Pop-culture quotes (Shoryuken, Lupin's "Fujiko-chan!", Sailor Moon's line, Gilgamesh Night, the "play
-     Zero4 Champ RR" plug): keep the real references (proposed) or localise?
-  6. Kansai speakers (Silver Ball Pops is Kansai in RR-Z; merchants): RR used street-tough slang for Kansai thugs.
-     For friendly Kansai speakers, propose a fast-talking salesman patter rather than a US regional accent. OK?
+- **Waiting on the user:** nothing.
 - **Agreed order (user, 2026-11-04):** finish the graphics survey first; then, before any translating, the RR-Z
   story research: Japanese sources (Wikipedia, atwiki, blogs, period walkthroughs/reviews) + a full read of the
   extracted script -> plot outline, cast list, per-character voice notes in `docs/style-reference.md`, new names and

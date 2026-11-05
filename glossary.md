@@ -89,7 +89,7 @@ Binding for every batch (and for RR-Z later). Voice and world notes: `docs/style
 | 整備士 | mechanic | | |
 | 携帯電話 | cell phone | in the game's own 1994 RPG | |
 
-## RR-Z additions (2026-11-05, from the full script read; rows marked (?) wait on the user, docs/status.md)
+## RR-Z additions (2026-11-05, from the full script read; rulings D21-D26 in docs/decisions.md)
 The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 
 ### People
@@ -101,18 +101,18 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 佳代 / かよさん | Kayo | the Champ's girlfriend | |
 | 愛子 | Aiko | fan who dumps him | |
 | やよい | Yayoi | Daisuke's younger sister | |
-| ガンさん / おやじ / じじい | Gan (?) | Nerima Auto's owner; "Gan-san" is how everyone names him. D1 drops -san: "Gan"; or keep "Old Man Gan" when the hero is rude (じじい = "old man", "geezer") | |
+| ガンさん / おやじ / じじい | Gan-san (D21) | Nerima Auto's owner; the Champ's tuner from the PC Engine games. "Gan-san" is a fixed nickname, the one exception to D1. おやじ / おやっさん = "Pops"; じじい (rude) = "old man", "geezer" | Gan, Mr. Gan |
 | 床屋のとみえ | Tomie the barber | RR: "Tomie at the barbershop" | |
 | 山田 | Yamada | corrupt detective | |
 | 金田 | Kaneda | the loan shark in Reiko's made-up story; also 金田成男 Nario Kaneda, victim in "Alibi" | |
 | 白井 / 高田 / 関 / 伊東 | Shirai / Takada / Seki / Ito | racers the fixers want beaten | |
 | 店長 | the manager | game-center boss | |
 | 勇者良一 | Ryoichi the Hero | crank answering-machine message | |
-| トモちゃん | Tomo-chan (?) | answering machine, and the mini-story heroine; she says her own name: keep "Tomo-chan" as a self-name? | |
+| トモちゃん | Tomo-chan (D26) | answering machine, and the mini-story heroine who calls herself "Tomo-chan": kept as her self-name | Tomo |
 | さゆり / ばあさん / ばあちゃん / お師匠様 | Sayuri / Granny / Master | Mudo's master (RPG) | |
-| サスケ / サック | Sasuke / Sack (?) | ninja; "Sack" is his alias in the other world | |
+| サスケ / サック | Sasuke / Sak (D24) | ninja; "Sak" is his alias in the other world | Sack |
 | リューサ | Ryusa | Farmia's oldest woman | |
-| 絶対者 / 第21代絶対者 ライデン・リーダー | the Absolute / Raiden Leader, 21st Absolute (?) | | |
+| 絶対者 / 第21代絶対者 ライデン・リーダー | the Absolute / Raiden Leader, the 21st Absolute (D26) | read as the katakana, like the horse names (D23) | |
 | 闇の五将 | the Five Dark Generals | | |
 | ランドルフ / アイルトン | Randolph / Ayrton | Symboli Rudolf / Ayrton Symboli | |
 | ブライアン | Brian | Narita Brian | |
@@ -145,11 +145,11 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | ゼロヨン委員会 | Zero-Yon Committee | |
 | 日本一決定戦 | the Japan title match | as RR |
 | ドライ / ウエット / アイスコース | dry / wet / ice course | |
-| 大惨寺 | Daisanji (?) | Mudo's temple; pun on 大惨 "great disaster" (vs. real -ji temples) |
+| 大惨寺 | Daisanji Temple (D26) | Mudo's temple; pun on 大惨 "great disaster": name kept, pun in notes |
 | 大惨寺の洞窟 | the Daisanji Cave | B1-B17 |
-| ファーミア / レリジオン / アンシア / ユニバス | Farmia / Religion (?) / Ancia / Unibus | the four towns |
+| ファーミア / レリジオン / アンシア / ユニバス | Farmia / Religion (D24) / Ancia / Unibus | the four towns |
 | 絶対者の塔 | the Tower of the Absolute | |
-| 時空の扉 / 時空の狭間 | the Gate of Time / the Rift in Time (?) | |
+| 時空の扉 / 時空の狭間 | the Gate of Time / the Rift in Time (D26) | |
 | 絶壁の洞窟 / 砂漠の洞窟 / 謎の洞窟 / ノーザン山 / イーストウッド / 僧院遺跡 | Cliff Cave / Desert Cave / Mystery Cave / Mt. Northern / Eastwood / Monastery Ruins | |
 | 妖術学校 | the School of Sorcery | |
 
@@ -165,8 +165,8 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 八百長 | fixed race / throw the race | |
 | 賭博 / 賭け / 大穴 | gambling, betting / bet / long shot | |
 | 草レース場 | the street-race spot | |
-| 妖魔 | yoma (?) | or "demons"; 妖怪変化やちみもうりょう = "spooks and goblins" |
-| 妖魔の眼 | the Eye of the Yoma (?) | |
+| 妖魔 | demon(s) (D22) | 妖怪変化やちみもうりょう = "spooks and goblins"; 妖魔の世界 = the demon world; 妖魔人 = Demon Man |
+| 妖魔の眼 | the Demon Eye (D22) | "open your Demon Eye" |
 | 邪気 | miasma | |
 | ギル / ギルガメ | gil / Gilgame | jar of gil; keep the TV-show pun in a note |
 | 魔除け / 時空の魔除け | charm / time charm | |

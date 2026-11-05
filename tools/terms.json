@@ -8,7 +8,9 @@
   "\\b(lol|lmao|omg|vibes?|lowkey|sus|noob|OP|literally|cringe|epic fail|my bad)\\b": "modern slang (my bad: popular from 1995 on)",
   "\\bbro\\b": "modern slang (style reference)",
   "\\bsmartphone|\\btext(ed|ing)? (me|you|her|him)\\b|\\bonline\\b|\\binternet\\b|\\be-?mail\\b": "not in 1994 (a cell phone is: 携帯電話 is in the game)",
-  "-(san|kun|chan|sama|senpai|sensei)\\b": "honorifics dropped (D1)",
+  "(?<!Gan)(?<!Tomo)-(san|kun|chan|sama|senpai|sensei)\\b": "honorifics dropped (D1); Gan-san (D21) and Tomo-chan (D26) are the exceptions",
+  "\\byoma\\b": "妖魔 = demon(s) (D22)",
+  "\\bSack\\b": "サック = Sak (D24)",
   "\\bmission\\b": "ミッション = transmission; check the JP if this fires",
   "\\bdrift king\\b": "anachronistic title",
   " / ": "review_dump.py shows {br} as ' / ': write {br}, never a literal slash-with-spaces"
@@ -30,6 +32,15 @@
   "藤原": ["Fujiwara", "Daisuke"],
   "まゆみ": ["Mayumi"],
   "チャンプ": ["Champ"],
-  "浪人": ["ronin", "retak", "entrance exam"]
+  "浪人": ["ronin", "retak", "entrance exam"],
+  "ガンさん": ["Gan-san"],
+  "妖魔": ["demon"],
+  "練馬オート": ["Nerima Auto"],
+  "高木": ["Takagi"],
+  "レイコ": ["Reiko"],
+  "サック": ["Sak\\b"],
+  "レリジオン": ["Religion"],
+  "スーパーEFI": ["Super EFI"],
+  "ファニーカー": ["funny car"]
  }
 }
