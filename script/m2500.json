@@ -7,10 +7,10 @@
     2500
    ],
    "jp": "どっかで見たような・・・{next}{end}",
-   "en": "",
+   "en": "I've seen this somewhere...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED0D3",
@@ -18,10 +18,10 @@
     2501
    ],
    "jp": "・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "..........{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED0E1",
@@ -29,10 +29,10 @@
     2502
    ],
    "jp": "あっ　これは!{br}練馬オートのガンさんが{br}いつもかぶってる帽子だ!{next}{end}",
-   "en": "",
+   "en": "Hey, this is...!{br}The cap Gan-san from Nerima Auto{br}always wears!{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED10B",
@@ -40,10 +40,10 @@
     2503
    ],
    "jp": "そうか　ガンさんが・・・{br}でもガンさんって{br}けっこう　女っぽい字書くんだな{next}{end}",
-   "en": "",
+   "en": "So it was Gan-san...{br}Funny, though. Gan-san's got{br}pretty girly handwriting.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED139",
@@ -51,10 +51,10 @@
     2504
    ],
    "jp": "とりあえず　帽子を返しに行くか{next}{end}",
-   "en": "",
+   "en": "Well, I'd better go return his cap.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED150",
@@ -62,10 +62,10 @@
     2505
    ],
    "jp": "おお　{hero}か{br}久しぶりじゃな{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}Been a while.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED164",
@@ -73,10 +73,10 @@
     2506
    ],
    "jp": "ガンさん　これ{next}{end}",
-   "en": "",
+   "en": "Gan-san, here.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED16F",
@@ -84,10 +84,10 @@
     2507
    ],
    "jp": "おお　わしの帽子じゃないか{br}探しとったのじゃ{br}どこにあった?{next}{end}",
-   "en": "",
+   "en": "Well, if it isn't my cap!{br}I've been looking for that.{br}Where was it?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECFA4",
@@ -106,10 +106,10 @@
     2509
    ],
    "jp": "ガンさんが　メモを入れといて{br}くれたんだね{next}{end}",
-   "en": "",
+   "en": "Gan-san, you're the one who{br}left me those notes, right?{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED1B1",
@@ -117,10 +117,10 @@
     2510
    ],
    "jp": "ん?　メモ?{br}何のことじゃ{next}{end}",
-   "en": "",
+   "en": "Hm? Notes?{br}What are you talking about?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED1C4",
@@ -128,10 +128,10 @@
     2511
    ],
    "jp": "いいんだよ　とぼけなくって{br}サンキュー{br}また来るよ{next}{end}",
-   "en": "",
+   "en": "It's okay, you don't have to play{br}dumb. Thanks. See you around.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED1E4",
@@ -139,10 +139,10 @@
     2512
    ],
    "jp": "ガンさん　ありがとう・・・{next}{end}",
-   "en": "",
+   "en": "Thanks, Gan-san...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED1F5",
@@ -150,10 +150,10 @@
     2513
    ],
    "jp": "はい　赤沢です{next}{end}",
-   "en": "",
+   "en": "Hello, Akazawa here.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED202",
@@ -161,10 +161,10 @@
     2514
    ],
    "jp": "よお　オレだ　大輔だよ{next}{end}",
-   "en": "",
+   "en": "Hey, it's me, Daisuke.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED213",
@@ -172,10 +172,10 @@
     2515
    ],
    "jp": "おお　大輔か　どうした?{next}{end}",
-   "en": "",
+   "en": "Oh, Daisuke. What's up?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED225",
@@ -183,10 +183,10 @@
     2516
    ],
    "jp": "アイスコース開催が来週に決まったぞ{next}{end}",
-   "en": "",
+   "en": "The ice course races are set{br}for next week.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED23F",
@@ -194,10 +194,10 @@
     2517
    ],
    "jp": "来週か　ずいぶん急だな{next}{end}",
-   "en": "",
+   "en": "Next week? That's sudden.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED251",
@@ -205,10 +205,10 @@
     2518
    ],
    "jp": "ああ　やっとすべての準備が{br}整ったんでな{next}{end}",
-   "en": "",
+   "en": "Yeah. Everything's finally ready.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECFCC",
@@ -227,10 +227,10 @@
     2520
    ],
    "jp": "けっこう　みんな速いぞ{br}お前も　ウカウカしてられ{br}ないんじゃないのか{next}{end}",
-   "en": "",
+   "en": "Everybody's pretty fast.{br}You can't afford to take it easy{br}either, can you?{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED297",
@@ -238,10 +238,10 @@
     2521
    ],
    "jp": "オレは　大丈夫だよ{br}なんたってスーパーEFIがついてるからな{next}{end}",
-   "en": "",
+   "en": "I'll be fine.{br}After all, I've got a Super EFI.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED2C8",
@@ -249,10 +249,10 @@
     2522
    ],
    "jp": "ヒ・ミ・ツ♡{next}{end}",
-   "en": "",
+   "en": "It's a se-cret!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED2D2",
@@ -260,10 +260,10 @@
     2523
    ],
    "jp": "気持ち悪いな・・・{next}{end}",
-   "en": "",
+   "en": "That's creepy...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED2E2",
@@ -271,10 +271,10 @@
     2524
    ],
    "jp": "まあ　いいや{br}とにかく　お前もがんばれよ{next}{end}",
-   "en": "",
+   "en": "Oh, whatever.{br}Anyway, good luck.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED2FC",
@@ -282,10 +282,10 @@
     2525
    ],
    "jp": "まかしとけ{next}{end}",
-   "en": "",
+   "en": "Leave it to me.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED305",
@@ -293,10 +293,10 @@
     2526
    ],
    "jp": "じゃあな{next}{end}",
-   "en": "",
+   "en": "See ya.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED30D",
@@ -304,10 +304,10 @@
     2527
    ],
    "jp": "ああ　電話サンキュー{next}{end}",
-   "en": "",
+   "en": "Yeah. Thanks for calling.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED2BD",
@@ -315,10 +315,10 @@
     2528
    ],
    "jp": "何だそりゃ?{next}{end}",
-   "en": "",
+   "en": "A what?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECFE5",
@@ -326,10 +326,10 @@
     2529
    ],
    "jp": "あっ　またあのメモだ{next}{end}",
-   "en": "",
+   "en": "Hey, another one of those notes.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ECFF3",
@@ -337,10 +337,10 @@
     2530
    ],
    "jp": "誰だろう　一体・・・{next}{end}",
-   "en": "",
+   "en": "Who could it be...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED004",
@@ -348,10 +348,10 @@
     2531
    ],
    "jp": "ふむふむ{br}そうか　だからアイスコースを走ると{br}なんか違う感じがしたのか{next}{end}",
-   "en": "",
+   "en": "Uh-huh... So that's why the{br}ice course felt kinda off{br}when I ran it.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED030",
@@ -359,10 +359,10 @@
     2532
    ],
    "jp": "でも　気温でそんなにも変わるとはなあ{br}温度計　買っとかなきゃ{next}{end}",
-   "en": "",
+   "en": "But I didn't know the temperature{br}made THAT much difference.{br}I'd better buy a thermometer.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED05A",
@@ -370,10 +370,10 @@
     2533
    ],
    "jp": "でも　気温でそんなにも変わるとはなあ{br}温度計　買っといて良かった{next}{end}",
-   "en": "",
+   "en": "But I didn't know the temperature{br}made THAT much difference.{br}Good thing I bought a thermometer.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED087",
@@ -381,10 +381,10 @@
     2534
    ],
    "jp": "でも　一体誰がこんなメモを・・・{next}{end}",
-   "en": "",
+   "en": "But who's leaving these notes...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE8A1",
@@ -579,10 +579,10 @@
     2553
    ],
    "jp": "{clear16}{clear}どこを　変えますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}What do you want to change?{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED32E",
@@ -591,10 +591,10 @@
     2555
    ],
    "jp": "{clear16}{clear}壁は何色にしますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}What color for the walls?{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED341",
@@ -602,10 +602,10 @@
     2556
    ],
    "jp": "{clear16}{clear}カーテンは何色にしますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}What color for the curtains?{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED356",
@@ -613,10 +613,10 @@
     2557
    ],
    "jp": "{clear16}{clear}カーペットは何色にしますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}What color for the carpet?{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED36C",
@@ -624,10 +624,10 @@
     2558
    ],
    "jp": "{clear16}{clear}ソファーは何色にしますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}What color for the sofa?{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED381",
@@ -635,10 +635,10 @@
     2559
    ],
    "jp": "{clear16}{clear}どのポスターを貼りますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}Which poster will you put up?{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED395",
@@ -646,10 +646,10 @@
     2560
    ],
    "jp": "{clear16}{clear}これでいいですか?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear16}{clear}Is this okay?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED3BA",
@@ -657,10 +657,10 @@
     2561
    ],
    "jp": "{clear16}{clear}ふう　やれやれ{br}やっと　片づいたか・・・{next}あの縁起のわりい車も{br}売っ払ったことだし{br}心機一転　ガンバルぜっ!!{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Whew, finally.{br}All unpacked...{next}And I sold off that{br}unlucky car, too.{br}Fresh start! Here I go!!{next}{end}",
    "max": 77,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED407",
@@ -668,10 +668,10 @@
     2562
    ],
    "jp": "{nowait}{col24}壁{br}カーテン{br}カーペット{br}ソファー{br}ベッド{br}ポスター{end}",
-   "en": "",
+   "en": "{nowait}{col24}Walls{br}Curtains{br}Carpet{br}Sofa{br}Bed{br}Poster{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED42D",
@@ -679,10 +679,10 @@
     2563
    ],
    "jp": "{nowait}{col24}壁{br}カーテン{br}カーペット{br}ソファー{br}ポスター{br}終了{end}",
-   "en": "",
+   "en": "{nowait}{col24}Walls{br}Curtains{br}Carpet{br}Sofa{br}Poster{br}Done{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED454",
@@ -690,10 +690,10 @@
     2564
    ],
    "jp": "{nowait}{col24}白系{br}黒系{br}赤系{br}青系{br}黄系{br}緑系{br}ピンク系{end}",
-   "en": "",
+   "en": "{nowait}{col24}White{br}Black{br}Red{br}Blue{br}Yellow{br}Green{br}Pink{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED483",
@@ -701,10 +701,10 @@
     2565
    ],
    "jp": "{nowait}{col24}アイドル{br}バイク{br}風景画{br}印象派{br}スーパーカー{br}シュール{br}ロボット{br}動物{end}",
-   "en": "",
+   "en": "{nowait}{col24}Idol{br}Bike{br}Scenery{br}Monet{br}Supercar{br}Surreal{br}Robot{br}Animals{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C4BF1",

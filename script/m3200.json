@@ -216,10 +216,10 @@
     3219
    ],
    "jp": "こんにちは{br}練習にいらっしゃったんですね{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Hello! Here to practice?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED950",
@@ -227,10 +227,10 @@
     3220
    ],
    "jp": "いい走りでしたよ{br}もう一度おやりになりますか?{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Nice run! Would you like{br}to go again?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED981",
@@ -238,10 +238,10 @@
     3221
    ],
    "jp": "残念でしたね{br}もう一度おやりになりますか?{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Too bad. Would you like{br}to go again?{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED9B1",
@@ -249,10 +249,10 @@
     3222
    ],
    "jp": "相手は{sub58}になります{br}がんばってください{next}{end}",
-   "en": "",
+   "en": "Your opponent will be {sub58}.{br}Good luck!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED9CC",
@@ -260,10 +260,10 @@
     3223
    ],
    "jp": "そうですか{br}ではまた　お越しください{next}{end}",
-   "en": "",
+   "en": "I see.{br}Please come again.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED9E4",
@@ -272,10 +272,10 @@
     3225
    ],
    "jp": "えーっと　今はー{num}.{end}",
-   "en": "",
+   "en": "Let's see, it's -{num}.{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED9F2",
@@ -283,10 +283,10 @@
     3226
    ],
    "jp": "えーっと　今は{num}.{end}",
-   "en": "",
+   "en": "Let's see, it's {num}.{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED9FF",
@@ -294,10 +294,10 @@
     3227
    ],
    "jp": "{num}度か{br}",
-   "en": "",
+   "en": "{num} degrees, huh.{br}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDA06",
@@ -305,10 +305,10 @@
     3228
    ],
    "jp": "レース前にマシンのセッティングだ{br}あんまり時間がないから急がなきゃな{next}{end}",
-   "en": "",
+   "en": "Time to set up the car before{br}the race. Not much time, so{br}I'd better hurry.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDA31",
@@ -316,10 +316,10 @@
     3229
    ],
    "jp": "どの車で戦おう{br}LRボタンでチェンジだ{next}{end}",
-   "en": "",
+   "en": "Which car should I race?{br}Change with L and R.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D3E10",
@@ -910,10 +910,10 @@
     3283
    ],
    "jp": "ばあさん　帰ったぜ!{next}{end}",
-   "en": "",
+   "en": "Granny, I'm back!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDA5A",
@@ -921,10 +921,10 @@
     3284
    ],
    "jp": "{hero}か!?{br}もう帰ってきたのか　何か忘れ物か?{next}{end}",
-   "en": "",
+   "en": "{hero}?!{br}Back already? Forget something?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDA7A",
@@ -932,10 +932,10 @@
     3285
    ],
    "jp": "偉そうなこと言って{br}こんなに早く帰ってくるとは何事じゃ!{next}{end}",
-   "en": "",
+   "en": "After all your big talk, coming{br}back this soon? What's the meaning{br}of this?!{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDAA1",
@@ -943,10 +943,10 @@
     3286
    ],
    "jp": "まあよい　無事でなによりじゃ{next}{end}",
-   "en": "",
+   "en": "Well, never mind. I'm glad{br}you're safe.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDAB5",
@@ -954,10 +954,10 @@
     3287
    ],
    "jp": "ばあさん　何いってんだ?{next}{end}",
-   "en": "",
+   "en": "Granny, what are you talking about?{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDAC6",
@@ -965,10 +965,10 @@
     3288
    ],
    "jp": "サユリ殿・・・{next}{end}",
-   "en": "",
+   "en": "Lady Sayuri...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDAD2",
@@ -976,10 +976,10 @@
     3289
    ],
    "jp": "サスケ!　サスケか!!{br}お主　生きとったのか・・・{next}{end}",
-   "en": "",
+   "en": "Sasuke! Is it you, Sasuke?!{br}You're alive...{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDAF2",
@@ -987,10 +987,10 @@
     3290
    ],
    "jp": "拙者が　死ぬ訳がござらん{next}{end}",
-   "en": "",
+   "en": "As if I would die so easily.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDB06",

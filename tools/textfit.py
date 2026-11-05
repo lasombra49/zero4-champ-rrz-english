@@ -105,6 +105,8 @@ def wrap(sid, en):
         for par in page.split("{br}"):
             if is_menu(par):
                 ls = [expand_x(par)]          # choice line: placed, never wrapped
+                if width(ls[0]) > maxw:
+                    raise ValueError(f"{sid}: menu line '{par}' is {width(ls[0])} px, box {maxw} px")
             else:
                 ls = _lines(par.strip(), maxw) if par.strip() else [""]
             for ln in ls:

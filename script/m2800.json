@@ -744,10 +744,10 @@
     2868
    ],
    "jp": "レースに出場するか{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Enter a race?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED7B3",
@@ -755,10 +755,10 @@
     2869
    ],
    "jp": "どのコースに出場しよう{br}{br}{nowait}{col24}　ドライ　ウェット　アイス　やめる{end}",
-   "en": "",
+   "en": "Which course should I enter?{br}{br}{nowait}{col24}{x:8}Dry{x:40}Wet{x:80}Ice{x:112}Quit{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED8FC",
@@ -766,10 +766,10 @@
     2870
    ],
    "jp": "ベスト8にも入れなかったから{br}賞金も無しか{br}トホホホ・・・{next}{end}",
-   "en": "",
+   "en": "Didn't even make the final eight,{br}so no prize money...{br}Boo hoo...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED7DB",
@@ -777,10 +777,10 @@
     2871
    ],
    "jp": "どっちのコースに出場しよう{br}{br}{nowait}{col24}　ドライ　ウェット　やめる{end}",
-   "en": "",
+   "en": "Which course should I enter?{br}{br}{nowait}{col24}{x:8}Dry{x:40}Wet{x:80}Quit{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED801",
@@ -788,10 +788,10 @@
     2872
    ],
    "jp": "時間です{br}赤沢さん{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "It's time, Mr. Akazawa.{br}Please take your place at{br}the starting line.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED824",
@@ -799,10 +799,10 @@
     2873
    ],
    "jp": "第2回戦です{br}赤沢さん{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Round 2, Mr. Akazawa.{br}Please take your place at{br}the starting line.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED84A",
@@ -810,10 +810,10 @@
     2874
    ],
    "jp": "第3回戦です{br}赤沢さん{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Round 3, Mr. Akazawa.{br}Please take your place at{br}the starting line.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED870",
@@ -821,10 +821,10 @@
     2875
    ],
    "jp": "準ヵ決勝です{br}赤沢さん{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Quarterfinals, Mr. Akazawa.{br}Please take your place at{br}the starting line.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED896",
@@ -832,10 +832,10 @@
     2876
    ],
    "jp": "準決勝です{br}赤沢さん{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Semifinals, Mr. Akazawa.{br}Please take your place at{br}the starting line.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED8BB",
@@ -843,10 +843,10 @@
     2877
    ],
    "jp": "決勝です{br}赤沢さん{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "The final, Mr. Akazawa.{br}Please take your place at{br}the starting line.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED8DE",
@@ -854,10 +854,10 @@
     2878
    ],
    "jp": "よっしゃ!{br}この調子だ!!{next}{end}",
-   "en": "",
+   "en": "All right!{br}Keep it up!!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED8F2",
@@ -865,10 +865,10 @@
     2879
    ],
    "jp": "ま　負けた{next}{end}",
-   "en": "",
+   "en": "I l-lost...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D2887",

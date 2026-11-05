@@ -1085,10 +1085,10 @@
     2498
    ],
    "jp": "おや?{br}ドアのすき間に何か　はさまってる{next}{end}",
-   "en": "",
+   "en": "Huh?{br}Something's stuck in the door.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED0B9",
@@ -1096,10 +1096,10 @@
     2499
    ],
    "jp": "帽子だ{next}{end}",
-   "en": "",
+   "en": "A cap.{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

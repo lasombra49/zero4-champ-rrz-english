@@ -678,10 +678,10 @@
     2762
    ],
    "jp": "{clear16}{clear}パーフェクト7は{br}ビンゴ形式を取り入れた{br}一風変わった機種です{next}中央のチャッカーに玉が入ると{br}3X3のリールが回転し{br}7が何ラインそろったかで{next}アタッカーの開く回数が決まります{br}1ラインで1回　2ラインで2回{br}3ラインで4回　4ラインで8回{next}5ラインで16回　6ラインで32回{br}そして9つのリール全て7がそろうと{br}8ラインになり64回オープンします{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Perfect 7 is an unusual machine{br}with a bingo twist.{next}When a ball enters the center{br}chucker, the 3x3 reels spin,{br}and the number of lines of 7s{next}decides how many times the{br}attacker opens: 1 line, 1 time,{br}2 lines, 2, 3 lines, 4, 4 lines, 8,{next}5 lines, 16, and 6 lines, 32. And if{br}all nine reels show 7, that makes{br}8 lines, and it opens 64 times.{next}{end}",
    "max": 221,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EE975",
@@ -931,10 +931,10 @@
     2785
    ],
    "jp": "{clear16}{clear}あれ!?　銀玉おやじじゃないか!{br}どうしたの　こんなところで・・・って{br}そうか　パチンコ屋だものな　居て当然か{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Huh?! Silver Ball Pops!{br}What are you doing here... Oh,{br}right. It's a pachinko parlor.{next}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED5E0",
@@ -942,10 +942,10 @@
     2786
    ],
    "jp": "ひさしぶりでんな{br}どうでっか　もうかりまっか?{next}{end}",
-   "en": "",
+   "en": "Well, long time no see, pal!{br}How's business? Raking it in?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED5FC",
@@ -953,10 +953,10 @@
     2787
    ],
    "jp": "いやあ　ぼちぼちでんな{br}出る台教えてよ{next}{end}",
-   "en": "",
+   "en": "Eh, gettin' by, gettin' by.{br}Tell me which machines are hot.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED617",
@@ -964,10 +964,10 @@
     2788
    ],
    "jp": "そんなら　今　ワイがやっとった・・・{br}そや　こんなことしてる場合やあらへん{br}あんたのこと　無道はんが探しとったで{next}{end}",
-   "en": "",
+   "en": "Sure thing, the one I was just on...{br}Whoa, wait, no time for that!{br}Mudo's been lookin' for you, pal!{next}{end}",
    "max": 68,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED65B",
@@ -975,10 +975,10 @@
     2789
    ],
    "jp": "え?　無道が?{br}なんの用だろ{next}{end}",
-   "en": "",
+   "en": "Huh? Mudo?{br}What's he want?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED671",
@@ -986,10 +986,10 @@
     2790
    ],
    "jp": "なんでも　腕っぷしの強い助っ人を{br}探しとるそうや{br}妖魔がどうとかっていっとったわ{next}{end}",
-   "en": "",
+   "en": "Says he needs a tough guy to give{br}him a hand. Something about{br}demons, he says.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED6A6",
@@ -997,10 +997,10 @@
     2791
    ],
    "jp": "え?　妖魔っていったら{br}無道の専門じゃないか{br}なんで　オレを・・・{next}{end}",
-   "en": "",
+   "en": "Huh? Demons are Mudo's specialty.{br}Why would he need me...{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED6D3",
@@ -1008,10 +1008,10 @@
     2792
    ],
    "jp": "とにかく　無道はんに　会ったってや{br}大惨寺っちゅう　お寺にいるはずや{next}{end}",
-   "en": "",
+   "en": "Anyway, go see Mudo, would ya?{br}He oughta be at a temple called{br}Daisanji.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED701",
@@ -1019,10 +1019,10 @@
     2793
    ],
    "jp": "絶対やで　絶対行ったってや{br}ほなワイは　連チャン中よってに　サイナラ{next}{end}",
-   "en": "",
+   "en": "Promise me now, you go see him!{br}And me, I'm on a hot streak.{br}Catch ya later!{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED72F",
@@ -1030,10 +1030,10 @@
     2794
    ],
    "jp": "大惨寺か・・・{br}いったい何だろ　オレに用って{next}{end}",
-   "en": "",
+   "en": "Daisanji, huh...{br}What could he want with me?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED74F",
@@ -1041,10 +1041,10 @@
     2795
    ],
    "jp": "{clear16}{clear}何についてご説明しますか?{end}",
-   "en": "",
+   "en": "{clear16}{clear}What would you like explained?{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED765",
@@ -1052,10 +1052,10 @@
     2796
    ],
    "jp": "{clear16}{nowait}{col24}当店のシステム{br}Wチャンス!{br}ルミナスロード{br}パーフェクト7{end}",
-   "en": "",
+   "en": "{clear16}{nowait}{col24}Rules{br}W Chance!{br}Luminous{br}Perfect 7{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD83E",
