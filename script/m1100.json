@@ -403,10 +403,10 @@
     1139
    ],
    "jp": "{clear}{nowait}{col24}　　　　　　　　買いに来た{br}{br}　　　　　　　　売りに来た{end}",
-   "en": "",
+   "en": "{clear}{nowait}{col24}{x:64}Here to buy{br}{br}{x:64}Here to sell{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF629",
@@ -414,10 +414,10 @@
     1140
    ],
    "jp": "{col24}　　　　　　　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}{x:112}00 yen{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6C52",

@@ -942,10 +942,10 @@
     2085
    ],
    "jp": "{col24}演歌CD　　　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Enka CD{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF43D",
@@ -953,10 +953,10 @@
     2086
    ],
    "jp": "{col24}不幸のCD　　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Misery CD{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF455",
@@ -964,10 +964,10 @@
     2087
    ],
    "jp": "{col24}中華CD　　　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Chinese CD{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF46D",
@@ -975,10 +975,10 @@
     2088
    ],
    "jp": "{col24}パチンコCD　　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Pachinko CD{x:112}00{br}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF484",
@@ -986,10 +986,10 @@
     2089
    ],
    "jp": "{col24}サイレントCD　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Silent CD{x:112}00{br}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF4E6",
@@ -997,10 +997,10 @@
     2090
    ],
    "jp": "{col24}温度計{sp4}　　　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Thermometer{x:112}00{br}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF549",
@@ -1008,10 +1008,10 @@
     2091
    ],
    "jp": "{col24}こわいお面{sp4}　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Scary Mask{x:112}00 yen{br}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF4CD",
@@ -1019,10 +1019,10 @@
     2092
    ],
    "jp": "{col24}かわいいお面{sp4}　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Cute Mask{x:112}00{br}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF516",
@@ -1030,10 +1030,10 @@
     2093
    ],
    "jp": "{col24}長寿の薬{sp4}　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Life Pills{x:112}00 yen{br}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF531",
@@ -1041,10 +1041,10 @@
     2094
    ],
    "jp": "{col24}エリクサー　　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Elixir{x:112}00 yen{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF49B",
@@ -1052,10 +1052,10 @@
     2095
    ],
    "jp": "{col24}銀のさかずき{sp4}　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Silver Cup{x:112}00{br}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF4B4",
@@ -1063,10 +1063,10 @@
     2096
    ],
    "jp": "{col24}金のさかずき{sp4}　　　　　　　00コ{br}{end}",
-   "en": "",
+   "en": "{col24}Gold Cup{x:112}00{br}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF500",
@@ -1074,10 +1074,10 @@
     2097
    ],
    "jp": "スーパーEFI　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "Super EFI{x:112}00 yen{br}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0207",

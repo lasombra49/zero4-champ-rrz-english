@@ -590,10 +590,10 @@
     2153
    ],
    "jp": "チャンプに挑戦するか!{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Challenge the Champ?!{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF6AC",
@@ -601,10 +601,10 @@
     2154
    ],
    "jp": "もう少し練習してからにしよ{next}{end}",
-   "en": "",
+   "en": "I'll practice a little more first.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF6C0",
@@ -612,10 +612,10 @@
     2155
    ],
    "jp": "赤沢さん　時間です{br}日本一決定戦を開始します{br}スタートラインについてください{next}{end}",
-   "en": "",
+   "en": "Mr. Akazawa, it's time.{br}The Japan title match is starting.{br}Please take the starting line.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF6F8",
@@ -623,10 +623,10 @@
     2156
    ],
    "jp": "よっしゃ　気合入れていくぜ!{next}{end}",
-   "en": "",
+   "en": "All right, here goes everything!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EADE8",

@@ -62,10 +62,10 @@
     4105
    ],
    "jp": "{clear16}{clear}今は　やめとこ{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Not right now.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5717",
@@ -909,10 +909,10 @@
     4184
    ],
    "jp": "{col24}CPUチューン　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}ECU Tune{x:112}00 yen{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF3A9",
@@ -920,10 +920,10 @@
     4185
    ],
    "jp": "{col24}エアロチューン　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Aero Tune{x:112}00 yen{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF3C1",
@@ -931,10 +931,10 @@
     4186
    ],
    "jp": "{col24}ポート研磨　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Port Polishing{x:112}00 yen{br}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF3DA",
@@ -942,10 +942,10 @@
     4187
    ],
    "jp": "{col24}軽量化{sp4}　　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Weight Cut{x:112}00 yen{br}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF3F5",
@@ -953,10 +953,10 @@
     4188
    ],
    "jp": "{col24}ボアアップ　　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}Bore-Up{x:112}00 yen{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF40D",
@@ -964,10 +964,10 @@
     4189
    ],
    "jp": "{col24}TCS　　　　　　　　　　　00円{br}{end}",
-   "en": "",
+   "en": "{col24}TCS{x:112}00 yen{br}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9BA0",

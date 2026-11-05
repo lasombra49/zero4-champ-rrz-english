@@ -106,10 +106,10 @@
     509
    ],
    "jp": "ウェットコースを走りにいくか{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Wanna go run the wet course?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF58A",
@@ -117,10 +117,10 @@
     510
    ],
    "jp": "じゃあ　準備してくるよ{br}おまえも車をセッティングしとけよ{next}{end}",
-   "en": "",
+   "en": "Then I'll go get ready.{br}You get your car set up, too.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF5AE",
@@ -128,10 +128,10 @@
     511
    ],
    "jp": "よし{br}じゃあ早くスタートラインにつけ{next}{end}",
-   "en": "",
+   "en": "All right.{br}Get to the starting line, quick.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF5C6",
@@ -139,10 +139,10 @@
     512
    ],
    "jp": "アイスコースを走りにいくか{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Wanna go run the ice course?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF5EC",
@@ -150,10 +150,10 @@
     513
    ],
    "jp": "レースは開催されていません{next}{end}",
-   "en": "",
+   "en": "There are no races being held.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1322",

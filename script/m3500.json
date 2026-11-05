@@ -73,10 +73,10 @@
     3506
    ],
    "jp": "スーパーEFIの説明メモを読みますか?{br}{br}{nowait}{col24}　　　　　読む　　　　読まない{end}",
-   "en": "",
+   "en": "Read the Super EFI memo?{br}{br}{nowait}{col24}{x:40}Read{x:92}Don't read{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF73E",
@@ -84,10 +84,10 @@
     3507
    ],
    "jp": "スーパーEFIの説明メモを読みますか?{br}{br}{nowait}{col24}　メモ1　　　メモ2　　　読まない{end}",
-   "en": "",
+   "en": "Read the Super EFI memo?{br}{br}{nowait}{col24}{x:8}Memo 1{x:56}Memo 2{x:104}Don't read{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4387",
@@ -128,10 +128,10 @@
     3516
    ],
    "jp": "あなた　ウソの報告したでしょ!{next}{end}",
-   "en": "",
+   "en": "You turned in a phony report!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0015",
@@ -139,10 +139,10 @@
     3517
    ],
    "jp": "な　何だよ　唐突に{next}{end}",
-   "en": "",
+   "en": "Wh-what's this all of a sudden?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0110",
@@ -150,10 +150,10 @@
     3518
    ],
    "jp": "なによ{next}{end}",
-   "en": "",
+   "en": "What?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0AD3",
@@ -260,10 +260,10 @@
     3528
    ],
    "jp": "オレが調査した　あの男は{br}ゼロヨンの日本チャンプなんだ{next}{end}",
-   "en": "",
+   "en": "The guy I investigated is{br}the Zero-Yon Champ of Japan.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0B5C",
@@ -381,10 +381,10 @@
     3539
    ],
    "jp": "え　どういうこと?{next}{end}",
-   "en": "",
+   "en": "Huh? What do you mean?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0C74",
@@ -502,10 +502,10 @@
     3550
    ],
    "jp": "どういうことも何も{br}そういうことなんだよ{br}あの人がゼロヨンのチャンプなんだ{next}{end}",
-   "en": "",
+   "en": "I mean just what I said.{br}That guy is the Zero-Yon Champ.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0D9F",
@@ -623,10 +623,10 @@
     3561
    ],
    "jp": "そして誰かが　チャンプの弱みを{br}握る為に　チャンプの調査を依頼した{next}{end}",
-   "en": "",
+   "en": "And somebody hired you to dig{br}up dirt on the Champ, so they'd{br}have something on him.{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0ECE",
@@ -744,10 +744,10 @@
     3572
    ],
    "jp": "弱みを握って　どうするのよ{next}{end}",
-   "en": "",
+   "en": "And what would they do with that?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F100C",
@@ -832,10 +832,10 @@
     3580
    ],
    "jp": "チャンプをおどして{br}八百長をやらせる為さ{next}{end}",
-   "en": "",
+   "en": "Blackmail the Champ{br}into throwing a race.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F01D4",
@@ -843,10 +843,10 @@
     3581
    ],
    "jp": "そんなことして何になるのよ{next}{end}",
-   "en": "",
+   "en": "What good would that do anyone?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F01E6",
@@ -854,10 +854,10 @@
     3582
    ],
    "jp": "そこがわからないんだよ{next}{end}",
-   "en": "",
+   "en": "That's the part I don't get.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F01F5",
@@ -865,10 +865,10 @@
     3583
    ],
    "jp": "変な奴らがチャンプをおどしてたんだ{br}レースに負けないと{br}あのことをバラすぞって{next}{end}",
-   "en": "",
+   "en": "Some shady guys were threatening{br}the Champ. Lose the race, or we{br}spill the beans, they said.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0025",
@@ -876,10 +876,10 @@
     3584
    ],
    "jp": "この間　あなたにやってもらった{br}身辺調査よ{br}依頼主が怒って電話してきたわよ{next}{end}",
-   "en": "",
+   "en": "The background check you did{br}for me the other day! The client{br}called me, and he was furious!{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0225",
@@ -887,10 +887,10 @@
     3585
    ],
    "jp": "あのことって?{next}{end}",
-   "en": "",
+   "en": "Spill what beans?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0230",
@@ -898,10 +898,10 @@
     3586
    ],
    "jp": "チカンに下着泥棒{br}女装マニアってやつさ{next}{end}",
-   "en": "",
+   "en": "The pervert, the panty thief,{br}the cross-dressing.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F024E",
@@ -909,10 +909,10 @@
     3587
    ],
    "jp": "あなたの報告書に書いてあったことね{next}{end}",
-   "en": "",
+   "en": "The things in your report.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0267",
@@ -920,10 +920,10 @@
     3588
    ],
    "jp": "ああ　こうなることを予想して{br}あのときはウソを書いてたんだ{next}{end}",
-   "en": "",
+   "en": "Yeah. I saw this coming, so{br}I made all that stuff up.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F028C",
@@ -931,10 +931,10 @@
     3589
    ],
    "jp": "おかげで　チャンプは{br}八百長をやらずに済んだよ{next}{end}",
-   "en": "",
+   "en": "Thanks to that, the Champ{br}didn't have to throw the race.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F02AC",
@@ -942,10 +942,10 @@
     3590
    ],
    "jp": "我ながら　うまいウソだなあ・・・{next}{end}",
-   "en": "",
+   "en": "If I do say so myself,{br}that was a pretty good lie...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F02C1",
@@ -953,10 +953,10 @@
     3591
    ],
    "jp": "なんであのとき私にそう言わなかったのよ{next}{end}",
-   "en": "",
+   "en": "Then why didn't you tell me{br}that back then?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F02DA",
@@ -964,10 +964,10 @@
     3592
    ],
    "jp": "そ　それは・・・{br}敵を欺くには　まず味方からって{br}言うじゃんか{next}{end}",
-   "en": "",
+   "en": "W-well...{br}You know what they say. To fool{br}the enemy, first fool your friends.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0304",
@@ -975,10 +975,10 @@
     3593
    ],
    "jp": "ふ{dashL}{dashR}ん{br}なんか　あやしいわね{next}{end}",
-   "en": "",
+   "en": "Hmmm...{br}Something smells fishy.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0318",
@@ -986,10 +986,10 @@
     3594
    ],
    "jp": "本当だってば{br}でも　誰が何の為に{br}そんなことをしてるのか　わからないんだ{next}{end}",
-   "en": "",
+   "en": "It's true, I swear.{br}But I still don't know who's{br}doing this, or why.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F005B",
@@ -997,10 +997,10 @@
     3595
    ],
    "jp": "ああ　あれね{next}{end}",
-   "en": "",
+   "en": "Oh, that.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0347",
@@ -1008,10 +1008,10 @@
     3596
    ],
    "jp": "レイコさん{br}チャンプの調査を依頼してきた奴って{br}いったい誰なんだい?{next}{end}",
-   "en": "",
+   "en": "Reiko,{br}who was it that hired you{br}to investigate the Champ?{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0375",
@@ -1019,10 +1019,10 @@
     3597
    ],
    "jp": "それは言えないわ{next}{end}",
-   "en": "",
+   "en": "I can't tell you that.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0382",
@@ -1030,10 +1030,10 @@
     3598
    ],
    "jp": "そんなこと言わずにさあ{next}{end}",
-   "en": "",
+   "en": "Aw, come on.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0392",
@@ -1041,10 +1041,10 @@
     3599
    ],
    "jp": "ダメよ{br}あなたも探偵のはしくれなら{br}自分で推理しなさい{next}{end}",
-   "en": "",
+   "en": "No.{br}If you're any kind of detective,{br}figure it out yourself.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

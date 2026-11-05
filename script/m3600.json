@@ -7,10 +7,10 @@
     3600
    ],
    "jp": "推理か・・・{next}{end}",
-   "en": "",
+   "en": "Figure it out, huh...{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F03C5",
@@ -18,10 +18,10 @@
     3601
    ],
    "jp": "まことの妹のこともあるしなあ{br}いったい何の為に{br}八百長をやらせようとしたんだろ{next}{end}",
-   "en": "",
+   "en": "There's Makoto's sister, too...{br}Why would anybody want to{br}fix a race?{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F03F8",
@@ -29,10 +29,10 @@
     3602
    ],
    "jp": "そういうときはね{br}1番　得をする奴があやしいのよ{next}{end}",
-   "en": "",
+   "en": "In a case like that,{br}look at who gains the most.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0418",
@@ -40,10 +40,10 @@
     3603
    ],
    "jp": "1番　得をする奴・・・{next}{end}",
-   "en": "",
+   "en": "Who gains the most...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F042A",
@@ -51,10 +51,10 @@
     3604
    ],
    "jp": "オレが負けると得をする奴は・・・{next}{end}",
-   "en": "",
+   "en": "Who'd gain if I lost...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0441",
@@ -73,10 +73,10 @@
     3606
    ],
    "jp": "あれね　じゃないわよ!{next}{end}",
-   "en": "",
+   "en": "Don't \"Oh, that\" me!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0451",
@@ -194,10 +194,10 @@
     3617
    ],
    "jp": "いいこと　探偵は信用が第一なのよ{br}ウソの報告書を{br}作ったなんてことがバレたら{next}{end}",
-   "en": "",
+   "en": "Listen. In this business, trust{br}is everything. If word got out{br}that I wrote a phony report,{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F055C",
@@ -315,10 +315,10 @@
     3628
    ],
    "jp": "もう　この業界じゃ{br}やってけなくなるのよ!{next}{end}",
-   "en": "",
+   "en": "I'd never work in this town again!{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F06E4",
@@ -436,10 +436,10 @@
     3639
    ],
    "jp": "まあ　そう目くじらたてないで{br}美人が台無しだよ{next}{end}",
-   "en": "",
+   "en": "Now, now, don't get so worked up.{br}You'll spoil that pretty face.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F07FA",
@@ -557,10 +557,10 @@
     3650
    ],
    "jp": "あなた　よくそんな・・・{next}{end}",
-   "en": "",
+   "en": "How can you even...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F091D",
@@ -678,10 +678,10 @@
     3661
    ],
    "jp": "まあ　待てって{br}これから説明するよ{next}{end}",
-   "en": "",
+   "en": "Hold on, hold on.{br}I'm gonna explain.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0A1D",

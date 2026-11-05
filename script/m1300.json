@@ -865,10 +865,10 @@
     1378
    ],
    "jp": "大輔のとこに練習しに行くか{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Should I go practice at Daisuke's?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF67B",
@@ -876,10 +876,10 @@
     1379
    ],
    "jp": "やっぱ　やめとこ{next}{end}",
-   "en": "",
+   "en": "Nah, maybe not.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA139",

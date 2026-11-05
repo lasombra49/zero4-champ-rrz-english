@@ -879,10 +879,10 @@
     382
    ],
    "jp": "セリカ{end}",
-   "en": "",
+   "en": "Celica{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF32F",
@@ -890,10 +890,10 @@
     383
    ],
    "jp": "MR2{end}",
-   "en": "",
+   "en": "MR2{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF334",
@@ -901,10 +901,10 @@
     384
    ],
    "jp": "スープラ{end}",
-   "en": "",
+   "en": "Supra{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF33A",
@@ -912,10 +912,10 @@
     385
    ],
    "jp": "R32GTーR{end}",
-   "en": "",
+   "en": "R32 GT-R{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF343",
@@ -923,10 +923,10 @@
     386
    ],
    "jp": "R33GTーR{end}",
-   "en": "",
+   "en": "R33 GT-R{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF34C",
@@ -934,10 +934,10 @@
     387
    ],
    "jp": "FTO{end}",
-   "en": "",
+   "en": "FTO{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF351",
@@ -945,10 +945,10 @@
     388
    ],
    "jp": "ランサー{end}",
-   "en": "",
+   "en": "Lancer{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF357",
@@ -956,10 +956,10 @@
     389
    ],
    "jp": "GTO{end}",
-   "en": "",
+   "en": "GTO{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF35C",
@@ -967,10 +967,10 @@
     390
    ],
    "jp": "RX7{end}",
-   "en": "",
+   "en": "RX-7{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF361",
@@ -978,10 +978,10 @@
     391
    ],
    "jp": "コスモ{end}",
-   "en": "",
+   "en": "Cosmo{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF366",
@@ -989,10 +989,10 @@
     392
    ],
    "jp": "NSXーR{end}",
-   "en": "",
+   "en": "NSX-R{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF36D",
@@ -1000,10 +1000,10 @@
     393
    ],
    "jp": "インプレッサ{end}",
-   "en": "",
+   "en": "Impreza{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF375",
@@ -1011,10 +1011,10 @@
     394
    ],
    "jp": "レガシィ{end}",
-   "en": "",
+   "en": "Legacy{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF37B",
@@ -1022,10 +1022,10 @@
     395
    ],
    "jp": "ZERO1{end}",
-   "en": "",
+   "en": "ZERO1{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF382",
@@ -1033,10 +1033,10 @@
     396
    ],
    "jp": "エクリプス{end}",
-   "en": "",
+   "en": "Eclipse{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF389",
@@ -1044,10 +1044,10 @@
     397
    ],
    "jp": "ファニーカー{end}",
-   "en": "",
+   "en": "Funny Car{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6099",
