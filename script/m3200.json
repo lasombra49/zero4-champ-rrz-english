@@ -569,10 +569,10 @@
     3252
    ],
    "jp": "辺りから邪気が消えていく{next}{end}",
-   "en": "",
+   "en": "The miasma fades from all around.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDFB2",
@@ -580,10 +580,10 @@
     3253
    ],
    "jp": "{hero}は生き返った{next}{end}",
-   "en": "",
+   "en": "{hero} came back to life.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDFC0",
@@ -591,10 +591,10 @@
     3254
    ],
    "jp": "{hero}:{br}すべてが終わった・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}It's all over...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDFD5",
@@ -602,10 +602,10 @@
     3255
    ],
    "jp": "{hero}:{br}よし!!　オレたちの世界に帰ろう{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}All right!! Let's go back to our world.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CDFF1",
@@ -613,10 +613,10 @@
     3256
    ],
    "jp": "{hero}:{br}よし!!　赤沢のところへ戻ろう{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}All right!! Let's go back to Akazawa's place.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE00C",
@@ -624,10 +624,10 @@
     3257
    ],
    "jp": "・・帰るのかい?{next}{end}",
-   "en": "",
+   "en": "...Going home?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE019",
@@ -635,10 +635,10 @@
     3258
    ],
    "jp": "{hero}:{br}ああ{br}いろいろ世話になったね{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Yeah. Thanks for everything.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE033",
@@ -646,10 +646,10 @@
     3259
    ],
    "jp": "そうかい{br}さみしくなるね・・・{next}{end}",
-   "en": "",
+   "en": "I see. It'll get lonely around here...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE047",
@@ -657,10 +657,10 @@
     3260
    ],
    "jp": "{hero}:{br}・・また　遊びに来るよ{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}...I'll come visit again.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE05D",
@@ -668,10 +668,10 @@
     3261
    ],
    "jp": "そうじゃな・・また・・・{page}・・・・・・・・・・・・・・・・・・・・・・・・・・・・{next}{end}",
-   "en": "",
+   "en": "Yes... again...{page}............................{next}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE08B",
@@ -679,10 +679,10 @@
     3262
    ],
    "jp": "{hero}:{br}どうした　ばあちゃん?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}What's wrong, Granny?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE09F",
@@ -690,10 +690,10 @@
     3263
    ],
    "jp": "お主　帰る方法は知ってるのかい?{next}{end}",
-   "en": "",
+   "en": "Do you know how to get home?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE0B8",
@@ -701,10 +701,10 @@
     3264
    ],
    "jp": "{hero}:{br}え?　そんなの知ってるに決まって・・・{page}{hero}:{br}・・・・・・・・・・・・・・・・・・・・・・・・・・・・{page}{hero}:{br}げげっ!!　知らねえ・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Huh? Of course I know how...{page}{hero}:{br}............................{page}{hero}:{br}Yikes!! I don't know...{next}{end}",
    "max": 86,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE10E",
@@ -712,10 +712,10 @@
     3265
    ],
    "jp": "お主　運がいいな{br}今　ちょうど　この町に絶対者様が来られておる{next}{end}",
-   "en": "",
+   "en": "You're in luck. The Absolute happens to be visiting this town right now.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE13B",
@@ -723,10 +723,10 @@
     3266
    ],
    "jp": "{hero}:{br}ラッキー!!{br}あいさつに行く手間もはぶけたぜ{page}{hero}:{br}そんじゃ　オレ　行くわ{br}元気でな!!　ばあちゃん{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Lucky!! Saves me the trouble of going to say goodbye.{page}{hero}:{br}Well, I'm off. Take care, Granny!!{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE181",
@@ -734,10 +734,10 @@
     3267
    ],
    "jp": "お主も達者でな・・・{next}{end}",
-   "en": "",
+   "en": "You take care, too...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE192",
@@ -745,10 +745,10 @@
     3268
    ],
    "jp": "他の子たちにも　よろしく伝えておくれ{next}{end}",
-   "en": "",
+   "en": "Give my best to the other kids, too.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE1AB",
@@ -756,10 +756,10 @@
     3269
    ],
    "jp": "{hero}:{br}ああ　絶対者さん{br}探したよ{page}オレ　元いた世界に戻りたいんだけど・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Oh, Mr. Absolute. I've been looking for you.{page}I want to go back to the world I came from...{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE1E0",
@@ -767,10 +767,10 @@
     3270
    ],
    "jp": "うむ・・・{br}ならば　時空の扉の封印を解こう{br}今は　安定しているようだからな{next}{end}",
-   "en": "",
+   "en": "Hmm... Then I'll break the seal on the Gate of Time. It seems stable for now.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE214",
@@ -778,10 +778,10 @@
     3271
    ],
    "jp": "えっ　本当かい?{br}こりゃまたラッキー!!{next}{end}",
-   "en": "",
+   "en": "Huh, really? Lucky again!!{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE22F",
@@ -789,10 +789,10 @@
     3272
    ],
    "jp": "・・おそらくアーリマンの邪気が消滅したせいだろう{br}お前なら　時空の扉を通りぬけることができるはずだ{page}しかし　いつまた不安定になるか・・{br}次に安定するのは　いつかまったくわからんのだ{br}明日かもしれんし　100年後かもしれん・・{page}{hero}:{br}ようするに　もうここへは来れないかもってことだろ{page}いいよ　いいよ　別に英雄になろうって気なんか{br}さらさらないし・・{page}ただ　みんなとゆっくり話がしたかったな{page}これで　この世界にも平和がもどることだろう{br}赤沢　お前のおかげだ　ありがとう{br}本当にありがとう{next}{end}",
-   "en": "",
+   "en": "...Probably because Ahriman's miasma is gone. You should be able to pass through the Gate of Time.{page}But there's no telling when it will turn unstable again... or when it will next be stable.{p}It could be tomorrow, or 100 years from now...{page}{hero}:{br}In other words, I might never be able to come back here.{page}Fine by me. It's not like I ever wanted to be a hero...{page}I just wish I'd had time to really talk with everybody.{page}Now peace should return to this world, too. Akazawa, it's all thanks to you. Thank you. Thank you, truly.{next}{end}",
    "max": 292,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE353",
@@ -800,10 +800,10 @@
     3273
    ],
    "jp": "{hero}:{br}よしてくれよ{br}お礼は　死んだバクジーに言ってくれ{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Cut it out. Save your thanks for Bakuji. He's the one who died.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE378",
@@ -811,10 +811,10 @@
     3274
    ],
    "jp": "死んだ・・・?{page}そうか　バクジーは死んだか・・・{page}だが　バクジーも本望だろう{br}あいつは　心からこの世界を愛していた{page}これからは　人ヵと力を合わせて{br}ここを　バクジーの望んだ平和な世界にするつもりだ{page}人ヵが私を許してくれればの話だが・・・{next}{end}",
-   "en": "",
+   "en": "Died...?{page}I see. So Bakuji is dead...{page}But it's what Bakuji would have wanted. He loved this world with all his heart.{page}From now on, I'll join hands with the people and make this the peaceful world Bakuji wished for.{page}If the people will forgive me, that is...{next}{end}",
    "max": 148,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE40C",
@@ -822,10 +822,10 @@
     3275
    ],
    "jp": "{hero}:{br}あんたなら大丈夫だよ{br}きっと　できるさ{page}五将のみんなによろしくな{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}You'll be fine. I know you can do it.{page}Say hi to all the Generals for me.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE43C",
@@ -833,10 +833,10 @@
     3276
    ],
    "jp": "{hero}:{br}じ　じいさん!{br}サスケじいさんじゃないか!!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}G-Gramps! Old Man Sasuke!!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE45C",
@@ -844,10 +844,10 @@
     3277
    ],
    "jp": "おお　{hero}!{br}お前　何でこんなところに?{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}! What are you doing in a place like this?{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE477",
@@ -855,10 +855,10 @@
     3278
    ],
    "jp": "{hero}:{br}何でって{br}じいさんこそ!!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}What am I doing? What about you!!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE48F",
@@ -866,10 +866,10 @@
     3279
    ],
    "jp": "ワシャ　「せつな」の術を使って{br}ここに飛ばされたんじゃ{page}あの術は　絶大な力があるんじゃが{br}使った者がどこかに飛ばされるんじゃ{page}でも　こんなとこに飛ばされたのは初めてじゃ{br}お前　帰り道　知っとるか?{br}ワシャ　3年も迷っとる{next}{end}",
-   "en": "",
+   "en": "I used the art of \"Setsuna\" and got blown here.{page}That art has tremendous power, but it flings the user off somewhere.{page}But this is the first time it's flung me here. Do you know the way home? I've been lost for three years.{next}{end}",
    "max": 138,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE519",
@@ -877,10 +877,10 @@
     3280
    ],
    "jp": "{hero}:{br}3年?{br}じいさんと別れて　まだ20日位しか・・・{page}まあいいや・・・{br}そうか生きてたのか　うれしいよ　じいさん{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Three years? It's only been about 20 days since we split up...{page}Oh, never mind... So you're alive. I'm so glad, Gramps.{next}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE560",
@@ -888,10 +888,10 @@
     3281
    ],
    "jp": "ワシが　死ぬ訳なかろう{br}あと50年は生きんとな{next}{end}",
-   "en": "",
+   "en": "As if I would die. I've got another 50 years in me yet.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE580",
@@ -899,10 +899,10 @@
     3282
    ],
    "jp": "{hero}:{br}ああ　そうだよ{br}50年でも　100年でも長生きしてくれ{page}{hero}:{br}さあ　帰ろう!{br}ばあさんが　待ってるぜ!!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Yeah, you bet. Live another 50 years, 100 years, even.{page}{hero}:{br}Come on, let's go home! Granny's waiting!!{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDA4B",

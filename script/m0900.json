@@ -863,10 +863,10 @@
     2827
    ],
    "jp": "さてと・・・{br}今日は{num}個　確かに頂きます{br}まいど　おおきに{next}{end}",
-   "en": "",
+   "en": "Okay, then... Today I'll take these {num} gems, sure thing. Much obliged, pal!{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEC97",
@@ -874,10 +874,10 @@
     986
    ],
    "jp": "で・・・{br}全部で{num}個ですわ{next}{end}",
-   "en": "",
+   "en": "So... that's {num} gems in all.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CECAD",
@@ -885,10 +885,10 @@
     987
    ],
    "jp": "おっと　まずは8個を越えたで{br}8個なんてあっちゅー間やね・・{next}{end}",
-   "en": "",
+   "en": "Whoa, first off, you passed 8! 8 goes by in a flash, huh...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CECD4",

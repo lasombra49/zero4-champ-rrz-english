@@ -128,10 +128,10 @@
     11
    ],
    "jp": "「ヴィシュヌの指輪」を　手に入れた!{next}{end}",
-   "en": "",
+   "en": "You got the \"Vishnu Ring\"!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E76EF",

@@ -535,10 +535,10 @@
     3349
    ],
    "jp": "ここは地底のなんでも屋だよ{br}武器・防具・その他なんでもあるよ{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
-   "en": "",
+   "en": "This is the underground general store.{br}Weapons, armor, you name it!{br}{col24}{nowait}{x:80}Buy{x:120}Sell{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE63B",
@@ -546,10 +546,10 @@
     3350
    ],
    "jp": "他にも何か用があるかい?{br}{col24}{br}{nowait}　　　　　　　　　　買う　　　売る{end}",
-   "en": "",
+   "en": "Anything else I can do for you?{br}{col24}{br}{nowait}{x:80}Buy{x:120}Sell{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE667",
@@ -557,10 +557,10 @@
     3351
    ],
    "jp": "{clear}何を買うんだい?{end}",
-   "en": "",
+   "en": "{clear}What'll you buy?{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE675",
@@ -568,10 +568,10 @@
     3352
    ],
    "jp": "{clear}持ち物がいっぱいだね{br}少し売ったらどうだ?　高く買い取るよ{wait}{end}",
-   "en": "",
+   "en": "{clear}Your bag's full. Why not sell some?{br}I pay top gil.{wait}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE6A0",
@@ -579,10 +579,10 @@
     3353
    ],
    "jp": "{clear}その薬はもう持てないようだね{br}でも　それだけあれば安心だよね?{wait}{end}",
-   "en": "",
+   "en": "{clear}You can't carry any more of that one.{br}But that much should do, right?{wait}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE6CA",
@@ -590,10 +590,10 @@
     3354
    ],
    "jp": "{clear}それを買うには　もう少し稼がないと...{wait}{end}",
-   "en": "",
+   "en": "{clear}You'll need to earn a bit more{br}to buy that...{wait}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE6E7",
@@ -601,10 +601,10 @@
     3355
    ],
    "jp": "{clear}買うのかい?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Buying it?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE70D",
@@ -612,10 +612,10 @@
     3356
    ],
    "jp": "{clear}いくつ買うんだい?{end}",
-   "en": "",
+   "en": "{clear}How many?{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE71F",
@@ -623,10 +623,10 @@
     3357
    ],
    "jp": "{clear}いやいや　ありがたいねぇ{wait}{end}",
-   "en": "",
+   "en": "{clear}Well, well, much obliged!{wait}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE731",
@@ -634,10 +634,10 @@
     3358
    ],
    "jp": "{clear}おやおや　売るものは持ってないようだね{wait}{end}",
-   "en": "",
+   "en": "{clear}Well, well, looks like you've got{br}nothing to sell.{wait}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE74C",
@@ -645,10 +645,10 @@
     3359
    ],
    "jp": "{clear}何を売るんだい?{end}",
-   "en": "",
+   "en": "{clear}What'll you sell?{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE75A",
@@ -656,10 +656,10 @@
     3360
    ],
    "jp": "{clear}いくつ売るんだい?{end}",
-   "en": "",
+   "en": "{clear}How many?{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE768",
@@ -667,10 +667,10 @@
     3361
    ],
    "jp": "{clear}{num32}00ギルで買い取るよ{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}I'll buy it for {num32}00 gil.{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE795",
@@ -678,10 +678,10 @@
     3362
    ],
    "jp": "{clear}いやいやありがたいねぇ{wait}{end}",
-   "en": "",
+   "en": "{clear}Well, well, much obliged!{wait}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE7A6",
@@ -689,10 +689,10 @@
     3363
    ],
    "jp": "{clear}どうもありがとう{br}また　よろしく頼むよ{next}{end}",
-   "en": "",
+   "en": "{clear}Thank you kindly. Come again soon.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE7C1",
@@ -700,10 +700,10 @@
     3364
    ],
    "jp": "いらっしゃいませ{br}何の御用かしら?{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
-   "en": "",
+   "en": "Welcome! What can I do for you?{br}{col24}{nowait}{x:80}Buy{x:120}Sell{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE7F1",
@@ -711,10 +711,10 @@
     3365
    ],
    "jp": "{clear}他にも何か御用がある?{br}{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
-   "en": "",
+   "en": "{clear}Anything else I can do for you?{br}{br}{col24}{nowait}{x:80}Buy{x:120}Sell{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE81F",
@@ -722,10 +722,10 @@
     3366
    ],
    "jp": "{clear}何を買ってくれるのかな?{end}",
-   "en": "",
+   "en": "{clear}What will you buy from me?{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE831",
@@ -733,10 +733,10 @@
     3367
    ],
    "jp": "{clear}やだ　荷物がいっぱいじゃない{wait}{end}",
-   "en": "",
+   "en": "{clear}Oh my, your bag is full.{wait}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE847",
@@ -744,10 +744,10 @@
     3368
    ],
    "jp": "{clear}その薬は十分あるでしょ{br}それとも　そぉんなにその薬が好き?{wait}{end}",
-   "en": "",
+   "en": "{clear}You have plenty of that medicine.{br}Or do you just love it that much?{wait}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE870",
@@ -755,10 +755,10 @@
     3369
    ],
    "jp": "{clear}あら　お金が足りないみたいね{br}おまけしてあげたいけど..ちょっと無理かな{wait}{end}",
-   "en": "",
+   "en": "{clear}Oh, you don't have enough money.{br}I'd give you a discount, but... not this time.{wait}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE89F",
@@ -766,10 +766,10 @@
     3370
    ],
    "jp": "{clear}どお　気に入った?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}So, do you like it?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE8C9",
@@ -777,10 +777,10 @@
     3371
    ],
    "jp": "{clear}何個　買ってくれるの?{end}",
-   "en": "",
+   "en": "{clear}How many will you buy?{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE8DB",
@@ -788,10 +788,10 @@
     3372
    ],
    "jp": "{clear}どうも　ありがとう{wait}{end}",
-   "en": "",
+   "en": "{clear}Thank you!{wait}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE8EA",
@@ -799,10 +799,10 @@
     3373
    ],
    "jp": "{clear}あらあら　何も持ってないじゃない{br}大人をからかっちゃダメよ{wait}{end}",
-   "en": "",
+   "en": "{clear}Oh my, you don't have anything.{br}Don't tease a grown-up like that.{wait}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE912",
@@ -810,10 +810,10 @@
     3374
    ],
    "jp": "{clear}何を売ってくれるのかな?{end}",
-   "en": "",
+   "en": "{clear}What will you sell me?{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE924",
@@ -821,10 +821,10 @@
     3375
    ],
    "jp": "{clear}何個　売ってくれるの?{end}",
-   "en": "",
+   "en": "{clear}How many will you sell?{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE936",
@@ -832,10 +832,10 @@
     3376
    ],
    "jp": "{clear}{num32}00ギルでいいかな?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Is {num32}00 gil all right?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE961",
@@ -843,10 +843,10 @@
     3377
    ],
    "jp": "{clear}どうも　ありがとう{wait}{end}",
-   "en": "",
+   "en": "{clear}Thank you!{wait}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE970",
@@ -854,10 +854,10 @@
     3378
    ],
    "jp": "{clear}ありがとうございました{br}また来てね{next}{end}",
-   "en": "",
+   "en": "{clear}Thank you very much. Come again!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE989",
@@ -865,10 +865,10 @@
     3379
    ],
    "jp": "ここには世界で最高の装備品が揃っています{br}どうぞご覧ください{br}{col24}{nowait}　　　　　　　　　　買う　　　売る{end}",
-   "en": "",
+   "en": "Here we have the finest gear in the world.{br}Please, have a look.{br}{col24}{nowait}{x:80}Buy{x:120}Sell{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE9CC",
@@ -876,10 +876,10 @@
     3380
    ],
    "jp": "{clear}他に御用はありますか?{br}{br}{nowait}　　　　　　　　　　買う　　　売る{end}",
-   "en": "",
+   "en": "{clear}Is there anything else?{br}{br}{nowait}{x:80}Buy{x:120}Sell{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE9F7",
@@ -887,10 +887,10 @@
     3381
    ],
    "jp": "{clear}何をお求めでしょう?{end}",
-   "en": "",
+   "en": "{clear}What are you looking for?{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEA07",
@@ -898,10 +898,10 @@
     3382
    ],
    "jp": "{clear}いやいや　ずいぶん沢山の品をお持ちですね{br}何でしたら高くお引き取りしますよ{wait}{end}",
-   "en": "",
+   "en": "{clear}My, you're carrying quite a load.{br}If you like, I'll buy some at a good price.{wait}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEA3B",
@@ -909,10 +909,10 @@
     3383
    ],
    "jp": "{clear}そんなに同じ薬を大量に持つのはどうかと...{br}いつでも新鮮なものを御用意しますので{br}今あるものを使ってからお求めください{wait}{end}",
-   "en": "",
+   "en": "{clear}So much of one medicine is hardly wise...{br}Use yours first. We always have fresh stock.{wait}{end}",
    "max": 81,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEA8C",
@@ -920,10 +920,10 @@
     3384
    ],
    "jp": "{clear}残念ですがお金が不足しています{br}しかし金額に見合うだけの一品ですので{br}どうぞお金を準備できるときにお求めください{wait}{end}",
-   "en": "",
+   "en": "{clear}I'm sorry, but you're short of money.{br}Do come back when you can.{wait}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEADB",
@@ -931,10 +931,10 @@
     3385
    ],
    "jp": "{clear}気に入っていただけたでしょうか?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Is it to your liking?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEB0C",
@@ -942,10 +942,10 @@
     3386
    ],
    "jp": "{clear}おいくつ　お求めいただけますか?{end}",
-   "en": "",
+   "en": "{clear}How many would you like?{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEB21",
@@ -953,10 +953,10 @@
     3387
    ],
    "jp": "{clear}ありがとうございます{wait}{end}",
-   "en": "",
+   "en": "{clear}Thank you very much.{wait}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEB31",
@@ -964,10 +964,10 @@
     3388
    ],
    "jp": "{clear}お客様　何もお持ちになられていないようですが...{wait}{end}",
-   "en": "",
+   "en": "{clear}You don't seem to be carrying{br}anything, sir...{wait}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEB54",
@@ -975,10 +975,10 @@
     3389
    ],
    "jp": "{clear}何をお譲りいただけますか?{end}",
-   "en": "",
+   "en": "{clear}What would you like to part with?{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEB67",
@@ -986,10 +986,10 @@
     3390
    ],
    "jp": "{clear}おいくつ　お譲りいただけますか?{end}",
-   "en": "",
+   "en": "{clear}How many would you like to part with?{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEB7C",
@@ -997,10 +997,10 @@
     3391
    ],
    "jp": "{clear}{num32}00ギルでお引き取りします{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}I'll take it for {num32}00 gil.{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEBAC",
@@ -1008,10 +1008,10 @@
     3392
    ],
    "jp": "{clear}ありがとうございます{wait}{end}",
-   "en": "",
+   "en": "{clear}Thank you very much.{wait}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEBBC",
@@ -1019,10 +1019,10 @@
     3393
    ],
    "jp": "{clear}ありがとうございました{br}また　おこしください{next}{end}",
-   "en": "",
+   "en": "{clear}Thank you very much. Please come again.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EDE16",

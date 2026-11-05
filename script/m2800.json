@@ -337,10 +337,10 @@
     2831
    ],
    "jp": "「チャクラムナイフ」を　手に入れた!{next}{end}",
-   "en": "",
+   "en": "You got the \"Chakram\"!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C834E",

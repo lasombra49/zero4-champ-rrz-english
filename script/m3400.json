@@ -843,10 +843,10 @@
     3476
    ],
    "jp": "ファーミアの町{end}",
-   "en": "",
+   "en": "Town of Farmia{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE5D2",
@@ -854,10 +854,10 @@
     3477
    ],
    "jp": "レリジオンの町{end}",
-   "en": "",
+   "en": "Town of Religion{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE5DC",
@@ -865,10 +865,10 @@
     3478
    ],
    "jp": "アンシアの町{end}",
-   "en": "",
+   "en": "Town of Ancia{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE5E5",
@@ -876,10 +876,10 @@
     3479
    ],
    "jp": "ユニバスの町{end}",
-   "en": "",
+   "en": "Town of Unibus{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CE5EE",
@@ -887,10 +887,10 @@
     3480
    ],
    "jp": "絶対者の塔{end}",
-   "en": "",
+   "en": "Tower of the Absolute{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17D6",

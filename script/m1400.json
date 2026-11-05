@@ -678,10 +678,10 @@
     1461
    ],
    "jp": "「ブラフマーの懐刀」を　手に入れた!{next}{end}",
-   "en": "",
+   "en": "You got the \"Brahma Dagger\"!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEC55",
@@ -689,10 +689,10 @@
     1462
    ],
    "jp": "「最後の御札」を　手に入れた!{next}{end}",
-   "en": "",
+   "en": "You got the \"Last Talisman\"!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C966A",

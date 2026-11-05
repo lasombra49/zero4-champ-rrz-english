@@ -107,10 +107,10 @@
     1009
    ],
    "jp": "「ブラフマーの兜」を　手に入れた!{next}{end}",
-   "en": "",
+   "en": "You got the \"Brahma Helm\"!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7212",

@@ -7,10 +7,10 @@
     1200
    ],
    "jp": "「ヴィシュヌの衣」を　手に入れた!{next}{end}",
-   "en": "",
+   "en": "You got the \"Vishnu Robe\"!{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD9FE",
