@@ -43,10 +43,10 @@
     1205
    ],
    "jp": "どぅおうりゃあっ　ちょえいりょあ!!!!{page}おらおらおらおらおらおらおらおらおらおらおらおらおらおら{br}おらおらおらおらおらおらおらおらおらおらおらおらおらおら{br}おらおらおらおらおらおらおらおらおらうぉらぁっ!!!!!{page}どお?　かーなーりー　強くなったでしょ?{br}え?　全然わからない?　まったく・・?{br}ちぇ　ちぇ　ちぇ　ちぇ　ちぇ　ちぇ　ちぇ　ちぇっ!!{next}{end}",
-   "en": "",
+   "en": "Doooryaaah! Choeiryaaa!!!!{page}Ora ora ora ora ora ora ora ora ora ora ora ora ora ora ora ora ora ora ora ora oraaah!!!!!{page}How's that? I've gotten waaay stronger, right? Huh? You can't tell at all? Not even a little...? Aw, man, man, man, man, man, man!!{next}{end}",
    "max": 188,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1464",
@@ -65,10 +65,10 @@
     1207
    ],
    "jp": "破壊神の「邪気」が消えている・・・{page}お前　本当に奴を倒したんだな!!{br}いや　本当に大したもんだ　脱帽だよ{page}・・もう　再戦しようなんてこた言わねえ{br}お前が　伝説の勇者{hero}だ!!{br}お前と戦えたこと・・誇りに思うぜ!!{next}{end}",
-   "en": "",
+   "en": "The God of Destruction's \"miasma\" is gone...{page}You really beat him!! That's something else. I take my hat off to you.{page}...I won't talk about a rematch anymore. You're {hero}, the hero of legend!! I'm proud I got to fight you!!{next}{end}",
    "max": 143,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC339",
@@ -76,10 +76,10 @@
     1208
    ],
    "jp": "感服いたしました{next}{end}",
-   "en": "",
+   "en": "I'm truly impressed.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC40A",
@@ -87,10 +87,10 @@
     1212
    ],
    "jp": "「時空の扉」が安定したそうじゃないか{br}お前が破壊神とかいうのを倒したおかげでな・・・{page}しかし　そんな奴がいたとは気が付かなかった{br}世界に「邪気」が満ちてるのには{br}絶対者様がらみの理由があると思ってたよ{page}本っ当に　オレはまだまだだな・・・{next}{end}",
-   "en": "",
+   "en": "I hear the \"Gate of Time\" is stable now. Thanks to you beating that God of Destruction thing...{page}But I never noticed there was such a thing. I figured the \"miasma\" filling the world had something to do with the Absolute.{page}Man, I've still got a long way to go...{next}{end}",
    "max": 154,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC4FD",
@@ -98,10 +98,10 @@
     1213
    ],
    "jp": "最近　ブルボン僧正が謙虚になってきましたよね{br}その分　私が謙虚じゃなくなってきてしまいました{page}まあ　バランスですから・・いいとしましょう{next}{end}",
-   "en": "",
+   "en": "Lately Priest Bourbon has grown humble, hasn't he? And I've grown less humble to make up for it.{page}Well, it's all about balance... Let's call it good.{next}{end}",
    "max": 84,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC62F",
@@ -109,10 +109,10 @@
     1217
    ],
    "jp": "サックの正体がわかったぞ!{page}お前と同じ異世界の人間で{br}本当の名前はサスケというらしい!!{br}なに?　もう知っている?　なんだ　つまらん{next}{end}",
-   "en": "",
+   "en": "I found out who Sak is!{page}He's from the other world, same as you, and his real name is Sasuke, they say!! What? You already knew? Aw, no fun.{next}{end}",
    "max": 87,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC773",
@@ -120,10 +120,10 @@
     1219
    ],
    "jp": "ついに　破壊神を倒してくれたのですね{page}後は徐ヵに戦闘的な妖魔を減らしていって{br}再び　この世界に平和を取り戻しましょう{page}それは　我ヵ{br}この世界の人間のの役目です{next}{end}",
-   "en": "",
+   "en": "So you've finally defeated the God of Destruction.{page}Now we'll slowly reduce the warlike demons and bring peace back to this world.{page}That is our task, the people of this world.{next}{end}",
    "max": 113,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC84D",
@@ -131,10 +131,10 @@
     1222
    ],
    "jp": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{page}おお　お主か・・ついに破壊神を倒したようじゃな{page}さすがは伝説の勇者!!{br}ワシもそろそろ　めい想のフリはやめるか・・{br}しかし250歳ともなると体がだるくてな{next}{end}",
-   "en": "",
+   "en": ".............................{page}Oh, it's you... Looks like you've finally beaten the God of Destruction.{page}Just what you'd expect from the hero of legend!! Maybe I'll quit pretending to meditate soon...{p}But at 250, the body gets sluggish.{next}{end}",
    "max": 127,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CC9C8",
@@ -142,10 +142,10 @@
     1225
    ],
    "jp": "レジスタンス万歳!　伝説の勇者　万歳!!{wait}{br}そして　すべての人ヵに平和と幸福を!!{next}{end}",
-   "en": "",
+   "en": "Long live the resistance! Long live the hero of legend!!{wait}{br}And peace and happiness to all people!!{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCABF",
@@ -153,10 +153,10 @@
     1231
    ],
    "jp": "話は聞きました{br}本当にありがとう{next}{end}",
-   "en": "",
+   "en": "I heard the whole story. Thank you, truly.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CCC98",

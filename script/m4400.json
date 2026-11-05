@@ -843,10 +843,10 @@
     4476
    ],
    "jp": "{hero}:{br}全員に話を聞いておいた方がいいかな・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Maybe I'd better hear everyone out first...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB849",
@@ -854,10 +854,10 @@
     4477
    ],
    "jp": "最初に「時空の狭間」を開いたバクザーンは{br}破壊神の「邪気」をまともに浴びて　狂ってしまった{page}普通の人間だったら　まず命はなかっただろう{br}それほど「邪気」は強いものなのだ!!{page}絶対者様が　自らを悪役として{br}「邪気」を封じる処置をしなければ{br}すでに世界は滅びていただろう・・・{page}だから我ヵですら{br}見事にだまされた　この状況を{br}続けなけばならない・・・{page}私は　再びレジスタンスに戻って{br}「絶対者こそ悪」という指揮を取り続ける{page}だから　お前も決して本当のことは言うな{br}そして　一刻も早く破壊神を倒してくれ!!{next}{end}",
-   "en": "",
+   "en": "Bakuzan, who first opened the \"Rift in Time,\" took the full force of the god's \"miasma\" and went mad.{page}An ordinary human would surely have died. That's how strong the \"miasma\" is!!{page}If the Absolute hadn't made himself the villain and taken steps to hold back the \"miasma,\" the world would already be gone...{page}So we must keep up this charade that fooled even us...{page}I'll go back to the resistance and keep leading the cry, \"the Absolute is the evil one.\"{page}So you must never tell the truth either. And defeat the God of Destruction as soon as you can!!{next}{end}",
    "max": 333,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBB8C",
@@ -865,10 +865,10 @@
     4478
    ],
    "jp": "「時空の狭間」の中に行くには{br}その「魔除け」だけでは危険です{br}この「時空の魔除け」を持っていってください{page}効果は絶大ですが　レアな材料を用いるため{br}今は　これだけしかありません{page}これを渡してしまうと　我ヵは{br}「時空の狭間」に入ることは不可能になります{page}つまり　あなたにすべてを託すということです{br}どうか　世界を守ってください!!{next}{end}",
-   "en": "",
+   "en": "The \"amulet\" alone is dangerous for going into the \"Rift in Time.\" Please take this \"Time Amulet.\"{page}It's tremendously effective, but it uses rare materials, so this is all we have.{page}Once I hand it over, we can never enter the \"Rift in Time.\"{page}In other words, we're entrusting everything to you. Please, protect the world!!{next}{end}",
    "max": 213,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB996",
@@ -876,10 +876,10 @@
     4479
    ],
    "jp": "アンシアの町で　3年ほど前に現れたという{br}サックという謎の男に会ったのだが{br}どう見ても　この世界の人間ではなかった{page}砂漠の洞窟に入り浸っていたようだが・・・{page}まさか　奴は破壊神の分身かなにかで{br}砂漠の洞窟に封じられているという凶悪な妖魔たちを{br}呼び起こそうっていうんじゃ・・・?{page}いや・・ま　その辺はオレたちに任せて{br}お前は早く破壊神そのものを倒してくれ!!{br}くやしいけど　お前こそ「伝説の勇者」だからな{next}{end}",
-   "en": "",
+   "en": "In Ancia I met a mystery man called Sak, who they say showed up about three years ago.{p}No matter how you look at it, he wasn't a man of this world.{page}He seemed to spend all his time in the Desert Cave...{page}Don't tell me he's some offshoot of the God of Destruction, trying to wake the vicious demons sealed in the Desert Cave...?{page}No... well, leave that to us. You hurry and defeat the god himself!! I hate to say it, but you're the \"hero of legend.\"{next}{end}",
    "max": 263,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEDFC",
@@ -898,10 +898,10 @@
     4481
    ],
    "jp": "絶対者様が創った妖魔を狂暴化させるだけではなく{br}破壊神　自らが妖魔を創っているかもしれない・・{page}とにかく「時空の狭間」では　なにが起こるかわからない{page}もちろん　急がねばならないのだが{br}それで　死んでしまっては元も子もない{br}身の危険を感じたら引き返すことだ{page}お前の双肩に世界がかかっていることを忘れるな{br}そして生きて帰ってきたら　ゆっくり酒でも飲もう{br}オレのおごりだ・・・{next}{end}",
-   "en": "",
+   "en": "It may not only drive the Absolute's demons wild. The God of Destruction may be making demons himself...{page}Anyway, there's no telling what will happen in the \"Rift in Time.\"{page}Of course we must hurry, but if you die, it's all for nothing. If you sense danger, turn back.{page}Don't forget the world rests on your shoulders. And when you come back alive, let's have a drink together. My treat...{next}{end}",
    "max": 239,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBC61",
@@ -909,10 +909,10 @@
     4482
    ],
    "jp": "まずは　他のみんなに話を聞いてくれ{next}{end}",
-   "en": "",
+   "en": "First, go hear what the others have to say.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4761",

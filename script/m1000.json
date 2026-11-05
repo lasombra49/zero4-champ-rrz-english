@@ -7,10 +7,10 @@
     1000
    ],
    "jp": "・・オマ・エ・・キケ・ン・キ・・ケン・・!!!!{next}{end}",
-   "en": "",
+   "en": "...YOU... DANGER... DAN... GER...!!!!{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBF4C",
@@ -18,10 +18,10 @@
     1001
    ],
    "jp": "奴の周りには　強力な結界が張ってあります{br}そして　それを破るために・・・{wait}{br}私は創られました!!{next}{end}",
-   "en": "",
+   "en": "A powerful barrier surrounds him. And to break it...{wait}{br}I was created!!{next}{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBF8D",
@@ -29,10 +29,10 @@
     1002
    ],
    "jp": "キ・ケン・・キケ・・ン!!!!{next}{end}",
-   "en": "",
+   "en": "DAN... GER... DANGER...!!!!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBFA0",
@@ -40,10 +40,10 @@
     1003
    ],
    "jp": "さよなら・・これで兄に会える・・・{next}{end}",
-   "en": "",
+   "en": "Goodbye... Now I can see my brother...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBFB7",
@@ -51,10 +51,10 @@
     1004
    ],
    "jp": "{hero}:{br}バクジ{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}っっ!!!!{page}{hero}:{br}・・っきしょう・・・必ず・・必ず　お前を倒す!!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Bakujiiiiiii!!!!{page}{hero}:{br}...Dammit... I'll... I'll beat you, I swear!!{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C715D",

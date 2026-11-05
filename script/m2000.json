@@ -854,10 +854,10 @@
     2077
    ],
    "jp": "{hero}殿のおかげで　妖魔はいなくなりました{br}地下16階で　さゆり殿がお待ちです{br}お急ぎ下さい{next}{end}",
-   "en": "",
+   "en": "Thanks to you, Sir {hero}, the demons are gone. Lady Sayuri awaits you on B16. Please hurry.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CAAC6",

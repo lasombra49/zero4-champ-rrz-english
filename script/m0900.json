@@ -444,10 +444,10 @@
     947
    ],
    "jp": "{hero}:{br}あ・・ちょっと・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}H-hey, wait...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB0B4",
@@ -455,10 +455,10 @@
     948
    ],
    "jp": "また会ったな・・・{br}しかし　今度こそ　ここは通さんっ!!{next}{end}",
-   "en": "",
+   "en": "We meet again... But this time, you shall not pass!!{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB0D9",
@@ -466,10 +466,10 @@
     949
    ],
    "jp": "くっ・・・本当に強いな・・・{br}この勝負　お預けだっ!!{next}{end}",
-   "en": "",
+   "en": "Ugh... You really are strong... We'll settle this another time!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB0FF",
@@ -477,10 +477,10 @@
     950
    ],
    "jp": "{hero}:{br}ねえ・・さっきもこの3人だったよね?{br}「闇の五将」って　本当に5人いるの?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Hey... It was these same three last time, right?{p}Are there really FIVE \"Five Dark Generals\"?{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB135",
@@ -488,10 +488,10 @@
     951
    ],
    "jp": "それは・・・・・・・・・・・・・・{wait}{br}秘密だっっ!!!{next}{end}",
-   "en": "",
+   "en": "That's...............{wait}{br}a secret!!!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB158",
@@ -499,10 +499,10 @@
     952
    ],
    "jp": "{hero}:{br}なんだかなあ　もお・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Oh, come ON...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB16D",
@@ -510,10 +510,10 @@
     953
    ],
    "jp": "・・!・・・・・・・・!・!・・・!・・・・・!!・・!・{br}・・・・・・!・!・・・・・・!・・!・・・!・・・!・・{br}!・・・!!・・・・!・・・!・・・・・!・・・・!・・!{next}{end}",
-   "en": "",
+   "en": "..!........!.!...!.....!!..!.{br}......!.!......!..!...!...!..{br}!...!!....!...!.....!....!..!{next}{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB1CC",
@@ -521,10 +521,10 @@
     954
    ],
    "jp": "{hero}:{br}あれ?　今までの奴らと違う・・?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Huh? This one's different from the others...?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB1E8",
@@ -532,10 +532,10 @@
     955
    ],
    "jp": "!!!!!?!!?!!!!?!!!!!?!!!!?!!!?{next}{end}",
-   "en": "",
+   "en": "!!!!!?!!?!!!!?!!!!!?!!!!?!!!?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB209",
@@ -543,10 +543,10 @@
     956
    ],
    "jp": "{hero}:{br}おいおいおい・・・・・・{wait}{br}何だかなあ　もおっっ!!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Hey, hey, hey......{wait}{br}Oh, come ON already!!{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB22F",
@@ -554,10 +554,10 @@
     957
    ],
    "jp": "よく来たな{br}これが最後の勝負だ{br}絶対者様も見ておられる・・・{page}マジで手加減はせんぞ!!{next}{end}",
-   "en": "",
+   "en": "So you've come. This is our final battle. The Absolute himself is watching...{page}I'm not holding back. For real!!{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB26E",
@@ -565,10 +565,10 @@
     958
    ],
    "jp": "{hero}:{br}今までだって　手加減してなかったくせに・・{page}{hero}:{br}それより　本っ当ーは5人いないんでしょ?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Like you were holding back before...{page}{hero}:{br}More importantly, there really AREN'T five of you, are there?{next}{end}",
    "max": 64,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB2AE",
@@ -576,10 +576,10 @@
     959
    ],
    "jp": "やかましいっっ!!{next}{end}",
-   "en": "",
+   "en": "Shut uuup!!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB2BB",
@@ -587,10 +587,10 @@
     960
    ],
    "jp": "くそお・・・{br}貴様らが本当に「伝説の勇者」なのか・・?{next}{end}",
-   "en": "",
+   "en": "Dammit... Are you really \"the hero of legend\"...?{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB2E3",
@@ -598,10 +598,10 @@
     961
    ],
    "jp": "それは　私が確認しましょう・・{wait}{br}これでもし　私に勝てるようならば{br}あなたは本当の勇者かもしれませんねえ・・・{next}{end}",
-   "en": "",
+   "en": "I shall be the one to confirm that...{wait} If you can beat me, then perhaps you truly are the hero...{next}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB32A",
@@ -609,10 +609,10 @@
     962
    ],
    "jp": "た　確かに・・本物の勇者のようですね・・{wait}{br}良かった　こ・・これで・・・{next}{end}",
-   "en": "",
+   "en": "Y-yes, indeed... it seems you are the true hero...{wait} Good... n-now...{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB35A",
@@ -620,10 +620,10 @@
     963
    ],
    "jp": "{hero}:{br}ローマン・・さん・・?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}R-Roman...?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB36E",
@@ -631,10 +631,10 @@
     964
    ],
    "jp": "大丈夫ですか!?　絶対者様!!{next}{end}",
-   "en": "",
+   "en": "Are you all right?! Lord Absolute!!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB388",
@@ -642,10 +642,10 @@
     965
    ],
    "jp": "{hero}:{br}絶対者様って・・?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Lord Absolute...?{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB39E",
@@ -653,10 +653,10 @@
     966
    ],
    "jp": "私が闇の五将　最後の1人{br}魔法戦士のオグーリ・ローマンだ{next}{end}",
-   "en": "",
+   "en": "I am the last of the Five Dark Generals. Oguri Roman, the magic warrior.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB3CA",
@@ -664,10 +664,10 @@
     967
    ],
    "jp": "{hero}:{br}えええええええええ{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}っっっ!!!!!{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Whaaaaaaaaaaaaaaaaaaat?!!!!!{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB3ED",
@@ -675,10 +675,10 @@
     968
    ],
    "jp": "私から説明しましょう・・・{page}闇の五将とは　すなわち{br}この世界を憂いて　絶対者様を説得に来た{wait}{br}そして絶対者様の真意を知った者なのです{next}{end}",
-   "en": "",
+   "en": "Allow me to explain...{page}The Five Dark Generals are those who, worried for this world, came to talk the Absolute around...{wait}{p}and learned his true intentions.{next}{end}",
    "max": 98,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB44F",
@@ -686,10 +686,10 @@
     969
    ],
    "jp": "オレの名はランドルフ{br}世界一のサムライ　ランドルフだ!!{page}今度は1対1で勝負しろっ!!{br}ぜってー　負けねえ・・・{next}{end}",
-   "en": "",
+   "en": "My name is Randolph. Randolph, the world's greatest samurai!!{page}Next time, fight me one on one!! I'm not gonna lose...{next}{end}",
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB498",
@@ -697,10 +697,10 @@
     970
    ],
    "jp": "まあまあ　抑えて抑えて・・・{br}オレの名はブライアン　妖術師としちゃあ{br}ま　結構　有名だと思っているが・・?{next}{end}",
-   "en": "",
+   "en": "Now, now, settle down... My name is Brian. As sorcerers go, I like to think I'm pretty well known...?{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CED43",
@@ -741,10 +741,10 @@
     974
    ],
    "jp": "そして私はハイ・セイコウ・・・{wait}{br}いや　レリジオンの大僧正と言った方が{br}わかりやすいですか・・・{page}そして　あなたが4階で破壊したのが{br}アンシアの大長老が操っていたギミック{wait}{br}この5人が「闇の五将」です{next}{end}",
-   "en": "",
+   "en": "And I am Hai Seiko...{wait} Or perhaps \"the High Priest of Religion\" would be clearer...{page}And what you destroyed on the 4th floor was a gimmick worked by the Grand Elder of Ancia.{wait}{p}These five are the \"Five Dark Generals.\"{next}{end}",
    "max": 128,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB55E",
@@ -752,10 +752,10 @@
     975
    ],
    "jp": "まず　これまでの非礼をわびよう{br}すまなかった・・そして　よくぞここまで来てくれた{br}ありがとう{page}私が第21代絶対者　ライデン・リーダーだ{page}十数年前{br}絶壁の洞窟を調査していた私は{br}「時空の狭間」と・・そして奴を発見した{page}そのときは　私の力でも封印できたのだが{br}奴は成長を続けている{page}奴の名は　破壊神アーリマン!!{br}このまま放っておけば　私の封印を破り{br}この世界を破壊し尽くすだろう・・・{page}奴の「邪気」に触れただけでも精神が崩壊する{br}私は大切な友を　犠牲にしてしまった{page}そして　すでに奴の「邪気」は{br}この世界中に充満しているのだ!!{page}私は町には「邪気」を封じる石像を設置し{br}世界中　とくに奴が好みそうな洞窟には{br}強力な妖魔を大量に放った{page}かろうじて人ヵは「邪気」に気づいてないが{br}それも時間の問題だ・・・{next}{end}",
-   "en": "",
+   "en": "First, let me apologize for our rudeness until now. I'm sorry... And thank you for coming all this way.{page}I am the 21st Absolute, Raiden Leader.{page}Some dozen years ago, while exploring the Cliff Cave, I discovered the \"Rift in Time\"... and him.{page}Back then, even my power could seal him, but he keeps growing.{page}His name is Ahriman, God of Destruction!! Left alone, he'll break my seal and destroy this world utterly...{page}Merely touching his \"miasma\" shatters the mind. I sacrificed a dear friend.{page}And his \"miasma\" already fills this whole world!!{page}I set up statues in the towns that hold the \"miasma\" back, and all over the world, especially in the caves he'd favor,{p}I let loose hordes of strong demons.{page}The people barely notice the \"miasma\" yet, but it's only a matter of time...{next}{end}",
    "max": 476,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB73A",
@@ -763,10 +763,10 @@
     976
    ],
    "jp": "今日　戦ってみてわかった{br}君が「邪気満ちるとき現る」という伝説の勇者だ{page}頼む!　奴を・・破壊神アーリマンを倒してくれ!!{page}この「封印のカギ」を渡そう{br}これで絶壁の洞窟のいちばん奥の扉の封印が解ける{br}クリーク教授には町に帰るように伝えておこう{page}時間がない・・{br}人ヵが「邪気」に気づかぬうちに奴を倒してくれ{br}頼んだぞ!!!!{page}「封印のカギ」を手に入れた!!{next}{end}",
-   "en": "",
+   "en": "Fighting you today, I knew it. You are the hero of legend, \"who appears when miasma fills the world.\"{page}I beg you! Defeat him... Defeat Ahriman, God of Destruction!!{page}I'll give you this \"Seal Key.\" It breaks the seal on the deepest door in the Cliff Cave. I'll tell Professor Creek to go back to town.{page}There's no time... Defeat him before the people notice the \"miasma.\" I'm counting on you!!!!{page}You got the Seal Key!!{next}{end}",
    "max": 237,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBC79",
@@ -774,10 +774,10 @@
     977
    ],
    "jp": "彼らには　それぞれの町に戻ってもらおう{br}そして　伝説の勇者である君が{br}悪の絶対者と戦い続けていると伝えてもらおう{next}{end}",
-   "en": "",
+   "en": "I'll have them go back to their own towns, and tell everyone that you, the hero of legend, are still fighting the evil Absolute.{next}{end}",
    "max": 77,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBCC6",
@@ -785,10 +785,10 @@
     978
    ],
    "jp": "それでは　みんな・・よろしく頼む{br}君たちが　この世界を憂える気持ちはくみ取った{br}それぞれの町を守ってくれ・・・{next}{end}",
-   "en": "",
+   "en": "Well then, everyone... I'm counting on you. I've taken to heart how much you worry for this world. Protect your towns...{next}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBD0D",
@@ -796,10 +796,10 @@
     979
    ],
    "jp": "まかしとけって!!{next}{end}",
-   "en": "",
+   "en": "Leave it to me!!{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEDDA",
@@ -818,10 +818,10 @@
     981
    ],
    "jp": "それでは・・・{next}{end}",
-   "en": "",
+   "en": "Farewell, then...{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBD25",
@@ -829,10 +829,10 @@
     982
    ],
    "jp": "お元気で・・・{next}{end}",
-   "en": "",
+   "en": "Take care...{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBD32",
@@ -840,10 +840,10 @@
     983
    ],
    "jp": "絶対者とレジスタンスに栄光あれ!!{next}{end}",
-   "en": "",
+   "en": "Glory to the Absolute and the resistance!!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBD4C",
@@ -851,10 +851,10 @@
     984
    ],
    "jp": "では・・・頼んだぞ!!!!!{next}{end}",
-   "en": "",
+   "en": "Then... I'm counting on you!!!!!{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEC6E",
@@ -929,10 +929,10 @@
     991
    ],
    "jp": "オマエ・ハ・・ジャマ・ダ・・・{page}・・ダカラ・オマエ・ノ・ノウハ・ガ・・{br}モットモ・・テゴワ・カッタ・・ト・カンジ・テ・イル{br}・ヤツ・ヲ・ツクリ・ダシ・タ・・{page}コ・レハ・・ワタシ・ヲ・・フウジ・タ・ツモリ・・{br}・デ・イル・・ゼッ・タイ・シャ・ト・・カ{br}イウ・・ヤツ・ダ・・ナ・・・{page}タヨリ・ナイ・・ガ・オ・マエ・ノ{br}アイ・・テ・ニハ・・ジュ・ウブ・・ン・ダ・・{page}・・・・・・シネ!!!!{next}{end}",
-   "en": "",
+   "en": "YOU... ARE... IN... MY... WAY...{page}...SO... FROM... YOUR... BRAIN... I... MADE... THE ONE... YOU... FOUND... HARDEST... TO... BEAT...{page}THIS... IS... THE ONE... WHO... THINKS... HE... SEALED... ME... THE... ABSOLUTE... OR... SOME... SUCH...{page}FEEBLE... BUT... FOR... YOU... HE... WILL... DO...{page}......DIE!!!!{next}{end}",
    "max": 205,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBE2C",
@@ -940,10 +940,10 @@
     992
    ],
    "jp": "・・・・・オロ・カ・・ナ・・ココデ・{br}・シンデ・オケバ・・ラク・・ダッタ・・{br}モノ・・・ヲ・・・・・・!!!!!!{next}{end}",
-   "en": "",
+   "en": ".....FOOL... HAD... YOU... DIED... HERE... IT... WOULD... HAVE... BEEN... EASIER......!!!!!!{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBE6B",
@@ -951,10 +951,10 @@
     993
    ],
    "jp": "ツイ・ニ・・ココ・マデ・キタ・・カ・・{page}シカ・・シ・オマエ・・デハ・ゼッタ・イ・ニ{br}ワタ・シ・ニ・・ハ・カテ・ナ・イ・・・{next}{end}",
-   "en": "",
+   "en": "SO... AT... LAST... YOU... HAVE... COME... THIS... FAR...{page}BUT... YOU... CAN... NEVER... BEAT... ME...{next}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBEAE",
@@ -962,10 +962,10 @@
     994
    ],
    "jp": "オロ・・カ・モノ・メ・・{next}{end}",
-   "en": "",
+   "en": "FOOL... ISH... ONE...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBEBE",
@@ -973,10 +973,10 @@
     995
    ],
    "jp": "マッ・タ・ク・・キカ・ン・・ゾ・・{next}{end}",
-   "en": "",
+   "en": "THAT... DOES... NOTHING... AT... ALL...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBED3",
@@ -984,10 +984,10 @@
     996
    ],
    "jp": "コレ・デ・ハ・ヒマ・・ツブ・シ・ニモ・・ナラン・ナ{next}{end}",
-   "en": "",
+   "en": "THIS... IS... NOT... EVEN... WORTH... MY... TIME...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBEF0",
@@ -995,10 +995,10 @@
     997
    ],
    "jp": "キサ・マ・・ハ・ダレ・・ダ・・?{next}{end}",
-   "en": "",
+   "en": "WHO... ARE... YOU...?{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBF04",
@@ -1006,10 +1006,10 @@
     998
    ],
    "jp": "{hero}:{br}バクザーン・・いや　バクジー・・!?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Bakuzan... No, Bakuji...!?{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CBF1F",
@@ -1017,10 +1017,10 @@
     999
    ],
    "jp": "どうも・・お久しぶりです{next}{end}",
-   "en": "",
+   "en": "Hello... It's been a while.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

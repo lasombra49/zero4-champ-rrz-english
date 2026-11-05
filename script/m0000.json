@@ -62,10 +62,10 @@
     5
    ],
    "jp": "{hero}殿のおかげで　妖魔はいなくなりました{br}この先で　さゆり殿がお待ちです{br}お急ぎ下さい{next}{end}",
-   "en": "",
+   "en": "Thanks to you, Sir {hero}, the demons are gone. Lady Sayuri awaits you up ahead. Please hurry.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C9829",
