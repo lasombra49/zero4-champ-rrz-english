@@ -7,10 +7,10 @@
     3500
    ],
    "jp": "お金　　　　　　　　　　ギル{br}{brhalf}右手:{br}左手:{br}{sp6}体{sp6}:{br}{sp6}頭{sp6}:{br}{end}",
-   "en": "",
+   "en": "Money{x:100}gil{br}{brhalf}Right:{br}Left:{br}Body:{br}Head:{br}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1766",
@@ -18,10 +18,10 @@
     3501
    ],
    "jp": "{hero}さん　セーブするファイルを選んでください{end}",
-   "en": "",
+   "en": "{hero}, choose a file to save to.{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17BF",
@@ -29,10 +29,10 @@
     3502
    ],
    "jp": "　失　神{end}",
-   "en": "",
+   "en": "{x:6}Down{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17C7",
@@ -40,10 +40,10 @@
     3503
    ],
    "jp": "　　{sp4}?{end}",
-   "en": "",
+   "en": "{x:20}?{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17CE",
@@ -51,10 +51,10 @@
     3504
    ],
    "jp": "㊚{end}",
-   "en": "",
+   "en": "㊚{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17D2",
@@ -62,10 +62,10 @@
     3505
    ],
    "jp": "㊛{end}",
-   "en": "",
+   "en": "㊛{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF70D",

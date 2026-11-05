@@ -513,10 +513,10 @@
     2547
    ],
    "jp": "{sub58}を　手に入れた!{page7}{end}",
-   "en": "",
+   "en": "Got {sub58}!{page7}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C14DE",
@@ -524,10 +524,10 @@
     2548
    ],
    "jp": "すでに　開けてある{page7}{end}",
-   "en": "",
+   "en": "It's already open.{page7}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C14EC",
@@ -535,10 +535,10 @@
     2549
    ],
    "jp": "持ち物が　いっぱいだ{page7}{end}",
-   "en": "",
+   "en": "You can't carry any more.{page7}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C14FC",
@@ -546,10 +546,10 @@
     2550
    ],
    "jp": "鍵が　かかっている{page7}{end}",
-   "en": "",
+   "en": "It's locked.{page7}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C150A",
@@ -557,10 +557,10 @@
     2551
    ],
    "jp": "開かない・・・{page7}{end}",
-   "en": "",
+   "en": "It won't open...{page7}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1516",
@@ -568,10 +568,10 @@
     2552
    ],
    "jp": "秘石を見つけた!{page7}{end}",
-   "en": "",
+   "en": "Found a secret gem!{page7}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0ED31D",

@@ -535,10 +535,10 @@
     2048
    ],
    "jp": "{sp6}主人公{end}",
-   "en": "",
+   "en": "{x:6}Hero{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1789",
@@ -546,10 +546,10 @@
     2049
    ],
    "jp": "　戦　士{end}",
-   "en": "",
+   "en": "{x:4}Warrior{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1791",
@@ -557,10 +557,10 @@
     2050
    ],
    "jp": "　僧　侶{end}",
-   "en": "",
+   "en": "{x:6}Priest{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1799",
@@ -568,10 +568,10 @@
     2051
    ],
    "jp": "{sp6}妖術師{end}",
-   "en": "",
+   "en": "{x:2}Sorcerer{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17A3",
@@ -579,10 +579,10 @@
     2052
    ],
    "jp": "{sp6}武術家{end}",
-   "en": "",
+   "en": "{x:4}Fighter{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17AD",
@@ -590,10 +590,10 @@
     2053
    ],
    "jp": "{sp6}{sp6}{sp6}侍{end}",
-   "en": "",
+   "en": "{x:2}Samurai{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17B7",
@@ -601,10 +601,10 @@
     2054
    ],
    "jp": "　忍　者{end}",
-   "en": "",
+   "en": "{x:8}Ninja{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EAB23",

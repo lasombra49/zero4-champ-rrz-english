@@ -30,7 +30,7 @@ def expand_x(line):
         m = XTOK.search(line)
         if not m:
             return line
-        pen = width(line[:m.start()])
+        pen = width(line[:m.start()].split("{brhalf}")[-1])     # {brhalf} starts a new (half-step) line
         pad, fill = int(m.group(1)) - pen, ""
         while pad >= 8:
             fill += FW; pad -= 8

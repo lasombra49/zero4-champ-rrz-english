@@ -898,10 +898,10 @@
     3481
    ],
    "jp": "　道　具{end}",
-   "en": "",
+   "en": "{x:8}Items{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17DE",
@@ -909,10 +909,10 @@
     3482
    ],
    "jp": "　装　備{end}",
-   "en": "",
+   "en": "{x:8}Equip{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17E6",
@@ -920,10 +920,10 @@
     3483
    ],
    "jp": "{sp4}ステータス{end}",
-   "en": "",
+   "en": "{x:4}Status{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17EF",
@@ -931,10 +931,10 @@
     3484
    ],
    "jp": "　　術{end}",
-   "en": "",
+   "en": "{x:10}Arts{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17F5",
@@ -942,10 +942,10 @@
     3485
    ],
    "jp": "{sp4}　セーブ{end}",
-   "en": "",
+   "en": "{x:10}Save{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C17FD",
@@ -953,10 +953,10 @@
     3486
    ],
    "jp": "{sp4}入れかえ{end}",
-   "en": "",
+   "en": "{x:8}Swap{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1806",
@@ -964,10 +964,10 @@
     3487
    ],
    "jp": "　ど　れ　?{end}",
-   "en": "",
+   "en": "{x:6}Which?{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C180E",
@@ -975,10 +975,10 @@
     3488
    ],
    "jp": "　誰　に?{end}",
-   "en": "",
+   "en": "{x:4}On whom?{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1816",
@@ -986,10 +986,10 @@
     3489
    ],
    "jp": "　誰　の?{end}",
-   "en": "",
+   "en": "{x:6}Whose?{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C181E",
@@ -997,10 +997,10 @@
     3490
    ],
    "jp": "　誰　が?{end}",
-   "en": "",
+   "en": "{x:10}Who?{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1525",
@@ -1008,10 +1008,10 @@
     3491
    ],
    "jp": "{sp4}名前{br}{sp4}職業{br}{sp4}レベル{end}",
-   "en": "",
+   "en": "{x:4}Name{br}{x:4}Job{br}{x:4}Level{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C153C",
@@ -1019,10 +1019,10 @@
     3492
    ],
    "jp": "　HP{br}{br}　MP{br}{brhalf}{sp4}攻撃{br}{sp4}防御{br}{sp4}機動{end}",
-   "en": "",
+   "en": "{x:8}HP{br}{br}{x:8}MP{br}{brhalf}{x:4}ATK{br}{x:4}DEF{br}{x:4}SPD{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1562",
@@ -1030,10 +1030,10 @@
     3493
    ],
    "jp": "{sp4}　力{br}{sp4}体力{br}すばやさ{br}{sp4}装備{br}{sp4}妖力{br}{sp4}法力{br}{sp4}会心{end}",
-   "en": "",
+   "en": "{x:4}STR{br}{x:4}STA{br}{x:4}AGI{br}{x:4}EQP{br}{x:4}SOR{br}{x:4}FTH{br}{x:4}CRT{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1597",
@@ -1041,10 +1041,10 @@
     3494
    ],
    "jp": "{sp4}　　使　う{sp4}　　捨てる　　説　明{br}{br}{br}{sp6}戦　闘　ア　イ　テ　ム　　　　　通常アイテム{end}",
-   "en": "",
+   "en": "{x:24}Use{x:70}Drop{x:117}Info{br}{br}{br}{x:20}Battle Items{x:134}Normal Items{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C15D2",
@@ -1052,10 +1052,10 @@
     3495
    ],
    "jp": "{sub58}を捨てた{end}",
-   "en": "",
+   "en": "Threw away {sub58}.{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C15DB",
@@ -1063,10 +1063,10 @@
     3496
    ],
    "jp": "{sub58}を　{hero}に　使った{end}",
-   "en": "",
+   "en": "Used {sub58} on {hero}.{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C15E9",
@@ -1074,10 +1074,10 @@
     3497
    ],
    "jp": "{sp6}戦　闘　ア　イ　テ　ム{end}",
-   "en": "",
+   "en": "{x:20}Battle Items{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C15FA",
@@ -1085,10 +1085,10 @@
     3498
    ],
    "jp": "　　攻撃力　　　　{br}　　防御力　　　　{br}　　機動力　　　　{br}{br}{br}右:{br}左:{br}体:{br}頭:{end}",
-   "en": "",
+   "en": "{x:16}Attack{x:84}{br}{x:16}Defense{x:84}{br}{x:16}Speed{x:84}{br}{br}{br}R:{br}L:{br}B:{br}H:{end}",
    "max": 66,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C163C",
@@ -1096,10 +1096,10 @@
     3499
    ],
    "jp": "{sp4}H　P{sp4}　　　　/{br}{sp4}M　P{sp4}　　　　/{br}{sp4}攻撃{sp4}{br}{sp4}防御{sp4}{br}{sp4}機動{sp4}{br}　力{sp4}　　　　　　　　　　　Lv　　　　Ex{br}{sp4}体力{sp4}　　　　　　　　　　Lv　　　　Ex{br}すばやさ　　　　　　　　　　Lv　　　　Ex{br}{sp4}装備{sp4}　　　　　　　　　　Lv　　　　Ex{br}{sp4}会心{sp4}　　　　　　　　　　Lv　　　　Ex{br}{sp4}妖力{sp4}　　　　　　　　　　Lv　　　　Ex{br}{sp4}法力{sp4}　　　　　TOTAL　Exp.{end}",
-   "en": "",
+   "en": "{x:4}HP{x:64}/{br}{x:4}MP{x:64}/{br}{x:4}ATK{br}{x:4}DEF{br}{x:4}SPD{br}{x:8}STR{x:112}Lv{x:160}Ex{br}{x:4}STA{x:112}Lv{x:160}Ex{br}AGI{x:112}Lv{x:160}Ex{br}{x:4}EQP{x:112}Lv{x:160}Ex{br}{x:4}CRT{x:112}Lv{x:160}Ex{br}{x:4}SOR{x:112}Lv{x:160}Ex{br}{x:4}FTH{x:72}TOTAL{x:120}Exp.{end}",
    "max": 245,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

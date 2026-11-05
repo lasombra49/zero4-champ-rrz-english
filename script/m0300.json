@@ -571,10 +571,10 @@
     354
    ],
    "jp": "{num}の経験値を得た{page7}{end}",
-   "en": "",
+   "en": "Gained {num} EXP.{page7}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C138B",
@@ -582,10 +582,10 @@
     355
    ],
    "jp": "{num}00ギルを得た{page7}{end}",
-   "en": "",
+   "en": "Got {num}00 gil.{page7}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1399",
@@ -593,10 +593,10 @@
     356
    ],
    "jp": "戦いに敗れた・・・{page7}{end}",
-   "en": "",
+   "en": "You were defeated...{page7}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C13A8",
@@ -604,10 +604,10 @@
     357
    ],
    "jp": "{sub58}のレベルが上がった{page7}{end}",
-   "en": "",
+   "en": "{sub58} went up a level!{page7}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C13B8",
@@ -615,10 +615,10 @@
     358
    ],
    "jp": "HPが　{num}ポイント増えた{page7}{end}",
-   "en": "",
+   "en": "HP went up by {num}.{page7}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C13CA",
@@ -626,10 +626,10 @@
     359
    ],
    "jp": "MPが　{num}ポイント増えた{page7}{end}",
-   "en": "",
+   "en": "MP went up by {num}.{page7}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C13DC",
@@ -637,10 +637,10 @@
     360
    ],
    "jp": "力が　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "STR went up by {num}.{page7}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C13EB",
@@ -648,10 +648,10 @@
     361
    ],
    "jp": "体力が　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "STA went up by {num}.{page7}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C13FC",
@@ -659,10 +659,10 @@
     362
    ],
    "jp": "すばやさが　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "AGI went up by {num}.{page7}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C140D",
@@ -670,10 +670,10 @@
     363
    ],
    "jp": "妖力が　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "SOR went up by {num}.{page7}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C141E",
@@ -681,10 +681,10 @@
     364
    ],
    "jp": "法力が　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "FTH went up by {num}.{page7}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C142F",
@@ -692,10 +692,10 @@
     365
    ],
    "jp": "会心率が　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "Critical rate went up by {num}.{page7}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1442",
@@ -703,10 +703,10 @@
     366
    ],
    "jp": "装備力が　{num}上がった{page7}{end}",
-   "en": "",
+   "en": "EQP went up by {num}.{page7}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1455",
@@ -714,10 +714,10 @@
     367
    ],
    "jp": "新しい術をおぼえた{page7}{end}",
-   "en": "",
+   "en": "Learned a new art!{page7}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C5F95",

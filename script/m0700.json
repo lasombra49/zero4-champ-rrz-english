@@ -921,10 +921,10 @@
     784
    ],
    "jp": "土転び{end}",
-   "en": "",
+   "en": "Dirt Roller{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A93",
@@ -932,10 +932,10 @@
     785
    ],
    "jp": "ちみ{end}",
-   "en": "",
+   "en": "Chimi{end}",
    "max": 4,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A97",
@@ -943,10 +943,10 @@
     786
    ],
    "jp": "大蛙{end}",
-   "en": "",
+   "en": "Giant Frog{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A9D",
@@ -954,10 +954,10 @@
     787
    ],
    "jp": "シールドマン{end}",
-   "en": "",
+   "en": "Shield Man{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AA5",
@@ -965,10 +965,10 @@
     788
    ],
    "jp": "大ナメクジ{end}",
-   "en": "",
+   "en": "Giant Slug{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AAD",
@@ -976,10 +976,10 @@
     789
    ],
    "jp": "大蛇{end}",
-   "en": "",
+   "en": "Serpent{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AB3",
@@ -987,10 +987,10 @@
     790
    ],
    "jp": "ぢょしこーせー{end}",
-   "en": "",
+   "en": "Skool Girl{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1ABC",
@@ -998,10 +998,10 @@
     791
    ],
    "jp": "壷触手{end}",
-   "en": "",
+   "en": "Pot Tentacle{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AC4",
@@ -1009,10 +1009,10 @@
     792
    ],
    "jp": "ノビー{end}",
-   "en": "",
+   "en": "Nobby{end}",
    "max": 5,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AC9",
@@ -1020,10 +1020,10 @@
     793
    ],
    "jp": "黒バニー{end}",
-   "en": "",
+   "en": "Black Bunny{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AD0",
@@ -1031,10 +1031,10 @@
     794
    ],
    "jp": "ヘビメタ土転び{end}",
-   "en": "",
+   "en": "Metalhead Roller{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1ADB",
@@ -1042,10 +1042,10 @@
     795
    ],
    "jp": "牛鬼{end}",
-   "en": "",
+   "en": "Ox Demon{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AE1",
@@ -1053,10 +1053,10 @@
     796
    ],
    "jp": "バクザーン{end}",
-   "en": "",
+   "en": "Bakuzan{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AE8",
@@ -1064,10 +1064,10 @@
     797
    ],
    "jp": "メガテリウム{end}",
-   "en": "",
+   "en": "Megatherium{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AF0",
@@ -1075,10 +1075,10 @@
     798
    ],
    "jp": "レディース{end}",
-   "en": "",
+   "en": "Lady Bikers{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1AF7",
@@ -1086,10 +1086,10 @@
     799
    ],
    "jp": "大はまぐり{end}",
-   "en": "",
+   "en": "Giant Clam{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

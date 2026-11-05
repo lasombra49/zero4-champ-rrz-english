@@ -723,10 +723,10 @@
     2667
    ],
    "jp": "　出　発{end}",
-   "en": "",
+   "en": "{x:4}Set Out{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A55",
@@ -734,10 +734,10 @@
     2668
    ],
    "jp": "仲間選択{end}",
-   "en": "",
+   "en": "Party{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A5F",
@@ -745,10 +745,10 @@
     2669
    ],
    "jp": "仲間作成{end}",
-   "en": "",
+   "en": "Create{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A69",
@@ -756,10 +756,10 @@
     2670
    ],
    "jp": "　装　備{end}",
-   "en": "",
+   "en": "{x:8}Equip{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A71",
@@ -767,10 +767,10 @@
     2671
    ],
    "jp": "{sp4}ステータス{end}",
-   "en": "",
+   "en": "{x:4}Status{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A7A",
@@ -778,10 +778,10 @@
     2672
    ],
    "jp": "　転　職{end}",
-   "en": "",
+   "en": "{x:4}New Job{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A82",
@@ -789,10 +789,10 @@
     2673
    ],
    "jp": "仲間削除{end}",
-   "en": "",
+   "en": "Delete{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1826",
@@ -800,10 +800,10 @@
     2674
    ],
    "jp": "　　　　　　　　　　　　　Lv　　　　Ex{br}　{sp4}H　P{sp4}　　{sp4}M　P{sp4}　　攻　撃　　防　御　　機　動{end}",
-   "en": "",
+   "en": "{x:104}Lv{x:152}Ex{br}{x:12}HP{x:60}MP{x:104}ATK{x:152}DEF{x:200}SPD{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1865",
@@ -811,10 +811,10 @@
     2675
    ],
    "jp": "{sub58}と　{end}",
-   "en": "",
+   "en": "{sub58}, {end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C186B",
@@ -822,10 +822,10 @@
     2676
    ],
    "jp": "{sub58}で出発します{br}　いいですか?{nowait}{br}{col24}　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Set out with {sub58}?{br}{x:8}OK?{nowait}{br}{col24}{x:32}Yes{x:80}No{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1893",
@@ -833,10 +833,10 @@
     2677
    ],
    "jp": "{sub58}を削除します　いいですか?{nowait}{br}{col24}　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Delete {sub58}? OK?{nowait}{br}{col24}{x:32}Yes{x:80}No{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C18B9",
@@ -844,10 +844,10 @@
     2678
    ],
    "jp": "性別を決めてください{nowait}{br}{col24}　　　　男　　　　　　女{end}",
-   "en": "",
+   "en": "Choose a gender.{nowait}{br}{col24}{x:32}Male{x:92}Female{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C18DC",
@@ -855,10 +855,10 @@
     2679
    ],
    "jp": "　　　　　　　　　　　　　Lv　　　　Ex　　　　　　　　　{end}",
-   "en": "",
+   "en": "{x:104}Lv{x:152}Ex{x:240}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C18FC",
@@ -866,10 +866,10 @@
     2680
    ],
    "jp": "　HP　　　　　　　　　　　　　　　　　　　　　{sp4}Lv{br}　MP　　　　　　　　　　　　　　　　　　　　　{sp4}Lv{br}　力　　　　　　　　{sp4}攻撃　　　　　　　　　　{sp4}Lv{br}{sp4}体力　　　　　　　{sp4}防御　　　　　　　　　　{sp4}Lv{br}すばやさ　　　　　　　機動　　　　　　　　　　{sp4}Lv{br}{sp4}装備　　　　　　　　　　　　　　　　　　　　　Lv{br}{sp4}会心{brhalf}　　　　　　　　　　　　　　　　{sp6}右手:　　　　　　　　　{brhalf}{sp4}妖力{brhalf}　　　　　　　　　　　　　　　　{sp6}左手:{brhalf}{sp4}法力{brhalf}　　　　　　　　　　　　　　　　　{sp4}体{sp6}:{br}ボーナスポイント　　　　　　　　　{sp4}頭{sp6}:{end}",
-   "en": "",
+   "en": "{x:8}HP{x:196}Lv{br}{x:8}MP{x:196}Lv{br}{x:8}STR{x:88}ATK{x:196}Lv{br}{x:4}STA{x:88}DEF{x:196}Lv{br}AGI{x:88}SPD{x:196}Lv{br}{x:4}EQP{x:196}Lv{br}{x:4}CRT{brhalf}{x:134}Right:{x:238}{brhalf}{x:4}SOR{brhalf}{x:134}Left:{brhalf}{x:4}FTH{brhalf}{x:134}Body:{br}Bonus Points{x:134}Head:{end}",
    "max": 325,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A41",
@@ -877,10 +877,10 @@
     2681
    ],
    "jp": "{sub58}㊚{end}",
-   "en": "",
+   "en": "{sub58}㊚{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C1A47",
@@ -888,10 +888,10 @@
     2682
    ],
    "jp": "{sub58}㊛{end}",
-   "en": "",
+   "en": "{sub58}㊛{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E3C7E",
