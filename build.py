@@ -26,7 +26,9 @@ import inventory  # noqa: E402
 
 ORIG = inventory.ROM_PATH
 TABLE, COUNT = inventory.TABLE, inventory.COUNT
-FREE_START, FREE_END = 0x300000, 0x400000      # banks $F0-$FF
+FREE_START, FREE_END = 0x300000, 0x3FF000      # banks $F0-$FF; $FF:F000+ = engine code (asm/)
+ASAR = ROOT / "tools" / "asar" / "asar"
+ENGINE = ["vwf.asm"]                           # applied to the marker and English builds
 OUT = ROOT / "build"
 
 
@@ -103,7 +105,7 @@ def build(mode):
         name = "identity.sfc"
     else:
         text_of = {"reloc-jp": lambda s: s["jp"], "marker": marker}.get(mode, lambda s: s["en"] or s["jp"])
-        rom = bytearray(orig) + bytearray(b"\xff" * (FREE_END - len(orig)))
+        rom = bytearray(orig) + bytearray(b"\xff" * (0x400000 - len(orig)))
         for start, end in inventory.regions(segs):
             rom[start:end] = b"\xff" * (end - start)
             writes.append([start, end])
@@ -134,6 +136,16 @@ def build(mode):
         print(f"text: {pos - FREE_START} bytes in $F0-$FF ({(FREE_END - pos) // 1024} KB left)")
     OUT.mkdir(exist_ok=True)
     (OUT / name).write_bytes(rom)
+    if mode in ("marker", "en") and "--no-engine" not in sys.argv:
+        import subprocess
+        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "vwf.py")], check=True,
+                       capture_output=True)
+        for f in ENGINE:
+            r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
+                               capture_output=True, text=True)
+            if r.returncode:
+                sys.exit(f"asar {f}: {r.stdout}{r.stderr}")
+        writes += [[0xD07014 & 0x3FFFFF, 0x107019], [0x107031, 0x10703A], [0x3FF000, 0x400000]]
     (OUT / "writes.json").write_text(json.dumps([[f"{a:06X}", f"{b:06X}"] for a, b in writes]))
     if mode == "identity":
         same = bytes(rom) == orig

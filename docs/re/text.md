@@ -56,6 +56,18 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
 - Index 002 (a circled mark, used once, alone) is still {k102}; 000/001 read as ㊚/㊛ (unconfirmed).
 - 089 = 系 also in gal speech ("お菓子作り系?"): intended, not a misread.
 
+## VWF spike (2026-11-05, asm/vwf.asm + tools/vwf.py, verified on the marker build)
+- The 1-byte glyph drawer `$D0:76FA` ORs the 8x16 glyph into the bitmap at any pixel x (eight shift variants
+  picked by x & 7), so a VWF needs only the pen: `$D0:7014` (`LDX $069A / STX $00`, A = code - 6) -> draw x =
+  pen - left[code]; `$D0:7031` (`LDA $069A / ADC #8 / STA $069A`) -> pen += advance[code] (code re-read at
+  `[$06],y-1`). Kanji keep their own +12 (`$D0:7060`). Code and tables at `$FF:F000`.
+- The game's own Latin glyphs measure 6-8 px inked (i/l 1, mostly 5-7): proportional spacing gains about 20%.
+  Dialogue box text area is about 176 px (pen from x $44), 3 lines: ~22 fixed chars, ~27 with this font. A
+  narrower English font (RR's, D7, designed to match this series' UI) is the likely next step; widths come from
+  the font sheet, the hook stays the same.
+- English space: no ASCII space glyph; `86` is the full-width space that menus use for alignment (keep it 8 px).
+  An English space needs its own code (an unused glyph slot) with a narrow advance.
+
 ## Next
 - Exact table length (code bound), messages reached another way (menus, names, graphics text), event VM.
 - Table entries that are not text (decode as "zzzz..." runs): find and exclude at extraction.
