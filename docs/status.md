@@ -44,12 +44,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
      pilot"). Tools: `tools/batches.py split|export|merge|status` (work/tl/: NAME.src.tsv with box and choice
      label positions, NAME.terms.md, NAME.tsv = id<TAB>English), `tools/fix.py` (checks), `tools/textfit.py`
      (build wraps paragraphs to each segment's box; `{p}` page break; `{x:N}` places choice labels).
-     Done: pilot + main01-main17 (1554 / 2631 main-story segments; through asking Makoto about
-     Nerima Auto, 0EC331). Kanji fixes found while translating: 45C 察 (was 票), 50A 質 (was 貢). Authoring: write {page} where the Japanese has {page} (lint compares codes), {p} for a new
-     page break, {x:N} from the export's [choices] hint. To check in visual QA: Gan-san's 0E3E8B showed the
-     hero's portrait in one warp capture (compare with the original). Next: main08 onward in order, then a
-     review pass per the skill, then the RPG (measure its windows first) and the mini stories (word-wrap
-     decision first: their Japanese wraps by character count).
+     Done: pilot + main01-main29 = the whole main story, 2631 / 2631 (2026-11-05); lint clean; English
+     build OK (259 KB of text in $F0-$FF); the ch16 home menu checked in-game (labels fit the 68 px panel).
+     Kanji fixes found while translating: 45C 察 (was 票), 50A 質 (was 貢). Authoring: write {page} where
+     the Japanese has {page} (lint compares codes), {p} for a new page break, {x:N} from the export's
+     [choices] hint; menu lines are checked against the box width (textfit). Lint: {k102} (a circled mark,
+     0EE961) is allowed; 0F21D6 (the "play Zero4 Champ RR" plug) is on the allow list.
+     Choices made in main19-29 to confirm in review: price lists show ball prices as a bare number ("00",
+     no unit: "00 balls" overflows 152 px); the prize-counter ball count is a bare {num32}; map labels
+     "Reiko's", "Wet Laps", "Ice Laps" (68 px panel); Stealth district choice "1st..4th" (40 px slots);
+     villain threats against Yayoi kept menacing but not explicit (0F1C18/0F1C2F, 0F2730, 0F35CE).
+     To check in visual QA: Gan-san's 0E3E8B showed the hero's portrait in one warp capture; the {k102}
+     glyph in the English build; price-list alignment of "00 yen" after the number.
+     Next: a review pass of the main story per the skill (reviewer subagents need the user's go-ahead),
+     then the RPG (measure its windows first) and the mini stories (word-wrap decision first: their
+     Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world

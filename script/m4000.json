@@ -1019,10 +1019,10 @@
     4092
    ],
    "jp": "まあ　結果オーライってやつさ{next}{end}",
-   "en": "",
+   "en": "Well, all's well that ends well.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3D8B",
@@ -1030,10 +1030,10 @@
     4093
    ],
    "jp": "今回は　本当によくやってくれたわ{br}これ　少ないけど取っといて{br}ボーナスよ{next}{end}",
-   "en": "",
+   "en": "You really did a great job this{br}time. It isn't much, but take{br}this. It's a bonus.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3DBB",
@@ -1041,10 +1041,10 @@
     4094
    ],
    "jp": "ボーナス?{br}なんで?{br}大輔の親父からは金とんなかったのに{next}{end}",
-   "en": "",
+   "en": "A bonus?{br}How come? You didn't take any{br}money from Daisuke's dad.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3DE2",
@@ -1052,10 +1052,10 @@
     4095
    ],
    "jp": "いいのよ{br}今回のあなたの働きはすごかったわ{br}だから　ごほうびよ{next}{end}",
-   "en": "",
+   "en": "Never mind that.{br}You did amazing work this time.{br}So it's a reward.{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3E0A",
@@ -1063,10 +1063,10 @@
     4096
    ],
    "jp": "そう?{br}そんなに言うならもらうけど・・・{br}あとで返せって言っても知らないよ{next}{end}",
-   "en": "",
+   "en": "Yeah?{br}Well, if you insist... But don't{br}ask for it back later.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3E39",
@@ -1074,10 +1074,10 @@
     4097
    ],
    "jp": "そんなこと言う訳ないわ{br}たった　100万ぽっち{next}{end}",
-   "en": "",
+   "en": "I'd never do that.{br}It's only a measly million.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3E58",
@@ -1085,10 +1085,10 @@
     4098
    ],
    "jp": "ひゃ　ひゃくまん!{br}そんなに　くれるの?{next}レイコさんって　気前いいなあ{br}どうもありがとう{next}{end}",
-   "en": "",
+   "en": "A m-million!{br}You're giving me that much?{next}Reiko, you're so generous!{br}Thanks a lot!{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3E8D",
@@ -1096,10 +1096,10 @@
     4099
    ],
    "jp": "どういたしまして{next}{end}",
-   "en": "",
+   "en": "You're welcome.{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

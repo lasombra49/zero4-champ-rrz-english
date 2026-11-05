@@ -95,10 +95,10 @@
     3510
    ],
    "jp": "行ってくれるでしょ{br}{br}{nowait}　　　　はい　　　　　　　いいえ{end}",
-   "en": "",
+   "en": "You'll go, won't you?{br}{br}{nowait}{x:32}Yes{x:104}No{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F43A9",
@@ -106,10 +106,10 @@
     3511
    ],
    "jp": "じゃあ　さっそく現場へ向かって{br}犯人は1丁目にいるらしいわ{next}{end}",
-   "en": "",
+   "en": "Then head to the scene right away.{br}The culprit seems to be in 1-chome.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F43D2",
@@ -117,10 +117,10 @@
     3512
    ],
    "jp": "そう　残念ね{br}さよなら{next}{end}",
-   "en": "",
+   "en": "I see. Too bad.{br}Goodbye.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F0000",

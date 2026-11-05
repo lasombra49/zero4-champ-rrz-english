@@ -18,10 +18,10 @@
     4101
    ],
    "jp": "でも　あいつらもマヌけだよね{br}やよいちゃんが{br}こんなペチャパイな訳ねえじゃん{next}{end}",
-   "en": "",
+   "en": "Those guys sure are dumb, though.{br}No way Yayoi's chest is{br}as flat as that.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F3EC6",
@@ -29,10 +29,10 @@
     4102
    ],
    "jp": "ちゃんとパット入れといたわよ!{next}{end}",
-   "en": "",
+   "en": "I wore padding, thank you!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F37D8",
@@ -469,10 +469,10 @@
     4142
    ],
    "jp": "{clear16}{clear}かしこまりました{br}当店のシステムについて{br}ご説明させていただきます{next}当店には3種類の台がございまして{br}それらの操作方法はすべて同じに{br}なっています{next}Xボタンを押すと玉を借りることが{br}できます　1回押すごとに{br}100円分の玉　25個が出てきます{next}玉が無くなりますと　打ち出しが{br}できなくなりますので　玉の残数には{br}常に注意をしてください{next}打ち出す玉の強弱は十字の左右で{br}行います　LRキーでも同じですが{br}よりびみょうな調節を行うことができます{next}Yボタンを押している間は{br}玉の打ち出しは行われません{br}止め打ちのときなどに使用してください{next}終了したいときや　台を移りたいときは{br}Bボタンを押してください{next}店内での玉の移動は自由にできます{br}ただし　お帰りになるときは景品に{br}交換するか貯玉していただきます{next}貯玉は玉の貯金だと考えてください{br}引き出すことはできませんが{br}景品と交換することができます{next}持ち玉が100000個になりますと{br}打ち止めとなり　その時は必ず{br}貯玉していただくことになっております{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}When you run out of balls, you{br}can't shoot any more, so always{br}keep an eye on how many you have.{next}Set how hard the balls shoot with{br}left and right on the Control Pad.{br}L and R work too, for finer control.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}You can move balls freely around{br}the parlor. But when you leave,{br}trade them for prizes or save them.{next}Think of saved balls as a ball bank{br}account. You can't take them out,{br}but you can trade them for prizes.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
    "max": 580,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F429A",
@@ -480,10 +480,10 @@
     4143
    ],
    "jp": "あら　{hero}君{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F42A5",
@@ -491,10 +491,10 @@
     4144
    ],
    "jp": "レイコさん{br}この間は　ありがとう{br}まことも喜んでたよ{next}{end}",
-   "en": "",
+   "en": "Reiko,{br}thanks for the other day.{br}Makoto was really happy.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F437C",
@@ -502,10 +502,10 @@
     4145
    ],
    "jp": "あっ　そうだ!{next}{end}",
-   "en": "",
+   "en": "Oh, that's right!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F42C7",
@@ -513,10 +513,10 @@
     4146
    ],
    "jp": "どういたしまして{br}調査料は安くしとくわ{next}{end}",
-   "en": "",
+   "en": "You're welcome.{br}I'll give you a discount on the fee.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F42E3",
@@ -524,10 +524,10 @@
     4147
    ],
    "jp": "ゲッ　金とるの?{next}{end}",
-   "en": "",
+   "en": "Ack! You're charging me?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F42F0",
@@ -535,10 +535,10 @@
     4148
    ],
    "jp": "あたり前よ　ビジネスですもの{next}{end}",
-   "en": "",
+   "en": "Of course. Business is business.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4303",
@@ -546,10 +546,10 @@
     4149
    ],
    "jp": "体で払うってのじゃダメ?{next}{end}",
-   "en": "",
+   "en": "How about I pay with my body?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4315",
@@ -557,10 +557,10 @@
     4150
    ],
    "jp": "まっぴらゴメンよ{br}あなたのバイト代から引いとくわ{next}{end}",
-   "en": "",
+   "en": "No thank you!{br}I'll take it out of your pay.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4334",
@@ -568,10 +568,10 @@
     4151
    ],
    "jp": "ゲッ{next}{end}",
-   "en": "",
+   "en": "Ack!{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F433A",
@@ -579,10 +579,10 @@
     4152
    ],
    "jp": "と　言いたいところだけど{br}今回はサービスしとくわ{br}あなたには　お世話になってるし{next}{end}",
-   "en": "",
+   "en": "Or so I'd like to say, but this{br}one's on the house. You've{br}helped me out a lot.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F436D",
@@ -590,10 +590,10 @@
     4153
    ],
    "jp": "ありがとう　レイコさん{next}{end}",
-   "en": "",
+   "en": "Thanks, Reiko.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F411E",
@@ -601,10 +601,10 @@
     4154
    ],
    "jp": "ちょうどいいところに来たわ{br}ステルスが出没しているの{next}{end}",
-   "en": "",
+   "en": "You came at just the right time.{br}A Stealth is on the loose.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4140",
@@ -612,10 +612,10 @@
     4155
    ],
    "jp": "犯人は　この前あなたが{br}捕まえた奴かもしれないわ{next}{end}",
-   "en": "",
+   "en": "It might be the same one{br}you caught the other day.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F425E",
@@ -623,10 +623,10 @@
     4156
    ],
    "jp": "捕まえられなかったの?{br}まあ　しょうが無いわね{br}約束どうり　バイト代は無しよ{next}{end}",
-   "en": "",
+   "en": "You couldn't catch him?{br}Well, it can't be helped. As{br}promised, no pay this time.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4290",
@@ -634,10 +634,10 @@
     4157
    ],
    "jp": "トホホ・・・{next}{end}",
-   "en": "",
+   "en": "Boo hoo...{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4162",
@@ -645,10 +645,10 @@
     4158
    ],
    "jp": "えっ　そりゃどういうことだ?{next}{end}",
-   "en": "",
+   "en": "Huh? What do you mean?{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4174",
@@ -656,10 +656,10 @@
     4159
    ],
    "jp": "脱獄したのよ{br}姿が見えないんですもの{br}それくらい朝メシ前よ{next}{end}",
-   "en": "",
+   "en": "He broke out of jail. He's{br}invisible, after all. That's{br}a piece of cake for him.{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F419D",
@@ -667,10 +667,10 @@
     4160
    ],
    "jp": "そうか　そりゃそうだ{next}{end}",
-   "en": "",
+   "en": "Oh, right. Makes sense.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F41AB",
@@ -678,10 +678,10 @@
     4161
    ],
    "jp": "とりあえず　行ってくれる?{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Will you go for now?{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F41CF",
@@ -689,10 +689,10 @@
     4162
    ],
    "jp": "犯人は　1丁目から4丁目にかけて{br}犯行を続けているらしいの{next}{end}",
-   "en": "",
+   "en": "It seems he's been striking{br}all over 1- to 4-chome.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F41FA",
@@ -700,10 +700,10 @@
     4163
    ],
    "jp": "何丁目で捕まえる?{br}{br}{nowait}{col24}　1丁目　2丁目　3丁目　4丁目{end}",
-   "en": "",
+   "en": "Which chome do I stake out?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4229",
@@ -711,10 +711,10 @@
     4164
    ],
    "jp": "よくやったわ　お手柄よ{br}はい　バイト代　{num}00円{br}次もよろしくね{next}{end}",
-   "en": "",
+   "en": "Well done. Great work.{br}Here's your pay: {num}00 yen.{br}Keep it up next time.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4255",
@@ -722,10 +722,10 @@
     4165
    ],
    "jp": "サンキュー{next}{end}",
-   "en": "",
+   "en": "Thanks!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF036",

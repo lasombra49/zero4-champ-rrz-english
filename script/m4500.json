@@ -7,10 +7,10 @@
     4500
    ],
    "jp": "それにしても何だろ　賭博って・・・{next}{end}",
-   "en": "",
+   "en": "Anyway, what's this about gambling...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F47D2",
@@ -18,10 +18,10 @@
     4501
    ],
    "jp": "まあ　そうケチケチすんなって{next}{end}",
-   "en": "",
+   "en": "Aw, come on, don't be so stingy.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F47E4",
@@ -29,10 +29,10 @@
     4502
    ],
    "jp": "ん?　何だ?{next}{end}",
-   "en": "",
+   "en": "Hm? What's that?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F47EF",
@@ -40,10 +40,10 @@
     4503
    ],
    "jp": "イヤッ!{br}やめてください{next}{end}",
-   "en": "",
+   "en": "No!{br}Please stop!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4800",
@@ -51,10 +51,10 @@
     4504
    ],
    "jp": "てめえら{br}何やってんだ!{next}{end}",
-   "en": "",
+   "en": "Hey, you guys!{br}What do you think you're doing?!{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4812",
@@ -62,10 +62,10 @@
     4505
    ],
    "jp": "なんだ　てめえ{br}正義の味方のつもり・・・{next}{end}",
-   "en": "",
+   "en": "Who the hell are you?{br}Think you're some kind of hero...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F482F",
@@ -73,10 +73,10 @@
     4506
    ],
    "jp": "ひぃ{dashL}{dashR}　ごめんなさいっ{next}{end}",
-   "en": "",
+   "en": "Eeek! We're sorry!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F483F",
@@ -84,10 +84,10 @@
     4507
    ],
    "jp": "てめえら!{br}力づくで女の子をものにしようたあ{br}とんでもない野郎だ!{next}{end}",
-   "en": "",
+   "en": "You punks!{br}Trying to force yourselves on{br}a girl! You're the lowest!{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E1632",

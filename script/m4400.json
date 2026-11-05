@@ -568,10 +568,10 @@
     4451
    ],
    "jp": "うっしゃ{dashL}{dashR}っ!!{br}ウエットコースも　いただきだ!!!{next}{end}",
-   "en": "",
+   "en": "All riiight!!{br}The wet course is mine, too!!!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4503",
@@ -579,10 +579,10 @@
     4452
    ],
    "jp": "おめでとうございます{br}優勝賞金　500万円です{br}すばらしい走りでした{next}{end}",
-   "en": "",
+   "en": "Congratulations. Your prize money{br}is 5 million yen. That was a{br}wonderful run.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F45D4",
@@ -590,10 +590,10 @@
     4453
    ],
    "jp": "失礼します{next}{end}",
-   "en": "",
+   "en": "Excuse me.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F45DF",
@@ -601,10 +601,10 @@
     4454
    ],
    "jp": "いいところだったのに・・・{next}{end}",
-   "en": "",
+   "en": "And it was going so well...{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F45F0",
@@ -612,10 +612,10 @@
     4455
    ],
    "jp": "おい　ついに完成したぞ{next}{end}",
-   "en": "",
+   "en": "Hey, it's finally finished.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4601",
@@ -623,10 +623,10 @@
     4456
    ],
    "jp": "完成したって・・・{br}アイスコースか!{next}{end}",
-   "en": "",
+   "en": "Finished...{br}The ice course!{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F461A",
@@ -634,10 +634,10 @@
     4457
    ],
    "jp": "ああ　これで世界最大級の{br}ゼロヨンサーキットが{br}全面完成したってわけだ{next}{end}",
-   "en": "",
+   "en": "Yeah. Now one of the biggest{br}Zero-Yon circuits in the world{br}is completely finished.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F464C",
@@ -645,10 +645,10 @@
     4458
    ],
    "jp": "そうか　完成か・・・{next}{end}",
-   "en": "",
+   "en": "So it's done...{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F465C",
@@ -656,10 +656,10 @@
     4459
    ],
    "jp": "アイスコース開催までは{br}まだ少し時間があるんだ{br}またやってくれるだろ　テストドライバー{next}{end}",
-   "en": "",
+   "en": "There's still a little time before{br}the ice course opens. You'll do{br}it again, won't you, test driver?{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4692",
@@ -667,10 +667,10 @@
     4460
    ],
    "jp": "ああ　もちろん{br}オレもアイスコースってやつを{br}走ってみてえ{next}{end}",
-   "en": "",
+   "en": "Yeah, of course.{br}I wanna try running this{br}ice course thing myself.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F46B6",
@@ -678,10 +678,10 @@
     4461
    ],
    "jp": "一筋縄じゃいかないぞ{next}{end}",
-   "en": "",
+   "en": "It won't be easy.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F46C7",
@@ -689,10 +689,10 @@
     4462
    ],
    "jp": "やっぱり　専用のタイヤとかあるのか?{next}{end}",
-   "en": "",
+   "en": "So, are there special tires{br}and stuff for it?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4532",
@@ -700,10 +700,10 @@
     4463
    ],
    "jp": "そお?{br}オレ　カッコ良かった?{next}{end}",
-   "en": "",
+   "en": "Yeah?{br}Did I look cool?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F46DF",
@@ -711,10 +711,10 @@
     4464
    ],
    "jp": "ああ　スタッドレスタイヤは必需品だ{br}あと気温が低いから{br}マシンのセッティングも微妙だぞ{next}{end}",
-   "en": "",
+   "en": "Yeah. Studless tires are a must.{br}And since it's cold, the car's{br}setup gets tricky, too.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4718",
@@ -722,10 +722,10 @@
     4465
    ],
    "jp": "そうだろうな{next}{end}",
-   "en": "",
+   "en": "I bet.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4722",
@@ -733,10 +733,10 @@
     4466
    ],
    "jp": "じゃあ　ヒマなときに来てくれ{br}よろしくな{next}{end}",
-   "en": "",
+   "en": "Well, come by when you've got{br}time. Thanks.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F473C",
@@ -744,10 +744,10 @@
     4467
    ],
    "jp": "アイスコースか・・・{br}とりあえず{br}車をチューンナップしとこう{next}{end}",
-   "en": "",
+   "en": "The ice course, huh...{br}For now, I'd better{br}tune up my car.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4547",
@@ -755,10 +755,10 @@
     4468
    ],
    "jp": "ええ　とっても{next}{end}",
-   "en": "",
+   "en": "Yes, very.{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4552",
@@ -766,10 +766,10 @@
     4469
    ],
    "jp": "そうか　カッコ良かったか・・・{next}{end}",
-   "en": "",
+   "en": "So I looked cool...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4566",
@@ -777,10 +777,10 @@
     4470
    ],
    "jp": "ところで君{br}そんなカッコイイ　オレと{br}夜明けのドライブなんて・・・{next}{end}",
-   "en": "",
+   "en": "Say, how about a dawn drive{br}with a cool guy like me...{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4590",
@@ -788,10 +788,10 @@
     4471
    ],
    "jp": "あい変わらずだな{next}{end}",
-   "en": "",
+   "en": "Same old you, huh?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F459D",
@@ -799,10 +799,10 @@
     4472
    ],
    "jp": "ゲッ　大輔{next}{end}",
-   "en": "",
+   "en": "Ack! Daisuke!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F45A8",
@@ -810,10 +810,10 @@
     4473
    ],
    "jp": "ったく{br}うちの社員にまで　手を出すなよ{next}{end}",
-   "en": "",
+   "en": "Jeez.{br}Keep your hands off my staff.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F45C4",
@@ -821,10 +821,10 @@
     4474
    ],
    "jp": "君　もう行っていいよ{next}{end}",
-   "en": "",
+   "en": "You can go now.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F43E4",
@@ -832,10 +832,10 @@
     4475
    ],
    "jp": "{clear16}{clear}Wチャンス!は台の中央にある{br}チャッカーに玉が入ると{br}その上のドラムが回転します{next}ドラムの中には4つのリールが入っていて{br}そのうちの3つが同じ数字になると{br}大当たりします{next}大当たりすると{br}チャッカーの下にある{br}アタッカーが16回開きます{next}1回につき30秒間開きますが{br}その間に10個玉が入ると{br}アタッカーは閉じます{next}4つ全てのリールがそろいますと{br}スーパー大当たりとなり{br}32回アタッカーが開きます{next}{end}",
-   "en": "",
+   "en": "{clear16}{clear}On W Chance!, when a ball enters{br}the chucker in the middle, the{br}reels above it spin.{next}Inside are four reels, and when{br}three show the same number,{br}it's a hit.{next}On a hit, the attacker under{br}the chucker opens 16 times.{next}Each time it opens for 30 seconds,{br}but once 10 balls go in, the{br}attacker closes.{next}When all four reels match, it's{br}a Super Hit, and the attacker{br}opens 32 times.{next}{end}",
    "max": 255,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CB827",
@@ -920,10 +920,10 @@
     4483
    ],
    "jp": "ついに　アイスコースも開催されたな{br}これで優勝すれば　オレも晴れて{br}チャンプに挑戦できるってわけだ{next}{end}",
-   "en": "",
+   "en": "The ice course races are finally{br}on. If I win this, I'll finally get{br}to challenge the Champ.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F479F",
@@ -931,10 +931,10 @@
     4484
    ],
    "jp": "よーし　頑張るぞー!{next}{end}",
-   "en": "",
+   "en": "All right, let's do this!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F486B",
@@ -942,10 +942,10 @@
     4485
    ],
    "jp": "二度と　こんなことしてみやがれ!{br}このゼロヨンレーサーのカガミ{br}赤沢様が容赦しねえぞ!!{next}{end}",
-   "en": "",
+   "en": "Try this again, and the model{br}Zero-Yon racer, the great{br}Akazawa, won't go easy on you!!{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F48A4",
@@ -953,10 +953,10 @@
     4486
    ],
    "jp": "ったく　てめえらみたいな奴がいるから{br}レースやってる奴には不良が多いなんて{br}言われるんだよ{next}{end}",
-   "en": "",
+   "en": "Jeez, it's guys like you who{br}make people say racers{br}are all delinquents.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F48DD",
@@ -964,10 +964,10 @@
     4487
    ],
    "jp": "けっ　偉そうなこと言ってんじゃねえ{next}{end}",
-   "en": "",
+   "en": "Heh, don't act so high and mighty.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F48F4",
@@ -975,10 +975,10 @@
     4488
    ],
    "jp": "お前らゼロヨンやってる奴らの方が{br}オレ達より　よっぽど汚ねえ事{br}やってるじゃねえか{next}{end}",
-   "en": "",
+   "en": "You Zero-Yon guys are pulling{br}stuff way dirtier than{br}anything we do.{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4929",
@@ -986,10 +986,10 @@
     4489
    ],
    "jp": "なにい　どういう事だ!{next}{end}",
-   "en": "",
+   "en": "What?! What do you mean?!{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4939",
@@ -997,10 +997,10 @@
     4490
    ],
    "jp": "とぼけてんじゃねえよ{br}てめえらが裏で金かけて賭博やってんの{br}知らねえと思ってんのか!?{next}{end}",
-   "en": "",
+   "en": "Don't play dumb. You think we{br}don't know you're gambling{br}money behind the scenes?!{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4970",
@@ -1008,10 +1008,10 @@
     4491
    ],
    "jp": "なんだと!?{br}いいかげんな事　言ってんじゃねえぞ!!{next}{end}",
-   "en": "",
+   "en": "What?!{br}Don't go making stuff up!!{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4991",
@@ -1019,10 +1019,10 @@
     4492
    ],
    "jp": "ウソだと思うんなら{br}その女に聞いてみろよ!{next}{end}",
-   "en": "",
+   "en": "If you think it's a lie,{br}ask the girl!{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F49AE",
@@ -1030,10 +1030,10 @@
     4493
    ],
    "jp": "あの・・・{br}ありがとうございました{next}{end}",
-   "en": "",
+   "en": "Um...{br}Thank you very much.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F49C4",
@@ -1041,10 +1041,10 @@
     4494
    ],
    "jp": "大丈夫かい?{next}{end}",
-   "en": "",
+   "en": "Are you okay?{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F47AF",
@@ -1052,10 +1052,10 @@
     4495
    ],
    "jp": "気合い入れたら　もよおしてきたな{br}トイレ行ってこよう{next}{end}",
-   "en": "",
+   "en": "Getting all pumped up made me{br}need to go. I'd better hit the{br}restroom.{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F49D1",
@@ -1063,10 +1063,10 @@
     4496
    ],
    "jp": "はい　大丈夫です{next}{end}",
-   "en": "",
+   "en": "Yes, I'm fine.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F49E0",
@@ -1074,10 +1074,10 @@
     4497
    ],
    "jp": "あの・・・{br}あいつらが言ってた事だけど・・・{next}{end}",
-   "en": "",
+   "en": "Um...{br}About what those guys said...{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F49FD",
@@ -1085,10 +1085,10 @@
     4498
    ],
    "jp": "私　何も知りません{br}失礼します{next}{end}",
-   "en": "",
+   "en": "I don't know anything.{br}Excuse me.{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0F4A16",
@@ -1096,10 +1096,10 @@
     4499
    ],
    "jp": "可愛い子だったなあ・・・{next}{end}",
-   "en": "",
+   "en": "She sure was cute...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
