@@ -706,10 +706,10 @@
     173
    ],
    "jp": "「ちいっ!　買い物に手間取っちまった!{br24}　もう時間がないっ!!」{wait}{br24}オレは再び　エボⅢに飛び乗り{br24}ギアを1速に　たたき込んだ{page}{end}",
-   "en": "",
+   "en": "\"Damn! Shopping took too long! I'm out of time!!\"{wait}{br}I jumped back into the Evo III and slammed it into first.{page}{end}",
    "max": 82,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1017",
@@ -717,10 +717,10 @@
     174
    ],
    "jp": "オレはエボⅢを停めると{br24}急いでマンションへ入って行った{wait}{br24}エレベーターは　1階でオレが来るのを待っていた{br24}出がけに　1階のボタンを押して呼んでおいたのだ{page}6階のリサの部屋に着くと{br24}リサはドアを開けて待っていた{wait}{br24}「買ってきたよ」{br24}「お疲れさま　中に入って　ちょっと待ってて」{page}{end}",
-   "en": "",
+   "en": "I parked the Evo III and hurried into the building.{wait}{br}The elevator was waiting for me on the first floor. I'd called it down by pressing the button on my way out.{page}When I got to Lisa's place on the sixth floor, she had the door open, waiting.{wait}{br}\"I got the stuff.\"{br}\"Thanks. Come in and wait a minute.\"{page}{end}",
    "max": 172,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D10C3",
@@ -728,10 +728,10 @@
     175
    ],
    "jp": "オレは言われるがままに中に入り　ソファーに座った{br24}「テレビでも見てて」{br24}リサはコーヒーを持って来てくれた{wait}{br24}一体どうなってんだ?{br24}何か裏があるに決まってるが・・・{page}リサが　イヤな女だということは　わかっている{wait}{br24}だが　どんなにひどい仕打ちを受けようと{br24}オレは　リサと別れることはできない{wait}{br24}オレはリサに　心底ホレているのだ{page}だから　オレはアッシーに　身を落としてまでも{br24}リサのそばにいる{wait}{br24}たとえ　一生アッシーのままでもいい{page}オレは　ドキドキしながら次の命令を待っていた{wait}{br24}「こっちへ来て」{br24}そら　来やがった　オレはダイニングへ向かった{page}「お誕生日　おめでとう!」{br24}「え???」{wait}{br24}「今日はあなたのお誕生日でしょ　忘れちゃったの?」{br24}確かに今日は　オレの誕生日だ{br24}卒論の発表で完全に忘れていたが{page}「このケーキ　オレの為に?」{wait}{br24}「そうよ　今11時59分　ギリギリ間に合ったわ」{wait}{br24}「オレの為にケーキを・・・　ありがとう」{br24}オレは　あまりのうれしさに　思わず涙ぐんでしまった{page}「大げさねえ{br24}　ケーキだけじゃないのよ　プレゼントもあるの」{wait}{br24}オレは　辺りを探したが{br24}プレゼントらしき物はどこにもない{page}「ほら　ここよ」{br24}リサはそう言うと　自分の頭を指差しウインクをした{wait}{br24}「えっ　どれ?」{br24}リサの頭には　さっきまで無かった{br24}ピンクのリボンがついていた{page}{end}",
-   "en": "",
+   "en": "I did as I was told, went in, and sat on the sofa.{br}\"Watch some TV or something.\"{br}Lisa even brought me coffee.{wait}{br}What on earth is going on? There's got to be a catch...{page}I know Lisa's an awful woman.{wait}{br}But no matter how badly she treats me, I can't leave her.{wait}{br}I'm head over heels for Lisa.{page}That's why I stay by her side, even if it means sinking to chauffeur.{wait}{br}Even if I stay her chauffeur for life.{page}My heart pounding, I waited for the next order.{wait}{br}\"Come here.\"{br}Here it comes. I went to the dining room.{page}\"Happy birthday!\"{br}\"Huh???\"{wait}{br}\"Today's your birthday, isn't it? Did you forget?\"{br}It WAS my birthday. With the thesis presentation, I'd forgotten all about it.{page}\"This cake... is for me?\"{wait}{br}\"That's right. It's 11:59. Made it just in time.\"{wait}{br}\"A cake, for me... Thank you.\"{br}I was so happy I got teary-eyed.{page}\"Don't make such a fuss. It's not just the cake. There's a present, too.\"{wait}{br}I looked around, but there was nothing that looked like a present.{page}\"Here, silly.\"{br}Lisa pointed at her head and winked.{wait}{br}\"Huh? Where?\"{br}On Lisa's head was a pink ribbon that hadn't been there before.{page}{end}",
    "max": 691,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1376",
@@ -739,10 +739,10 @@
     176
    ],
    "jp": "「リボン・・・?　プレゼントにリボン{wait}{br24}　・・・・・あっ　もしかして」{wait}{br24}「ウフフフ　気に入ってくれた?」{br24}リサは　妖しくほほ笑むと　寝室のドアを開けた{page}「ケーキは　後回しね」{wait}{br24}{br24}ポトスの葉が　小さく揺れていた・・・{page}{end}",
-   "en": "",
+   "en": "\"A ribbon...? A ribbon, for a present...{wait} ......Oh! Could it be...\"{wait}{br}\"Hee hee. Do you like it?\"{br}Lisa smiled a bewitching smile and opened the bedroom door.{page}\"The cake can wait.\"{wait}{br}{br}The leaves of the pothos swayed gently...{page}{end}",
    "max": 134,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D13FC",
@@ -750,10 +750,10 @@
     177
    ],
    "jp": "オレは　エボⅢを停め　全速力でマンションに走った{br24}運の悪いことに　エレベーターは12階に止まっている{wait}{br24}オレは6階までかけ上がり{br24}リサの部屋のチャイムを押した{wait}{br24}すると　インターホンは冷たく言った{br24}「時間オーバーよ　もう帰ってちょうだい!」{page}{end}",
-   "en": "",
+   "en": "I parked the Evo III and ran flat out to the building. Just my luck, the elevator was stopped on the 12th floor.{wait}{br}I ran up to the sixth floor and rang Lisa's bell.{wait}{br}And the intercom said coldly, \"Time's up. Go home!\"{page}{end}",
    "max": 150,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1492",
@@ -761,10 +761,10 @@
     178
    ],
    "jp": "「そんなあ　ちょっと遅れただけじゃないか{br24}　これでも一生懸命　急いだんだよ」{wait}{br24}「いいから帰って!{br24}　もう2度と会うことは　ないでしょうね」{wait}{br24}とんでもなく　ワガママな女だ{br24}オレはトボトボと　マンションを後にした{page}それ以来　リサからは何の連絡も無い{br24}オレは　卒論も手につかず　とうとう留年してしまった{wait}{br24}「オレの青春を返せ{dashL}{dashM}{dashM}{dashR}っ!!!」{page}{end}",
-   "en": "",
+   "en": "\"Aw, come on, I was only a little late. I hurried as fast as I could.\"{wait}{br}\"Just go home! I don't think we'll ever see each other again.\"{wait}{br}What an incredibly selfish woman. I trudged away from the building.{page}I never heard from Lisa again. I couldn't concentrate on my thesis, and in the end, I had to repeat the year.{wait}{br}\"Give me back my youuuth!!!\"{page}{end}",
    "max": 210,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E086C",
