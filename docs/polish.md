@@ -102,3 +102,12 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0F12DA - "Okay, then..." (optional)
 - [ ] 0F1406 - "Jeez, she sure changes her tune fast..."
 - [ ] 0F14B7 - "rescued his sister"
+- [ ] 0F1A5D - "the only thing left is to get rid of 'em"
+- [ ] 0F1C7C - 付けねらう: "we'll be on your girl's tail"
+- [ ] 0F1847 - "Don't mess with me!"
+- [ ] 0F1F8C - "Since when is that praise?!" (optional)
+- [ ] 0F07A0 - "Remember the day Makoto's sister was kidnapped?"
+- [ ] 0F0AAA - Daisuke 悪いな: "Sorry about this."
+- [ ] 0F0BA2 - "That shouldn't be the case..."
+- [ ] 0F0C2A - "Do you want to make my father the villain that badly?!"
+- [ ] 0F078E - Reiko: "..........You're right."
