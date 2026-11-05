@@ -7,10 +7,10 @@
     1400
    ],
    "jp": "う{dashL}{dashR}ん{br}あの　おやじ{br}チャンプとつるんでやがるからなあ・・・{next}{end}",
-   "en": "",
+   "en": "Hmm...{br}That old man's in cahoots{br}with the Champ...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA375",
@@ -18,10 +18,10 @@
     1401
    ],
    "jp": "よしっ!{br}ちょうどいい機会だ{br}この際　白黒はっきりつけてやろう!{next}{end}",
-   "en": "",
+   "en": "All right! This is my chance.{br}Time to settle this once{br}and for all!{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA46F",
@@ -29,10 +29,10 @@
     1402
    ],
    "jp": "オレ　おやじさんのこと信じてたのに・・{next}{end}",
-   "en": "",
+   "en": "And I trusted you, Pops...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA487",
@@ -40,10 +40,10 @@
     1403
    ],
    "jp": "さいなら{next}{end}",
-   "en": "",
+   "en": "So long.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA48F",
@@ -51,10 +51,10 @@
     1404
    ],
    "jp": "おい　{hero}!{br}ちょっと待て!!{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}!{br}Wait a minute!!{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA3A0",
@@ -62,10 +62,10 @@
     1405
    ],
    "jp": "おお　{hero}か{br}今日は何の用じゃ{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}What brings you here today?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA3B8",
@@ -73,10 +73,10 @@
     1406
    ],
    "jp": "おやじ!{br}何かオレに隠してることあるだろう{next}{end}",
-   "en": "",
+   "en": "Pops!{br}You're hiding something from me,{br}aren't you?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA3D4",
@@ -84,10 +84,10 @@
     1407
    ],
    "jp": "な　なな　なんのことじゃ{next}{end}",
-   "en": "",
+   "en": "Wh-wh-what are you talking about?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA3E4",
@@ -95,10 +95,10 @@
     1408
    ],
    "jp": "うろたえやがったな{next}{end}",
-   "en": "",
+   "en": "He flinched.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA3F1",
@@ -106,10 +106,10 @@
     1409
    ],
    "jp": "隠してもダメだよ{br}オレ知ってるんだ{br}チャンプとのこと{next}{end}",
-   "en": "",
+   "en": "It's no use hiding it.{br}I know.{br}About you and the Champ.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA413",
@@ -117,10 +117,10 @@
     1410
    ],
    "jp": "・・・・・{br}そうか　知っとったのか・・・{next}{end}",
-   "en": "",
+   "en": ".....{br}So you found out...{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA42D",
@@ -128,10 +128,10 @@
     1411
    ],
    "jp": "わしは　イヤじゃったんだがのう{br}あいつがどうしても{br}内緒にしとけと言うもんじゃから・・・{next}{end}",
-   "en": "",
+   "en": "I didn't want to, mind you.{br}But he kept insisting{br}I keep it secret...{next}{end}",
    "max": 53,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA462",
@@ -139,10 +139,10 @@
     1412
    ],
    "jp": "やっぱり・・・・・{next}{end}",
-   "en": "",
+   "en": "I knew it.....{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E16C7",
@@ -733,10 +733,10 @@
     1466
    ],
    "jp": "ホントに凍ってんだな{br}まるでスケートリンクだ{next}{end}",
-   "en": "",
+   "en": "It really IS frozen.{br}It's like a skating rink.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA4D4",
@@ -744,10 +744,10 @@
     1467
    ],
    "jp": "よお　{hero}{br}来たのか{next}{end}",
-   "en": "",
+   "en": "Hey, {hero}.{br}You made it.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA4E4",
@@ -755,10 +755,10 @@
     1468
    ],
    "jp": "すげえな　こりゃ{br}ちゃんと走れるのかよ{next}{end}",
-   "en": "",
+   "en": "Wow, look at this.{br}Can you even drive on it?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA4FD",
@@ -766,10 +766,10 @@
     1469
    ],
    "jp": "並の腕じゃ　無理だな{br}でも　お前なら大丈夫だろ{br}ちゃんとアイス用のチューンしてきたか?{next}{end}",
-   "en": "",
+   "en": "Not if you're an average driver.{br}But you'll be fine. You did{br}tune your car for ice, right?{next}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA537",

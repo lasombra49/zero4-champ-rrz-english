@@ -172,10 +172,10 @@
     1115
    ],
    "jp": "・・・・・わかったよ{next}{end}",
-   "en": "",
+   "en": "..... Fine.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9B85",
@@ -183,10 +183,10 @@
     1116
    ],
    "jp": "この勝負　受けて立とうじゃねえか{br}誰にも文句のつけようのない勝ち方で{br}チャンプを破ってやるぜ!{next}{end}",
-   "en": "",
+   "en": "Bring it on! I'll beat the Champ{br}so nobody can say a word{br}against it!{next}{end}",
    "max": 63,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9BC4",
@@ -194,10 +194,10 @@
     1117
    ],
    "jp": "それでこそ　{hero}だ{br}お前は　いつまでも{br}NO.2で甘んじてる奴じゃないハズだ{next}{end}",
-   "en": "",
+   "en": "That's the {hero} I know.{br}You're not the kind of guy who's{br}happy being No. 2 forever.{next}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E998E",
@@ -216,10 +216,10 @@
     1119
    ],
    "jp": "お前のすごさを観客に見せつけてやれ!{next}{end}",
-   "en": "",
+   "en": "Show the crowd what you've got!{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C0D",
@@ -227,10 +227,10 @@
     1120
    ],
    "jp": "うっしゃ!{br}まかしとけ!!{next}{end}",
-   "en": "",
+   "en": "All right!{br}Leave it to me!!{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E99A8",
@@ -315,10 +315,10 @@
     1128
    ],
    "jp": "今日は　これくらいにしとくか{next}{end}",
-   "en": "",
+   "en": "Let's call it a day.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C33",
@@ -326,10 +326,10 @@
     1129
    ],
    "jp": "でも　オレに全コース勝つまで{br}チャンプには挑戦させないぞ{next}{end}",
-   "en": "",
+   "en": "But until you beat me on every{br}course, I won't let you{br}challenge the Champ.{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C58",
@@ -337,10 +337,10 @@
     1130
    ],
    "jp": "わかってるよ{next}{end}",
-   "en": "",
+   "en": "I know.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6C13",

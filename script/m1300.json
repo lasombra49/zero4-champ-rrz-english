@@ -370,10 +370,10 @@
     1333
    ],
    "jp": "いらっしゃい{br}インチキ臭い店だよ{next}{end}",
-   "en": "",
+   "en": "Welcome to my phony{br}little shop.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C79",
@@ -381,10 +381,10 @@
     1334
    ],
    "jp": "{sub58}を買うのか?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Buying {sub58}?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9D49",
@@ -392,10 +392,10 @@
     1335
    ],
    "jp": "また来いよ{next}{end}",
-   "en": "",
+   "en": "Come again.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9D53",
@@ -403,10 +403,10 @@
     1336
    ],
    "jp": "{clear}その車には　もうついとるぞ{next}{end}",
-   "en": "",
+   "en": "{clear}That car's already got one.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9C9A",
@@ -414,10 +414,10 @@
     1337
    ],
    "jp": "お金が　たりないぞ{next}{end}",
-   "en": "",
+   "en": "You're short on cash.{next}{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9CA8",
@@ -425,10 +425,10 @@
     1338
    ],
    "jp": "どの車につけるんだい?{end}",
-   "en": "",
+   "en": "Which car will it go on?{end}",
    "max": 14,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9CB6",
@@ -436,10 +436,10 @@
     1339
    ],
    "jp": "持ち物がいっぱいだ{next}{end}",
-   "en": "",
+   "en": "Your hands are full.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9CC5",
@@ -447,10 +447,10 @@
     1340
    ],
    "jp": "毎度あり{next}{end}",
-   "en": "",
+   "en": "Thanks a bunch.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9CCF",
@@ -458,10 +458,10 @@
     1341
    ],
    "jp": "あっ{br}売る物　持ってないや{next}{end}",
-   "en": "",
+   "en": "Oh.{br}I don't have anything to sell.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9CE4",
@@ -469,10 +469,10 @@
     1342
    ],
    "jp": "どれを売ってくれるんだい?{end}",
-   "en": "",
+   "en": "What'll you sell me?{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9CF4",
@@ -480,10 +480,10 @@
     1343
    ],
    "jp": "{clear}{sub58}なら{br}{num}00円で買い取るよ{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}{sub58}?{br}I'll give you {num}00 yen.{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9D20",
@@ -491,10 +491,10 @@
     1344
    ],
    "jp": "{clear}{clear16}他に用事はあるかい?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}{clear16}Anything else I can do?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9D67",
@@ -502,10 +502,10 @@
     1345
    ],
    "jp": "あった　藤春商会!{next}{end}",
-   "en": "",
+   "en": "There it is. Fujiharu & Co.!{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9E29",
@@ -513,10 +513,10 @@
     1346
    ],
    "jp": "スーパーEFIってさあ{br}車のパーツだろ{next}{end}",
-   "en": "",
+   "en": "So the Super EFI{br}is a car part, right?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9E42",
@@ -524,10 +524,10 @@
     1347
    ],
    "jp": "ああ　ワシが作った{br}史上最強のパーツだ{next}{end}",
-   "en": "",
+   "en": "That's right. I made it.{br}The greatest part ever made.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9E5F",
@@ -535,10 +535,10 @@
     1348
    ],
    "jp": "普通のEFIと　どう違うの?{next}{end}",
-   "en": "",
+   "en": "How's it different from a regular EFI?{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9E74",
@@ -546,10 +546,10 @@
     1349
    ],
    "jp": "普通のEFIは{br}最初にプログラムしてしまうと{br}変更はできない{next}{end}",
-   "en": "",
+   "en": "A regular EFI can't be changed{br}once it's programmed.{next}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9E9E",
@@ -557,10 +557,10 @@
     1350
    ],
    "jp": "しかし　車というもんは{br}その時の状態や条件によって{br}様ヵに変化していくもんだろ{next}{end}",
-   "en": "",
+   "en": "But a car changes in all{br}kinds of ways, depending on{br}its state and conditions.{next}{end}",
    "max": 54,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9ED4",
@@ -568,10 +568,10 @@
     1351
    ],
    "jp": "うん　まあね{next}{end}",
-   "en": "",
+   "en": "Yeah, I guess.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9EDE",
@@ -579,10 +579,10 @@
     1352
    ],
    "jp": "その時の気温や路面の状態{br}また　どういう走りをしたいかによっても{br}話は変わってくる{next}{end}",
-   "en": "",
+   "en": "It changes with the temperature,{br}the road surface, and how you{br}want to drive.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9F17",
@@ -590,10 +590,10 @@
     1353
    ],
    "jp": "なるべく速く走りたいのか{br}それともガソリンを消費せずに走るのか{br}同じプログラムでは対応できん{next}{end}",
-   "en": "",
+   "en": "Do you want max speed, or do you{br}want to save gas? One program{br}can't handle both.{next}{end}",
    "max": 60,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9F53",
@@ -601,10 +601,10 @@
     1354
    ],
    "jp": "なるほど{next}{end}",
-   "en": "",
+   "en": "I see.{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9F5B",
@@ -612,10 +612,10 @@
     1355
    ],
    "jp": "スーパーEFIは　そんなときに{br}真価を発揮するのだ{next}{end}",
-   "en": "",
+   "en": "That's where the Super EFI{br}really shines.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9D78",
@@ -623,10 +623,10 @@
     1356
    ],
    "jp": "なんか　インチキくせえ店だなあ・・・{next}{end}",
-   "en": "",
+   "en": "Kind of a phony-looking shop...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9F7D",
@@ -634,10 +634,10 @@
     1357
    ],
    "jp": "というと?{next}{end}",
-   "en": "",
+   "en": "Meaning?{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9F86",
@@ -645,10 +645,10 @@
     1358
    ],
    "jp": "スーパーEFIは{br}自分で好きなように{br}プログラムできるのだ{next}{end}",
-   "en": "",
+   "en": "You can program the Super EFI{br}any way you like.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9FAC",
@@ -656,10 +656,10 @@
     1359
    ],
    "jp": "へえ{br}好きなようにか・・・{next}{end}",
-   "en": "",
+   "en": "Huh.{br}Any way I like...{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9FBF",
@@ -667,10 +667,10 @@
     1360
    ],
    "jp": "ガソリンを節約したいときは{br}省エネモードに{br}速く走りたいときはパワーモードに{next}{end}",
-   "en": "",
+   "en": "Economy mode when you want{br}to save gas, power mode when{br}you want to go fast.{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9FF0",
@@ -678,10 +678,10 @@
     1361
    ],
    "jp": "そのときの条件によって{br}自由にプログラムできる{next}{end}",
-   "en": "",
+   "en": "Program it however you want,{br}for the conditions at the time.{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA010",
@@ -689,10 +689,10 @@
     1362
    ],
    "jp": "ゼロヨンが速く走れるモードなんてある?{next}{end}",
-   "en": "",
+   "en": "Is there a mode for fast Zero-Yon?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA029",
@@ -700,10 +700,10 @@
     1363
    ],
    "jp": "ああ{br}どんなモードに合わせることも可能だ{next}{end}",
-   "en": "",
+   "en": "Sure.{br}You can set it to any mode at all.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA045",
@@ -711,10 +711,10 @@
     1364
    ],
    "jp": "ただし　1番いい組み合わせは{br}1000通りの中から{br}自分で見つけるしかない{next}{end}",
-   "en": "",
+   "en": "But you've got to find the best{br}setting yourself, out of{br}1000 possibilities.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA078",
@@ -722,10 +722,10 @@
     1365
    ],
    "jp": "1000通りもあるのか{next}{end}",
-   "en": "",
+   "en": "1000 of them?{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA088",
@@ -733,10 +733,10 @@
     1366
    ],
    "jp": "車によって　合わせ方は違うしな{br}それくらいは必要だ{next}{end}",
-   "en": "",
+   "en": "Every car needs a different setting.{br}You need that many.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9D8F",
@@ -744,10 +744,10 @@
     1367
    ],
    "jp": "インチキ臭くて悪かったな{next}{end}",
-   "en": "",
+   "en": "Sorry it looks so phony.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA0AC",
@@ -755,10 +755,10 @@
     1368
    ],
    "jp": "スーパーEFIだけじゃなく{br}いろんな商品があるぞ{br}みんなインチキ臭い物ばかりだけどな{next}{end}",
-   "en": "",
+   "en": "It's not just the Super EFI. We've got{br}all kinds of goods. All of them{br}phony, of course.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA0E0",
@@ -766,10 +766,10 @@
     1369
    ],
    "jp": "それから　いらない物があったら{br}何でも買い取るぞ{br}どんなインチキ臭い物だろうとな{next}{end}",
-   "en": "",
+   "en": "And if you've got anything you don't{br}need, I'll buy it. No matter{br}how phony it is.{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA114",
@@ -777,10 +777,10 @@
     1370
    ],
    "jp": "けっこう根にもつタイプだな・・・{next}{end}",
-   "en": "",
+   "en": "He sure holds a grudge...{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA129",
@@ -788,10 +788,10 @@
     1371
    ],
    "jp": "ひやかしなら　お断りだ{next}{end}",
-   "en": "",
+   "en": "No window-shoppers.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9DA1",
@@ -799,10 +799,10 @@
     1372
    ],
    "jp": "あっ　何だ　いたの{br}全然　気がつかなかった{next}{end}",
-   "en": "",
+   "en": "Oh, you're here? I didn't{br}even notice you.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9DBF",
@@ -810,10 +810,10 @@
     1373
    ],
    "jp": "インチキ臭くて悪かったな{next}{end}",
-   "en": "",
+   "en": "Sorry it looks so phony.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9DD1",
@@ -821,10 +821,10 @@
     1374
    ],
    "jp": "じょうだん　じょうだん{next}{end}",
-   "en": "",
+   "en": "Just kidding, just kidding.{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9DE0",
@@ -832,10 +832,10 @@
     1375
    ],
    "jp": "あのさ　スーパーEFIって置いてる?{next}{end}",
-   "en": "",
+   "en": "Say, do you carry something{br}called a Super EFI?{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9DF7",
@@ -843,10 +843,10 @@
     1376
    ],
    "jp": "ああ　インチキ臭い店だけど{br}置いてるよ{next}{end}",
-   "en": "",
+   "en": "Yep. It may be a phony shop,{br}but we carry it.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E9E12",
@@ -854,10 +854,10 @@
     1377
    ],
    "jp": "なんか　やりづれえなあ{br}この　おやじ{next}{end}",
-   "en": "",
+   "en": "This guy's kinda hard{br}to deal with...{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF651",
@@ -887,10 +887,10 @@
     1380
    ],
    "jp": "{clear16}{nowait}{col24}ファクトリー{br}ボーダーライン{br}バイトする{end}",
-   "en": "",
+   "en": "{clear16}{nowait}{col24}Factory{br}Borderline{br}Work a shift{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA4A4",
@@ -898,10 +898,10 @@
     1381
    ],
    "jp": "あんな店　2度と行かねえ!{next}{end}",
-   "en": "",
+   "en": "I'm never going to that shop again!{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA157",
@@ -909,10 +909,10 @@
     1382
    ],
    "jp": "おお　{hero}か{br}今日は何の用じゃ{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}What brings you here today?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA16F",
@@ -920,10 +920,10 @@
     1383
    ],
    "jp": "実はさ　ちょっとお願いがあるんだけど{next}{end}",
-   "en": "",
+   "en": "Actually, I've got a favor to ask.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA264",
@@ -931,10 +931,10 @@
     1384
    ],
    "jp": "だからね{br}レースについて来て　走る前に{br}セッティングしてくれないかなーと思って{next}{end}",
-   "en": "",
+   "en": "So, I was kinda thinking maybe{br}you could come to the races and{br}do my setup before each run?{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA295",
@@ -942,10 +942,10 @@
     1385
    ],
    "jp": "わしが?{next}{end}",
-   "en": "",
+   "en": "ME?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA29D",
@@ -953,10 +953,10 @@
     1386
    ],
    "jp": "うん♡{next}{end}",
-   "en": "",
+   "en": "Pretty please?{next}{end}",
    "max": 7,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA2A4",
@@ -964,10 +964,10 @@
     1387
    ],
    "jp": "いって{dashL}{dashR}っ!!{br}なにしやがんだ　このクソじじい!!!{next}{end}",
-   "en": "",
+   "en": "OWWW!!{br}What was that for, you old coot?!!!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA2C4",
@@ -975,10 +975,10 @@
     1388
    ],
    "jp": "バカモン!{br}自分の車のセッティングくらい{br}自分でやれっ!!{next}{end}",
-   "en": "",
+   "en": "Blockhead!{br}Do your own car's setup{br}yourself!!{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA2EC",
@@ -986,10 +986,10 @@
     1389
    ],
    "jp": "ちぇっ{br}ちょっと言ってみただけじゃねえかよ!{br}このケチ!!{next}{end}",
-   "en": "",
+   "en": "Tch! I was just asking!{br}Cheapskate!!{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA310",
@@ -997,10 +997,10 @@
     1390
    ],
    "jp": "なんじゃと!!{next}{end}",
-   "en": "",
+   "en": "WHAT'D you call me?!!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA31B",
@@ -1008,10 +1008,10 @@
     1391
    ],
    "jp": "わ{dashL}{dashR}{br}逃げろっ!{next}{end}",
-   "en": "",
+   "en": "Whoa!{br}Run for it!{next}{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA32A",
@@ -1019,10 +1019,10 @@
     1392
    ],
    "jp": "くそう{br}あのガンコじじいめ・・・{br}なにか対策を考えないとな{next}{end}",
-   "en": "",
+   "en": "Dammit. That stubborn old geezer...{br}I gotta think of something.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA187",
@@ -1030,10 +1030,10 @@
     1393
    ],
    "jp": "金なら貸さんぞ{next}{end}",
-   "en": "",
+   "en": "I'm not lending you money.{next}{end}",
    "max": 13,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA194",
@@ -1041,10 +1041,10 @@
     1394
    ],
    "jp": "なに言ってんだよ{br}オレはいつも現金で払ってるだろ{br}そんなんじゃないよ{next}{end}",
-   "en": "",
+   "en": "What are you talking about?{br}I always pay in cash, don't I?{br}It's nothing like that.{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA1C0",
@@ -1052,10 +1052,10 @@
     1395
    ],
    "jp": "じゃ　なんじゃ{next}{end}",
-   "en": "",
+   "en": "Then what?{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA1CB",
@@ -1063,10 +1063,10 @@
     1396
    ],
    "jp": "あのねあのね{br}今度アイスコースってのが{br}開催されるんだけど{next}{end}",
-   "en": "",
+   "en": "Okay, okay, so there's this thing{br}called the ice course starting up{br}soon, right?{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA1F2",
@@ -1074,10 +1074,10 @@
     1397
    ],
    "jp": "そこのコースってのが{br}ハンパじゃなく難しいんだ{br}まあ　おやっさんなら知ってるだろうけど{next}{end}",
-   "en": "",
+   "en": "And the course is crazy hard.{br}But I bet you knew that, Pops.{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA225",
@@ -1085,10 +1085,10 @@
     1398
    ],
    "jp": "それでね　気温とかも低いんで{br}走る前に　いちいちセッティング{br}し直さなきゃなんないんだ{next}{end}",
-   "en": "",
+   "en": "And it's real cold, so you have{br}to redo the setup every time{br}before you race.{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EA25C",
@@ -1096,10 +1096,10 @@
     1399
    ],
    "jp": "それで?{next}{end}",
-   "en": "",
+   "en": "And?{next}{end}",
    "max": 8,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
