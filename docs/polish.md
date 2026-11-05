@@ -67,3 +67,20 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0EA3E4 - "He's rattled."
 - [ ] 0EA4A4 - "I'm never going back to that shop!"
 - [ ] 0E9E12 - "That old guy's kinda hard to deal with..." (optional)
+- [ ] 0E917B - "Idiot. I'm kidding."
+- [ ] 0E9682 - "Figures. But why buy a car that can't even race?"
+- [ ] 0E9168 - "That, I'll gladly accept!"
+- [ ] 0EC2B4 - "Not today. I just wanted to ask about something. Is Makoto here?"
+- [ ] 0EBBDA - "safer" added: "But it'd be better to just do what he says..."
+- [ ] 0EC054 - "I promise" added (in character; optional)
+- [ ] 0EBB9A - "Only if worst comes to worst."
+- [ ] 0EC017 - "an amazing woman"
+- [ ] 0EA7B7 - "Is that so?"
+- [ ] 0EABF1 - "Can I just sit in on a game by myself?" (optional)
+- [ ] 0EB0C1 - "I'm better than anybody at EVERYTHING! Ka ka ka ka ka!!"
+- [ ] 0EB116 - "Quit thinking about garbage."
+- [ ] 0EB74E - "You're asking ME to throw the race?!"
+- [ ] 0EB908 - spell the stretch: "Uuugh..."
+- [ ] 0EB8DC - Makoto softer: "That's not it! But..."
+- [ ] 0EB6D5 - "Hey, you!" (optional)
+- [ ] staff "Mr. Akazawa" vs friends' "Akazawa": check the convention holds everywhere
