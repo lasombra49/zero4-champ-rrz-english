@@ -44,7 +44,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      pilot"). Tools: `tools/batches.py split|export|merge|status` (work/tl/: NAME.src.tsv with box and choice
      label positions, NAME.terms.md, NAME.tsv = id<TAB>English), `tools/fix.py` (checks), `tools/textfit.py`
      (build wraps paragraphs to each segment's box; `{p}` page break; `{x:N}` places choice labels).
-     Done: pilot + main01-main04 (384 / 2631 main-story segments). Next: main05 onward in order, then a
+     Done: pilot + main01-main07 (654 / 2631 main-story segments; through Aki's story about Reiko,
+     0E52DD). Authoring: write {page} where the Japanese has {page} (lint compares codes), {p} for a new
+     page break, {x:N} from the export's [choices] hint. To check in visual QA: Gan-san's 0E3E8B showed the
+     hero's portrait in one warp capture (compare with the original). Next: main08 onward in order, then a
      review pass per the skill, then the RPG (measure its windows first) and the mini stories (word-wrap
      decision first: their Japanese wraps by character count).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
