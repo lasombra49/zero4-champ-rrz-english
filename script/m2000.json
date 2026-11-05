@@ -788,7 +788,7 @@
     2071
    ],
    "jp": "お客さんの勝ち分は毎回カウントして{br}おきますから　いつ来ても{br}その続きからやることができます{next}{end}",
-   "en": "We keep track of your winnings{br}every time, so whenever you come,{br}you can pick up where you left off.{next}{end}",
+   "en": "We keep track of your winnings every time, so whenever you come,{p}you can pick up where you left off.{next}{end}",
    "max": 59,
    "notes": "",
    "status": "translated"

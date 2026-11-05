@@ -359,7 +359,7 @@
     4432
    ],
    "jp": "チャンプは　間違いなく世界一だ{br}いくらお前でも{br}チャンプに勝つのは無理かもしれない{next}{end}",
-   "en": "The Champ is the best in the world,{br}no question. Even you might not{br}be able to beat him.{next}{end}",
+   "en": "The Champ is the best in the world, no question. Even you might not be able to beat him.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -469,7 +469,7 @@
     4442
    ],
    "jp": "それが　おかしいんだよ{br}今までウエットコースに{br}練習に来たこと無い奴ばかりなのに{next}{end}",
-   "en": "That's the weird part. None of them{br}ever came to practice on the{br}wet course before.{next}{end}",
+   "en": "That's the weird part. None of them ever came to practice on the wet course before.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -480,7 +480,7 @@
     4443
    ],
    "jp": "いきなり走って　いいタイムが出せる程{br}やさしいコースじゃないんだけどなあ・・・{next}{end}",
-   "en": "It's not an easy enough course to{br}just show up and post good times...{next}{end}",
+   "en": "It's not an easy enough course to just show up and post good times...{next}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"
@@ -579,7 +579,7 @@
     4452
    ],
    "jp": "おめでとうございます{br}優勝賞金　500万円です{br}すばらしい走りでした{next}{end}",
-   "en": "Congratulations. Your prize money{br}is 5 million yen. That was a{br}wonderful run.{next}{end}",
+   "en": "Congratulations. Your prize money is 5 million yen. That was a wonderful run.{next}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"
@@ -832,7 +832,7 @@
     4475
    ],
    "jp": "{clear16}{clear}Wチャンス!は台の中央にある{br}チャッカーに玉が入ると{br}その上のドラムが回転します{next}ドラムの中には4つのリールが入っていて{br}そのうちの3つが同じ数字になると{br}大当たりします{next}大当たりすると{br}チャッカーの下にある{br}アタッカーが16回開きます{next}1回につき30秒間開きますが{br}その間に10個玉が入ると{br}アタッカーは閉じます{next}4つ全てのリールがそろいますと{br}スーパー大当たりとなり{br}32回アタッカーが開きます{next}{end}",
-   "en": "{clear16}{clear}On W Chance!, when a ball enters{br}the chucker in the middle, the{br}reels above it spin.{next}Inside are four reels, and when{br}three show the same number,{br}it's a hit.{next}On a hit, the attacker under{br}the chucker opens 16 times.{next}Each time it opens for 30 seconds,{br}but once 10 balls go in, the{br}attacker closes.{next}When all four reels match, it's{br}a Super Hit, and the attacker{br}opens 32 times.{next}{end}",
+   "en": "{clear16}{clear}On W Chance!, when a ball enters{br}the chucker in the middle, the{br}reels above it spin.{next}Inside are four reels, and when{br}three show the same number,{br}it's a hit.{next}On a hit, the attacker under{br}the chucker opens 16 times.{next}Each time it opens for 30 seconds, but once 10 balls go in, the attacker closes.{next}When all four reels match, it's{br}a Super Hit, and the attacker{br}opens 32 times.{next}{end}",
    "max": 255,
    "notes": "",
    "status": "translated"

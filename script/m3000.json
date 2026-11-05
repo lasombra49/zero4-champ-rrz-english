@@ -18,7 +18,7 @@
     3001
    ],
    "jp": "いえ　今はゲームセンターで{br}バイトしながら　フラフラしてます{br}プー太郎って奴ですね{next}{end}",
-   "en": "No. He works part-time at an arcade{br}and just drifts around.{br}A bum, basically.{next}{end}",
+   "en": "No. He works part-time at an arcade and just drifts around. A bum, basically.{next}{end}",
    "max": 51,
    "notes": "",
    "status": "translated"
@@ -62,7 +62,7 @@
     3005
    ],
    "jp": "違うんです{br}弟は　別に頭が悪い訳じゃないんです{br}私よりもずっと成績はよかったんです{page}高校の時もずっと{br}私が　勉強を教わっていたし{br}まあ　学年は同じだったんですけど・・{page}あいつ家でも　全く勉強なんか{br}してなかったのに{br}東大間違いなしって言われてたんです{next}{end}",
-   "en": "No, it's not like that. My brother's{br}not dumb. His grades were way{br}better than mine.{page}All through high school, I was the{br}one getting help from him. Well,{br}we were in the same grade, but...{page}He never studied at home,{br}not once, and they said he was{br}a sure thing for Tokyo University.{next}{end}",
+   "en": "No, it's not like that. My brother's not dumb. His grades were way better than mine.{page}All through high school, I was the{br}one getting help from him. Well,{br}we were in the same grade, but...{page}He never studied at home, not once, and they said he was a sure thing for Tokyo University.{next}{end}",
    "max": 165,
    "notes": "",
    "status": "translated"
@@ -84,7 +84,7 @@
     3007
    ],
    "jp": "それが　受験の前の日に{br}しゃぶしゃぶ食べ放題に　行って{br}おなかこわして　受験できなかったんです{next}{end}",
-   "en": "The day before the exams,{br}he went to an all-you-can-eat{br}shabu-shabu place, got sick,{br}and missed the exams.{next}{end}",
+   "en": "The day before the exams, he went to an all-you-can-eat shabu-shabu place, got sick,{p}and missed the exams.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -172,7 +172,7 @@
     3015
    ],
    "jp": "きっと　オレに一目惚れして{br}オレに直接話をするのがはずかしいから{br}亜紀に　いろいろ聞きに行ったんだよ{next}{end}",
-   "en": "She fell for me at first sight,{br}and she was too shy to talk to me{br}directly, so she went and asked you.{next}{end}",
+   "en": "She fell for me at first sight, and she was too shy to talk to me directly,{p}so she went and asked you.{next}{end}",
    "max": 66,
    "notes": "",
    "status": "translated"
@@ -293,7 +293,7 @@
     3026
    ],
    "jp": "えっ　何のことかしら{br}そんな人　知らないわ{next}{end}",
-   "en": "Huh? What are you talking about?{br}I don't know anyone by that name.{next}{end}",
+   "en": "Huh? What are you talking about? I don't know anyone by that name.{next}{end}",
    "max": 29,
    "notes": "",
    "status": "translated"
@@ -403,7 +403,7 @@
     3036
    ],
    "jp": "ウソだ!{br}オレに興味があるんだったら{br}ゼロヨンが　何秒かなんて関係ないだろ{page}レイコさん{br}あんたは　オレに{br}一目惚れなんかしていない{page}何かの目的で　オレに近づいたんだ{br}そうだろ!{next}{end}",
-   "en": "Liar! If you were interested in me,{br}why would you care about my{br}Zero-Yon times?{page}Reiko, you didn't fall for me{br}at first sight.{page}You got close to me for some{br}reason. Admit it!{next}{end}",
+   "en": "Liar! If you were interested in me, why would you care about my Zero-Yon times?{page}Reiko, you didn't fall for me{br}at first sight.{page}You got close to me for some{br}reason. Admit it!{next}{end}",
    "max": 112,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     3045
    ],
    "jp": "・・・・・{br}私の父と母は{br}芸術大学で知り合ったわ{page}彫刻を専攻していた父が{br}ピアノ科の母に一目惚れしたの{page}父は母に彫刻のモデルに{br}なってくれるように頼んだわ{page}最初はイヤがっていた母も父のあまりの{br}熱心さに　ついに根負けして{br}モデルになることを引き受けたの{page}そのうち2人は愛し合うようになり{br}将来を誓い合った・・・{page}母の実家は仙台の名家で{br}相当の　お金持ちだったわ{page}1人娘の母は　溺愛され{br}何不自由なく育ったの{page}それにひきかえ　父は貧しい家に生まれ{br}幼い頃　両親を亡くして{page}親せきに　たらい回しにされ{br}やっかい者扱いを受けて育った{page}そんな父が　唯一心を許していたのが{br}中学校の美術の先生だったの{page}その先生は　彫刻が専門で{br}父はたちまち彫刻の　とりこになったわ{page}父には　その才能があり{br}数ヵのコンクールで　賞を取り{page}特待生扱いで高校　大学へと{br}進学することができたの{page}ある日　結婚を誓い合った父と母は{br}許しをもらいに　母の実家へと行った{page}母は　やさしい両親が{br}すぐに許してくれると思っていた{page}「お前の選んだ男なら{br}間違いはない」と{next}{end}",
-   "en": ".....{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first, but he{br}was so eager that she finally gave{br}in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted{br}on, and never wanted for anything.{page}My father, on the other hand, was{br}born poor, and lost his parents{br}when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to{br}was his junior high art teacher.{page}That teacher specialized in sculpture,{br}and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
+   "en": ".....{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first,{p}but he was so eager that she finally gave in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted on, and never wanted for anything.{page}My father, on the other hand, was born poor, and lost his parents when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to{br}was his junior high art teacher.{page}That teacher specialized in sculpture,{br}and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
    "max": 635,
    "notes": "",
    "status": "translated"
@@ -513,7 +513,7 @@
     3046
    ],
    "jp": "ところが母の両親は激怒し{br}父に　ひどいことを言った{page}「お前みたいな　ろくで無しに{br}かわいい娘がやれるか」と{next}{end}",
-   "en": "But her parents were furious, and{br}said horrible things to my father.{page}\"How dare a good-for-nothing like you{br}ask for our precious daughter!\"{next}{end}",
+   "en": "But her parents were furious, and said horrible things to my father.{page}\"How dare a good-for-nothing like you{br}ask for our precious daughter!\"{next}{end}",
    "max": 70,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     3047
    ],
    "jp": "そして父と母は　大学をやめ{br}駆け落ちしたの{page}2人は貧しかったけど{br}とても幸せだった{page}でも裕福に育った母には{br}とてもきびしい生活だったわ{page}母は私を身ごもり{br}私が生まれると同時に死んでしまった{page}父は泣きさけび　悲しみにくれたわ{br}多分　私がいなかったら{br}自殺してしまったに違いないでしょう{page}父は私をとても可愛がってくれたわ{br}お金になることなら　どんなことでもやり{br}私は何一つ不自由したことはなかった{page}父にとって　私は全てだった・・・{page}私が小学校1年生のとき{br}母の両親がやって来て{br}私を仙台の家に連れて行ったの{page}泣いてすがる父に　母の両親は{br}「お前が娘を殺したんだ」と言ったわ{page}「お前が娘に苦労をかけ{br}殺してしまったんだ」と{br}父には返す言葉はなかった・・・{page}私をうばわれた父にできることは{br}母の両親に認められる彫刻家になり{br}私を取り返すことだけだった{page}その日から父は鬼神のように{br}彫刻に打ち込んだわ{page}そして10年の歳月をかけ{br}その作品は完成したの{page}それは私を身ごもっていたときの{br}母の姿を模したものだった{page}その作品は美しく　それを発表すれば{br}確実に超一流の彫刻家としての{br}名声を得ることができるはずだったわ{next}{end}",
-   "en": "So my parents quit college{br}and eloped.{page}They were poor,{br}but very happy.{page}But for my mother, who had grown up{br}rich, it was a very hard life.{page}She became pregnant with me,{br}and died the moment I was born.{page}My father wept and grieved. If it{br}weren't for me, I'm sure he would{br}have taken his own life.{page}He doted on me. He'd do any work{br}that paid, and I never wanted{br}for anything.{page}I was everything to him...{page}When I was in first grade, my{br}mother's parents came and took me{br}away to their home in Sendai.{page}As my father wept and begged,{br}they told him, \"You killed{br}our daughter.\"{page}\"You made her suffer, and you{br}killed her.\" My father had nothing{br}to say to that...{page}All he could do, with me taken{br}from him, was become a sculptor{br}her parents would respect, and{br}win me back.{page}From that day on, he threw himself{br}into his sculpture like a man{br}possessed.{page}And after ten years,{br}the work was finished.{page}It was a statue of my mother,{br}while she was carrying me.{page}It was so beautiful that once he{br}showed it, he was sure to win fame{br}as a first-class sculptor.{next}{end}",
+   "en": "So my parents quit college{br}and eloped.{page}They were poor,{br}but very happy.{page}But for my mother, who had grown up{br}rich, it was a very hard life.{page}She became pregnant with me,{br}and died the moment I was born.{page}My father wept and grieved. If it weren't for me, I'm sure he would have taken his own life.{page}He doted on me. He'd do any work that paid, and I never wanted for anything.{page}I was everything to him...{page}When I was in first grade, my mother's parents came and took me away to their home in Sendai.{page}As my father wept and begged,{br}they told him, \"You killed{br}our daughter.\"{page}\"You made her suffer, and you{br}killed her.\" My father had nothing{br}to say to that...{page}All he could do, with me taken from him, was become a sculptor her parents would respect,{p}and win me back.{page}From that day on, he threw himself into his sculpture like a man possessed.{page}And after ten years,{br}the work was finished.{page}It was a statue of my mother,{br}while she was carrying me.{page}It was so beautiful that once he showed it, he was sure to win fame as a first-class sculptor.{next}{end}",
    "max": 665,
    "notes": "",
    "status": "translated"
@@ -568,7 +568,7 @@
     3051
    ],
    "jp": "それなのに・・・{br}それなのに　金田は{br}父の作品を持ち去った{page}チンピラを使い{br}力づくで作品を奪ったのよ{page}父は　その時に受けた{br}暴行がもとで失明してしまった{page}光を失った父は　彫刻家としての{br}道もたたれ　失意のうちに{br}病院を抜け出し　車にはねられたわ{page}私がかけつけた時には{br}もう虫の息だった・・・{page}父は私が来たことを知ると{br}微笑みを浮かべ　涙を流しながら{br}死んでいったわ{next}{end}",
-   "en": "And yet...{br}And yet Kaneda took{br}my father's statue.{page}He sent his thugs{br}to take it by force.{page}The beating my father got{br}that day left him blind.{page}With his sight gone, his career as{br}a sculptor was over. In despair,{br}he slipped out of the hospital{br}and was hit by a car.{page}By the time I got there,{br}he was barely breathing...{page}When he knew I was there,{br}he smiled, and died with{br}tears running down his face.{next}{end}",
+   "en": "And yet...{br}And yet Kaneda took{br}my father's statue.{page}He sent his thugs{br}to take it by force.{page}The beating my father got{br}that day left him blind.{page}With his sight gone, his career as a sculptor was over.{p}In despair, he slipped out of the hospital and was hit by a car.{page}By the time I got there,{br}he was barely breathing...{page}When he knew I was there,{br}he smiled, and died with{br}tears running down his face.{next}{end}",
    "max": 247,
    "notes": "",
    "status": "translated"
@@ -623,7 +623,7 @@
     3056
    ],
    "jp": "その港は　高価な美術品とかを{br}運び出すところだから{br}とても警備が厳重なの{next}{end}",
-   "en": "That wharf ships out expensive art{br}and the like, so the security{br}is very tight.{next}{end}",
+   "en": "That wharf ships out expensive art and the like, so the security is very tight.{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     3057
    ],
    "jp": "入口は2重のゲートになっていて{br}1つ目のゲートで　通行許可証を{br}提示しないと　絶対に入れないのよ{page}仮に　1つ目のゲートを強行突破{br}したとしても　その先の2つ目のゲートが{br}閉じてしまうようになっているの{next}{end}",
-   "en": "There's a double gate at the{br}entrance. Nobody gets through the{br}first gate without a pass.{page}Even if you crashed through the{br}first gate, the second gate beyond{br}it would close.{next}{end}",
+   "en": "There's a double gate at the entrance. Nobody gets through the first gate without a pass.{page}Even if you crashed through the first gate, the second gate beyond it would close.{next}{end}",
    "max": 132,
    "notes": "",
    "status": "translated"
@@ -667,7 +667,7 @@
     3060
    ],
    "jp": "1つ目のゲートから緊急信号が{br}送られて　ゲートが閉まるまでに{br}約10秒のタイムラグがあるの{next}{end}",
-   "en": "When the first gate sends the alarm,{br}there's a lag of about 10 seconds{br}before the gates close.{next}{end}",
+   "en": "When the first gate sends the alarm, there's a lag of about 10 seconds before the gates close.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -733,7 +733,7 @@
     3066
    ],
    "jp": "もちろんよ{br}そんなことはしないわ{page}私は母の実家で育てられたわ{br}おじい様も　おばあ様も{br}私をとても可愛がってくれた{page}お母さんの生前の写真も見せてくれた{br}でもそこにある写真は{br}お母さんが　学生の頃までなの{page}私はお母さんが　お父さんと{br}結婚した後の写真を{br}見たことがないのよ{page}父の彫刻は　お母さんが{br}私を身ごもっていたときのものよ{page}私はお母さんが　お父さんと結婚して{br}一生のうちで1番幸せだった時の姿を{br}この目に焼きつけておきたいの{page}おねがい　{hero}君!{br}私に　幸せだったときの{br}お母さんを見せて!{next}{end}",
-   "en": "Of course not.{br}I'd never do that.{page}I was raised by my mother's family.{br}My grandfather and grandmother{br}doted on me.{page}They showed me photos of my mother,{br}but only from when she was{br}a student.{page}I've never seen a picture of her{br}after she married my father.{page}My father's statue shows her{br}when she was carrying me.{page}I want to see my mother as she was{br}after she married my father, at the{br}happiest time of her life.{page}Please, {hero}!{br}Let me see my mother{br}when she was happy!{next}{end}",
+   "en": "Of course not.{br}I'd never do that.{page}I was raised by my mother's family. My grandfather and grandmother doted on me.{page}They showed me photos of my mother, but only from when she was a student.{page}I've never seen a picture of her{br}after she married my father.{page}My father's statue shows her{br}when she was carrying me.{page}I want to see my mother as she was after she married my father,{p}at the happiest time of her life.{page}Please, {hero}!{br}Let me see my mother{br}when she was happy!{next}{end}",
    "max": 322,
    "notes": "",
    "status": "translated"
@@ -821,7 +821,7 @@
     3074
    ],
    "jp": "いい?{br}これが第1ゲート{br}その横に監視小屋があるわ{page}ここのゲートは常に開いているのだけど{br}異常があると第2ゲートと同時に{br}閉まってしまうわ{page}ここが第2ゲートよ{br}第1ゲートから約400mあるわ{page}そして　この2つのゲートが閉まるのに{br}要する時間は　約10秒{page}第1ゲートを強行突破して{br}10秒以内に第2ゲートを通過すれば{br}港の中に入れるわ{next}{end}",
-   "en": "Listen.{br}This is the first gate, with{br}a guard shack next to it.{page}The gate's always open, but if{br}anything goes wrong, it closes{br}along with the second gate.{page}This is the second gate, about{br}400 meters from the first.{page}The two gates take about{br}10 seconds to close.{page}Crash the first gate, get through the{br}second within 10 seconds, and we're{br}inside the wharf.{next}{end}",
+   "en": "Listen.{br}This is the first gate, with{br}a guard shack next to it.{page}The gate's always open, but if{br}anything goes wrong, it closes{br}along with the second gate.{page}This is the second gate, about{br}400 meters from the first.{page}The two gates take about{br}10 seconds to close.{page}Crash the first gate, get through the second within 10 seconds,{p}and we're inside the wharf.{next}{end}",
    "max": 219,
    "notes": "",
    "status": "translated"
@@ -843,7 +843,7 @@
     3076
    ],
    "jp": "この港は　普段は米軍の軍港に{br}なっているところだから{br}警察の管轄外なの{page}だから入ってさえしまえば{br}後は　どうにでもなるわ{next}{end}",
-   "en": "This wharf is normally a U.S. Navy{br}port, so it's outside the police's{br}jurisdiction.{page}So once we're inside,{br}we can do whatever we like.{next}{end}",
+   "en": "This wharf is normally a U.S. Navy port, so it's outside the police's jurisdiction.{page}So once we're inside,{br}we can do whatever we like.{next}{end}",
    "max": 82,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     3082
    ],
    "jp": "そうよ　善は急げよ{br}もし成功したら　お礼にキスしてあげる{next}{end}",
-   "en": "That's right. No time like the present.{br}If it works, I'll give you a kiss{br}to thank you.{next}{end}",
+   "en": "That's right. No time like the present. If it works, I'll give you a kiss to thank you.{next}{end}",
    "max": 38,
    "notes": "",
    "status": "translated"
@@ -975,7 +975,7 @@
     3088
    ],
    "jp": "そ　そりゃすげえ・・・{br}でも何で　レイコさんがこんな車を?{next}{end}",
-   "en": "Wh-whoa, that's crazy...{br}But why do you have a car like this,{br}Reiko?{next}{end}",
+   "en": "Wh-whoa, that's crazy... But why do you have a car like this, Reiko?{next}{end}",
    "max": 36,
    "notes": "",
    "status": "translated"

@@ -150,7 +150,7 @@
     1513
    ],
    "jp": "負けおしみじゃないんだ{br}実は昨日アイスコースの予選をかねて{br}一般公開したんだ{next}{end}",
-   "en": "I'm not being a sore loser. We{br}opened the ice course to the public{br}yesterday, as a qualifier.{next}{end}",
+   "en": "I'm not being a sore loser. We opened the ice course to the public yesterday, as a qualifier.{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"
@@ -216,7 +216,7 @@
     1519
    ],
    "jp": "ああ　来週から始まることになった{br}それに合わせて　アイスコース自体{br}一般にも自由に使えるようになる{next}{end}",
-   "en": "Yeah, they start next week. And the{br}ice course itself will be open{br}to the public from then, too.{next}{end}",
+   "en": "Yeah, they start next week. And the ice course itself will be open to the public from then, too.{next}{end}",
    "max": 66,
    "notes": "",
    "status": "translated"

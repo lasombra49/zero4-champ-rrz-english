@@ -439,7 +439,7 @@
     1264
    ],
    "jp": "おいばばあ　てめえ一体　何様だよ{br}人が黙って聞いてりゃ　偉そうに!{br}何がオレに無理だってんだよ{next}{end}",
-   "en": "Hey, old bag, just who do you think{br}you are? I keep quiet, and you act{br}all high and mighty! Not up to WHAT?!{next}{end}",
+   "en": "Hey, old bag, just who do you think you are? I keep quiet, and you act all high and mighty!{p}Not up to WHAT?!{next}{end}",
    "max": 64,
    "notes": "",
    "status": "translated"
@@ -461,7 +461,7 @@
     1266
    ],
    "jp": "無道!　お前も情けねえぞ{br}こんなばばあに　何ペコペコしてんだよ{br}みっともねえ{next}{end}",
-   "en": "Mudo! You're pathetic, too!{br}Bowing and scraping to an old bag{br}like her. It's embarrassing!{next}{end}",
+   "en": "Mudo! You're pathetic, too! Bowing and scraping to an old bag like her. It's embarrassing!{next}{end}",
    "max": 49,
    "notes": "",
    "status": "translated"
@@ -483,7 +483,7 @@
     1268
    ],
    "jp": "い　いや　わかりゃいいんだけどよ・・・{br}それにしても　いったい何なんだよ{br}無道　説明してくれ!{next}{end}",
-   "en": "W-well, as long as you get it...{br}But what's this all about, anyway?{br}Mudo, explain!{next}{end}",
+   "en": "W-well, as long as you get it... But what's this all about, anyway? Mudo, explain!{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -582,7 +582,7 @@
     1277
    ],
    "jp": "真面目に聞け!{br}今はお師匠様が結界をはって{br}妖魔が地上に出るのを防いでおるのだ{next}{end}",
-   "en": "Listen seriously!{br}My master has put up a barrier to{br}keep the demons from the surface.{next}{end}",
+   "en": "Listen seriously! My master has put up a barrier to keep the demons from the surface.{next}{end}",
    "max": 61,
    "notes": "",
    "status": "translated"
@@ -747,7 +747,7 @@
     1292
    ],
    "jp": "どうじゃった?{br}ババアの結界も破れんような{br}弱い妖魔と戦った感想は{next}{end}",
-   "en": "Well?{br}How did you like fighting demons{br}too weak to break an old lady's barrier?{next}{end}",
+   "en": "Well? How did you like fighting demons too weak to break an old lady's barrier?{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"

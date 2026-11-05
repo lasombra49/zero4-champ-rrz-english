@@ -73,7 +73,7 @@
     3706
    ],
    "jp": "短気　短足　単細胞のあなたも{br}少しは考えるってことを覚えたのかしら{next}{end}",
-   "en": "Short-fused, short-legged and{br}short on brains as you are, maybe{br}you've learned to think a little.{next}{end}",
+   "en": "Short-fused, short-legged and short on brains as you are,{p}maybe you've learned to think a little.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"
@@ -414,7 +414,7 @@
     3737
    ],
    "jp": "床屋のとみえの特殊メイクはすげえんだ{br}前にも何回か助けてもらったことがある{next}{end}",
-   "en": "Tomie at the barbershop does amazing{br}special-effects makeup. She's{br}helped me out a few times before.{next}{end}",
+   "en": "Tomie at the barbershop does amazing special-effects makeup.{p}She's helped me out a few times before.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -480,7 +480,7 @@
     3743
    ],
    "jp": "あなたに　そんな特技があったとはね{br}本当にそっくりよ{br}気味が悪いくらい{next}{end}",
-   "en": "I never knew you had that talent.{br}You sound exactly like him.{br}It's almost creepy.{next}{end}",
+   "en": "I never knew you had that talent. You sound exactly like him. It's almost creepy.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"
@@ -766,7 +766,7 @@
     3769
    ],
    "jp": "それに　家庭用の電話だと{br}電話局にどこからかかってきたのか{br}記録されてしまう{next}{end}",
-   "en": "Besides, with a home phone, the{br}phone company keeps a record of{br}where calls come from.{next}{end}",
+   "en": "Besides, with a home phone, the phone company keeps a record of where calls come from.{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     3781
    ],
    "jp": "ああ{br}じゃあ　オレは家で待機してるよ{br}このメイクも落としたいし{next}{end}",
-   "en": "Yeah.{br}I'll wait at home, then.{br}I wanna get this makeup off, too.{next}{end}",
+   "en": "Yeah. I'll wait at home, then. I wanna get this makeup off, too.{next}{end}",
    "max": 41,
    "notes": "",
    "status": "translated"
@@ -997,7 +997,7 @@
     3790
    ],
    "jp": "や　やあねえ　藤原コンツェルンといえば{br}日本では有数の財閥じゃないの{br}誰でも知ってるわよ{next}{end}",
-   "en": "Oh, d-don't be silly. The Fujiwara{br}Group is one of the biggest{br}names in Japan. Everybody knows.{next}{end}",
+   "en": "Oh, d-don't be silly. The Fujiwara Group is one of the biggest names in Japan.{p}Everybody knows.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -1052,7 +1052,7 @@
     3795
    ],
    "jp": "今回　親父さんが組織がらみの{br}賭博の疑いがあるってんでレイコさんに{br}調査を依頼したいって言うんだ{next}{end}",
-   "en": "And now his dad's suspected of{br}organized gambling, so Daisuke{br}wants to hire you, Reiko, to look into it.{next}{end}",
+   "en": "And now his dad's suspected of organized gambling, so Daisuke wants to hire you, Reiko,{p}to look into it.{next}{end}",
    "max": 68,
    "notes": "",
    "status": "translated"

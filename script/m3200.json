@@ -40,7 +40,7 @@
     3203
    ],
    "jp": "奴ら　姿が見えないのをいいことに{br}音だって　たて放題よ{br}警察からはステルスって呼ばれてるわ{next}{end}",
-   "en": "Since they're invisible, they make{br}all the noise they want. The police{br}call them the Stealth.{next}{end}",
+   "en": "Since they're invisible, they make all the noise they want. The police call them the Stealth.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -106,7 +106,7 @@
     3209
    ],
    "jp": "合格よ　さすがね{br}この事件　私がやろうと思ってたけど{br}あなたなら　いけそうね{next}{end}",
-   "en": "You pass. Not bad at all.{br}I was going to take this case myself,{br}but I think you can handle it.{next}{end}",
+   "en": "You pass. Not bad at all. I was going to take this case myself, but I think you can handle it.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -128,7 +128,7 @@
     3211
    ],
    "jp": "奴ら　窓ガラスとかも　け破って{br}建物に出入りするから{br}その音を手がかりに推理するのよ{page}それから　驚くと姿を現すことがあるわ{br}だから　近づいていきなり飛びかかれば{br}捕まえることはできると思うの{next}{end}",
-   "en": "They go in and out of buildings,{br}kicking out windows and such, so use{br}the sounds to figure out where they are.{page}And sometimes they show themselves{br}when startled. So if you sneak up and{br}pounce, you should be able to catch them.{next}{end}",
+   "en": "They go in and out of buildings, kicking out windows and such,{p}so use the sounds to figure out where they are.{page}And sometimes they show themselves when startled.{p}So if you sneak up and pounce, you should be able to catch them.{next}{end}",
    "max": 122,
    "notes": "",
    "status": "translated"
@@ -150,7 +150,7 @@
     3213
    ],
    "jp": "いい?　すべての音をしっかり覚えるのよ{br}そうしないと捕まえることはできないわ{br}詳しくは取説を読んで{next}{end}",
-   "en": "Listen. Memorize every sound.{br}Otherwise you'll never catch them.{br}For details, read the manual.{next}{end}",
+   "en": "Listen. Memorize every sound. Otherwise you'll never catch them.{p}For details, read the manual.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -932,7 +932,7 @@
     3285
    ],
    "jp": "偉そうなこと言って{br}こんなに早く帰ってくるとは何事じゃ!{next}{end}",
-   "en": "After all your big talk, coming{br}back this soon? What's the meaning{br}of this?!{next}{end}",
+   "en": "After all your big talk, coming back this soon? What's the meaning of this?!{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -1009,7 +1009,7 @@
     3292
    ],
    "jp": "1カ月ですと?{br}拙者は3年ぶりに戻ってきたのじゃが{next}{end}",
-   "en": "A month, you say?{br}I have returned after three years,{br}I tell you.{next}{end}",
+   "en": "A month, you say? I have returned after three years, I tell you.{next}{end}",
    "max": 35,
    "notes": "",
    "status": "translated"
@@ -1075,7 +1075,7 @@
     3298
    ],
    "jp": "だから　じいさんが下の世界で過ごした{br}3年は　この世界の1カ月なんだよ{next}{end}",
-   "en": "So the three years Gramps spent{br}down there were one month up here.{next}{end}",
+   "en": "So the three years Gramps spent down there were one month up here.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"

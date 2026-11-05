@@ -59,10 +59,10 @@
     912
    ],
    "jp": "{hero}:{br}んんんん{dashL}{dashM}{dashM}{dashM}{dashR}っっ!!{br}・・・ん?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Nnnnnnngh!!{br}...Huh?{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6D2F",
@@ -70,10 +70,10 @@
     913
    ],
    "jp": "あら　目が覚めたみたい・・{br}どどどうしよう・・どうしよう・・・{page}!!{br}そうだ　みんなを呼んでこようっ!{next}{end}",
-   "en": "",
+   "en": "Oh, looks like he's awake...{br}Wh-wh-what do I do... what do I do...{page}!!{br}I know, I'll go get everybody!{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6D6C",
@@ -81,10 +81,10 @@
     914
    ],
    "jp": "{hero}:{br}あ　あの・・{br}状況が飲み込めないんスけど・・・{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Uh, um...{br}I don't really get what's going on...{next}{end}",
    "max": 37,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6D91",
@@ -92,10 +92,10 @@
     915
    ],
    "jp": "え?　あれ??{br}・・なんだ　言葉通じるんだ{br}あせって　ソンしちゃった{next}{end}",
-   "en": "",
+   "en": "Huh? What??{br}...Oh, we speak the same language.{br}I panicked for nothing.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6DBC",
@@ -103,10 +103,10 @@
     916
    ],
    "jp": "{hero}:{br}・・そうか　オレは地下17階から・・・{br}!!　仲間は?　仲間はどうしたんだ?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}...Right, I came from B17... !! My friends? What happened to my friends?{next}{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6DF3",
@@ -114,10 +114,10 @@
     917
    ],
    "jp": "んとね　その辺のくわしいことは{br}よくわからないから　寺院にいるオババに聞いてね{br}寺院は　道なりに北に行けば着くわよ{page}・・仲間の話だけどね{br}他にも「時空の扉」を通ってきた人が{br}いるって話だから・・きっと無事だよ{next}{end}",
-   "en": "",
+   "en": "Well, I don't really know the details,{br}so ask the old lady at the temple.{br}Just follow the road north to the temple.{page}About your friends... I hear other people came through the \"Gate of Time,\" too... I'm sure they're fine.{next}{end}",
    "max": 135,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6E7A",
@@ -125,10 +125,10 @@
     918
    ],
    "jp": "・・そうか　オレは地下17階から・・・{br}よし!　がんばるぞっっ!!{next}{end}",
-   "en": "",
+   "en": "...Right, I came from B17...{br}All right! Here I go!!{next}{end}",
    "max": 41,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6EA3",
@@ -136,10 +136,10 @@
     919
    ],
    "jp": "お?　元気だね!　いいぞいいぞっ!!{br}って喜んでる場合じゃないっ{page}寺院のオババが話があるって呼んでたわよ{br}寺院は　道なりに南に行けば着くからね{next}{end}",
-   "en": "",
+   "en": "Oh? Lots of pep! Good, good!!{br}Wait, this is no time to be cheering.{page}The old lady at the temple wants to talk to you.{br}Just follow the road south to the temple.{next}{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6F00",
@@ -147,10 +147,10 @@
     920
    ],
    "jp": "{hero}:{br}その「オババ」ってのが　ちょっと引っかかるけど{br}とにかく行ってくるよ　いろいろとありがとう{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}That \"old lady\" part bugs me a little, but{br}I'll go anyway. Thanks for everything.{next}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6F39",
@@ -158,10 +158,10 @@
     921
    ],
    "jp": "あ　町の外には出ちゃダメよ{br}絶対者様の創った妖魔がうようよしてるから{br}最近は　タチの悪いのが多くてね・・・{next}{end}",
-   "en": "",
+   "en": "Oh, and don't go outside the town. It's crawling with demons the Absolute made. And lately there are lots of nasty ones...{next}{end}",
    "max": 73,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6F82",
@@ -169,10 +169,10 @@
     922
    ],
    "jp": "よく来たね{next}{end}",
-   "en": "",
+   "en": "Welcome.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6F8C",
@@ -180,10 +180,10 @@
     923
    ],
    "jp": "{hero}:{br}ばあ・・ちゃん?　さゆりばあちゃんか?{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Gran...ny? Granny Sayuri?{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6FA8",
@@ -191,10 +191,10 @@
     924
    ],
    "jp": "残念じゃが　ワシャ　さゆりではない{br}ワシの名はリューサ　この町いちばんの長生きじゃ{br}まあ　そんなことはどうでもよい{page}とにかく　お前を拾ったレリジオンの僧侶から{br}お前の世話を任せられておるというわけじゃ{br}この町がいちばん平和なんもんでな・・・{next}{end}",
-   "en": "",
+   "en": "Sorry, but I'm not Sayuri. My name is Ryusa, the oldest one in this town. Well, never mind that.{page}Anyway, the priest from Religion who found you left you in my care. This town is the most peaceful, you see...{next}{end}",
    "max": 146,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C703A",
@@ -202,10 +202,10 @@
     925
    ],
    "jp": "そうそう　仲間は全員　無事じゃ{br}パーティーを組んで出かけるときや{br}転職したいときは　ワシのところに来るのじゃぞ{next}{end}",
-   "en": "",
+   "en": "Oh yes, your friends are all safe. When you want to form a party and head out, or change jobs, come see me.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7082",
@@ -213,10 +213,10 @@
     926
    ],
    "jp": "そうそう　お前は一匹狼のようじゃが{br}もしも　パーティーが組みたくなったら{br}ワシのところに来るのじゃぞ{next}{end}",
-   "en": "",
+   "en": "Oh yes, you seem to be a lone wolf, but{br}if you ever want to form a party,{br}come see me.{next}{end}",
    "max": 62,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C70C0",
@@ -224,10 +224,10 @@
     927
    ],
    "jp": "まあ　なんにしても　今は{br}この世界の空気になれることが　最優先じゃ{page}この町の者は　みんな　いい者ばかりじゃから{br}話しかけてみるといいぞ　いろいろわかることもあるし{br}きっと　気分もほぐれるはずじゃ{next}{end}",
-   "en": "",
+   "en": "Well, whatever the case, for now the main thing{br}is to get used to the air of this world.{page}The folks in this town are all good people,{br}so try talking to them. You'll learn a lot,{br}and I'm sure you'll feel more at ease.{next}{end}",
    "max": 119,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7137",
@@ -235,10 +235,10 @@
     928
    ],
    "jp": "{hero}:{br}いろいろ　気を使ってもらってありがとう{br}また来るよ{next}{end}",
-   "en": "",
+   "en": "{hero}:{br}Thanks for looking out for me.{br}I'll come again.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7A89",
@@ -246,10 +246,10 @@
     929
    ],
    "jp": "・・何か困ったことでもあるのか?{br}いーや　言わんでよい{br}ワシが当てて見せよう・・・{page}・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{br}・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{br}・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{page}",
-   "en": "",
+   "en": "...Are you in some sort of trouble?{br}No, no, don't tell me.{br}Let me guess...{page}.............................{br}.............................{br}.............................{page}",
    "max": 143,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7B18",
@@ -257,10 +257,10 @@
     930
    ],
    "jp": "・・で　何について聞きたいのじゃ?{br}{br}　絶対者のこと　　世界のこと　　異世界のこと{end}",
-   "en": "",
+   "en": "...So, what would you like to know about?{br}{br}{x:8}The Absolute{x:84}This World{x:148}Other World{end}",
    "max": 55,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7B4F",
@@ -268,10 +268,10 @@
     931
    ],
    "jp": "じじいの助言は聞いておいて損はないぞ{next}{end}",
-   "en": "",
+   "en": "It never hurts to hear an old man's advice.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7B69",
@@ -279,10 +279,10 @@
     932
    ],
    "jp": "絶対者か・・{br}絶対者というのは文字通り絶対の者・・じゃった{page}1000年程前に突然現れた絶対者は{br}数ヵの奇跡を起こし　世界を導いていったらしい{page}その絶対者が死ぬと{br}彼のすべての力は別の人物に受け継がれる{page}しかし誰に受け継がれるかはまったくわからない{wait}{br}年端も行かぬ少年かもしれないし{br}ワシのように老いぼれたじじいかもしれん{page}ある時　ひどい悪人が絶対者の力を受け継いでの{br}世界中が　善と悪の争いに巻き込まれた・・{wait}{br}そして　悪である絶対者が敗れたのじゃ{page}以来　絶対者は少なくとも「神」ではなく{br}単に最高権力者にすぎんことになった{wait}{br}それでも数ヵの奇跡を起こし続けているがの・・・{page}今の絶対者は歴代絶対者の中でも{br}まれにみる有能な絶対者じゃったのじゃが{br}ここ5年程は　悪の道に傾いておるようじゃ{page}妙に戦闘力が高いだけの妖魔を作ってみたり{br}とんでもない妖術実験を繰り返してみたり・・{wait}{br}異世界を侵略でもしようというのかのお?{next}{end}",
-   "en": "",
+   "en": "The Absolute, eh...{br}The Absolute was, as the word says, absolute.{page}The Absolute appeared out of nowhere about 1000 years ago, worked many miracles, and led the world.{page}When an Absolute dies,{br}all his power passes to another person.{page}But no one knows who will inherit it.{wait}{br}It might be a mere boy, or an old{br}codger like me.{page}Once, a truly wicked man inherited the power, and the whole world was caught in a war of good and evil...{wait}{p}And the evil Absolute lost.{page}Since then, the Absolute has been no \"god\" at least, merely the highest power in the land.{wait} Though he still works many miracles...{page}The present Absolute was one of the ablest there has ever been, but these last five years he seems to have turned to evil.{page}He makes demons that are oddly strong in battle, repeats outrageous sorcery experiments...{wait}{p}Does he mean to invade the other world?{next}{end}",
    "max": 563,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7D9C",
@@ -334,10 +334,10 @@
     937
    ],
    "jp": "cutだよーん{next}{end}",
-   "en": "",
+   "en": "Cut!{next}{end}",
    "max": 11,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C8F8D",

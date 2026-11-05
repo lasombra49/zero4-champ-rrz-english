@@ -106,7 +106,7 @@
     1109
    ],
    "jp": "まあ　その話はいずれするとして{br}お前とチャンプとの　日本一決定戦{br}新しいルールになったぞ{next}{end}",
-   "en": "Well, we'll talk about that some{br}other time. Your Japan title match{br}with the Champ has new rules.{next}{end}",
+   "en": "Well, we'll talk about that some other time.{p}Your Japan title match with the Champ has new rules.{next}{end}",
    "max": 59,
    "notes": "",
    "status": "translated"
@@ -150,7 +150,7 @@
     1113
    ],
    "jp": "この方式はな{br}チャンプが全米NO.1になったときの{br}ルールなんだ{next}{end}",
-   "en": "That format is the rule they used{br}when the Champ became No. 1{br}in the States.{next}{end}",
+   "en": "That format is the rule they used when the Champ became No. 1 in the States.{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -348,10 +348,10 @@
     1131
    ],
    "jp": "{col24}ファイル1　　　　　　　空　　き{end}",
-   "en": "",
+   "en": "{col24}File 1{x:96}Empty{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6C28",
@@ -359,10 +359,10 @@
     1132
    ],
    "jp": "{col24}ファイル2　　　　　　　空　　き{end}",
-   "en": "",
+   "en": "{col24}File 2{x:96}Empty{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6C3D",
@@ -370,10 +370,10 @@
     1133
    ],
    "jp": "{col24}ファイル3　　　　　　　空　　き{end}",
-   "en": "",
+   "en": "{col24}File 3{x:96}Empty{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6BD5",
@@ -381,10 +381,10 @@
     1135
    ],
    "jp": "{col24}ファイル2　　　　　　　　　　　　　　時間　　分{end}",
-   "en": "",
+   "en": "{col24}File 2{x:152}hr{x:192}min{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6BF4",
@@ -392,10 +392,10 @@
     1136
    ],
    "jp": "{col24}ファイル3　　　　　　　　　　　　　　時間　　分{end}",
-   "en": "",
+   "en": "{col24}File 3{x:152}hr{x:192}min{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EF5FF",
@@ -425,10 +425,10 @@
     1141
    ],
    "jp": "{clear}ファイル1にセーブしますか?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Save to File 1?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6C7F",
@@ -436,10 +436,10 @@
     1142
    ],
    "jp": "{clear}ファイル2にセーブしますか?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Save to File 2?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6CAC",
@@ -447,10 +447,10 @@
     1143
    ],
    "jp": "{clear}ファイル3にセーブしますか?{br}{br}{col24}{nowait}　　　　　　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Save to File 3?{br}{br}{col24}{nowait}{x:88}Yes{x:128}No{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6CD9",
@@ -458,10 +458,10 @@
     1144
    ],
    "jp": "{clear}ファイル1にセーブしました{next}{end}",
-   "en": "",
+   "en": "{clear}Saved to File 1.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6CEC",
@@ -469,10 +469,10 @@
     1145
    ],
    "jp": "{clear}ファイル2にセーブしました{next}{end}",
-   "en": "",
+   "en": "{clear}Saved to File 2.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6CFF",
@@ -480,10 +480,10 @@
     1146
    ],
    "jp": "{clear}ファイル3にセーブしました{next}{end}",
-   "en": "",
+   "en": "{clear}Saved to File 3.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD8B8",

@@ -327,7 +327,7 @@
     730
    ],
    "jp": "オレ達は　ドライバーだろ{br}チューンもできるにこしたことはないけど{br}基本的には最高の走りをすればいい{next}{end}",
-   "en": "We're drivers, right? Being able{br}to tune doesn't hurt, but the main{br}thing is to drive our best.{next}{end}",
+   "en": "We're drivers, right? Being able to tune doesn't hurt, but the main thing is to drive our best.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -382,7 +382,7 @@
     735
    ],
    "jp": "え?{br}だって　藤春商会のおやじが開発した{br}世界初のパーツなのに・・・{next}{end}",
-   "en": "Huh? But the guy at Fujiharu & Co.{br}invented it. It's the first one{br}in the world...{next}{end}",
+   "en": "Huh? But the guy at Fujiharu & Co. invented it. It's the first one in the world...{next}{end}",
    "max": 49,
    "notes": "",
    "status": "translated"
@@ -459,7 +459,7 @@
     742
    ],
    "jp": "あの時は　まだ試作段階だったから{br}まゆみちゃんが付きっきりじゃないと{br}セッティングできなかったけど{next}{end}",
-   "en": "Back then it was still a prototype,{br}so it couldn't be set up unless{br}Mayumi was right there.{next}{end}",
+   "en": "Back then it was still a prototype,{p}so it couldn't be set up unless Mayumi was right there.{next}{end}",
    "max": 61,
    "notes": "",
    "status": "translated"
@@ -569,7 +569,7 @@
     752
    ],
    "jp": "そのオレを　君は破ったんだぜ{br}同じ条件で　このオレに勝ったんだ{br}自慢していい{next}{end}",
-   "en": "And you beat me. Same equipment,{br}and you beat me. You can be{br}proud of that.{next}{end}",
+   "en": "And you beat me. Same equipment, and you beat me. You can be proud of that.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"

@@ -161,7 +161,7 @@
     14
    ],
    "jp": "よく来たね・・じゃねえよ{br}昼間っから{br}イチャイチャしやがって・・・{next}{end}",
-   "en": "\"Good of you to come,\" my foot.{br}Making goo-goo eyes at each other{br}in broad daylight...{next}{end}",
+   "en": "\"Good of you to come,\" my foot. Making goo-goo eyes at each other in broad daylight...{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -414,7 +414,7 @@
     37
    ],
    "jp": "い　いや　もしも・・・{br}このコが本当に　オレのファンだったら{br}もったいね{dashL}{dashR}　もったいなすぎる{next}それに　こんなかわいいコが{br}人をだましたりするハズが・・・{br}いや　人は見かけによらねえって言うし{next}{end}",
-   "en": "B-but what if... What if this girl{br}really is my fan? That'd be a waste,{br}a total waste!{next}And a cute girl like this would{br}never trick anybody... Then again,{br}they say looks can be deceiving.{next}{end}",
+   "en": "B-but what if... What if this girl really is my fan? That'd be a waste, a total waste!{next}And a cute girl like this would never trick anybody...{p}Then again, they say looks can be deceiving.{next}{end}",
    "max": 111,
    "notes": "",
    "status": "translated"
@@ -447,7 +447,7 @@
     40
    ],
    "jp": "あの　私　前からファンだったんです{br}でも　いつも声かけられなくて・・・{br}お話できて　うれしい{next}{end}",
-   "en": "I've been your fan for a long time.{br}I just never had the nerve to say{br}hi... I'm so glad we can talk.{next}{end}",
+   "en": "I've been your fan for a long time. I just never had the nerve to say hi...{p}I'm so glad we can talk.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -832,7 +832,7 @@
     75
    ],
    "jp": "大丈夫　心配しないで{br}いざとなったら　このオレが{br}全員ブッ飛ばしてやるから{next}ははーん　お前らだな{br}草レース場に水まいて{br}ゼロヨンやってる奴らってのは{next}いつもここでやってる草レースじゃ{br}勝てねえもんだから{br}そんなことしてやがんだろ{next}何だったら勝負してやってもいいぜ{br}オレが勝ったら{br}お前らここから消え失せろ{next}{end}",
-   "en": "Don't worry. If it comes to it,{br}I'll knock all of 'em flat.{next}Ah-ha, so it's you guys.{br}You're the ones who water down{br}the street-race spot to run{br}Zero-Yon.{next}You can't win the regular street{br}races there, so you pull this{br}kind of stunt, right?{next}I'll race you if you want. If I win,{br}you get lost and stay lost.{next}{end}",
+   "en": "Don't worry. If it comes to it,{br}I'll knock all of 'em flat.{next}Ah-ha, so it's you guys.{p}You're the ones who water down the street-race spot to run Zero-Yon.{next}You can't win the regular street{br}races there, so you pull this{br}kind of stunt, right?{next}I'll race you if you want. If I win,{br}you get lost and stay lost.{next}{end}",
    "max": 189,
    "notes": "",
    "status": "translated"

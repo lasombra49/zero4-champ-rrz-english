@@ -84,7 +84,7 @@
     3807
    ],
    "jp": "まこと君の妹さんを誘拐した男と{br}チャンプの調査の依頼主とは{br}同一人物なのよ{next}{end}",
-   "en": "The man who kidnapped Makoto's{br}sister and the client who wanted{br}the Champ investigated are the same.{next}{end}",
+   "en": "The man who kidnapped Makoto's{br}sister is the same man who hired{br}me to look into the Champ.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -535,7 +535,7 @@
     3848
    ],
    "jp": "その結果　堅いレースに金が集まる{br}こいつは負けっこないっていう奴に{br}みんな賭けたがる{next}{end}",
-   "en": "So the money piles up on the safe{br}races. Everybody wants to bet on{br}the guy who can't lose.{next}{end}",
+   "en": "So the money piles up on the safe races. Everybody wants to bet on the guy who can't lose.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -579,7 +579,7 @@
     3852
    ],
    "jp": "金をやるから負けろって言っても{br}いうことを聞かないし{br}妹を誘拐してもダメだ{next}{end}",
-   "en": "Offer 'em money to lose, and they{br}won't listen. Kidnap a sister,{br}and that doesn't work either.{next}{end}",
+   "en": "Offer 'em money to lose, and they won't listen.{p}Kidnap a sister, and that doesn't work either.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -590,7 +590,7 @@
     3853
    ],
    "jp": "暴力にも屈さないし{br}この間なんか　返り討ちにあって{br}うちの若い衆5人やられちまいました{next}{end}",
-   "en": "They don't scare, and just the other{br}day one of 'em turned the tables{br}and beat five of my boys.{next}{end}",
+   "en": "They don't scare, and just the other day one of 'em turned the tables and beat five of my boys.{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -1085,7 +1085,7 @@
     3898
    ],
    "jp": "明日の対戦相手はロクなのがいない{br}間違いなく彼が優勝するでしょう{br}本命中の本命って訳です{next}{end}",
-   "en": "His opponents tomorrow are nobodies.{br}He's sure to win. The favorite{br}of favorites, you might say.{next}{end}",
+   "en": "His opponents tomorrow are nobodies. He's sure to win.{p}The favorite of favorites, you might say.{next}{end}",
    "max": 67,
    "notes": "",
    "status": "translated"

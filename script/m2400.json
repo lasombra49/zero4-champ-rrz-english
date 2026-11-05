@@ -62,7 +62,7 @@
     2405
    ],
    "jp": "チューンしないのに{br}練馬オートに行っても意味ないですよ{br}あそこはチューンの腕がいいんだから{next}{end}",
-   "en": "If you're not getting a tune, there's{br}no point going to Nerima Auto.{br}Their tuning is what they're good at.{next}{end}",
+   "en": "If you're not getting a tune, there's no point going to Nerima Auto.{p}Their tuning is what they're good at.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -95,7 +95,7 @@
     2408
    ],
    "jp": "そりゃそうですよ{br}練馬オートのガンさんっていったら{br}ゼロヨン界の神様みたいなもんですから{next}{end}",
-   "en": "Of course! Gan-san of Nerima Auto{br}is practically a god in the{br}Zero-Yon world.{next}{end}",
+   "en": "Of course! Gan-san of Nerima Auto is practically a god in the Zero-Yon world.{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     2433
    ],
    "jp": "昔　ガンさんの息子がチャンプだった頃{br}2人は実の親子なのに{br}仲たがいしてたんです{next}{end}",
-   "en": "Back when Gan-san's son was Champ,{br}the two of them weren't speaking,{br}even though they're father and son.{next}{end}",
+   "en": "Back when Gan-san's son was Champ, the two of them weren't speaking,{p}even though they're father and son.{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"
@@ -392,7 +392,7 @@
     2435
    ],
    "jp": "詳しいことは　知りませんけど{br}とにかくガンさんが　唯一心を{br}許してるのが　チャンプだって話ですよ{next}{end}",
-   "en": "I don't know the details, but{br}they say the Champ's the only one{br}Gan-san really trusts.{next}{end}",
+   "en": "I don't know the details, but they say the Champ's the only one Gan-san really trusts.{next}{end}",
    "max": 61,
    "notes": "",
    "status": "translated"
@@ -480,7 +480,7 @@
     2443
    ],
    "jp": "どう見ても　あのおやじが{br}チューンの手を抜いているようには{br}見えないけどなあ・・・{next}{end}",
-   "en": "No matter how I look at it, the old{br}man doesn't seem to be slacking{br}on my tune...{next}{end}",
+   "en": "No matter how I look at it, the old man doesn't seem to be slacking on my tune...{next}{end}",
    "max": 51,
    "notes": "",
    "status": "translated"
@@ -1052,7 +1052,7 @@
     2495
    ],
    "jp": "だ　誰がこんなメモを・・・{br}ありがたいけど　気味わりいなあ{next}{end}",
-   "en": "Wh-who keeps leaving these notes...{br}I'm grateful, but it's kinda creepy.{next}{end}",
+   "en": "Wh-who keeps leaving these notes... I'm grateful, but it's kinda creepy.{next}{end}",
    "max": 37,
    "notes": "",
    "status": "translated"

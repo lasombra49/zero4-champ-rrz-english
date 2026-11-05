@@ -271,7 +271,7 @@
     2824
    ],
    "jp": "凍結した道路や雪道では{br}こいつをはいてないと{br}まともに走ることはできんだろうな{next}{end}",
-   "en": "On frozen roads or snow, you can{br}hardly drive at all without{br}these on.{next}{end}",
+   "en": "On frozen roads or snow, you can hardly drive at all without these on.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     2858
    ],
    "jp": "かしこまりました{next}当日サーキットでお待ちしています{br}直接ピットの方へ　いらしてください{next}{end}",
-   "en": "Very good.{next}We'll see you at the circuit on race{br}day. Please go straight to the pits.{next}{end}",
+   "en": "Very good.{next}We'll see you at the circuit on race day. Please go straight to the pits.{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"
@@ -667,7 +667,7 @@
     2861
    ],
    "jp": "おめでとうございます{br}トロフィーと{br}優勝賞金500万円です{next}かっこよかったですよ{next}{end}",
-   "en": "Congratulations! Here are{br}your trophy and the 5,000,000 yen{br}first prize.{next}You looked great out there.{next}{end}",
+   "en": "Congratulations! Here are your trophy and the 5,000,000 yen first prize.{next}You looked great out there.{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"

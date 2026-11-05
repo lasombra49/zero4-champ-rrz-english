@@ -370,7 +370,7 @@
     1433
    ],
    "jp": "そうなんだよ{br}あんなにおっかない奴が来るとこで{br}バイトしてられないって言って{next}{end}",
-   "en": "That's right. He said he couldn't{br}work someplace where such a scary{br}guy comes around.{next}{end}",
+   "en": "That's right. He said he couldn't work someplace where such a scary guy comes around.{next}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     1447
    ],
    "jp": "よし　わかった{br}ゲームも好きなだけやっていい{br}だからうちでバイトしてくれ!{next}{end}",
-   "en": "All right, all right!{br}You can play all the games you want.{br}Just please work for me!{next}{end}",
+   "en": "All right, all right! You can play all the games you want. Just please work for me!{next}{end}",
    "max": 44,
    "notes": "",
    "status": "translated"
@@ -942,7 +942,7 @@
     1485
    ],
    "jp": "お前　なに考えてんだよ{br}吸気系のセッティングしないで{br}アイスコースを走れる訳ないだろ{next}{end}",
-   "en": "What were you thinking? There's{br}no way you can run the ice course{br}without setting up the intake!{next}{end}",
+   "en": "What were you thinking?{p}There's no way you can run the ice course without setting up the intake!{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"

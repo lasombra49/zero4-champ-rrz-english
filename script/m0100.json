@@ -117,7 +117,7 @@
     110
    ],
    "jp": "ゼロヨンやってて{br}おまえの親父を知らない奴はいねえよ{next}「藤原大作」ったら{br}日本のゼロヨンレース全てを取りしきる{br}超大物プロモーターだろ{next}{end}",
-   "en": "Nobody who races Zero-Yon{br}doesn't know your old man.{next}Daisaku Fujiwara. The big-shot{br}promoter who runs every Zero-Yon{br}race in Japan, right?{next}{end}",
+   "en": "Nobody who races Zero-Yon{br}doesn't know your old man.{next}Daisaku Fujiwara. The big-shot promoter who runs every Zero-Yon race in Japan, right?{next}{end}",
    "max": 90,
    "notes": "",
    "status": "translated"
@@ -337,7 +337,7 @@
     130
    ],
    "jp": "それは絶対に無い{br}なぜなら　この事は親父とオレと{br}あと数人の幹部しか知らないんだ{next}現にお前だって知らなかっただろう{br}当然この事は内緒だぞ{br}お前だからこそ話してるんだ{next}{end}",
-   "en": "No way. Only my dad, me and{br}a few executives know about it.{next}You didn't know, did you?{br}Keep this quiet, of course.{br}I'm only telling you because it's you.{next}{end}",
+   "en": "No way. Only my dad, me and{br}a few executives know about it.{next}You didn't know, did you? Keep this quiet, of course. I'm only telling you because it's you.{next}{end}",
    "max": 112,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     133
    ],
    "jp": "よう来たな{page}てっとり早く話を済ませるぞ{br}あまり　時間が無いのでな{page}お主も知っての通り{br}妖魔は地底の穴から　地上に向かって　やって来る{page}昔は　たまに紛れ込んで来るだけで{br}妖魔自体も　自分の世界へ帰りたがっていた{page}しかし　ここ数年{br}急激にその数が　増えてきたのじゃ{page}しかも　その妖魔達は　明らかに{br}地上に出る目的でやって来た　凶暴な奴らじゃ{page}幸い　地上に近づけば近づくほど{br}妖力を失ってしまうので{br}地上近くにいる妖魔は　弱くなっていく{page}じゃからこそ{br}ワシの結界で防ぐことができたのじゃが{br}年ヵ　妖魔は強力になっていく{page}そこでワシは調べたのじゃ{br}妖魔がなぜ　何のために　どこからやって来るのかを{page}その結果　何者かが妖魔を創り{br}地上に向かって　送り出しているということがわかった{page}それは明らかに　地上への{br}このワシらの世界への攻撃を目的としたものじゃ!!!{next}{end}",
-   "en": "Glad you came.{page}Let's get straight to it.{br}There isn't much time.{page}As you know, demons come up{br}from the pit toward the surface.{page}In the old days, one would just stray up now and then,{br}and the demons themselves wanted to go back home.{page}But these last few years,{br}their numbers have shot up.{page}And these demons are vicious ones,{br}plainly come here to reach the surface.{page}Luckily, the closer they get to the surface, the more{br}demon power they lose, so the ones near the top are weak.{page}That's why my barrier could hold them back.{br}But year by year, the demons grow stronger.{page}So I looked into it. Why the demons come,{br}what for, and from where.{page}And I found that someone is creating demons{br}and sending them up toward the surface.{page}It's plainly meant as an attack on the surface,{br}on this world of ours!!!{next}{end}",
+   "en": "Glad you came.{page}Let's get straight to it.{br}There isn't much time.{page}As you know, demons come up{br}from the pit toward the surface.{page}In the old days, one would just stray up now and then, and the demons themselves wanted to go back home.{page}But these last few years,{br}their numbers have shot up.{page}And these demons are vicious ones,{br}plainly come here to reach the surface.{page}Luckily, the closer they get to the surface, the more demon power they lose, so the ones near the top are weak.{page}That's why my barrier could hold them back. But year by year, the demons grow stronger.{page}So I looked into it. Why the demons come,{br}what for, and from where.{page}And I found that someone is creating demons{br}and sending them up toward the surface.{page}It's plainly meant as an attack on the surface,{br}on this world of ours!!!{next}{end}",
    "max": 499,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     145
    ],
    "jp": "バカモン!{br}妖魔の世界がどんな恐ろしいところかも知らんで{br}のん気なことを言いおって{page}お主のような　いいかげんな男が{br}妖魔の世界に行ったら　それこそ・・・{next}{end}",
-   "en": "You fool!{br}You don't know how terrible the demon world is,{br}and you talk so carelessly.{page}If a sloppy man like you went to the{br}demon world, why, you'd...{next}{end}",
+   "en": "You fool! You don't know how terrible the demon world is, and you talk so carelessly.{page}If a sloppy man like you went to the{br}demon world, why, you'd...{next}{end}",
    "max": 99,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     147
    ],
    "jp": "{hero}・・・{page}わかった{br}お主の気のすむようにするが良い{wait}{br}まったく・・・若い頃のサスケにそっくりじゃ{page}これをもって行け　100万ギルじゃ{wait}{br}向こうでのお金はギルになるはずじゃから{br}きっと役に立つじゃろう{next}{end}",
-   "en": "{hero}...{page}All right.{br}Do as you see fit.{wait}{br}Honestly... You're just like Sasuke when he was young.{page}Take this. It's a million gil.{wait}{br}The money over there should be gil,{br}so it'll surely come in handy.{next}{end}",
+   "en": "{hero}...{page}All right. Do as you see fit.{wait} Honestly... You're just like Sasuke when he was young.{page}Take this. It's a million gil.{wait}{br}The money over there should be gil,{br}so it'll surely come in handy.{next}{end}",
    "max": 123,
    "notes": "",
    "status": "translated"
@@ -904,7 +904,7 @@
     191
    ],
    "jp": "ゼロヨンか・・・{br}よくあんな　金のかかるレースやってるね{br}まあ　気持ちはわかるけどね{next}うちは　パーツ専門店だから{br}ゼロヨンだろうと　何だろうと{br}品揃えには自信があるよ{next}だから　パーツに関しては{br}安心していいけど・・・{next}{end}",
-   "en": "Zero-Yon, huh... How do you guys{br}afford a sport that pricey?{br}Not that I don't get it.{next}We're a parts store, so Zero-Yon{br}or whatever else, we've got{br}it all in stock.{next}So as far as parts go,{br}you're in good hands. But...{next}{end}",
+   "en": "Zero-Yon, huh... How do you guys{br}afford a sport that pricey?{br}Not that I don't get it.{next}We're a parts store, so Zero-Yon or whatever else, we've got it all in stock.{next}So as far as parts go,{br}you're in good hands. But...{next}{end}",
    "max": 133,
    "notes": "",
    "status": "translated"
@@ -926,7 +926,7 @@
     193
    ],
    "jp": "ここだけの話さあ{br}チューナーの腕は　あんまり良くないんだ{next}でも　遊びでやってるぶんには　大丈夫{br}なにも　日本一目指してる訳じゃ{br}ないんだろ{next}{end}",
-   "en": "Just between us,{br}our tuners aren't so hot.{next}But for racing just for fun, you're{br}fine. It's not like you're out to be{br}the best in Japan, right?{next}{end}",
+   "en": "Just between us,{br}our tuners aren't so hot.{next}But for racing just for fun, you're fine.{p}It's not like you're out to be the best in Japan, right?{next}{end}",
    "max": 90,
    "notes": "",
    "status": "translated"

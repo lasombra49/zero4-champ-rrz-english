@@ -18,7 +18,7 @@
     4101
    ],
    "jp": "でも　あいつらもマヌけだよね{br}やよいちゃんが{br}こんなペチャパイな訳ねえじゃん{next}{end}",
-   "en": "Those guys sure are dumb, though.{br}No way Yayoi's chest is{br}as flat as that.{next}{end}",
+   "en": "Those guys sure are dumb, though. No way Yayoi's chest is as flat as that.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"
@@ -469,7 +469,7 @@
     4142
    ],
    "jp": "{clear16}{clear}かしこまりました{br}当店のシステムについて{br}ご説明させていただきます{next}当店には3種類の台がございまして{br}それらの操作方法はすべて同じに{br}なっています{next}Xボタンを押すと玉を借りることが{br}できます　1回押すごとに{br}100円分の玉　25個が出てきます{next}玉が無くなりますと　打ち出しが{br}できなくなりますので　玉の残数には{br}常に注意をしてください{next}打ち出す玉の強弱は十字の左右で{br}行います　LRキーでも同じですが{br}よりびみょうな調節を行うことができます{next}Yボタンを押している間は{br}玉の打ち出しは行われません{br}止め打ちのときなどに使用してください{next}終了したいときや　台を移りたいときは{br}Bボタンを押してください{next}店内での玉の移動は自由にできます{br}ただし　お帰りになるときは景品に{br}交換するか貯玉していただきます{next}貯玉は玉の貯金だと考えてください{br}引き出すことはできませんが{br}景品と交換することができます{next}持ち玉が100000個になりますと{br}打ち止めとなり　その時は必ず{br}貯玉していただくことになっております{next}{end}",
-   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}When you run out of balls, you{br}can't shoot any more, so always{br}keep an eye on how many you have.{next}Set how hard the balls shoot with{br}left and right on the Control Pad.{br}L and R work too, for finer control.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}You can move balls freely around{br}the parlor. But when you leave,{br}trade them for prizes or save them.{next}Think of saved balls as a ball bank{br}account. You can't take them out,{br}but you can trade them for prizes.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
+   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}When you run out of balls, you can't shoot any more,{p}so always keep an eye on how many you have.{next}Set how hard the balls shoot with left and right on the Control Pad.{p}L and R work too, for finer control.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}You can move balls freely around the parlor.{p}But when you leave, trade them for prizes or save them.{next}Think of saved balls as a ball bank account.{p}You can't take them out, but you can trade them for prizes.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
    "max": 580,
    "notes": "",
    "status": "translated"
@@ -755,7 +755,7 @@
     4170
    ],
    "jp": "車を軽くするのは　パワーを上げるのと{br}同じくらい効果があるんだ{br}ゼロヨンには不可欠なチューンだね{next}{end}",
-   "en": "Making a car lighter works just as{br}well as adding power. For Zero-Yon,{br}it's a must-have tune.{next}{end}",
+   "en": "Making a car lighter works just as well as adding power. For Zero-Yon, it's a must-have tune.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -810,7 +810,7 @@
     4175
    ],
    "jp": "いくらパワーを上げても{br}車が重ければ速く走ることはできん{br}もっとも効果的なチューンの1つじゃ{next}{end}",
-   "en": "No matter how much power you add,{br}a heavy car won't go fast. One of{br}the most effective tunes there is.{next}{end}",
+   "en": "No matter how much power you add, a heavy car won't go fast.{p}One of the most effective tunes there is.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -832,7 +832,7 @@
     4177
    ],
    "jp": "電子制御によりホイルスピンを{br}起こさないようにするシステムじゃ{br}腕を磨きたいのなら使わんことじゃな{next}{end}",
-   "en": "Electronics keep your wheels from{br}spinning. If you want to improve{br}your skills, don't use it.{next}{end}",
+   "en": "Electronics keep your wheels from spinning. If you want to improve your skills, don't use it.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"

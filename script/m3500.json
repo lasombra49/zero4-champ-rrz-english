@@ -106,7 +106,7 @@
     3511
    ],
    "jp": "じゃあ　さっそく現場へ向かって{br}犯人は1丁目にいるらしいわ{next}{end}",
-   "en": "Then head to the scene right away.{br}The culprit seems to be in 1-chome.{next}{end}",
+   "en": "Then head to the scene right away. The culprit seems to be in 1-chome.{next}{end}",
    "max": 41,
    "notes": "",
    "status": "translated"
@@ -282,7 +282,7 @@
     3530
    ],
    "jp": "ゼロヨンレースの主催者側も{br}グルになって　ゼロヨンで{br}賭博をやってるっていうんだ{next}{end}",
-   "en": "That the Zero-Yon race organizers{br}are in on it too, and running{br}gambling on Zero-Yon.{next}{end}",
+   "en": "That the Zero-Yon race organizers are in on it too, and running gambling on Zero-Yon.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -326,7 +326,7 @@
     3534
    ],
    "jp": "親父は賭博とかギャンブルとか{br}そのたぐいが　大嫌いなんだ{br}だから　やるわけ無いと思うんだが・・・{next}{end}",
-   "en": "My father hates betting, gambling,{br}anything like that. So I don't{br}think he'd ever do it...{next}{end}",
+   "en": "My father hates betting, gambling, anything like that. So I don't think he'd ever do it...{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -425,7 +425,7 @@
     3543
    ],
    "jp": "トーナメントの組み合わせを{br}前もって知っていたり{br}コース整備の時間を変えたりするんだ{next}{end}",
-   "en": "They knew the tournament matchups{br}ahead of time, and they changed{br}the course maintenance schedule.{next}{end}",
+   "en": "They knew the tournament matchups ahead of time,{p}and they changed the course maintenance schedule.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -546,7 +546,7 @@
     3554
    ],
    "jp": "あっ{br}あのときは　どうもありがとうございました{br}ちゃんとお礼も申しませんで{next}{end}",
-   "en": "Oh!{br}Thank you so much for that day.{br}I never properly thanked you.{next}{end}",
+   "en": "Oh! Thank you so much for that day. I never properly thanked you.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"
@@ -568,7 +568,7 @@
     3556
    ],
    "jp": "そうか{br}やよいがおそわれた時に助けてくれたのは{br}{hero}だったのか{next}{end}",
-   "en": "I see.{br}So the one who saved Yayoi when{br}she was attacked was {hero}.{next}{end}",
+   "en": "I see. So the one who saved Yayoi when she was attacked was {hero}.{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -865,7 +865,7 @@
     3583
    ],
    "jp": "変な奴らがチャンプをおどしてたんだ{br}レースに負けないと{br}あのことをバラすぞって{next}{end}",
-   "en": "Some shady guys were threatening{br}the Champ. Lose the race, or we{br}spill the beans, they said.{next}{end}",
+   "en": "Some shady guys were threatening the Champ.{p}Lose the race, or we spill the beans, they said.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     3592
    ],
    "jp": "そ　それは・・・{br}敵を欺くには　まず味方からって{br}言うじゃんか{next}{end}",
-   "en": "W-well...{br}You know what they say. To fool{br}the enemy, first fool your friends.{next}{end}",
+   "en": "W-well... You know what they say. To fool the enemy, first fool your friends.{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"

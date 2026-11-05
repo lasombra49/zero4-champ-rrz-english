@@ -62,10 +62,10 @@
     1005
    ],
    "jp": "あれ?　オババのところにいったんじゃないの?{br}ま　いっか・・・{next}{end}",
-   "en": "",
+   "en": "Huh? Didn't you go see the old lady?{br}Oh well...{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C78A4",
@@ -74,10 +74,10 @@
     1023
    ],
    "jp": "やあっ　とおっ!!{page}おりゃっ　だりゃっ!!!{page}はあっ　はあっ・・・あれ　人がいる?{br}剣術の特訓に　熱中しすぎて気づかなかったや{page}こんにちは　ボクはアイルトン{br}世界一の「サムライ」　ランドルフの弟なんだよ{page}でも　兄さんは絶対者様を{br}説得に出かけたきり帰ってこない・・{wait}{br}だからボクが　この町を守らなくちゃいけないんだ!!{next}{end}",
-   "en": "",
+   "en": "Hyah! Tah!!{page}Hah! Rah!!!{page}Huff, huff... Huh, somebody's here?{br}I was so into my sword training, I didn't notice.{page}Hello. I'm Ayrton,{br}little brother of Randolph, the world's best \"samurai.\"{page}But my brother went to talk the Absolute around and never came back...{wait} So I've gotta protect this town!!{next}{end}",
    "max": 195,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C81FA",
@@ -96,10 +96,10 @@
     1008
    ],
    "jp": "いらっしゃいませ・・あ!!{br}別世界のヒトでしょ?　何か　お買い物?{page}・・って何これ?{br}こんな紙切れが　お金なわけないじゃないっ!{br}ワケのわからない冗談はやめようよ・・・{page}ほらほら{br}けっこう　いっぱいギル持ってるじゃない{br}では　あらためて・・・{next}{end}",
-   "en": "",
+   "en": "Welcome... Oh!!{br}You're from the other world, right? Shopping?{page}...Wait, what's this?{br}A scrap of paper like this isn't money!{br}Quit making weird jokes...{page}See, see?{br}You've got plenty of gil after all.{br}So, let's try that again...{next}{end}",
    "max": 145,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CEBF1",
@@ -118,10 +118,10 @@
     1010
    ],
    "jp": "ここはどこかって?　ここはファーミア{br}かなり昔の絶対者様が食料供給のために{br}作った町らしいが・・むずかしいことはわからねえだ{next}{end}",
-   "en": "",
+   "en": "Where's this, you ask? This here's Farmia. Some Absolute a long time back built it to grow food, they say...{p}but I don't know nothin' fancy.{next}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7261",
@@ -129,10 +129,10 @@
     1011
    ],
    "jp": "この町にはランドルフっていう剣の達人がいるだ{br}いまは留守にしてるんだけどな・・・{page}ともかく妖魔や妖術を使わずに{br}さくっと悪い妖魔を倒しちまうだよ{page}なんでも大昔「サムライ」という別種族から{br}受け継がれている技だとかで{br}今　弟のアイルトンも特訓してるようだ{page}まあ　だからオラたちは安心して農作業ができるだよ{next}{end}",
-   "en": "",
+   "en": "This town's got a sword master name of Randolph.{br}He's away right now, though...{page}Anyhow, he cuts down bad demons slick as you please{br}without usin' demons or sorcery.{page}They say it's a skill handed down from a different folk long ago, called \"samurai.\"{p}His little brother Ayrton's trainin' hard at it now.{page}So that's why we can farm without worryin'.{next}{end}",
    "max": 194,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7323",
@@ -140,10 +140,10 @@
     1012
    ],
    "jp": "この町のずっと西にレリジオンの町があるだ{br}えらーい僧正様がいっぱい　いてな{br}大きな病気になった時は　みーんな　そこで直すだよ{page}その近くに「時空の扉」っちゅうのがあるだが{br}まあ　オラたちの生活には　なーんの関係もねえだ{br}でも　お前はそこから来たんだものな　関係あるだな{next}{end}",
-   "en": "",
+   "en": "Way out west of this town is the town of Religion. Lotsa mighty high priests there.{p}When folks get real sick, they all get fixed up there.{page}Near there's a thing they call the \"Gate of Time,\" but it ain't got nothin' to do with our lives.{p}But you came through it, so I reckon it does with yours.{next}{end}",
    "max": 165,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C73C8",
@@ -151,10 +151,10 @@
     1013
    ],
    "jp": "おお　異世界のヒトか　よく来ただな{page}この世界には4つの町があるだよ{br}ここがファーミア　西にあるのが宗教の町レリジオン{page}・・後の2つは忘れちまっただ{br}オラは　行ったことがねえだでよ{next}{end}",
-   "en": "",
+   "en": "Well, a fella from the other world! Welcome.{page}This world's got four towns.{br}This here's Farmia. West is Religion, town of faith.{page}...I plumb forgot the other two.{br}I ain't never been there, see.{next}{end}",
    "max": 111,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7437",
@@ -162,10 +162,10 @@
     1014
    ],
    "jp": "この世界の北の果てにあるノーザン山の洞窟には{br}大昔の大戦の時に使われた{br}「シーザーの刀」ってのが封印されているって話だ{page}それを使えば　たとえ非力な子供でも{br}大人顔負けの攻撃力を出せるらしいだよ{wait}{br}アイルトンが欲しがってただな{next}{end}",
-   "en": "",
+   "en": "In the cave of Mt. Northern, way up north, they say the \"Caesar Blade\" from the great war long ago is sealed away.{page}With that, they say even a puny kid{br}could hit as hard as a grown man.{wait}{br}Ayrton's been wantin' it.{next}{end}",
    "max": 153,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C74D0",
@@ -173,10 +173,10 @@
     1015
    ],
    "jp": "オラは　この町から遠くに行ったこたねーだが{br}たまーにくる商人の話じゃあ{br}この辺りがいちばん平和だそーだ・・・{page}だから　遠くに行くんだったら{br}ちゃーんと装備をして　たくさん薬を持って行くだよ{next}{end}",
-   "en": "",
+   "en": "I ain't never been far from this town, but{br}the merchants that come by now and then{br}say these parts are the most peaceful...{page}So if you're goin' far, get yourself{br}good gear and take lotsa medicine.{next}{end}",
    "max": 118,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7546",
@@ -184,10 +184,10 @@
     1016
    ],
    "jp": "何か困ったことがあったら{br}北のほこらにすむ賢者様に相談するといいだ{page}オラも困ったときは　相談に行くが{br}あの人は本当に　なんでも知ってるだよ{next}{end}",
-   "en": "",
+   "en": "If you got troubles, go ask the Sage{br}who lives in the shrine up north.{page}I go to him myself when I'm in a fix.{br}That fella truly knows everything.{next}{end}",
    "max": 92,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C75A2",
@@ -195,10 +195,10 @@
     1017
    ],
    "jp": "賢者様の話は聞けただか?{br}そーか　それは良かっただな・・・{wait}{br}なんとなく　オラもうれしいだよ{next}{end}",
-   "en": "",
+   "en": "Did you get to hear the Sage?{br}Well, ain't that good...{wait}{br}Kinda makes me happy, too.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C75DD",
@@ -206,10 +206,10 @@
     1018
    ],
    "jp": "絶対者様っていうのは{br}賢者様よりも物知りなんだろか?{br}一度　会ってみたいもんだべな{next}{end}",
-   "en": "",
+   "en": "I wonder if the Absolute{br}knows more than the Sage.{br}I'd sure like to meet him once.{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7618",
@@ -217,10 +217,10 @@
     1019
    ],
    "jp": "オラの妖魔は{br}この町にばんの力持ちだ!!{br}だから大工仕事や作物運ぶのは　オラの仕事だ{page}オラのあにきの妖魔は{br}この町いちばんの力持ちだ!!{br}だからレリジオンに向かう橋の番は　あにきの仕事だ{page}オラの友達のランドルフは{br}この町いちばんの「サムライ」だ!!{br}だから町を守るのはランドルフの仕事だ{page}ランドルフのおとうとのアイルトンは{br}この町にばんの「サムライ」だ!!{br}でも子どもだから　遊ぶのが仕事だ{next}{end}",
-   "en": "",
+   "en": "My demon is the second-strongest{br}in this town!!{br}So carpentry and haulin' crops is my job.{page}My big brother's demon is the strongest{br}in this town!!{br}So guardin' the bridge to Religion is his job.{page}My friend Randolph is the best{br}\"samurai\" in this town!!{br}So protectin' the town is Randolph's job.{page}Randolph's little brother Ayrton is the{br}second-best \"samurai\" in this town!!{br}But he's a kid, so playin' is his job.{next}{end}",
    "max": 246,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C770E",
@@ -228,10 +228,10 @@
     1020
    ],
    "jp": "てーへんだ　てーへんだっ!!{br}アイルトンがいなくなっただよ!!{page}たぶんノーザン山の洞窟に{br}「シーザーの刀」を探しに行ったにちげえねえだよ!!{wait}{br}アイルトン1人じゃ　あの洞窟は危険すぎるだ{page}オラの妖魔でも　あの洞窟は危険すぎるだ{wait}{br}あにきの妖魔でも　あの洞窟は危険すぎるだ{wait}{br}ランドルフなら　あの洞窟は危険すぎないだが・・・{page}あいつは　ずっと留守だ{br}困っただ　困っただ・・・{next}{end}",
-   "en": "",
+   "en": "Trouble, trouble!!{br}Ayrton's gone missin'!!{page}I bet he went to the Mt. Northern cave lookin' for the \"Caesar Blade\"!!{wait} That cave's too dangerous for Ayrton alone.{page}That cave's too dangerous even for my demon.{wait} It's too dangerous even for my brother's demon.{wait}{p}It ain't too dangerous for Randolph, but...{page}he's been away all this time.{br}What'll we do, what'll we do...{next}{end}",
    "max": 233,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C77F7",
@@ -239,10 +239,10 @@
     1021
    ],
    "jp": "お前がアイルトンを　助けてくれただな{br}オラ　うれしいだよ{page}オラのあにきも　橋の上で喜んでるはずだ{wait}{br}ランドルフも　どこかで喜んでるはずだよ{page}本当にありがとう{next}{end}",
-   "en": "",
+   "en": "You saved Ayrton for us.{br}I'm sure tickled.{page}My big brother's gotta be happy up on his bridge.{wait} And Randolph's gotta be happy, wherever he is.{page}Thank you kindly.{next}{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7856",
@@ -250,10 +250,10 @@
     1022
    ],
    "jp": "そうだ　あにきには　お前を通すよう{br}オラから話しといただよ{br}これでレリジオンに　行けるはずだ{page}お前には　ほんとに世話になっただな{next}{end}",
-   "en": "",
+   "en": "Oh yeah, I told my big brother{br}to let you through.{br}You oughta be able to get to Religion now.{page}You sure done a lot for us.{next}{end}",
    "max": 78,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7967",
@@ -261,10 +261,10 @@
     1024
    ],
    "jp": "おりゃっ　だりゃっ!!!{page}おらおらおらおらおらおらおらおらおらあっっ!!!!!{page}はあっ　はあっ・・・あ!　{hero}さん{br}この間は　どうもありがとうございました{page}どおです?　ちょっとたくましくなったでしょ?{wait}{br}え?　全然わからない?{page}ちぇ・・・{next}{end}",
-   "en": "",
+   "en": "Hah! Rah!!!{page}Ora-ora-ora-ora-ora-ora-ora-oraaah!!!!!{page}Huff, huff... Oh! {hero}!{br}Thanks so much for the other day.{page}How about it? I've gotten a little tougher, right?{wait}{br}Huh? You can't tell at all?{page}Aww...{next}{end}",
    "max": 133,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C79F7",
@@ -272,10 +272,10 @@
     1025
    ],
    "jp": "よく来たね　今日はなんのようだい?{next}{end}",
-   "en": "",
+   "en": "Welcome. What can I do for you today?{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7A0F",
@@ -283,10 +283,10 @@
     1026
    ],
    "jp": "おお　ちょうどいいところに来た{br}絶対者様が「時空の扉」を封印するらしい{br}急いでレリジオンに行った方がよいぞ{next}{end}",
-   "en": "",
+   "en": "Oh, you came at just the right time. It seems the Absolute is going to seal the \"Gate of Time.\"{p}You'd better hurry to Religion.{next}{end}",
    "max": 72,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C7A57",
@@ -294,10 +294,10 @@
     1027
    ],
    "jp": "なんじゃ　お前は・・・?{br}すまないが　今は忙しいのじゃ{br}後でまた来てくれまいか{next}{end}",
-   "en": "",
+   "en": "Who are you...?{br}Sorry, but I'm busy right now.{br}Would you come back later?{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C816F",
@@ -415,7 +415,7 @@
     1038
    ],
    "jp": "日本ランキング2位だぜ{br}オレより速いのはチャンプしかいねえんだ{br}今さらお前と走っても練習になる訳が{next}{end}",
-   "en": "I'm ranked No. 2 in Japan. The only{br}one faster than me is the Champ.{br}Racing you won't do me any good.{next}{end}",
+   "en": "I'm ranked No. 2 in Japan. The only one faster than me is the Champ.{p}Racing you won't do me any good.{next}{end}",
    "max": 65,
    "notes": "",
    "status": "translated"
@@ -514,7 +514,7 @@
     1047
    ],
    "jp": "実は　逮捕された連中の中に{br}うちの会社の幹部もいたんだ{br}そいつが情報をリークしていたらしい{next}{end}",
-   "en": "Turns out one of the guys arrested{br}was an executive at our company.{br}He's the one who leaked the info.{next}{end}",
+   "en": "Turns out one of the guys arrested was an executive at our company.{p}He's the one who leaked the info.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -536,7 +536,7 @@
     1049
    ],
    "jp": "まったく　お恥ずかしい話だよ{br}今後こういったことが2度とないように{br}気をつけるよ{next}うちの親父も{br}直接お礼が言いたいってよ{next}{end}",
-   "en": "It's really embarrassing. We'll make{br}sure nothing like this ever{br}happens again.{next}My dad says he wants to thank{br}you in person, too.{next}{end}",
+   "en": "It's really embarrassing. We'll make sure nothing like this ever happens again.{next}My dad says he wants to thank{br}you in person, too.{next}{end}",
    "max": 80,
    "notes": "",
    "status": "translated"
@@ -657,7 +657,7 @@
     1060
    ],
    "jp": "ドラッグレースってのはな{br}簡単に言うとすっげえゼロヨンのことだ{br}このマシンはその為だけに造られた車だ{next}{end}",
-   "en": "Drag racing is basically Zero-Yon,{br}only way crazier. This machine was{br}built for that and nothing else.{next}{end}",
+   "en": "Drag racing is basically Zero-Yon, only way crazier.{p}This machine was built for that and nothing else.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -679,7 +679,7 @@
     1062
    ],
    "jp": "エンジンはアルコール燃焼のV12気筒{br}1500馬力以上を発生する{br}F1の2倍以上だ{next}{end}",
-   "en": "The engine's an alcohol-burning V12.{br}It puts out over 1500 horsepower.{br}More than twice an F1 car.{next}{end}",
+   "en": "The engine's an alcohol-burning V12. It puts out over 1500 horsepower.{p}More than twice an F1 car.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -690,7 +690,7 @@
     1063
    ],
    "jp": "タイヤは見ての通りのバルーンタイヤだ{br}こいつを空転させて摩擦熱で{br}表面を溶かしてから走るんだ{next}{end}",
-   "en": "The tires are balloon tires, as you{br}can see. You spin them till the{br}friction melts the surface, then go.{next}{end}",
+   "en": "The tires are balloon tires, as you can see.{p}You spin them till the friction melts the surface, then go.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -822,7 +822,7 @@
     1075
    ],
    "jp": "この車はレギュレーション違反なんだ{br}レースに出場することはできない{br}それに並の腕じゃ　いいタイムはでないよ{next}{end}",
-   "en": "This car breaks the regulations.{br}It can't enter races. And an average{br}driver can't post good times in it.{next}{end}",
+   "en": "This car breaks the regulations. It can't enter races.{p}And an average driver can't post good times in it.{next}{end}",
    "max": 66,
    "notes": "",
    "status": "translated"

@@ -29,7 +29,7 @@
     2502
    ],
    "jp": "あっ　これは!{br}練馬オートのガンさんが{br}いつもかぶってる帽子だ!{next}{end}",
-   "en": "Hey, this is...!{br}The cap Gan-san from Nerima Auto{br}always wears!{next}{end}",
+   "en": "Hey, this is...! The cap Gan-san from Nerima Auto always wears!{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -227,7 +227,7 @@
     2520
    ],
    "jp": "けっこう　みんな速いぞ{br}お前も　ウカウカしてられ{br}ないんじゃないのか{next}{end}",
-   "en": "Everybody's pretty fast.{br}You can't afford to take it easy{br}either, can you?{next}{end}",
+   "en": "Everybody's pretty fast. You can't afford to take it easy either, can you?{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -359,7 +359,7 @@
     2532
    ],
    "jp": "でも　気温でそんなにも変わるとはなあ{br}温度計　買っとかなきゃ{next}{end}",
-   "en": "But I didn't know the temperature{br}made THAT much difference.{br}I'd better buy a thermometer.{next}{end}",
+   "en": "But I didn't know the temperature made THAT much difference.{p}I'd better buy a thermometer.{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     2533
    ],
    "jp": "でも　気温でそんなにも変わるとはなあ{br}温度計　買っといて良かった{next}{end}",
-   "en": "But I didn't know the temperature{br}made THAT much difference.{br}Good thing I bought a thermometer.{next}{end}",
+   "en": "But I didn't know the temperature made THAT much difference.{p}Good thing I bought a thermometer.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"

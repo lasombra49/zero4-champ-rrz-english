@@ -113,7 +113,10 @@ def wrap(sid, en):
                 if width(ln) > maxw:
                     raise ValueError(f"{sid}: '{ln}' is {width(ln)} px, box {maxw} px")
             lines += ls
-        chunk = ["{br}".join(lines[i:i + maxl]) for i in range(0, len(lines), maxl)]
+        if any(is_menu(par) for par in page.split("{br}")):
+            chunk = ["{br}".join(lines)]          # a page with a menu is never split (lists outgrow the box)
+        else:
+            chunk = ["{br}".join(lines[i:i + maxl]) for i in range(0, len(lines), maxl)]
         pages.append("{next}".join(chunk))        # overflow pages of one authored page: {next}
     out = pages[0]
     for sep, page in zip(seps, pages[1:]):

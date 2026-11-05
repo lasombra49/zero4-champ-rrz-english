@@ -205,7 +205,7 @@
     3618
    ],
    "jp": "うん　この間2人組の男にからまれてる{br}女の子を助けたんだ{next}{end}",
-   "en": "Yeah. The other day I helped a girl{br}who was being hassled by two guys.{next}{end}",
+   "en": "Yeah. The other day I helped a girl who was being hassled by two guys.{next}{end}",
    "max": 40,
    "notes": "",
    "status": "translated"
@@ -216,7 +216,7 @@
     3619
    ],
    "jp": "その男達が　そんなこと言ってた{br}ゼロヨンやってる奴らは{br}裏で金かけて賭博やってるって{next}{end}",
-   "en": "And those guys said the Zero-Yon{br}racers were gambling money on{br}the side, behind the scenes.{next}{end}",
+   "en": "And those guys said the Zero-Yon racers were gambling money on the side,{p}behind the scenes.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -260,7 +260,7 @@
     3623
    ],
    "jp": "じゃあ　奴ら{br}オレとチャンプの日本一決定戦は{br}オレの方に賭けたって訳だな{next}{end}",
-   "en": "So for the Japan title match{br}between me and the Champ, those{br}guys bet on me, huh?{next}{end}",
+   "en": "So for the Japan title match between me and the Champ, those guys bet on me, huh?{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -293,7 +293,7 @@
     3626
    ],
    "jp": "つまり　あんたは大穴ってわけ{br}誰も勝つと思ってない方が勝つから{br}大もうけできるのよ{next}{end}",
-   "en": "In other words, you're the long{br}shot. When the one nobody expects{br}to win wins, you make a killing.{next}{end}",
+   "en": "In other words, you're the long shot.{p}When the one nobody expects to win wins, you make a killing.{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     3633
    ],
    "jp": "だって　ゼロヨンのレースは{br}トーナメント制だよ{br}当日に組合わせが発表されるんだ{next}{end}",
-   "en": "Zero-Yon races are tournaments,{br}see? The matchups are only{br}announced on the day.{next}{end}",
+   "en": "Zero-Yon races are tournaments, see? The matchups are only announced on the day.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -403,7 +403,7 @@
     3636
    ],
    "jp": "この間　まこと君の妹さんが{br}誘拐された日があったわよねえ{next}{end}",
-   "en": "The other day, there was the day{br}Makoto's sister was kidnapped,{br}wasn't there?{next}{end}",
+   "en": "The other day, there was the day Makoto's sister was kidnapped, wasn't there?{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -931,7 +931,7 @@
     3684
    ],
    "jp": "今あいつをやってもムダだ!{br}他の奴が出てくるだけだ{next}{end}",
-   "en": "Getting him now won't do any good!{br}Somebody else will just take{br}his place!{next}{end}",
+   "en": "Getting him now won't do any good! Somebody else will just take his place!{next}{end}",
    "max": 34,
    "notes": "",
    "status": "translated"
@@ -1052,7 +1052,7 @@
     3695
    ],
    "jp": "ここにいたってしょうがないわ{br}お父さんにも余計なこと言っちゃダメよ{br}何も知らないフリしててね{next}{end}",
-   "en": "There's no point staying here.{br}And don't say anything to your{br}father. Act like you know nothing.{next}{end}",
+   "en": "There's no point staying here. And don't say anything to your father.{p}Act like you know nothing.{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"

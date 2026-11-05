@@ -425,7 +425,7 @@
     538
    ],
    "jp": "なんとも　りっぱな書斎だな{br}オレの部屋の3倍はあるぞ・・・{br}なんだか無性に腹立たしいのはなぜっ?{next}{end}",
-   "en": "Some fancy study...{br}It's three times the size of my room...{br}Why does that make me so mad?{next}{end}",
+   "en": "Some fancy study... It's three times the size of my room... Why does that make me so mad?{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     587
    ],
    "jp": "あれっ　ランプがついてない!{br}親父は　家にいるときも{br}いつも　留守電は入れっぱなしなのに・・・{next}{end}",
-   "en": "Huh? The light's not on! My dad{br}always leaves the answering machine{br}on, even when he's home...{next}{end}",
+   "en": "Huh? The light's not on! My dad always leaves the answering machine on, even when he's home...{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"

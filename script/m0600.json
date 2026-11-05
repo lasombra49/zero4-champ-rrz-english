@@ -29,7 +29,7 @@
     602
    ],
    "jp": "電話番号は・・・{br}0467ーXXX・・・{br}0467　鎌倉の市外局番だ!!!{next}{end}",
-   "en": "The phone number is...{br}0467-XXX...{br}0467! That's the Kamakura area code!!!{next}{end}",
+   "en": "The phone number is... 0467-XXX... 0467! That's the Kamakura area code!!!{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
@@ -163,10 +163,10 @@
     2655
    ],
    "jp": "{col24}ファイル1　　　　　　　　　　　　　　時間　　分{end}",
-   "en": "",
+   "en": "{col24}File 1{x:152}hr{x:192}min{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6756",
@@ -174,7 +174,7 @@
     613
    ],
    "jp": "オレに?{br}何だろ{next}どれどれ{next}「{hero}よ　お主のおかげで{br}地底の穴から　妖魔が出てくる{br}危険は無くなった{next}しかし　それは出口の一つが{br}封印されたというだけで{br}根本の解決に　なったわけではない{next}つまり　妖魔には妖魔の世界があり{br}奴らが　こちら側の世界に来たがって{br}いるという事実に　変わりはないのじゃ{next}ワシは今　なぜ妖魔がこちらの世界に{br}やって来るのかを　調査しておる{next}調査が進むにつれ　非常に恐ろしい{br}事実が判明してきた{next}その内容については　この手紙では{br}伏せておくことにするが　ワシのような{br}年寄りの手に負えるものではない{next}お主にも手伝ってもらいたいというのが{br}正直な気持ちじゃが{br}今はまだ　そうするわけにはいかん{next}なぜならば　お主にはお主の生活があり{br}目標があるじゃろう{br}今は　それに全力を傾けるべきじゃ{next}じゃがもし　ワシらの力だけでは{br}どうしようもならなくなったときには{br}ぜひ　お主の力を貸してもらいたい{next}その時まで　くいの残らぬよう{br}自分の夢を追いかけてくれ{br}　　　　　　　　　　　　　　　　さゆり」{next}・・・・・・{next}ばあちゃん・・・{next}無道{br}判明した事実って　一体なんなんだ?{next}{end}",
-   "en": "For me?{br}What's this?{next}Let's see...{next}\"{hero}, thanks to you, the{br}danger of demons coming out of{br}the pit is gone.{next}But only one exit has been{br}sealed. The root of the problem{br}is not solved.{next}In short, the demons have a world of{br}their own, and they still want to{br}come over to this side.{next}I am now looking into why the{br}demons come to this world.{next}As I dig deeper, I am finding out{br}some truly terrible things.{next}I won't write them in this letter,{br}but they are more than an old{br}woman like me can handle.{next}Truth be told, I'd like your help,{br}but I can't ask for it yet.{next}After all, you have a life of your{br}own, and goals of your own. You{br}should give them everything now.{next}But if ever the day comes when our{br}strength alone isn't enough, I hope{br}you will lend us yours.{next}Until then, chase your dream,{br}so you'll have no regrets.{br}{x:120}Sayuri\"{next}......{next}Granny...{next}Mudo,{br}what are these terrible things?{next}{end}",
+   "en": "For me?{br}What's this?{next}Let's see...{next}\"{hero}, thanks to you, the{br}danger of demons coming out of{br}the pit is gone.{next}But only one exit has been{br}sealed. The root of the problem{br}is not solved.{next}In short, the demons have a world of their own, and they still want to come over to this side.{next}I am now looking into why the{br}demons come to this world.{next}As I dig deeper, I am finding out{br}some truly terrible things.{next}I won't write them in this letter,{br}but they are more than an old{br}woman like me can handle.{next}Truth be told, I'd like your help,{br}but I can't ask for it yet.{next}After all, you have a life of your{br}own, and goals of your own. You{br}should give them everything now.{next}But if ever the day comes when our strength alone isn't enough, I hope you will lend us yours.{next}Until then, chase your dream,{br}so you'll have no regrets.{br}{x:120}Sayuri\"{next}......{next}Granny...{next}Mudo,{br}what are these terrible things?{next}{end}",
    "max": 624,
    "notes": "",
    "status": "translated"
@@ -185,10 +185,10 @@
     628
    ],
    "jp": "それは・・・{br}ワシも知らんのだ{next}{end}",
-   "en": "",
+   "en": "That...{br}I do not know either.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C69DB",
@@ -196,10 +196,10 @@
     629
    ],
    "jp": "そうか・・・{next}無道　今日のところは帰るよ{br}何かあったら　すぐ連絡してくれ{br}約束だぞ!{next}{end}",
-   "en": "",
+   "en": "I see...{next}Mudo, I'll head home for today.{br}If anything happens, call me right{br}away. Promise!{next}{end}",
    "max": 59,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A16",
@@ -207,10 +207,10 @@
     632
    ],
    "jp": "わかった{br}約束しよう{next}{end}",
-   "en": "",
+   "en": "Very well.{br}I promise.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A27",
@@ -218,10 +218,10 @@
     633
    ],
    "jp": "じゃあな{br}また来るぜ{next}{end}",
-   "en": "",
+   "en": "See ya.{br}I'll be back.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A37",
@@ -229,10 +229,10 @@
     634
    ],
    "jp": "おお　{hero}　{br}何か用か?{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}What brings you here?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A4A",
@@ -240,10 +240,10 @@
     635
    ],
    "jp": "いや　あれから何か{br}進展があったかなぁと思って・・・{next}{end}",
-   "en": "",
+   "en": "Nothing. I was just wondering{br}if anything's happened since...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A6D",
@@ -251,10 +251,10 @@
     636
    ],
    "jp": "それがまだ　何も無いのだ{next}{end}",
-   "en": "",
+   "en": "Nothing yet, I am afraid.{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A7F",
@@ -262,10 +262,10 @@
     637
    ],
    "jp": "そうか・・・{next}じゃあ　また来るわ{br}さいなら{next}{end}",
-   "en": "",
+   "en": "I see...{next}Well, I'll come by again.{br}Bye-bye.{next}{end}",
    "max": 28,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6A9B",
@@ -273,10 +273,10 @@
     639
    ],
    "jp": "おお　{hero}　{br}調度いいところに来た{br}今　連絡しようと思っていたところだ{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}!{br}You came at just the right time.{br}I was about to call you.{next}{end}",
    "max": 48,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6ACB",
@@ -284,10 +284,10 @@
     640
    ],
    "jp": "へ?{next}{end}",
-   "en": "",
+   "en": "Huh?{next}{end}",
    "max": 6,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6AD1",
@@ -295,10 +295,10 @@
     641
    ],
    "jp": "お師匠様から　お前を呼ぶように{br}言われたのだ{next}お師匠様は地底の穴の16階に{br}おられる{br}会ってさしあげてくれ{next}このカギで　16階直通階段の{br}ドアが開く　渡しておこう{br}では　行ってくれ{next}{end}",
-   "en": "",
+   "en": "My master told me{br}to call for you.{next}My master is on the 16th floor{br}of the pit. Please go{br}and see her.{next}This key opens the door to{br}the stairs straight to B16.{br}Take it, and go.{next}{end}",
    "max": 123,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6B4C",
@@ -306,10 +306,10 @@
     645
    ],
    "jp": "おお　{hero}　{br}何か用か?{next}{end}",
-   "en": "",
+   "en": "Oh, {hero}.{br}What brings you here?{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6B5F",
@@ -317,10 +317,10 @@
     646
    ],
    "jp": "い　いや　ちょっと{br}ばあちゃんに　話したいことがあって・・{next}{end}",
-   "en": "",
+   "en": "W-well, there's something{br}I wanna tell Granny...{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6B82",
@@ -328,10 +328,10 @@
     647
    ],
    "jp": "そうか{br}お師匠様は　地下16階におられる{next}{end}",
-   "en": "",
+   "en": "I see.{br}My master is on B16.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0C6BA1",
@@ -339,10 +339,10 @@
     648
    ],
    "jp": "じゃ　ちょっくら　行って来るわ{next}{end}",
-   "en": "",
+   "en": "Well, I'll go take a look.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFCA6",
@@ -483,7 +483,7 @@
     662
    ],
    "jp": "{clear}どうもありがとうございます{br}車は整備して車庫に入れておきます{next}{end}",
-   "en": "{clear}Thank you very much. We'll service{br}the car and put it in your garage.{next}{end}",
+   "en": "{clear}Thank you very much. We'll service the car and put it in your garage.{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"

@@ -227,7 +227,7 @@
     1320
    ],
    "jp": "それから賞金のことじゃが{br}妖魔を倒すと「ギル」という{br}エネルギーのかたまりを出すことがある{next}{end}",
-   "en": "Now, about the bounty. Beat a{br}demon, and sometimes it gives off{br}a lump of energy called \"gil.\"{next}{end}",
+   "en": "Now, about the bounty. Beat a demon, and sometimes it gives off a lump of energy called \"gil.\"{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -249,7 +249,7 @@
     1322
    ],
    "jp": "妖魔を倒す以外にも　フロアを{br}クリアすることでも　ギルは手に入る{br}フロアクリアボーナスといったところじゃ{next}{end}",
-   "en": "Besides beating demons, you also{br}get gil for clearing a floor. A floor{br}clear bonus, you might say.{next}{end}",
+   "en": "Besides beating demons, you also get gil for clearing a floor. A floor clear bonus, you might say.{next}{end}",
    "max": 65,
    "notes": "",
    "status": "translated"
@@ -579,7 +579,7 @@
     1352
    ],
    "jp": "その時の気温や路面の状態{br}また　どういう走りをしたいかによっても{br}話は変わってくる{next}{end}",
-   "en": "It changes with the temperature,{br}the road surface, and how you{br}want to drive.{next}{end}",
+   "en": "It changes with the temperature, the road surface, and how you want to drive.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -590,7 +590,7 @@
     1353
    ],
    "jp": "なるべく速く走りたいのか{br}それともガソリンを消費せずに走るのか{br}同じプログラムでは対応できん{next}{end}",
-   "en": "Do you want max speed, or do you{br}want to save gas? One program{br}can't handle both.{next}{end}",
+   "en": "Do you want max speed, or do you want to save gas? One program can't handle both.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -755,7 +755,7 @@
     1368
    ],
    "jp": "スーパーEFIだけじゃなく{br}いろんな商品があるぞ{br}みんなインチキ臭い物ばかりだけどな{next}{end}",
-   "en": "It's not just the Super EFI. We've got{br}all kinds of goods. All of them{br}phony, of course.{next}{end}",
+   "en": "It's not just the Super EFI. We've got all kinds of goods. All of them phony, of course.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -766,7 +766,7 @@
     1369
    ],
    "jp": "それから　いらない物があったら{br}何でも買い取るぞ{br}どんなインチキ臭い物だろうとな{next}{end}",
-   "en": "And if you've got anything you don't{br}need, I'll buy it. No matter{br}how phony it is.{next}{end}",
+   "en": "And if you've got anything you don't need, I'll buy it. No matter how phony it is.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"

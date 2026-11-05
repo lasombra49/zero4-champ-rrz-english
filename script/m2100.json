@@ -194,7 +194,7 @@
     2117
    ],
    "jp": "くそう　オレのいない間に{br}勝手なことしやがって{br}見つけたら　ぶっ飛ばしてやる!{next}{end}",
-   "en": "Dammit! The minute I'm gone,{br}they start pulling stunts like that.{br}If I find 'em, they're toast!{next}{end}",
+   "en": "Dammit! The minute I'm gone, they start pulling stunts like that. If I find 'em, they're toast!{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -315,7 +315,7 @@
     2128
    ],
    "jp": "チューンは弱いようですけど{br}赤沢さんには関係ないですね{br}自分でやってるんでしょ{next}{end}",
-   "en": "Their tuning's supposed to be weak,{br}but that doesn't matter to you.{br}You do your own, right?{next}{end}",
+   "en": "Their tuning's supposed to be weak, but that doesn't matter to you. You do your own, right?{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -414,7 +414,7 @@
     2137
    ],
    "jp": "まずいなあ・・・{br}まゆみのチューンが{br}そんなに　スゴかったとはなあ・・・{next}そういえば　あの車　売ったときも{br}中古屋のおやじベタぼめしてたものなあ{br}だからあんなに高く売れたのか・・・{next}{end}",
-   "en": "Uh-oh...{br}I didn't know Mayumi's tune{br}was THAT good...{next}Come to think of it, when I sold{br}that car, the used-car guy raved{br}about it. No wonder I got so much...{next}{end}",
+   "en": "Uh-oh...{br}I didn't know Mayumi's tune{br}was THAT good...{next}Come to think of it, when I sold that car, the used-car guy raved about it.{p}No wonder I got so much...{next}{end}",
    "max": 106,
    "notes": "",
    "status": "translated"
@@ -612,7 +612,7 @@
     2155
    ],
    "jp": "赤沢さん　時間です{br}日本一決定戦を開始します{br}スタートラインについてください{next}{end}",
-   "en": "Mr. Akazawa, it's time.{br}The Japan title match is starting.{br}Please take the starting line.{next}{end}",
+   "en": "Mr. Akazawa, it's time. The Japan title match is starting. Please take the starting line.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -810,7 +810,7 @@
     2173
    ],
    "jp": "ガンさんが最高のチューンを{br}してくれてるのは間違いない{br}パワーも最高に出てる　信頼性もある{next}{end}",
-   "en": "There's no question Gan-san gave{br}me the best tune there is. Max{br}power, and reliable too.{next}{end}",
+   "en": "There's no question Gan-san gave me the best tune there is. Max power, and reliable too.{next}{end}",
    "max": 61,
    "notes": "",
    "status": "translated"
@@ -865,7 +865,7 @@
     2178
    ],
    "jp": "アホか　お前!{br}一体　何の為にゼロヨンやってんだ{br}1番になる為じゃないのか!{next}{end}",
-   "en": "Are you an idiot?! Why do you even{br}race Zero-Yon? Isn't it to be{br}No. 1?!{next}{end}",
+   "en": "Are you an idiot?! Why do you even race Zero-Yon? Isn't it to be No. 1?!{next}{end}",
    "max": 51,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     2181
    ],
    "jp": "だったら　燃えないなんて{br}くだらないこと言ってないで{br}1戦　1戦を確実に勝つことを考えろ{next}{end}",
-   "en": "Then quit saying junk like \"I'm not{br}fired up,\" and think about winning{br}one race at a time!{next}{end}",
+   "en": "Then quit saying junk like \"I'm not fired up,\" and think about winning one race at a time!{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     2182
    ],
    "jp": "他のことは　勝ってから考えろ!{br}それとも何か?　今から{br}負けたときの言い訳　考えてんのか{next}{end}",
-   "en": "Think about everything else after{br}you win! Or what? Are you already{br}making excuses for losing?{next}{end}",
+   "en": "Think about everything else after you win! Or what?{p}Are you already making excuses for losing?{next}{end}",
    "max": 59,
    "notes": "",
    "status": "translated"

@@ -150,7 +150,7 @@
     3413
    ],
    "jp": "ただ　身辺調査の依頼理由で{br}1番多いのは{br}結婚前に行う　相手の素行調査よ{next}{end}",
-   "en": "Though the most common reason{br}for a background check is checking{br}up on someone before a marriage.{next}{end}",
+   "en": "Most background checks are{br}people checking up on someone{br}before a marriage.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -161,7 +161,7 @@
     3414
    ],
    "jp": "でも　この依頼は違うわね{br}私のカンでは　何か別の理由があるわ{br}もっと危険な何かが・・・{next}{end}",
-   "en": "But this job is different.{br}My gut says there's another reason.{br}Something more dangerous...{next}{end}",
+   "en": "But this job is different. My gut says there's another reason. Something more dangerous...{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -205,7 +205,7 @@
     3418
    ],
    "jp": "住所を調べといたわ{br}今はまだ家にいるはずよ{br}間違い電話のフリして確認しといたわ{next}{end}",
-   "en": "I found his address. He should{br}still be home. I checked by{br}pretending to dial a wrong number.{next}{end}",
+   "en": "I found his address. He should still be home.{p}I checked by pretending to dial a wrong number.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     3433
    ],
    "jp": "そうか　わかったぞ!{br}あのじじい{br}チャンプとグルになってやがったんだ!{next}{end}",
-   "en": "That's it, I get it!{br}That old geezer's been in cahoots{br}with the Champ!{next}{end}",
+   "en": "That's it, I get it! That old geezer's been in cahoots with the Champ!{next}{end}",
    "max": 41,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     3457
    ],
    "jp": "ああ　本当さ{br}オレもびっくりしたよ{br}人は見かけによらないもんだなあってね{next}{end}",
-   "en": "Yep, it's true.{br}I was shocked, too. Goes to show{br}you can't judge a book by its cover.{next}{end}",
+   "en": "Yep, it's true. I was shocked, too. Goes to show you can't judge a book by its cover.{next}{end}",
    "max": 46,
    "notes": "",
    "status": "translated"
@@ -656,7 +656,7 @@
     3459
    ],
    "jp": "まさか　チカンに下着泥棒{br}女装の趣味まであるとはねえ{next}{end}",
-   "en": "Who'd have thought he was a pervert,{br}a panty thief AND into wearing{br}women's clothes?{next}{end}",
+   "en": "Who'd have thought he was a pervert, a panty thief AND into wearing women's clothes?{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -711,7 +711,7 @@
     3464
    ],
    "jp": "誰が何の為に{br}チャンプの調査をしてるのか知らねえが{br}これであいつの評判は落ちるに違いない{next}{end}",
-   "en": "I don't know who's investigating{br}the Champ or why, but this oughta{br}knock his reputation down a peg.{next}{end}",
+   "en": "I don't know who's investigating the Champ or why,{p}but this oughta knock his reputation down a peg.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     3465
    ],
    "jp": "いずれ佳代さんの耳にも入るだろうけど{br}あんな男とは早く別れた方がいいからな{next}{end}",
-   "en": "Kayo will hear about it sooner or{br}later, but the sooner she dumps a guy{br}like that, the better.{next}{end}",
+   "en": "Kayo will hear about it sooner or later, but the sooner she dumps a guy like that, the better.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -744,7 +744,7 @@
     3467
    ],
    "jp": "佳代さんには　チャンプなんかより{br}もっといい男が　ふさわしい{br}例えば　このオレのような{next}{end}",
-   "en": "Kayo deserves a much better man{br}than the Champ. Somebody like,{br}say... me.{next}{end}",
+   "en": "Kayo deserves a much better man than the Champ. Somebody like, say... me.{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"

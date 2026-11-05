@@ -568,7 +568,7 @@
     2251
    ],
    "jp": "しょうがないさ{br}チャンプとはキャリアが違う{br}彼は間違いなく　世界一だ{next}この間　勝ったのだって{br}まゆみちゃんのチューンのおかげだろ{next}{end}",
-   "en": "Can't be helped. The Champ's got{br}way more experience. He's the best{br}in the world, no question.{next}And you only won last time{br}thanks to Mayumi's tune, right?{next}{end}",
+   "en": "Can't be helped. The Champ's got way more experience. He's the best in the world, no question.{next}And you only won last time{br}thanks to Mayumi's tune, right?{next}{end}",
    "max": 81,
    "notes": "",
    "status": "translated"
@@ -590,7 +590,7 @@
     2253
    ],
    "jp": "まだ何の連絡も無いのか・・・{next}だいたい　お前が{br}チャンプになったからっていって{br}デレデレしてるから愛想つかされたんだろ{next}{end}",
-   "en": "Still no word from her, huh...{next}You got all gooey over the girls{br}once you became Champ. No wonder{br}she gave up on you.{next}{end}",
+   "en": "Still no word from her, huh...{next}You got all gooey over the girls once you became Champ. No wonder she gave up on you.{next}{end}",
    "max": 73,
    "notes": "",
    "status": "translated"
@@ -799,7 +799,7 @@
     2272
    ],
    "jp": "まだ　チャンプに挑戦するのは早いな{br}もう少し　草レースで{br}鍛えてからにしよう{next}{end}",
-   "en": "Too early to challenge the Champ.{br}I'd better sharpen up in the{br}street races first.{next}{end}",
+   "en": "Too early to challenge the Champ. I'd better sharpen up in the street races first.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -953,7 +953,7 @@
     2286
    ],
    "jp": "赤沢さん{br}コースの準備が整いました{br}スタートラインについてください{next}{end}",
-   "en": "Mr. Akazawa, the course is ready.{br}Please take your place at the{br}starting line.{next}{end}",
+   "en": "Mr. Akazawa, the course is ready. Please take your place at the starting line.{next}{end}",
    "max": 44,
    "notes": "",
    "status": "translated"

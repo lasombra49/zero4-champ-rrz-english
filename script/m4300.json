@@ -678,7 +678,7 @@
     4361
    ],
    "jp": "ああ　路面の冷却装置に{br}手こずっちまってるらしいんだ{br}当分先になる{next}だから　本レースの方も{br}先にウエットコースだけを{br}開始してしまうことにしたんだ{next}近ヵ　アイスコースができることも{br}発表するけどな{next}{end}",
-   "en": "Nope. They're having trouble with{br}the system that freezes the track.{br}It'll be a while.{next}So we decided to start running{br}races on just the wet course{br}for now.{next}We'll be announcing the ice course{br}soon, though.{next}{end}",
+   "en": "Nope. They're having trouble with the system that freezes the track. It'll be a while.{next}So we decided to start running{br}races on just the wet course{br}for now.{next}We'll be announcing the ice course{br}soon, though.{next}{end}",
    "max": 127,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     4365
    ],
    "jp": "お前に負けて{br}チャンプになれる器じゃないってことが{br}身にしみて　わかったんだが{next}どうもサーキットに来ると{br}腕がウズウズしてな{br}へへっ{next}{end}",
-   "en": "Losing to you taught me the hard{br}way that I'm not Champ material.{next}But whenever I come out to the{br}circuit, I get the itch to race.{br}Heh heh.{next}{end}",
+   "en": "Losing to you taught me the hard way that I'm not Champ material.{next}But whenever I come out to the{br}circuit, I get the itch to race.{br}Heh heh.{next}{end}",
    "max": 81,
    "notes": "",
    "status": "translated"
@@ -1030,7 +1030,7 @@
     4393
    ],
    "jp": "それだけじゃないぞ{next}ウエットコースは{br}路面のグリップ力が小さいから{br}きめ細やかなギアチェンジが必要なんだ{next}なるべくホイルスピンさせないように{br}細心の注意を払ってやらないと{br}いいタイムは期待できないぞ{next}チューンだって　ドライと同じじゃダメだ{br}パワーの出方がフラットじゃないと{br}ウエットコースじゃ　使いものにならない{next}{end}",
-   "en": "And that's not all.{next}A wet course has less grip, so you{br}need really careful gear changes.{next}If you don't watch out to keep{br}wheelspin to a minimum, you can{br}forget about good times.{next}And you can't tune it the same{br}as for dry, either. If the power{br}isn't flat, it's useless on wet.{next}{end}",
+   "en": "And that's not all.{next}A wet course has less grip, so you need really careful gear changes.{next}If you don't watch out to keep{br}wheelspin to a minimum, you can{br}forget about good times.{next}And you can't tune it the same{br}as for dry, either. If the power{br}isn't flat, it's useless on wet.{next}{end}",
    "max": 187,
    "notes": "",
    "status": "translated"

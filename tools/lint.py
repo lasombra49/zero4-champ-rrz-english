@@ -39,6 +39,13 @@ def problems(seg, rules):
         out.append(f"control codes differ: jp {kept(jp)} en {kept(en)}")
     if seg["id"] not in rules.get("allow", []):
         out += term_problems(jp, en, rules)
+    try:                                   # a page that outgrows its box gets an extra wait from the build
+        import textfit
+        w = textfit.wrap(seg["id"], en)
+        if len(re.findall(r"\{(?:next|page)\}", w)) > len(re.findall(r"\{(?:next|page|p)\}", en)):
+            out.append("overflow: a page needs more lines than the box (shorten it or add {p})")
+    except ValueError as e:
+        out.append(f"width: {e}")
     return out
 
 

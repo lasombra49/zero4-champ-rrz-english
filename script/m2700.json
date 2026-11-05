@@ -73,7 +73,7 @@
     2706
    ],
    "jp": "わかった!{br}あのじじい{br}オレのこと　試してやがるんだ!{page}一回　断られたからって{br}あきらめる様な奴には{br}チューンしない主義なんだ　きっと{next}{end}",
-   "en": "I got it! The old man was{br}testing me!{page}I bet it's a rule of his: he doesn't{br}tune for anybody who gives up after{br}getting turned down once.{next}{end}",
+   "en": "I got it! The old man was{br}testing me!{page}I bet it's a rule of his: he doesn't tune for anybody who gives up after getting turned down once.{next}{end}",
    "max": 84,
    "notes": "",
    "status": "translated"
@@ -95,7 +95,7 @@
     2708
    ],
    "jp": "うむ　近頃めずらしい若者じゃ{br}この間の無礼を許してくれい{br}もちろんチューンはさせてもらうぞ　タダで{next}{end}",
-   "en": "\"Hmm, you're a rare young man these{br}days. Forgive my rudeness. Of course{br}I'll tune your car. For free.\"{next}{end}",
+   "en": "\"Hmm, you're a rare young man these days. Forgive my rudeness. Of course I'll tune your car.{p}For free.\"{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -161,7 +161,7 @@
     2714
    ],
    "jp": "あんな　じじいのいる店{br}行きたくねえけど・・・{br}他に無いよなあ　ショップ・・・{page}うーん　どうしよう・・・{br}あのじじいに頭下げるのなんて{br}絶対イヤだし・・・{next}{end}",
-   "en": "I don't wanna go to that old man's{br}shop, but... there's no other shop{br}around...{page}Hmm, what do I do...{br}There's no way I'm bowing{br}to that old geezer...{next}{end}",
+   "en": "I don't wanna go to that old man's shop, but... there's no other shop around...{page}Hmm, what do I do...{br}There's no way I'm bowing{br}to that old geezer...{next}{end}",
    "max": 94,
    "notes": "",
    "status": "translated"
@@ -260,7 +260,7 @@
     2723
    ],
    "jp": "ははーん　わかったぞ{br}このじいさん　どっからか　このオレが{br}ゼロヨンの元チャンプだって聞いたな{page}だから　オレのチューンをすれば{br}店の宣伝にもなるし{br}金も儲かるという一石二鳥って訳だ{next}{end}",
-   "en": "Ah-ha, I get it. The old man heard{br}somewhere that I'm the ex-Champ{br}of Zero-Yon.{page}So if he tunes my car, it's free{br}advertising for his shop, and he{br}makes money. Two birds, one stone.{next}{end}",
+   "en": "Ah-ha, I get it. The old man heard somewhere that I'm the ex-Champ of Zero-Yon.{page}So if he tunes my car, it's free advertising for his shop, and he makes money.{p}Two birds, one stone.{next}{end}",
    "max": 111,
    "notes": "",
    "status": "translated"
@@ -304,7 +304,7 @@
     2727
    ],
    "jp": "バカモン!　偉そうにするな!!{br}わしゃ　お前のようなクソガキは{br}大っきらいなんじゃ!!!{page}いいか　今度ナマイキな態度をとったら{br}出入り禁止にするからな{br}キモに命じとけ!!{next}{end}",
-   "en": "Blockhead! Don't get cocky!!{br}I can't stand snot-nosed brats{br}like you!!!{page}Listen. Mouth off to me again,{br}and you're banned from this shop.{br}Get that through your skull!!{next}{end}",
+   "en": "Blockhead! Don't get cocky!!{br}I can't stand snot-nosed brats{br}like you!!!{page}Listen. Mouth off to me again, and you're banned from this shop.{p}Get that through your skull!!{next}{end}",
    "max": 106,
    "notes": "",
    "status": "translated"
@@ -733,7 +733,7 @@
     2767
    ],
    "jp": "お手持ちの玉が10万個以上{br}になりますと　打ち止めとなり{br}すべて貯玉させて{br}いただくことになっております{br}申しわけございません{next}{end}",
-   "en": "Once you have 100,000 balls or more,{br}the machine is closed, and all{br}your balls go into savings.{p}We're very sorry.{next}{end}",
+   "en": "Once you have 100,000 balls or more, the machine is closed, and all your balls go into savings.{p}We're very sorry.{next}{end}",
    "max": 83,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     2788
    ],
    "jp": "そんなら　今　ワイがやっとった・・・{br}そや　こんなことしてる場合やあらへん{br}あんたのこと　無道はんが探しとったで{next}{end}",
-   "en": "Sure thing, the one I was just on...{br}Whoa, wait, no time for that!{br}Mudo's been lookin' for you, pal!{next}{end}",
+   "en": "Sure thing, the one I was just on... Whoa, wait, no time for that! Mudo's been lookin' for you, pal!{next}{end}",
    "max": 68,
    "notes": "",
    "status": "translated"
@@ -986,7 +986,7 @@
     2790
    ],
    "jp": "なんでも　腕っぷしの強い助っ人を{br}探しとるそうや{br}妖魔がどうとかっていっとったわ{next}{end}",
-   "en": "Says he needs a tough guy to give{br}him a hand. Something about{br}demons, he says.{next}{end}",
+   "en": "Says he needs a tough guy to give him a hand. Something about demons, he says.{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
