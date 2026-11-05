@@ -35,3 +35,12 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0E432D - handle the car, not me: "Take good care of my ride from now on. Handle her with care."
 - [ ] 0E46C9 - バイト代 dropped: "Hey, don't you want your pay for today, {num}00 yen?"
 - [ ] 0E4146 - "crank" weak; "that jerk of an old geezer's shop" (optional)
+- [ ] 0E47C6 - ア・ゲ・ル teasing: "For you, I'll give you e-ve-ry-thing..." (optional)
+- [ ] 0E4C14 - mock-theatrical: "Oh, how long the dawn took to come!"
+- [ ] 0E4E71 - "Fancy meeting you here" British; "Hey, Aki. Small world, huh?"
+- [ ] 0E4D6E - explains the joke; "...Heh, just kidding." (optional)
+- [ ] 0E6FF4 - "This is a little thank-you. Take it."
+- [ ] 0E68B0 - cheer, not reply: "All right!"
+- [ ] 0E6ACA - "What's with this guy?"
+- [ ] 0E71C9 - "But my pay's gonna be steep."
+- [ ] 0E6DCC - "Of course not. Don't be silly." (optional)
