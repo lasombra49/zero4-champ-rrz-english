@@ -18,10 +18,10 @@
     4301
    ],
    "jp": "「おいおいおい・・結構　難しいじゃないか{br24}　氷の上だけにヒヤヒヤするぜ・・・」{wait}{br24}保は自分の言葉のくだらなさに{br24}真っ白に燃え尽きた・・・{page}{end}",
-   "en": "",
+   "en": "\"Hey, hey, hey... this is pretty tough. Out here on the ice, I'm getting cold feet...\"{wait}{br24}At how lame his own joke was, Tamotsu burned out, pure white...{page}{end}",
    "max": 90,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DB470",
@@ -29,10 +29,10 @@
     4302
    ],
    "jp": "「よし　2勝目だ!!　しかし・・大歓声じゃないか{br24}　オレ・・ホントに人気者なんだなあ」{br24}保はつぶやいた{wait}{br24}「3年前にオレを振った夏子ちゃん・・{br24}　ちったあ　見直してるかな?」{wait}{br24}今さら　見直されても　しょーがないのに・・・{page}{end}",
-   "en": "",
+   "en": "\"All right, win number two!! But... listen to that cheering. I... I really am popular,\" Tamotsu muttered.{wait}{br24}\"Natsuko, who dumped me three years ago... I wonder if she's changed her mind about me now?\"{wait}{br24}Not that it'd do any good now...{page}{end}",
    "max": 141,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DB4FD",
@@ -40,10 +40,10 @@
     4303
    ],
    "jp": "「よーやくベスト4か・・ここに残ってる奴らって{br24}　スタートだけならF1レーサー並なんだろうな・・」{br24}保は思った{wait}{br24}「待てよ・・F1レーサー並ってオレもF1レーサーだろ{wait}{br24}　・・そうか　奴らに勝てれば　オレのスタートは{br24}　F1レーサーとしても優秀な方ってことか・・・」{br24}保は　やっと中島の意図するところがわかった{wait}{br24}「こりゃ　優勝するっきゃねーな!!」{page}{end}",
-   "en": "",
+   "en": "\"Final four at last... As far as starts go, the guys left here must be as good as F1 drivers...\" Tamotsu thought.{wait}{br24}\"Wait... as good as F1 drivers? I'm an F1 driver.{wait}{br24}...I see. If I can beat these guys, my start's on the good side, even for an F1 driver...\"{p}At last Tamotsu understood what Nakajima was after.{wait}{br24}\"Then I've just gotta win this thing!!\"{page}{end}",
    "max": 208,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DB5CD",
@@ -51,10 +51,10 @@
     4304
    ],
    "jp": "「よお{dashL}{dashM}{dashM}{dashM}{dashR}しっ!!　後は決勝のみだっ!!」{br24}保はバンバンとハンドルをたたいて喜んだ{wait}{br24}「しかし話によると　あの生意気な黒沢って野郎{br24}　世界でも1・2を争う実力らしいじゃないか{br24}　そりゃ・・向こうも　負けられないよな・・・」{wait}{br24}しかし　保はつぶやいた{br24}「それでも・・オレは勝つ!!」{page}{end}",
-   "en": "",
+   "en": "\"All riiiight!! Just the final left!!\" Tamotsu pounded the steering wheel with joy.{wait}{br24}\"But I hear that cocky Kurosawa jerk is one of the best in the world. So... he can't afford to lose either...\"{wait}{br24}Still, Tamotsu muttered, \"Even so... I'm going to win!!\"{page}{end}",
    "max": 177,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DB67E",
@@ -62,10 +62,10 @@
     4305
    ],
    "jp": "「うそ・・負けちゃったの?　オレ・・・」{br24}呆然とする保のところに　中島がやってきた{wait}{br24}「・・お前　相変わらずスタート　ヘタクソだな{br24}　向こうで日本チャンプが　鼻で笑ってたぞ・・・」{wait}{br24}10万の大観衆は　運動会で転んだ子供が{br24}泣きながら　ビリを独走するのに送る　温かい拍手と{br24}同じ拍手を保に送った・・10万人が　である{page}「ああ・・この場合の　この拍手はいやだあ・・・」{wait}{br24}保は　来年　もう一度　チャレンジして{br24}そして必ず優勝することを　心に誓った{page}{end}",
-   "en": "",
+   "en": "\"No way... I lost? Me...?\" Nakajima came over to the stunned Tamotsu.{wait}{br24}\"...Your starts are as lousy as ever.{p}The Japan Champ over there was laughing at you...\"{wait}{br24}The 100,000-strong crowd gave Tamotsu the same warm applause they'd give a child who falls at a school field day and runs in dead last, crying... All 100,000 of them.{page}\"Oh... not this kind of applause...\"{wait}{br24}Tamotsu swore to himself he'd try again next year, and win for sure.{page}{end}",
    "max": 290,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DB7A0",
@@ -73,10 +73,10 @@
     4306
    ],
    "jp": "「っしゃあっっ!!!　優勝だっっ!!!!!」{br24}10万人の大歓声の中　喜びをかみしめる{br24}保のところに　黒沢がやってきた{wait}{br24}「・・さすがですね　完敗です　さあウイニングランです{br24}　ハコ乗りしてください　僕が運転します」{wait}{br24}何か　文句でも言いに来たのかと思っていた保は{br24}ちょっと拍子抜けして　黒沢の方を見た{page}「あ　朝は失礼なこと言ってすみません{br24}　中島さんに脅されて・・結構むかつきました?」{br24}謝る黒沢に　少し考えてから　保は答えた{wait}{br24}「・・ま　おかげで　いいレースができたよ・・・」{wait}{br24}黒沢が　ちょっとおびえたフリをして言った{br24}「むかついたん・・ですね」{wait}{br24}保は　もうハコ乗りの体勢に入っている{br24}「ま　終わった話だ・・さあ　出発してくれ」{page}・・ウイニングランを終えた保は　ピットロードに{br24}中島を見つけると同時に　黒沢に言った{br24}「このまま直進だ　あのオッサンをビビらせてやれ!!」{wait}{br24}そんなに　むかついていたのか・・と黒沢は思った{wait}{br24}軽く中島をビビらせた後　黒沢は言った{br24}「じゃ　僕は逃げますんで　後はよろしくお願いします{br24}　あ　F1の方もがんばってくださいね」{page}保は明るく答えた{br24}「ありがとう・・今回はホント　いい経験になったよ{wait}{br24}　次のレースは必ず表彰台の真ん中に立って{br24}　あのオッサンをシャンパンまみれにしてやるぜっ!!」{wait}{br24}・・・1週間後　その言葉は現実となった{page}世界中が絶賛する中　中島がさらに絶賛した{br24}「ようやった　保!!　これでコーナリングの魔術師は{br24}　返上だな・・　お前はパーフェクトだ!!!」{wait}{br24}しかし　ワンランク劣るマシンに乗る保が{br24}世界中から同じセリフを聞くためには{br24}あと2年かかることになる{wait}{br24}が　それはまた後の話・・・{page}{end}",
-   "en": "",
+   "en": "\"Yeaaah!!! I won!!!!!\" As Tamotsu savored his joy amid the roar of 100,000 fans, Kurosawa came over.{wait}{br24}\"...Just what I'd expect. You beat me fair and square. Now, your victory lap. Ride out the window...{p}I'll drive.\"{wait}{br24}Tamotsu, who had figured Kurosawa came to gripe, looked over at him, a little thrown.{page}\"Oh, sorry I was rude this morning. Nakajima put me up to it... Did it tick you off?\" Tamotsu thought a moment, then answered the apologizing Kurosawa.{wait}{br24}\"...Well, thanks to that, I ran a good race...\"{wait}{br24}Kurosawa pretended to be a little scared. \"So it...{p}did tick you off.\"{wait}{br24}Tamotsu was already sitting out the window. \"Well, that's over now... Let's go.\"{page}...As the victory lap ended, Tamotsu spotted Nakajima on pit road and said to Kurosawa, \"Straight ahead. Let's give that old geezer a scare!!\"{wait}{br24}Was he that ticked off...?{p}Kurosawa thought.{wait}{br24}After giving Nakajima a little scare, Kurosawa said, \"Well, I'm making a run for it. He's all yours. Oh, and good luck in F1, too.\"{page}Tamotsu answered brightly, \"Thanks... This was a really good experience.{wait}{br24}Next race, I'll stand in the middle of the podium for sure, and soak that old geezer in champagne!!\"{wait}{br24}...A week later, those words came true.{page}As the whole world praised him, Nakajima praised him even more. \"Way to go, Tamotsu!! You can give up the 'Cornering Wizard' title now...{p}You're perfect!!!\"{wait}{br24}But for Tamotsu, in a machine a class behind, to hear those same words from the whole world would take two more years.{wait}{br24}But that's another story...{page}{end}",
    "max": 904,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DA914",
@@ -95,10 +95,10 @@
     4308
    ],
    "jp": "日本に戻ると　思っていた以上のすごい人気だった{wait}{br24}空港から　ホテルから　行きつけのメシ屋まで{br24}どこで調べたんだよ・・というくらいのファンの山だ{wait}{br24}「確かにこりゃ　負けられないな・・・」{br24}保は思った{wait}{br24}そして日曜　特別シードで　予選をパスした保は{br24}決勝トーナメント32台の頂点に立つべく{br24}マシンのセッティングを繰り返した・・・{page}と　そこへゼロヨンの日本チャンプがやってきた{wait}{br24}「速水さんっスね?　はじめまして　日本チャンプの{br24}　黒沢進っス　今日はよろしく・・とは言っても{br24}　速水さんとは決勝でしか会えないスけど・・・」{wait}{br24}保は答える{br24}「決勝か・・ちょっときびしいなあ」{wait}{br24}黒沢は吐き捨てるように言った{br24}「そっスね　ゼロヨンはそんなに甘いもんじゃないスから」{page}保は　少しカチンときたが　なんとか押さえ込んだ{wait}{br24}「・・そうだね　ま　精一杯がんばるよ」{br24}黒沢が去った後　タイヤを思いっきり蹴る保だった{wait}{br24}そして1回戦　第2試合・・保の出番だ{wait}{br24}うおおおおおお{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}ん・・・{wait}{br24}まるで地鳴りのようにファンの声が響きわたる{wait}{br24}「こりゃ・・ホントに負けられないな」{wait}{br24}保はヘルメットのシールドを閉じた・・・{page}{end}",
-   "en": "",
+   "en": "Back in Japan, he was even more popular than he'd thought.{wait}{br24}At the airport, at the hotel, even at his usual diner... mobs of fans. How'd they find out?{wait}{br24}\"Yeah, I really can't lose this one...\"{p}Tamotsu thought.{wait}{br24}On Sunday, seeded straight past qualifying, Tamotsu worked his setup over and over, aiming for the top of the 32-car final tournament...{page}Then the Japanese Zero-Yon Champ came by.{wait}{br24}\"You're Hayami, right? Nice to meet ya. I'm the Japan Champ, Susumu Kurosawa. Here's to today... Not that we'll meet anywhere but the final...\"{wait}{br24}Tamotsu answered, \"The final, huh...{p}That's a tall order.\"{wait}{br24}Kurosawa spat back, \"Yeah, it is. Zero-Yon ain't that easy.\"{page}That got Tamotsu's goat a little, but he held it in somehow.{wait}{br24}\"...You're right. Well, I'll give it my all.\" After Kurosawa left, Tamotsu kicked a tire as hard as he could.{wait}{br24}Then round one, heat two...{p}Tamotsu's turn.{wait}{br24}Wooooooooooaaaaaah...{wait}{br24}The fans' roar shook the place like an earthquake.{wait}{br24}\"Wow... I really can't lose.\"{wait}{br24}Tamotsu closed the visor on his helmet...{page}{end}",
    "max": 631,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC5BF",
@@ -106,10 +106,10 @@
     4309
    ],
    "jp": "「おお　ランディ・・ワシャ　やったぞ!!」{br24}村長は感動している　観客も大喜びだ{wait}{br24}「村長サン　イケル・・イケルヨ!!」{br24}ランディは　村長を激励した{wait}{br24}さあ　2回戦だ!!{page}{end}",
-   "en": "",
+   "en": "\"Oh, Randy... I did it!!\" The mayor was moved, and the crowd was delighted.{wait}{br24}\"Mayor, you can do... you can do it!!\" Randy cheered him on.{wait}{br24}Now for round two!!{page}{end}",
    "max": 110,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC62D",
@@ -117,10 +117,10 @@
     4310
    ],
    "jp": "「よしよし順調じゃ　こりゃ行けるぞい!!」{br24}村長は自信をつけてきた{wait}{br24}観衆も興味本位ではなく　村長の速さを認め{br24}その上で　拍手かっさいしていた{wait}{br24}「デモ　油断ハ　禁物ネ・・コトワザ　ニモ　アル{br24}　確カ・・能アル鷹ハ　頭カクシテ　尻カクサズ」{wait}{br24}・・そりゃ　違うぞ　ランディ・・・{page}{end}",
-   "en": "",
+   "en": "\"Good, good, so far so good. We can do this!!\" The mayor was gaining confidence.{wait}{br24}The crowd wasn't watching out of curiosity anymore. They recognized the mayor's speed, and cheered and clapped for it.{wait}{br24}\"But never let down guard... There is a proverb, too. I think...{p}The early bird gathers no moss.\"{wait}{br24}...That's not it, Randy...{page}{end}",
    "max": 182,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC6E3",
@@ -194,10 +194,10 @@
     4317
    ],
    "jp": "かつて　この島には米軍の小さな演習基地があった{wait}{br24}九州南西に浮かぶ　人口わずか2000人の{br24}小さな島に　毎日毎日　何機ものジェット機が{br24}爆音をあげて離着陸し　夜は陽気なアメリカン達が{br24}クラブへと繰り出し　うるさくも活気があった{wait}{br24}しかし　2ヶ月前に基地は閉鎖された・・・{wait}{br24}残ったのは　小さいとはいっても広大な基地の跡地と{br24}唯一の客層をなくし　途方に暮れる島民達だった{page}この島は　島全体が楽南村という1つの村で{br24}かれこれ24年間　1人の人間が村長をつとめている{wait}{br24}南波杉作68歳　村長になって最大のピンチである{wait}{br24}もちろん　考えていることは　いくつかある{wait}{br24}ちょっとアメリカナイズされた街並みは　非常に美しく{br24}また島最大のビーチに面した　多くの軍人宿舎跡を{br24}貸別荘にしたら　本土から　たくさんの観光客を{br24}呼べそうではある・・が　それを宣伝するツテがない{page}この不況の中　スポンサーになってくれる企業は{br24}そうそうないし　貸別荘のリフォームや港の整備など{br24}かなりの借金を抱えそうだ・・宣伝に使える金はない{wait}{br24}それに　できることなら本土の人間に頼らずに{br24}島の人間だけでなんとかしたい　という気持ちもあった{wait}{br24}・・そんなある日　元米軍エースパイロットの{br24}ランディが訪ねてきた　彼は島の娘と結婚して{br24}現在は　日本に帰化している{page}ランディは　たどたどしい日本語で言った{br24}「ぜろよんノ練習スルノニ　滑走路ヲ使ワセテ欲シイ」{wait}{br24}村長は聞き返した{br24}「ぜろよん?　何じゃね　それは・・?」{wait}{br24}ランディは　ゼロヨンのこと{br24}自分が　かつてはフロリダ州のチャンプだったこと{br24}そして　昨日の船便で　近い将来{br24}レースに出るためのマシンが　届いたことを話した{page}「そ　それじゃあっ!!!」{br24}村長は叫んだ{wait}{br24}「そのぜろよんで　この島のことを宣伝するのじゃ!!」{wait}{br24}翌日から　全島民による{br24}少しずつの金銭援助と　多大な期待のもと{br24}ランディは　練習とセッティングを開始した{page}村長は　毎日ランディの練習を見に行った{wait}{br24}そしてある日　ランディに言った{br24}「なあ・・ワシにも1回やらせてみてはくれんか?」{wait}{br24}村長は　この楽南リゾート島の宣伝ペイントを施した{br24}バカっ速いマシンに　乗りたくてしょうがなかったのだ{wait}{br24}ランディの簡単な説明の後　村長は激走した{wait}{br24}29秒フラット・・ランディの3倍以上　遅いタイムだ{page}しかしランディはビックリしたように言った{br24}「Oh!　村長サン　スゴイ!!　great!!!」{wait}{br24}ほめられて　とてもうれしかった村長は{br24}自分の仕事にも　いっそう熱がこもった{wait}{br24}そして数日後　このマシンのデビュー戦を決めてきた{wait}{br24}1ヶ月後の九州大会・・かなりの大舞台だ{wait}{br24}練習は順調に進み　ランディは　九州大会なら{br24}優勝は間違いない・・というタイムをたたき出した{page}{end}",
-   "en": "",
+   "en": "Once, there was a small U.S. military training base on this island.{wait}{br24}On a tiny island of only 2,000 people off southwest Kyushu, jet after jet roared in and out day after day, and at night cheerful Americans hit the clubs.{p}Noisy, but lively.{wait}{br24}But two months ago, the base was closed...{wait}{br24}All that was left was the base's huge empty grounds, huge for a small island, anyway, and islanders at a loss, with their only customers gone.{page}The whole island is one village, Rakunan Village, and one man has been its mayor for 24 years now.{wait}{br24}Sugisaku Nanba, 68.{p}The biggest crisis of his time as mayor.{wait}{br24}Of course, he did have a few ideas.{wait}{br24}The slightly Americanized streets are very pretty, and if the old barracks on the island's biggest beach were made into rental cottages, they could likely draw lots of tourists from the mainland... But he has no way to advertise it.{page}In this recession, few companies would sponsor them, and fixing up the cottages and the harbor would mean a lot of debt... There's no money for advertising.{wait}{br24}Besides, if he could, he wanted to manage it with just the islanders, without relying on mainlanders.{wait}{br24}...Then one day, Randy, a former U.S.{p}ace pilot, came to see him. He'd married an island girl and is now a naturalized Japanese citizen.{page}Randy said in halting Japanese, \"I want to use runway, for practice Zero-Yon.\"{wait}{br24}The mayor asked back, \"Zero-Yon? What's that...?\"{wait}{br24}Randy told him about Zero-Yon, about how he'd once been the Florida champ, and that the car he'd race in the near future had arrived on yesterday's boat.{page}\"W-well then!!!\" the mayor cried.{wait}{br24}\"We'll use this Zero-Yon to advertise the island!!\"{wait}{br24}From the next day on, with a little money from every islander and huge hopes, Randy began his practice and setup.{page}The mayor went to watch Randy practice every day.{wait}{br24}Then one day he said to Randy, \"Say...{p}won't you let me give it a try once?\"{wait}{br24}The mayor was dying to drive that crazy-fast car painted with ads for Rakunan Resort Island.{wait}{br24}After a quick briefing from Randy, the mayor tore off.{wait}{br24}29 seconds flat... more than three times slower than Randy.{page}But Randy said, as if amazed, \"Oh! Mayor, amazing!! Great!!!\"{wait}{br24}The mayor was so happy at the praise that he put even more heart into his own work.{wait}{br24}And a few days later, he lined up the car's debut race.{wait}{br24}The Kyushu meet, one month away...{p}quite a big stage.{wait}{br24}Practice went smoothly, and Randy put up times that would surely win the Kyushu meet.{page}{end}",
    "max": 1517,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC115",
@@ -205,10 +205,10 @@
     4318
    ],
    "jp": "しかし　出発の2日前の嵐の晩・・{wait}{br24}ランディは　おぼれている子供を助けようと{br24}海に飛び込み・・・{wait}{br24}そして　なんと右足を骨折してしまった{wait}{br24}{end}",
-   "en": "",
+   "en": "But on a stormy night two days before they were to leave...{wait}{br24}Randy dove into the sea to save a drowning child...{wait}{br24}And, of all things, broke his right leg.{wait}{br24}{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC174",
@@ -216,10 +216,10 @@
     4319
    ],
    "jp": "病院に駆けつけた村長は　やさしい声で言った{br24}「ランディ・・君はこの島のためにようやってくれた{br24}　何も気にすることはない・・次の機会にがんばろう」{page}ベッドに横たわるランディは　少し考えてから言った{br24}「・・村長サン　村長サンガ　どらいばーヤラナイカ?{br24}　モチロン　せってぃんぐハ　スベテ　僕ガ　ヤルカラ・・」{wait}{br24}村長は一瞬ビックリしたが　すぐに笑い出した{br24}「はっはっは　それがアメリカンジョークというやつか?」{wait}{br24}ランディは真剣だ{br24}「じょーくチガウ・・村長サンナラ　キット　デキル」{page}「しかし・・ワシと君とではタイムが2秒も違うんだぞ」{br24}村長は言った{wait}{br24}「タッタ2秒ダヨ　1ヶ月前ハ　20秒ダッタ!!」{br24}ランディの言う通り　村長は確実に速くなっていた{wait}{br24}しばらく考えて・・そして村長が言った{br24}「明日1日　ワシを徹底的にコーチしてくれるか?」{wait}{br24}ランディは　うれしそうに答えた{br24}「モチロン!!　デモ　僕ノこーちハ　キビシイヨ・・」{page}{end}",
-   "en": "",
+   "en": "The mayor rushed to the hospital and said gently, \"Randy... you've done so much for this island. Don't worry about a thing... We'll try again next time.\"{page}Lying in bed, Randy thought a moment, then said, \"...Mayor, why not you be driver? Of course, setting, I do all...\"{wait}{br24}The mayor was startled for a moment, then burst out laughing. \"Ha ha ha, is that what they call an American joke?\"{wait}{br24}Randy was serious. \"Not joke... Mayor, you can do, for sure.\"{page}\"But... there's two whole seconds between your time and mine,\" the mayor said.{wait}{br24}\"Only two second! One month ago, was twenty!!\" Just as Randy said, the mayor had gotten steadily faster.{wait}{br24}He thought for a while...{p}then the mayor said, \"Will you coach me all day tomorrow, as hard as you can?\"{wait}{br24}Randy answered happily, \"Of course!! But my coaching, is tough...\"{page}{end}",
    "max": 500,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC368",
@@ -227,10 +227,10 @@
     4320
    ],
    "jp": "翌日は快晴だった・・前日の嵐がウソのようだ{wait}{br24}南の島の真夏の太陽の下　2人の特訓が始まった{wait}{br24}もちろん車には　クーラーなんか付いていない{br24}68歳の村長には　かなりキツい・・しかし休まない{wait}{br24}昼頃からは　村長特訓の話を聞きつけた{br24}島民達が続ヵと集まりだし　日が暮れる頃には{br24}2000人　ほぼ全員が滑走路の臨に集結していた{wait}{br24}・・この日　村長のタイムは1.5秒縮まった{page}翌早朝{br24}村長・ランディ・マシン・精鋭応援団3人{br24}そして全島民の夢と期待を乗せて{br24}船は楽南港を発った{wait}{br24}一昼夜の船旅を終えたら　その日が　大会当日だ{page}{end}",
-   "en": "",
+   "en": "The next day was clear... as if the storm the day before had never happened.{wait}{br24}Under the midsummer sun of the southern island, the two began their crash course.{wait}{br24}Of course, the car had no air conditioning. Pretty rough on a 68-year-old mayor...{p}But he didn't rest.{wait}{br24}From around noon, islanders who'd heard about the mayor's training kept gathering, and by sunset nearly all 2,000 were lined up beside the runway.{wait}{br24}...That day, the mayor cut 1.5 seconds off his time.{page}Early the next morning, carrying the mayor, Randy, the car, three elite cheerleaders, and the dreams and hopes of the whole island, the boat left Rakunan Harbor.{wait}{br24}After a day and a night at sea, it would be race day.{page}{end}",
    "max": 365,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DC4D5",
@@ -238,10 +238,10 @@
     4321
    ],
    "jp": "大会の会場では　もう村長達は噂になっていた{wait}{br24}村長を除くと　最年長ドライバーは33歳{wait}{br24}村長の1回戦の相手に至っては{br24}免許取りたての18歳　その差なんと50歳だ・・・{wait}{br24}「ランディ・・ワシャ・・・がががんばるぞ・・」{br24}緊張する村長に　ランディは答えた{wait}{br24}「大丈夫　村長サン　キット勝テルヨ・・」{wait}{br24}緊張の中　村長はスタートラインへと向かった・・・{page}{end}",
-   "en": "",
+   "en": "At the meet, the mayor's crew was already the talk of the place.{wait}{br24}Not counting the mayor, the oldest driver was 33.{wait}{br24}As for the mayor's first-round opponent, he was 18, his license brand-new. A gap of 50 years...{wait}{br24}\"Randy... I... I'm g-g-gonna do my best...\"{p}Randy answered the nervous mayor,{wait}{br24}\"It's OK, Mayor. You can win, for sure...\"{wait}{br24}Tense, the mayor headed for the starting line...{page}{end}",
    "max": 234,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DD239",
