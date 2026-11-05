@@ -115,3 +115,7 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0F2665 - "a racer named Shirai, ranked fourth, is entered."
 - [ ] 0F25ED - "There it is."
 - [ ] 0F24FD - "So you don't want to leave evidence..." (optional)
+- [ ] 0F355D - "Now the fun show begins."
+- [ ] 0F363B - mocking ちゃん: "Too bad! Little Yayoi isn't there!"
+- [ ] 携帯電話 "cell phone" (glossary) vs 1995 "cellular / portable phone": decide once, apply everywhere
+- [ ] 0F3D1F - "Whew... Well, that's that."
