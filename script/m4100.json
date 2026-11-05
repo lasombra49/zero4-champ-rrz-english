@@ -128,10 +128,10 @@
     4111
    ],
    "jp": "電車に乗る必要ないんだわ{br24}ドンマイ　ドンマイ　さあ学校に向かいましょ{page}{end}",
-   "en": "",
+   "en": "I don't need to take the train at all!{br}No biggie, no biggie. Off to school we go!{page}{end}",
    "max": 47,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D591C",
@@ -139,10 +139,10 @@
     4112
    ],
    "jp": "「いや{dashL}{dashR}ん　イジワルしないでえ{dashL}{dashM}{dashR}{br24}　トモちゃんのセリ坊に　近づいちゃ　ダメェ{dashL}{dashM}{dashR}」{wait}{br24}もう!　トモちゃんが初心者だと思って!{br24}みんなキライ　プンプン!{page}{end}",
-   "en": "",
+   "en": "\"Eeek, don't be meeean!{br}Don't come near Tomo-chan's Seri-booo!\"{wait}{br}Hmph! Just because Tomo-chan's a beginner!{br}I hate you all, hmph hmph!{page}{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5979",
@@ -150,10 +150,10 @@
     4113
    ],
    "jp": "トモちゃんの学校は丘の上にある{br24}とってもきれいな学校なの{wait}{br24}駅からは遠いけど{br24}偏差値が40番以内じゃないと入れない{br24}とっても優秀な高校なのよ{page}合格したとき先生は{br24}「トモちゃん　よく受かったね」て言ってたけど{br24}トモちゃんの偏差値は35番なんだもの{br24}受かって当然よね{br24}へんな先生{page}{end}",
-   "en": "",
+   "en": "Tomo-chan's school is up on a hill. It's a really pretty school.{wait}{br}It's far from the station, but it's a super elite high school: you have to be in the top 40 on the test scores to get in.{page}When I passed, my teacher said, \"Tomo-chan, I can't believe you got in,\" but Tomo-chan's score was 35, so naturally I got in.{br}What a weird teacher.{page}{end}",
    "max": 185,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5A32",
@@ -161,10 +161,10 @@
     4114
    ],
    "jp": "学校に行く途中に　峠道があるんだけど{br24}大丈夫かしら{br24}トモちゃん　少し心配{page}だって　その道{br24}クネクネ曲がってる上に　1車線しかないのよ{wait}{br24}坂道発進ができないトモちゃんにとっては{br24}とってもキョーフ　ドキドキ{page}峠道を走ってるときに　バックミラーを見てビックリ{br24}トモちゃんの後ろに　たくさんの車が並んで走ってるの{br24}トモちゃんの前には誰もいないのに{page}{end}",
-   "en": "",
+   "en": "On the way to school there's a mountain pass. Will I be okay? Tomo-chan's a little worried.{page}'Cause that road twists and turns, and it's only one lane.{wait}{br}For Tomo-chan, who can't start on a hill, it's super scary. Eek!{page}Driving through the pass, I looked in the rearview mirror and, whoa! There's a whole line of cars behind Tomo-chan. And nobody in front of me!{page}{end}",
    "max": 215,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5B09",
@@ -172,10 +172,10 @@
     4115
    ],
    "jp": "「すっご{dashL}{dashR}いっ!　トモちゃん1番になっちゃった♡」{br24}初めて走るのに　1番なんて{br24}将来はきっと　F1レーサーね{page}{end}",
-   "en": "",
+   "en": "\"Wooow! Tomo-chan's in first place!♡\"{br}First place the very first time I drive it! I'm sure to be an F1 racer someday.{page}{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5B4C",
@@ -183,10 +183,10 @@
     4116
    ],
    "jp": "後ろの車のおじさん　すごーくこわい顔して{br24}にらんでるけど　どうしてかしら{wait}{br24}きっと　あんな顔なのね　かわいそうに{wait}{br24}それとも　トモちゃんが1番だから　ひがんでるのかしら{br24}こわいから　ほっときましょ　ムシムシ{page}やっと峠が終わったと思ったら　今度は赤信号{wait}{br24}いやあね　歩行者用だけ青なんてズルイわ{br24}平等に全部青にすればいいのに{wait}{br24}ところで　今　何時かしら{page}{end}",
-   "en": "",
+   "en": "The man in the car behind is glaring with a super scary face. I wonder why.{wait}{br}His face must just be like that. Poor guy.{wait}{br}Or maybe he's jealous 'cause Tomo-chan's in first. He's scary, so I'll ignore him. Ignore, ignore.{page}Just when the pass ended, a red light.{wait}{br}No fair, only the walk sign is green! They should make them all green, to be fair.{wait}{br}By the way, what time is it?{page}{end}",
    "max": 217,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5C25",
@@ -194,10 +194,10 @@
     4117
    ],
    "jp": "「キャイ{dashL}{dashR}ン!　あとちょっとで学校が始まっちゃう!」{br24}ここから学校まで　約400m　幸いまっすぐよ{wait}{br24}「よーし　こうなったら!」{page}{end}",
-   "en": "",
+   "en": "\"Eeek! School's about to start!\"{br}It's about 400 meters from here to school, and luckily it's a straight line.{wait}{br}\"Okay, here goes!\"{page}{end}",
    "max": 79,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5C74",
@@ -205,10 +205,10 @@
     4118
    ],
    "jp": "「セ{dashL}{dashR}フ!」{br24}ギリギリだったけど間に合ったわ　トモちゃん偉いっ!{wait}{br24}{end}",
-   "en": "",
+   "en": "\"Safe!\"{br}That was close, but I made it. Good job, Tomo-chan!{wait}{br24}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5C9F",
@@ -216,10 +216,10 @@
     4119
    ],
    "jp": "あれ?　どうして生活指導の高山先生がでてくるの?{br24}トモちゃん　何も悪いことしてないよ{page}{end}",
-   "en": "",
+   "en": "Huh? Why is Mr. Takayama, the discipline teacher, coming out? Tomo-chan didn't do anything wrong.{page}{end}",
    "max": 57,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5CD8",
@@ -227,10 +227,10 @@
     4120
    ],
    "jp": "「え{dashL}{dashM}{dashR}っ!　車で来ちゃいけないの!?」{br24}{end}",
-   "en": "",
+   "en": "\"Whaaat! I'm not allowed to come by car!?\"{br24}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5CF3",
@@ -238,10 +238,10 @@
     4121
    ],
    "jp": "トモちゃん大失敗　大目玉をくっちゃった{br24}くわばらくわばら{page}{end}",
-   "en": "",
+   "en": "Tomo-chan really blew it. I got a big scolding.{br}Yikes, yikes.{page}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5D1A",
@@ -249,10 +249,10 @@
     4122
    ],
    "jp": "1時間目は数学よ　トモちゃん数学は得意なの{br24}九九だって　だいたい覚えてるんだよ　エッヘン{wait}{br24}2時間目は体育{br24}今日は400m走のラップをとるって言ってたわ{page}トモちゃん　かけっこは苦手なの{br24}うーん　何かいい方法はないかしら{wait}{br24}そうだ!　セリ坊に乗って走りましょ{br24}だまっていれば　わかんないわきっと{br24}トモちゃん頭いい!{page}ドキドキ　今度はトモちゃんの番　うまくいくかしら{br24}頑張ろうね　セリ坊{br24}ジョイナーにだって負けないんだから{page}{end}",
-   "en": "",
+   "en": "First period is math. Tomo-chan's good at math. I know most of my times tables. Ahem!{wait}{br}Second period is P.E. They said we'd time the 400-meter run today.{page}Tomo-chan's no good at running. Hmm, isn't there some good way...{wait}{br}I know! I'll run it in Seri-bo! If I don't tell, I bet nobody'll know. Tomo-chan's so smart!{page}Eek, it's Tomo-chan's turn. Will it work? Let's do our best, Seri-bo. We won't lose to Flo-Jo herself!{page}{end}",
    "max": 263,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5E21",
@@ -260,10 +260,10 @@
     4123
    ],
    "jp": "あ{dashL}{dashR}あ　間に合わなかったわ{br24}トモちゃん　ショ{dashL}{dashM}{dashR}ック!!{wait}{br24}{end}",
-   "en": "",
+   "en": "Awww, I didn't make it in time.{br}Tomo-chan's in shoooock!!{wait}{br24}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5E48",
@@ -271,10 +271,10 @@
     4124
    ],
    "jp": "でも　いいわ　今日は学校休んじゃえ{br24}きのう眠れなかったから　トモちゃん　ネムネム{br24}家に帰って　寝ちゃいましょ{page}{end}",
-   "en": "",
+   "en": "But that's okay. I'll just skip school today. I couldn't sleep last night, so Tomo-chan's sleepy-sleepy. I'll go home and take a nap.{page}{end}",
    "max": 69,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D5E8D",
