@@ -403,10 +403,10 @@
     4336
    ],
    "jp": "{clear15}正解っ!!{wait}{br24}では　セOさんとレースしてもらいましょ{dashL}{dashM}{dashM}{dashM}{dashR}っ!!{page}{end}",
-   "en": "",
+   "en": "{clear15}Correct!!{wait}{br24}Now, let's have you race against Se...a!!{page}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE8D0",
@@ -414,10 +414,10 @@
     4337
    ],
    "jp": "いや{dashL}{dashM}{dashM}{dashR}・・さすがはセOさん{br24}速いですね{dashL}{dashM}{dashM}{dashM}{dashR}・・・{wait}{br24}では　また来週　ごきげんよう!!{page}{end}",
-   "en": "",
+   "en": "Well, well... Just what you'd expect from Se...a. Sooo fast...{wait}{br24}See you next week. Toodle-oo!!{page}{end}",
    "max": 58,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DEF85",
@@ -425,10 +425,10 @@
     4338
    ],
    "jp": "{clear15}「神様・・お願いします　この僕に力を!!」{wait}{br24}吉田くんの願いが通じたのか　そこに神様が現れた{wait}{br24}「願いを1つだけ言え・・ただし願いを増やす願いと{br24}　1つでたくさんの意味にとれる願いは　ナシじゃ」{wait}{br24}しばらく考えて　吉田くんは言った{br24}「内田有Oちゃんの彼氏になりたい!!」{wait}{br24}そして願いはかなえられ　2人は幸せに暮らしましたとさ{wait}{br24}めでたしめでたし・・・{page}{end}",
-   "en": "",
+   "en": "{clear15}\"God... please, give me strength!!\"{wait}{br24}Perhaps Yoshida's prayer got through, for God appeared.{wait}{br24}\"Name one wish... But no wishing for more wishes, and no wishes that can mean lots of things.\"{wait}{br24}After thinking a while, Yoshida said, \"I want to be Yuk...{p}Uchida's boyfriend!!\"{wait}{br24}And his wish was granted, and the two lived happily ever after.{wait}{br24}The end...{page}{end}",
    "max": 227,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE90A",
@@ -436,10 +436,10 @@
     4339
    ],
    "jp": "{clear15}正解っ!!{wait}{br24}では　サルとレースしてもらいましょ{dashL}{dashM}{dashM}{dashM}{dashR}っ!!{page}{end}",
-   "en": "",
+   "en": "{clear15}Correct!!{wait}{br24}Now, let's have you race against the monkey!!{page}{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE934",
@@ -447,10 +447,10 @@
     4340
    ],
    "jp": "うひ{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}っ!!{br24}サルに負けてやんの・・非常にキビシ{dashL}{dashM}{dashM}{dashM}{dashR}っっ!!{wait}{br24}では　また来週　ごきげんよう!!{page}{end}",
-   "en": "",
+   "en": "Ooh-hoooo!! You lost to a monkey... That's really rough!!{wait}{br24}See you next week. Toodle-oo!!{page}{end}",
    "max": 71,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DEC35",
@@ -458,10 +458,10 @@
     4341
    ],
    "jp": "{clear15}吉田くんは　小柴教授に負けないほどの{br24}すごいゼロヨン用コンピュータを完成した!!{wait}{br24}・・・・・・夢を見た{wait}{br24}「なーんか　すっきりしたから・・もういいや!!」{wait}{br24}吉田くんの　逆襲は　こうして幕を閉じた・・・{page}{end}",
-   "en": "",
+   "en": "{clear15}Yoshida finished an amazing Zero-Yon computer, every bit as good as Professor Koshiba's!!{wait}{br24}......in a dream.{wait}{br24}\"Well, I feel better now... Forget it!!\"{wait}{br24}And so ended Yoshida's counterattack...{page}{end}",
    "max": 133,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF068",
@@ -480,10 +480,10 @@
     4343
    ],
    "jp": "{clear15}正解っ!!{wait}{br24}では　宇宙人とレースしてもらいましょ{dashL}{dashM}{dashM}{dashM}{dashR}っ!!{page}{end}",
-   "en": "",
+   "en": "{clear15}Correct!!{wait}{br24}Now, let's have you race against the alien!!{page}{end}",
    "max": 46,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE9A9",
@@ -491,10 +491,10 @@
     4344
    ],
    "jp": "あらららら　負けてしまいましたね・・・{wait}{br24}ということは　実験体として{br24}彼らの星に　御招待です・・おめでとうっ!!{wait}{br24}え?　聞いてない・・?{wait}{br24}ハイ　言ってません　でも本当です{wait}{br24}では　また来週　ごきげんよう!!{page}{end}",
-   "en": "",
+   "en": "Oh dear, dear, you lost...{wait}{br24}That means you're invited to their planet as a test subject... Congratulations!!{wait}{br24}What? Nobody told you...?{wait}{br24}Right, we didn't. But it's true.{wait}{br24}See you next week. Toodle-oo!!{page}{end}",
    "max": 133,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DECBA",
@@ -502,10 +502,10 @@
     4345
    ],
    "jp": "{clear15}「よし　がんばるぞ!!　モン吉!!」{br24}吉田くんと　モン吉の特訓が始まった{br24}そして　吉田くんの情熱か　モン吉の才能か{br24}何にしても　すごいサル・ドライバーが完成した!!{wait}{br24}・・・・・・夢を見た{wait}{br24}「なーんか　すっきりしたから・・もういいや!!」{wait}{br24}吉田くんの　逆襲は　こうして幕を閉じた・・・{page}{end}",
-   "en": "",
+   "en": "{clear15}\"OK, let's do our best, Monkichi!!\" Yoshida and Monkichi began their training. And whether from Yoshida's passion or Monkichi's talent, an amazing monkey driver was born!!{wait}{br24}......in a dream.{wait}{br24}\"Well, I feel better now... Forget it!!\"{wait}{br24}And so ended Yoshida's counterattack...{page}{end}",
    "max": 184,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DED72",
@@ -513,10 +513,10 @@
     4346
    ],
    "jp": "{clear15}「こうなったら　料理で勝負だ!!」{br24}そう　吉田くんは　料理が得意なのだ!!{wait}{br24}・・が　小柴教授は　その上を行っていた・・・{wait}{br24}「若僧　料理の道はそんなに甘えもんじゃねえぞ!!」{wait}{br24}・吉田くん　惨敗・・・{page}{end}",
-   "en": "",
+   "en": "{clear15}\"Then it's a cook-off!!\" Yes, Yoshida is a great cook!!{wait}{br24}...But Professor Koshiba was even better...{wait}{br24}\"The way of the kitchen ain't that easy, sonny!!\"{wait}{br24}Yoshida, crushed...{page}{end}",
    "max": 140,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF129",
@@ -568,10 +568,10 @@
     4351
    ],
    "jp": "{clear15}そう・・その日の気温や湿度　風向き　酷素濃度{br24}さらにエンジン回転数　路面とのグリップ・・等ヵ{br24}何百という項目をチェックし{br24}最適なギアワークとアクセルワークをするコンピュータ・・{wait}{br24}その名もZ4C!!{wait}{br24}マシンがFTOなのは{br24}INVECSーⅡスポーツモード4A/Tが{br24}改造しやすかったかららしい・・・{page}特別参加のこのマシンが{br24}まさか優勝するとは　誰も思っていなかったし{br24}制作者の小柴教授も　優勝は辞退した・・・{wait}{br24}一方　この日　客としてレースを見に来ていた{br24}「FTOに乗らせたらセOにも負けねえ!!」{br24}という吉田くんは　この車に挑戦することを誓った{wait}{br24}しかし・・吉田くんは　ゼロヨンをやったことがないのだ{page}さて　どうしよう・・・?{br24}{br24}1.それでもゼロヨンで勝負する{br24}2.自分もゼロヨン用コンピュータを作る{br24}3.ペットのサルにゼロヨン・テクをマスターさせる{br24}4.それなら料理で勝負!!{br24}{br24}{nowait}{col24}　　　　　　1　　　　2　　　　3　　　　4{end}",
-   "en": "",
+   "en": "{clear15}Yes... a computer that checks hundreds of factors, like the day's temperature, humidity, wind direction, oxygen level, plus engine rpm, grip on the road and more...{p}and makes the perfect shifts and throttle work.{wait}{br24}Its name: Z4C!!{wait}{br24}The car is an FTO, it seems, because its INVECS-II Sports Mode 4-speed automatic was easy to modify...{page}No one ever dreamed this special entry would win, and its maker, Professor Koshiba, turned down the victory...{wait}{br24}Meanwhile, watching the race that day as a spectator was Yoshida, who claimed, \"Put me in an FTO and I won't lose even to Se...a!!\" He swore to challenge this car.{wait}{br24}But... Yoshida had never done Zero-Yon.{page}Now, what to do...?{br24}{br24}1. Race it at Zero-Yon anyway{br24}2. Build his own Zero-Yon computer{br24}3. Teach his pet monkey Zero-Yon tech{br24}4. Then challenge it to a cook-off!!{br24}{br24}{nowait}{col24}{x:48}1{x:88}2{x:128}3{x:168}4{end}",
    "max": 519,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DEDFE",
@@ -579,10 +579,10 @@
     4352
    ],
    "jp": "{clear15}「よし　ゼロヨンの勝負を挑んでくるぞっ!!」{br24}吉田くんは　意気込んで小柴教授に近づいていった{wait}{br24}「あの・・初めまして　僕　吉田っていいます・・{br24}　その　FTO・・速いですねえ・・でですね・・・」{br24}といった感じで　FTOに挑戦したいと伝える吉田くん{wait}{br24}「大歓迎じゃよ　データは多いに越したことはない」{br24}小柴教授は喜んでいる・・とても　いい人だ{wait}{br24}一方　吉田くんは　挑戦したぞと鼻息も荒い・・・{page}さて　勝負は一週間後だ・・このままでは勝てないぞ{br24}{br24}1.困ったときは神頼み{br24}2.小柴教授のFTOに細工をする{br24}3.がむしゃらに練習する{br24}4.浜辺にてカニとたわむる{br24}{br24}{nowait}{col24}　　　　　　1　　　　2　　　　3　　　　4{end}",
-   "en": "",
+   "en": "{clear15}\"All right, I'm gonna challenge him to Zero-Yon!!\" Fired up, Yoshida went up to Professor Koshiba.{wait}{br24}\"Um... nice to meet you, my name is Yoshida... That FTO... it's sure fast... so, um, well...\"{p}That's more or less how Yoshida told him he wanted to challenge the FTO.{wait}{br24}\"You're most welcome. The more data, the better.\" Professor Koshiba was delighted... A very nice man.{wait}{br24}Yoshida, meanwhile, was huffing and puffing: I challenged him!{page}Now, the race is a week away... At this rate, he can't win.{br24}{br24}1. In a pinch, pray to the gods{br24}2. Tamper with the professor's FTO{br24}3. Practice like crazy{br24}4. Frolic with crabs on the beach{br24}{br24}{nowait}{col24}{x:48}1{x:88}2{x:128}3{x:168}4{end}",
    "max": 391,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF144",
