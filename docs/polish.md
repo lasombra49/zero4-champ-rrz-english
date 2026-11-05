@@ -149,3 +149,7 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0C20D6 - "Chakram Knife" if it fits
 - [ ] 0C1BC0 - "Toxic Bog Man" (optional)
 - [ ] 0C1E88 - "Pachi-Pro Skill" (optional)
+- [ ] 0C5BFD - "You killed him, didn't you!!"
+- [ ] 0C5EF9 - "Here's today's bounty."
+- [ ] 0C6469 - "At about 10 million yen"
+- [ ] 0C640C/0C64D1 - ps -> "PS" (measurement as in the JP)?
