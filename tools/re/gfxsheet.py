@@ -53,13 +53,12 @@ def blocks(d):
             print(f"skip entry {i}: same block as an earlier entry ({p:06X})")
             continue
         seen.add(off)
-        try:
-            data, _ = lz.decompress(d, off)
-            kind = "lz"
-        except (ValueError, IndexError):
-            nxt = next((s for s in starts if s > off), off + 0x2000)
-            data = d[off:min(nxt, off + 0x8000)]
-            kind = "raw"
+        import gfx2
+        try:  # flag = destination bank: 01-7D LZ, else the system-2 codecs
+            kind, data, _ = gfx2.sys1_decode(d, p, flag, vram)
+        except (ValueError, IndexError) as e:
+            print(f"skip entry {i}: {e}")
+            continue
         yield i, p, vram, flag, kind, data
 
 

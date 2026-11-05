@@ -25,13 +25,12 @@ for src, (packed, unpacked) in seen.items():
         bad += 1
 n_lz = 0
 for i, o, p, vram, flag in lz.table(d):
-    try:
-        lz.decompress(d, lz.file_off(p))
-        n_lz += 1
-    except (ValueError, IndexError):
-        if flag not in (0x00, 0x7F):  # flag 00 / 7F entries are not LZ
-            print(f"lz entry {i} ({p:06X}, flag {flag:02X}) does not decode")
-            bad += 1
+    try:  # the flag byte is a destination bank: 01-7D = LZ, else the system-2 codecs
+        kind, _, _ = gfx2.sys1_decode(d, p, flag, vram)
+        n_lz += kind == "lz"
+    except (ValueError, IndexError) as e:
+        print(f"sys1 entry {i} ({p:06X}, flag {flag:02X}) does not decode: {e}")
+        bad += 1
 
 kinds = {}
 for i, src, dst in gfx2.table(d):

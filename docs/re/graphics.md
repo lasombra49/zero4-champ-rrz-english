@@ -5,9 +5,10 @@ every graphic; both codecs are decoded and tested (`tests/test_gfx.py`, full rou
 `tools/gfx2.py test`).
 
 ## System 1: table $C5:0000 + LZ ($81:8CDE) — `tools/lz.py`
-- Table at file 0x050000: 6-byte entries `ptr lo hi bank, 00, VRAM word >> 8, flag`, 126 of them (to the first entry
-  whose bank is below $C0). Flag 01 = tiles (4bpp or 2bpp), 10 / 20 / 05 = other uploads (many 2bpp text sets carry
-  flag 10 or 20), 00 / 7F = not LZ (15 entries; stored raw or another format, not yet looked at).
+- Table at file 0x050000: 6-byte entries `src lo hi bank, dst lo hi bank` (dst lo = 00, dst hi = VRAM word >> 8;
+  `tools/lz.py` calls the dst bank "flag"), 126 of them. Loader $81:899E uses the same scheme as system 2: dst bank
+  $01-$7D = this LZ ($81:8CAA; bank 01-0F VRAM via buffer table $81:8C8C, 10 = $7F, else $7E), bank $00 / $7E / $7F
+  = the system-2 codecs (all 15 such entries are tile-codec blocks). `gfx2.sys1_decode()` decodes any entry.
 - LZ stream: 16-bit flag words, LSB first; the next word is read right after the 16th bit is used (before that bit's
   payload). 1 = literal; 0 0 bb = short match, length bb + 2, offset byte (back 1-256); 0 1 = long match, word
   lo/hi: distance 8192 - ((hi >> 3) << 8 | lo), length (hi & 7) + 2 or, if 0, a byte n (0 = end, 1 = no-op, else n + 1).
@@ -43,14 +44,16 @@ Static sweep sheets: `tools/re/gfxsheet.py OUT [--system c5|d4] [--fmt snes2|sne
 
 Status: the tour so far covers boot -> title -> file select -> name entry -> opening. Static sweeps read: system 1
 (all blocks, 4bpp and 2bpp) and system 2 (every distinct non-palette block, zoom 1; scene pictures are 8bpp and
-were only skimmed: check them in tour shots). Not yet looked at: the 15 non-LZ system-1 entries, the 64 KB $7F:0000
-blocks of system 2 (probably mode-7 / race data). "Screen" is a guess until reached in a tour (needs the phase-2
-debug tool for most screens). Block numbers: "sys1 #n" = `tools/lz.py list` index, "sys2 #n" = `tools/gfx2.py list`.
+were only skimmed: check them in tour shots). Every block of both tables is now decoded and was looked at; the
+16-64 KB system-2 blocks to $7F:0000 (#16-19, #124-127, #302, #308, #320, #326, #332, #420, #426) are not planar
+tiles: linear 8bpp (mode 7) graphics or map data, no text seen. Left for phase 2: confirming each row's screen
+(needs the debug tool) and finding the strings drawn with the small fonts (G6, G15, G16, G20), which are tile-index
+data a screen's code reads, best found by tracing that screen. Block numbers: "sys1 #n" = `tools/lz.py list` index, "sys2 #n" = `tools/gfx2.py list`.
 
 | # | Element | Source | Screen (seen / guess) | Notes |
 |---|---|---|---|---|
-| G1 | ファイル1-3, 空き, 時間, 最初から, file prompt + はい/いいえ, sound test (TR ON, MUSIC, SE) | sys1 #86 $C25F40 (2bpp, VRAM $6000) | File select (seen) | "SELECT FILE", STORY / VS / MINISTORY already English (same block + #85) |
-| G2 | Name-entry keyboard: kana grid, ◀ ▶ 削 終 | 8x16 font tiles (bank $84 module), layout tables in bank $84 | Name entry (seen) | Kanji 削 / 終 / 空 / 最初 are not in the 8x16 font: source still to find |
+| G1 | ファイル1-3, 空き, 時間, 最初から, file prompt + はい/いいえ, sound test (TR ON, MUSIC, SE) | sys1 #86 $C25F40 (2bpp, VRAM word $6000) | File select (seen) | In VRAM on that screen (vramfind, 2bpp). "SELECT FILE", STORY / VS / MINISTORY already English |
+| G2 | Name-entry keyboard: kana grid, ◀ ▶ 削 終 | kana: 8x16 font tiles (bank $84 module, layout tables in bank $84); 削 終: sys1 #86 (終 seen in the block; 削 not yet pinned) | Name entry (seen) | The grid is the hero's name input: English needs only A-Z a-z (already in the font) |
 | G3 | Mahjong yaku names (国士無双, 純正...), 流局, 設定 | sys1 #36 $C6EEF3, #40 $C33B44 (2bpp) | Mahjong minigame (guess) | |
 | G4 | テンパイ (large lettering) | sys1 #37 $C548C4 | Mahjong (guess) | |
 | G5 | ポン チー カン ロン ツモ buttons | sys1 #39 $C53F34 | Mahjong (guess) | |
@@ -69,4 +72,7 @@ debug tool for most screens). Block numbers: "sys1 #n" = `tools/lz.py list` inde
 | G18 | Shop / tuning UI: katakana label row, English PARTS | sys2 #665 $DFBA27 (LZSS, VRAM $3000) | Shop (guess) | Compare G9 (sys1 #105) |
 | G19 | レース開始 banner (stylized) | sys2 #1304 $D70000 (LZSS, to $7F:0000) | Race start (guess) | |
 | G20 | Small 2bpp 8x8 font: kana, kanji, A-Z, digits | sys2 #670 $EAE81E (LZSS, VRAM $2000) | ? | A font |
+| G22 | Katakana lettering beside a city skyline, "SEE YOU AGAIN" | sys1 #25 $C64E48 (tile codec, to $7F:8000) | Ending? (guess) | |
+| G23 | "LUMINOUS" plate with small Japanese | sys1 #34 $C6E46E (tile codec, to $7F:1000) | ? | |
+| G24 | Stylized lettering beside character art | sys1 #62 $C7551F (tile codec, VRAM $6000) | ? | |
 | G21 | Scene pictures (story backgrounds, 8bpp) | sys2, ~90 blocks to $7E:8000 | Story scenes | Opening shows only English signage (TOYOTA, SUBARU, NISSAN): check the rest in tour shots |

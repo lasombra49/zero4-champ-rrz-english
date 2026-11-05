@@ -19,9 +19,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     test`). Probes in `tools/lua/` (lzlog, dmalog, vramwr, vmlog, glyphlog); sweep sheets `tools/re/gfxsheet.py`.
   - File select + name entry are a bank-$84 module that copies the 8x16 font into VRAM as BG tiles (G1, G2).
 - **Next:**
-  1. Finish the survey's loose ends: the 15 non-LZ system-1 entries (flag 00 / 7F), the 64 KB system-2 blocks at
-     $7F:0000, the source of the kanji 削 終 空 最初 on the name-entry / file-select screens, and the string
-     tables behind the small fonts (G6, G15, G16, G20).
+  1. Static survey done (rows G1-G24, every block of both tables decoded and looked at). Next by the agreed order:
+     the RR-Z story research (below). Survey items left for phase 2: confirm each row's screen; the strings drawn
+     with the small fonts (G6, G15, G16, G20); pin 削 in sys1 #86.
   2. Debug tool (phase 2): warp to scenes; the event VM ($E1:3B87 message opcode, picture opcode -> $E1:5AF6 ->
      $80:F636) and story flags. Then confirm each survey row's screen with a zoomed shot.
   3. Identity build + marker build (phases 3, 5): relocation of the 6 regions, English font / VWF spike.
@@ -31,3 +31,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Repo:** github.com/lasombra49/zero4-champ-rrz-english (private).
 - **Waiting on the user:** nothing.
+- **Agreed order (user, 2026-11-04):** finish the graphics survey first; then, before any translating, the RR-Z
+  story research: Japanese sources (Wikipedia, atwiki, blogs, period walkthroughs/reviews) + a full read of the
+  extracted script -> plot outline, cast list, per-character voice notes in `docs/style-reference.md`, new names and
+  terms in `glossary.md`, open questions for the user. The skim found an opening (student, Lisa at a disco, Harlem,
+  Evo III), a fantasy RPG section (Randolph, Brian, Unibus, Tower of the Absolute) and a mahjong minigame that the
+  RR-era notes don't cover.

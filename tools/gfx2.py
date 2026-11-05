@@ -160,6 +160,11 @@ def tile_decode(d, off):
     return bytes(out), p, end_modes
 
 
+def sys1_decode(d, src, flag, vram):
+    """A $C5:0000 entry: its 'flag' byte is the destination bank (loader $81:899E, same scheme as this table)."""
+    return decode(d, src, flag << 16 | vram)
+
+
 def decode(d, src, dst=0):
     off = lz.file_off(src)
     if 0 < dst >> 16 < 0x7E:  # $80:F945: the tools/lz.py codec; bank 01-0F = VRAM via buffer, 10 = $7F, else $7E
