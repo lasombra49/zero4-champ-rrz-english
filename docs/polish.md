@@ -90,3 +90,15 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] Announcer/staff "Mr. Akazawa" (0ED801-0ED8BB etc.): check against RR's system lines
 - [ ] 0EF6C0 - "Please go to the starting line."
 - [ ] 0F0176 - "had the Champ investigated" (optional)
+- [ ] 0EE7ED - "Seeing how chummy he was with the old geezer, they must go way back."
+- [ ] 0EE851 - "somebody who knows this part of town" (optional)
+- [ ] 0EDC92 - keep the "hot" joke: "Things are heating up, you two!"
+- [ ] 0EE281 - "a cheaper-looking house than I expected"
+- [ ] 0EE509 - stammer "H-he's wiping off lipstick!"
+- [ ] 0EDFA5 - "You don't have to say it with a straight face..."
+- [ ] 0F0DC1 - Yayoi refined: "Oh! Thank you so much for helping me that day. I never thanked you properly."
+- [ ] 0F0FB3 - "Well... he said I'm not to go out for a while, starting today..."
+- [ ] 0F0F44 - "What's wrong?"
+- [ ] 0F12DA - "Okay, then..." (optional)
+- [ ] 0F1406 - "Jeez, she sure changes her tune fast..."
+- [ ] 0F14B7 - "rescued his sister"
