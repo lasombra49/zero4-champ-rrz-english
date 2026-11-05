@@ -59,6 +59,34 @@ def glossary_rows():
     return rows
 
 
+def choice_x(jp):
+    """Pixel x of each label in the Japanese choice lines ({nowait}{col..} lines laid out with spaces):
+    full-width space / kana 8 px, kanji 12 px. Returned as '{x:40}行く {x:92}行かない' hints."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from tbl import Table
+    tab = Table.load(ROOT / "tbl" / "jp.tbl")
+    out = []
+    for line in jp.split("{br}"):
+        if "{nowait}" not in line and "{col" not in line:
+            continue
+        body = re.sub(r"\{[a-z0-9]+\}", "", line)
+        x, labels, cur, start = 0, [], "", None
+        for ch in body:
+            if ch == "　":
+                if cur:
+                    labels.append(f"{{x:{start}}}{cur}"); cur = ""
+                x += 8
+                continue
+            if not cur:
+                start = x
+            cur += ch
+            x += 12 if len(tab.encode(ch)) == 2 else 8
+        if cur:
+            labels.append(f"{{x:{start}}}{cur}")
+        out.append(" ".join(labels))
+    return " | ".join(out)
+
+
 def export(name):
     plan = json.loads((TL / "batches.json").read_text())
     by = {s["id"]: s for s in segments()}
@@ -68,7 +96,8 @@ def export(name):
     for i in ids:
         lim = boxes.limits(i)
         box = f"{lim[0]} {lim[1]}px x{lim[2]}" if lim else "rpg (unmeasured)"
-        lines.append(f"{i}\t{box}\t{by[i]['jp']}")
+        cx = choice_x(by[i]["jp"])
+        lines.append(f"{i}\t{box}\t{by[i]['jp']}" + (f"\t[choices: {cx}]" if cx else ""))
         jp_all += by[i]["jp"]
     (TL / f"{name}.src.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8")
     terms = []

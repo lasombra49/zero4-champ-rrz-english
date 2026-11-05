@@ -7,10 +7,10 @@
     2100
    ],
    "jp": "{clear}やべえ　金がたりない・・・{next}{end}",
-   "en": "",
+   "en": "{clear}Uh-oh, I'm short on cash...{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E023D",
@@ -18,10 +18,10 @@
     2101
    ],
    "jp": "{clear}相手の車は{sub58}{br}参加料は{num}00円よ{next}勝負する?{br}{br}{nowait}{col24}　　　　する　　　しない　　　帰る{end}",
-   "en": "",
+   "en": "{clear}Your opponent: {sub58}.{br}Entry fee is {num}00 yen.{next}Wanna race?{br}{br}{nowait}{col24}{x:32}Race{x:72}Pass{x:120}Leave{end}",
    "max": 65,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E027E",
@@ -29,10 +29,10 @@
     2102
    ],
    "jp": "{clear}がんばってね{next}{end}",
-   "en": "",
+   "en": "{clear}Good luck!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E028A",
@@ -40,10 +40,10 @@
     2103
    ],
    "jp": "{clear}じゃあ　他の車を紹介するわ{next}{end}",
-   "en": "",
+   "en": "{clear}Okay, I'll find you somebody else.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E02A1",
@@ -51,10 +51,10 @@
     2104
    ],
    "jp": "さすがね{br}賞金の{num}00円よ{next}{end}",
-   "en": "",
+   "en": "Not bad!{br}Here's your {num}00 yen prize.{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E02B7",
@@ -62,10 +62,10 @@
     2105
    ],
    "jp": "どうしちゃったの?{br}調子悪いじゃない{next}{end}",
-   "en": "",
+   "en": "What's the matter?{br}You're off your game tonight.{next}{end}",
    "max": 26,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E02D1",
@@ -73,10 +73,10 @@
     2106
    ],
    "jp": "夜が明けてきたわ{br}今日は　もうおしまいよ{next}{end}",
-   "en": "",
+   "en": "The sun's coming up.{br}That's it for tonight.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E02EE",
@@ -84,10 +84,10 @@
     2107
    ],
    "jp": "もう1回やるでしょ?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "One more run, right?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0311",
@@ -95,10 +95,10 @@
     2108
    ],
    "jp": "{clear}また　いらっしゃいね{next}{end}",
-   "en": "",
+   "en": "{clear}Come back anytime.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0321",
@@ -106,10 +106,10 @@
     2109
    ],
    "jp": "そうだ{br}草レース場に行って{br}連中に　ショップの場所を聞こう!{next}あいつらなら　きっと詳しいぞ{next}{end}",
-   "en": "",
+   "en": "I know! I'll ask the gang at{br}the street-race spot about shops.{next}They'll know for sure.{next}{end}",
    "max": 61,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E035E",
@@ -117,10 +117,10 @@
     2110
    ],
    "jp": "あら　久しぶりね{br}最近ごぶさただったじゃない{next}{end}",
-   "en": "",
+   "en": "Well, look who it is.{br}Haven't seen you around lately.{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E037C",
@@ -128,10 +128,10 @@
     2111
    ],
    "jp": "ああ　ちょっと忙しくてね{br}ここは　あいかわらずかい?{next}{end}",
-   "en": "",
+   "en": "Yeah, I've been kinda busy.{br}Same old, same old here?{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E039C",
@@ -139,10 +139,10 @@
     2112
    ],
    "jp": "ええ　まあね{br}ただ最近ここに水をまく奴らがいるけど{next}{end}",
-   "en": "",
+   "en": "Pretty much. Except lately{br}some guys keep watering{br}down the road here.{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E03BE",
@@ -150,10 +150,10 @@
     2113
    ],
    "jp": "水を?{br}いやがらせか!?{next}{end}",
-   "en": "",
+   "en": "Watering it?{br}Is somebody messing with us?!{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E03D0",
@@ -161,10 +161,10 @@
     2114
    ],
    "jp": "それが　違うみたいなのよ{br}奴ら　水をまいた上で{br}ゼロヨンやってるの{next}{end}",
-   "en": "",
+   "en": "Doesn't look like it.{br}They water the road and then{br}run Zero-Yon on it.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E03FB",
@@ -172,10 +172,10 @@
     2115
    ],
    "jp": "水をまいた上でゼロヨン?{br}そんなの危なくって{br}しょうがないじゃないか{next}{end}",
-   "en": "",
+   "en": "Zero-Yon on a wet road?{br}That's just plain dangerous!{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0426",
@@ -183,10 +183,10 @@
     2116
    ],
    "jp": "そうなのよ{br}だから　うちの連中と{br}しょっちゅう衝突してるわ{next}{end}",
-   "en": "",
+   "en": "I know! So they keep{br}getting into it with our crowd.{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E044D",
@@ -194,10 +194,10 @@
     2117
    ],
    "jp": "くそう　オレのいない間に{br}勝手なことしやがって{br}見つけたら　ぶっ飛ばしてやる!{next}{end}",
-   "en": "",
+   "en": "Dammit! The minute I'm gone,{br}they start pulling stunts like that.{br}If I find 'em, they're toast!{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E047F",
@@ -205,10 +205,10 @@
     2118
    ],
    "jp": "それはそうとさ{br}オレ　引っ越したんだけど{br}うちのそばにチューニングショップないかな{next}{end}",
-   "en": "",
+   "en": "Anyway, listen. I moved.{br}Is there a tuning shop{br}near my place?{next}{end}",
    "max": 49,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E04B0",
@@ -216,10 +216,10 @@
     2119
    ],
    "jp": "ちょっと待って{br}聞いてみるわ{next}{end}",
-   "en": "",
+   "en": "Hang on.{br}I'll ask around.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E04C5",
@@ -227,10 +227,10 @@
     2120
    ],
    "jp": "チャンプ!{next}{end}",
-   "en": "",
+   "en": "Champ!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E04CE",
@@ -238,10 +238,10 @@
     2121
    ],
    "jp": "そいつは　イヤミか{br}オレはもうチャンプじゃねえんだよ!{next}{end}",
-   "en": "",
+   "en": "Is that some kind of crack?{br}I'm not the Champ anymore!{next}{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E04EE",
@@ -249,10 +249,10 @@
     2122
    ],
    "jp": "すみません・・・{br}ぼく　赤沢さんのこと{br}前から尊敬してて{next}だから　つい・・・{next}{end}",
-   "en": "",
+   "en": "I'm sorry... I've always{br}looked up to you, Akazawa,{next}so it just slipped out...{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0520",
@@ -260,10 +260,10 @@
     2123
    ],
    "jp": "・・・・・・・・・・{br}悪い　ついカッとしちまった{br}ゆるしてくれ{next}{end}",
-   "en": "",
+   "en": "..........{br}Sorry. I lost my temper there.{br}Forgive me.{next}{end}",
    "max": 38,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0546",
@@ -271,10 +271,10 @@
     2124
    ],
    "jp": "いいんです{next}それより{br}ショップを探してるんですって?{next}{end}",
-   "en": "",
+   "en": "It's okay.{next}More importantly, I hear{br}you're looking for a shop?{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0567",
@@ -282,10 +282,10 @@
     2125
    ],
    "jp": "ああ{br}今まで使ってたところは{br}遠くなっちまってね{next}{end}",
-   "en": "",
+   "en": "Yeah. The place I used to go{br}is too far away now.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0588",
@@ -293,10 +293,10 @@
     2126
    ],
    "jp": "それなら　このぼくに　任せてください{next}ええっと　あの辺だと・・・{next}{end}",
-   "en": "",
+   "en": "Then leave it to me!{next}Let's see, around there...{next}{end}",
    "max": 39,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E05AF",
@@ -304,10 +304,10 @@
     2127
    ],
    "jp": "いちばん近いとこは　2丁目にある{br}オートマックスですね{br}品揃えは充実してるみたいですよ{next}{end}",
-   "en": "",
+   "en": "The closest one is Automax,{br}over in 2-chome.{br}I hear they're well stocked.{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E05E7",
@@ -315,10 +315,10 @@
     2128
    ],
    "jp": "チューンは弱いようですけど{br}赤沢さんには関係ないですね{br}自分でやってるんでしょ{next}{end}",
-   "en": "",
+   "en": "Their tuning's supposed to be weak,{br}but that doesn't matter to you.{br}You do your own, right?{next}{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E061B",
@@ -326,10 +326,10 @@
     2129
    ],
    "jp": "えっ　あ{br}ま　まあな・・・{next}{end}",
-   "en": "",
+   "en": "Huh? Oh...{br}Y-yeah, sure...{next}{end}",
    "max": 18,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E062D",
@@ -337,10 +337,10 @@
     2130
    ],
    "jp": "やっぱりそうか{br}あのチャンプに勝ったときのチューンは{br}すばらしかったものなあ・・・{next}まさに芸術的{br}その辺のチューニングショップに{br}できる訳ないと思ったんだ{next}{end}",
-   "en": "",
+   "en": "I knew it! The tune you had{br}when you beat the Champ{br}was incredible...{next}A real work of art. No ordinary{br}tuning shop could pull that off.{next}{end}",
    "max": 93,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E068A",
@@ -348,10 +348,10 @@
     2131
    ],
    "jp": "そ　そうか?{br}そんなにチューニングが良かったか?{next}{end}",
-   "en": "",
+   "en": "R-really?{br}My tune was that good?{next}{end}",
    "max": 30,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E06A8",
@@ -359,10 +359,10 @@
     2132
    ],
    "jp": "もちろんですよ{br}あんなにすばらしいチューンは{br}見たことがありません{next}でも　どうしてなんだろ{br}この間のレースの赤沢さんの車{br}セッティングが合ってなかったような・・{next}{end}",
-   "en": "",
+   "en": "Of course! I've never seen{br}a tune that good.{next}But it's weird. In your last race,{br}your car's setup seemed off...{next}{end}",
    "max": 95,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0707",
@@ -370,10 +370,10 @@
     2133
    ],
    "jp": "わ　わかるか{br}最近ちょっと　手え抜いててな{next}まあ　オレほどのテクがあれば{br}大丈夫だと思ったんだが{br}この間はちょっと油断してな{next}{end}",
-   "en": "",
+   "en": "Y-you noticed?{br}I've been slacking a little.{next}With skills like mine,{br}I figured I'd be fine.{br}I got a little careless last time.{next}{end}",
    "max": 81,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0758",
@@ -381,10 +381,10 @@
     2134
    ],
    "jp": "さすが赤沢さん　余裕ですね{next}{end}",
-   "en": "",
+   "en": "That's Akazawa for you.{br}So cool about it.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E076D",
@@ -392,10 +392,10 @@
     2135
    ],
    "jp": "あたぼうよ{br}今度は　大丈夫だ{br}すぐにチャンプに返り咲いてやるぜ{next}今日はすまなかったな{br}もう　行っていいぜ{next}{end}",
-   "en": "",
+   "en": "You bet!{br}I'll be fine this time.{br}I'll be Champ again in no time.{next}Sorry about earlier.{br}You can go now.{next}{end}",
    "max": 70,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E07B3",
@@ -403,10 +403,10 @@
     2136
    ],
    "jp": "じゃ　次のレースがんばってください{br}応援に行きますから{next}{end}",
-   "en": "",
+   "en": "Good luck in your next race!{br}I'll be there cheering.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E07D7",
@@ -414,10 +414,10 @@
     2137
    ],
    "jp": "まずいなあ・・・{br}まゆみのチューンが{br}そんなに　スゴかったとはなあ・・・{next}そういえば　あの車　売ったときも{br}中古屋のおやじベタぼめしてたものなあ{br}だからあんなに高く売れたのか・・・{next}{end}",
-   "en": "",
+   "en": "Uh-oh...{br}I didn't know Mayumi's tune{br}was THAT good...{next}Come to think of it, when I sold{br}that car, the used-car guy raved{br}about it. No wonder I got so much...{next}{end}",
    "max": 106,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0841",
@@ -425,10 +425,10 @@
     2138
    ],
    "jp": "でも　まあ　なんとかなるだろ{br}オレ様のテクで{br}チャンプをブッちぎってやる{next}{end}",
-   "en": "",
+   "en": "Oh, well. I'll manage.{br}With my skills, I'll leave{br}the Champ in the dust.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0D1F3D",

@@ -8,10 +8,10 @@
     701
    ],
    "jp": "{clear}車を選んでください{end}",
-   "en": "",
+   "en": "{clear}Please choose a car.{end}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E01DF",
@@ -19,10 +19,10 @@
     702
    ],
    "jp": "{clear}{nowait}{col24}　　　　　　　　車を買う{br}{br}　　　　　　　　車を売る{end}",
-   "en": "",
+   "en": "{clear}{nowait}{col24}{x:64}Buy a car{br}{br}{x:64}Sell a car{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E8707",

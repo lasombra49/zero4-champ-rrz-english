@@ -602,10 +602,10 @@
     2656
    ],
    "jp": "うーん　高いなあ・・・{br}よし　値切ってやる{next}{end}",
-   "en": "",
+   "en": "Man, that's steep...{br}Okay, time to haggle.{next}{end}",
    "max": 29,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E00A0",
@@ -613,10 +613,10 @@
     2657
    ],
    "jp": "いくら　まけさせようかな{br}{br}{nowait}　　　　　　　　　　万円{end}",
-   "en": "",
+   "en": "How much should I knock off?{br}{br}{nowait}{x:80}x10,000 yen{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E00C2",
@@ -624,10 +624,10 @@
     2658
    ],
    "jp": "{clear}じゃあさ{br}{num}万円くらいまけてよ{next}{end}",
-   "en": "",
+   "en": "{clear}C'mon, how about{br}{num}0,000 yen off?{next}{end}",
    "max": 25,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E00DB",
@@ -635,10 +635,10 @@
     2659
    ],
    "jp": "えっ　{num}万円ですか{br}・・・・・・・・{end}",
-   "en": "",
+   "en": "Wh-what? {num}0,000 yen?{br}........{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E00F3",
@@ -646,10 +646,10 @@
     2660
    ],
    "jp": "{clear}わかりました{br}{num}万円　値引かせていただきます{br}これで買っていただけますね{next}{end}",
-   "en": "",
+   "en": "{clear}Very well. I'll take{br}{num}0,000 yen off the price.{br}So you'll buy it at that, then?{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0125",
@@ -657,10 +657,10 @@
     2661
    ],
    "jp": "うん　買わせてもらうよ{next}{end}",
-   "en": "",
+   "en": "Yeah, I'll take it.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0135",
@@ -668,10 +668,10 @@
     2662
    ],
    "jp": "{clear}それはちょっと無理です・・・{next}{end}",
-   "en": "",
+   "en": "{clear}I'm afraid that's not possible...{next}{end}",
    "max": 22,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E014B",
@@ -679,10 +679,10 @@
     2663
    ],
    "jp": "そう{next}ちょっと欲ばりすぎたかな{next}{end}",
-   "en": "",
+   "en": "Oh.{next}Guess I got a little greedy.{next}{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0160",
@@ -690,10 +690,10 @@
     2664
    ],
    "jp": "では　{num}万円{br}お値引きさせていただきます{next}これで何とか{br}買っていただけないでしょうか{next}{end}",
-   "en": "",
+   "en": "Then I can take{br}{num}0,000 yen off.{next}Would you consider buying{br}at that price?{next}{end}",
    "max": 56,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0198",
@@ -701,10 +701,10 @@
     2665
    ],
    "jp": "うーん{br}しょうがない{br}それでいいや{next}{end}",
-   "en": "",
+   "en": "Hmm...{br}Oh, well.{br}That'll do.{next}{end}",
    "max": 23,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0CD59D",

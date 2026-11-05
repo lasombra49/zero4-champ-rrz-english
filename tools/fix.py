@@ -52,15 +52,10 @@ def check(sid, jp, en, tab, adv):
     jt, et = jt.group(0) if jt else "", et.group(0) if et else ""
     if not et.endswith(jt[-12:] if jt.endswith("{next}{end}") else jt) and jt:
         errs.append(f"ending {et!r} should end like the Japanese {jt!r}")
-    try:
-        tab.encode(re.sub(r"\{[a-z0-9]+\}", "", en))
-    except Exception as e:  # noqa: BLE001
-        errs.append(f"not encodable: {e}")
-        return errs
     import textfit                       # the build wraps to the box; only an unbreakable run can fail
     try:
-        textfit.wrap(sid, en)
-    except ValueError as e:
+        tab.encode(textfit.wrap(sid, en))
+    except Exception as e:  # noqa: BLE001
         errs.append(str(e))
     return errs
 

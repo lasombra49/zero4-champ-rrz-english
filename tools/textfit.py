@@ -17,7 +17,32 @@ sys.path.insert(0, str(ROOT))
 import boxes  # noqa: E402
 
 TAIL = re.compile(r"(?:\{[a-z0-9]+\})+$")
-SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 96}   # names: 6 letters
+SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 96,   # names: 6 letters
+             "{sp4}": 4, "{sp6}": 6}
+XTOK = re.compile(r"\{x:(\d+)\}")
+FW = "　"            # full-width space, code 86: 8 px
+
+
+def expand_x(line):
+    """{x:N} = pad with the game's own spacing (8 px full-width space, {sp6}, {sp4}) until the pen is at N px
+    from the line start: places choice labels under the menu cursor positions (the Japanese uses spaces)."""
+    while True:
+        m = XTOK.search(line)
+        if not m:
+            return line
+        pen = width(line[:m.start()])
+        pad, fill = int(m.group(1)) - pen, ""
+        while pad >= 8:
+            fill += FW; pad -= 8
+        if pad >= 6:
+            fill += "{sp6}"; pad -= 6
+        elif pad >= 4:
+            fill += "{sp4}"; pad -= 4
+        line = line[:m.start()] + fill + line[m.end():]
+
+
+def is_menu(par):
+    return bool(XTOK.search(par)) or "{nowait}" in par or "{col" in par
 _T = {}
 
 
@@ -75,7 +100,10 @@ def wrap(sid, en):
     for page in re.split(r"\{p\}|\{next\}", body):
         lines = []
         for par in page.split("{br}"):
-            ls = _lines(par.strip(), maxw) if par.strip() else [""]
+            if is_menu(par):
+                ls = [expand_x(par)]          # choice line: placed, never wrapped
+            else:
+                ls = _lines(par.strip(), maxw) if par.strip() else [""]
             for ln in ls:
                 if width(ln) > maxw:
                     raise ValueError(f"{sid}: '{ln}' is {width(ln)} px, box {maxw} px")

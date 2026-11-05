@@ -689,10 +689,10 @@
     2262
    ],
    "jp": "出かけるったって{br}引っ越ししたばかりだからなあ・・・{next}{end}",
-   "en": "",
+   "en": "Go out? I just moved in here...{next}{end}",
    "max": 34,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFABA",
@@ -700,10 +700,10 @@
     2263
    ],
    "jp": "車も買わなきゃいけないし{br}この辺りの　地図が欲しいな・・・{next}{end}",
-   "en": "",
+   "en": "I need to buy a car, too.{br}And a map of this area would help...{next}{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFAE2",
@@ -711,10 +711,10 @@
     2264
    ],
    "jp": "向かいの本屋に行って{br}地図買ってこよう{next}{end}",
-   "en": "",
+   "en": "I'll hit the bookstore across{br}the street and grab a map.{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFB01",
@@ -722,10 +722,10 @@
     2265
    ],
    "jp": "これでよしと{next}この辺の地図も手に入ったことだし{next}{end}",
-   "en": "",
+   "en": "There we go.{next}Now I've got a map of the area.{next}{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFB22",
@@ -733,10 +733,10 @@
     2266
    ],
    "jp": "とりあえず　車　買わなきゃなあ・・・{next}{end}",
-   "en": "",
+   "en": "Okay, first things first.{br}I need a car...{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFB3A",
@@ -744,10 +744,10 @@
     2267
    ],
    "jp": "車が無い{next}{end}",
-   "en": "",
+   "en": "I don't have a car.{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFB44",
@@ -755,10 +755,10 @@
     2268
    ],
    "jp": "ディーラーに行ってみるか{br}{br}{nowait}{col24}　　　　　行く　　　　行かない{end}",
-   "en": "",
+   "en": "Should I check out the dealer?{br}{br}{nowait}{col24}{x:40}Go{x:92}Don't{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFB6C",
@@ -766,10 +766,10 @@
     2269
    ],
    "jp": "ノーマル車で行っても{br}勝てっこないしなあ・・・{next}{end}",
-   "en": "",
+   "en": "No way I can win{br}in a stock car...{next}{end}",
    "max": 31,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFB8B",
@@ -777,10 +777,10 @@
     2270
    ],
    "jp": "サーキットに行くんなら{br}その前にチューンナップしないとなあ{next}{end}",
-   "en": "",
+   "en": "If I'm going to the circuit,{br}I'd better get tuned up first.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFBAF",
@@ -788,10 +788,10 @@
     2271
    ],
    "jp": "う{dashL}{dashM}{dashR}ん{br}今までのショップは遠いし・・・{br}どうしよう{next}{end}",
-   "en": "",
+   "en": "Hmmm...{br}My old shop is too far now...{br}What do I do?{next}{end}",
    "max": 35,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFBD2",
@@ -799,10 +799,10 @@
     2272
    ],
    "jp": "まだ　チャンプに挑戦するのは早いな{br}もう少し　草レースで{br}鍛えてからにしよう{next}{end}",
-   "en": "",
+   "en": "Too early to challenge the Champ.{br}I'd better sharpen up in the{br}street races first.{next}{end}",
    "max": 50,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFC04",
@@ -810,10 +810,10 @@
     2273
    ],
    "jp": "おっ　パチンコ屋があるのか{br}オレ　やったこと無いんだよな{next}行ってみるか{br}{br}{nowait}{col24}　　　　　行く　　　　行かない{end}",
-   "en": "",
+   "en": "Whoa, there's a pachinko parlor.{br}I've never played before.{next}Want to check it out?{br}{br}{nowait}{col24}{x:40}Go{x:92}Don't{end}",
    "max": 67,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFC7B",
@@ -821,10 +821,10 @@
     2274
    ],
    "jp": "今は　そんなことしてる場合じゃない{next}{end}",
-   "en": "",
+   "en": "This is no time for that.{next}{end}",
    "max": 24,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFC93",
@@ -832,10 +832,10 @@
     2275
    ],
    "jp": "そんなとこには　行きたくない{next}{end}",
-   "en": "",
+   "en": "I don't want to go there.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFC47",
@@ -843,10 +843,10 @@
     2276
    ],
    "jp": "お　雀荘か{br}最近やってないな{next}行くか{br}{br}{nowait}{col24}　　　　　行く　　　　行かない{end}",
-   "en": "",
+   "en": "Hey, a mahjong parlor.{br}Haven't played in a while.{next}Go in?{br}{br}{nowait}{col24}{x:40}Go{x:92}Don't{end}",
    "max": 52,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E169C",

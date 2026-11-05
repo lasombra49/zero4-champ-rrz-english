@@ -772,10 +772,10 @@
     179
    ],
    "jp": "いらっしゃい{next}{end}",
-   "en": "",
+   "en": "Hey there!{next}{end}",
    "max": 10,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0876",
@@ -783,10 +783,10 @@
     180
    ],
    "jp": "せっかく来たんだ{br}何か買ってってくれよ{next}{end}",
-   "en": "",
+   "en": "As long as you're here,{br}buy something, huh?{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0891",
@@ -794,10 +794,10 @@
     181
    ],
    "jp": "まいどあり{next}{end}",
-   "en": "",
+   "en": "Thanks a bunch!{next}{end}",
    "max": 9,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E089A",

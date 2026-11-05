@@ -350,10 +350,10 @@
     649
    ],
    "jp": "おっ　あったあった{br}前の車が高く売れたから金はあるんだ{br}さっそく　行ってみよう{next}{end}",
-   "en": "",
+   "en": "All right, there it is.{br}My old car sold for a bundle,{br}so I've got cash. Let's go!{next}{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFCD9",
@@ -361,10 +361,10 @@
     650
    ],
    "jp": "いらっしゃいませ{next}{end}",
-   "en": "",
+   "en": "Welcome!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFCE5",
@@ -372,10 +372,10 @@
     651
    ],
    "jp": "あのさ{br}オレ　ゼロヨンやってんだけど{br}ベースになる　スポーティーな車ある?{next}{end}",
-   "en": "",
+   "en": "Say, I race Zero-Yon.{br}Got anything sporty I can use{br}as a base car?{next}{end}",
    "max": 44,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFD11",
@@ -383,10 +383,10 @@
     652
    ],
    "jp": "ええ　ございますよ{br}うちはスポーティーカー専門店ですから{next}{end}",
-   "en": "",
+   "en": "We certainly do.{br}We specialize in sports cars.{next}{end}",
    "max": 36,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFD35",
@@ -394,10 +394,10 @@
     653
    ],
    "jp": "いらっしゃいませ{next}{end}",
-   "en": "",
+   "en": "Welcome!{next}{end}",
    "max": 12,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFD41",
@@ -405,10 +405,10 @@
     654
    ],
    "jp": "お帰りですか?{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "",
+   "en": "Leaving us?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 32,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFD61",
@@ -416,10 +416,10 @@
     655
    ],
    "jp": "{clear}また　おいでください{next}{end}",
-   "en": "",
+   "en": "{clear}Please come again.{next}{end}",
    "max": 16,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFD71",
@@ -427,10 +427,10 @@
     656
    ],
    "jp": "今　車が1台もないんですよ{br}すみません{next}{end}",
-   "en": "",
+   "en": "I'm sorry, we're all out{br}of cars at the moment.{next}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFD8C",
@@ -438,10 +438,10 @@
     657
    ],
    "jp": "今は　こんな車があります{br}上下キーでお好きな色を{br}お選び下さい{next}{end}",
-   "en": "",
+   "en": "Here's what we have in stock.{br}Use Up and Down to pick{br}the color you like.{next}{end}",
    "max": 45,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFDB9",
@@ -449,10 +449,10 @@
     658
    ],
    "jp": "車を下取りに出しますか?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "Would you like to trade in a car?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 40,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFDE1",
@@ -460,10 +460,10 @@
     659
    ],
    "jp": "{clear}どの車を下取りにだしますか{end}",
-   "en": "",
+   "en": "{clear}Which car will you trade in?{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFDF5",
@@ -472,10 +472,10 @@
     661
    ],
    "jp": "{clear}他の車を下取りにだしますか{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Trade in another car?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFE20",
@@ -483,10 +483,10 @@
     662
    ],
    "jp": "{clear}どうもありがとうございます{br}車は整備して車庫に入れておきます{next}{end}",
-   "en": "",
+   "en": "{clear}Thank you very much. We'll service{br}the car and put it in your garage.{next}{end}",
    "max": 43,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DFE4B",
@@ -494,10 +494,10 @@
     663
    ],
    "jp": "{clear}お金が　たりないようですが{next}{end}",
-   "en": "",
+   "en": "{clear}I'm afraid you're short on cash.{next}{end}",
    "max": 20,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0000",
@@ -506,10 +506,10 @@
     2545
    ],
    "jp": "{clear}どの車を売っていただけますか?{end}",
-   "en": "",
+   "en": "{clear}Which car would you like to sell?{end}",
    "max": 21,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0015",
@@ -517,10 +517,10 @@
     665
    ],
    "jp": "{clear}その車なら{num32}00円になります{br}よろしいですか?{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}For that car, I can give you{br}{num32}00 yen. Is that all right?{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 51,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0048",
@@ -528,10 +528,10 @@
     666
    ],
    "jp": "{clear}ほかの車を売ってくれますか?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Will you sell me another car?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 42,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0072",
@@ -539,10 +539,10 @@
     667
    ],
    "jp": "どうもありがとうございます{next}{end}",
-   "en": "",
+   "en": "Thank you very much.{next}{end}",
    "max": 17,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0EEABC",
@@ -891,10 +891,10 @@
     699
    ],
    "jp": "{clear}買いますか?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "",
+   "en": "{clear}Will you buy it?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 33,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }

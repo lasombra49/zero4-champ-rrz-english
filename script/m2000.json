@@ -1085,10 +1085,10 @@
     2098
    ],
    "jp": "あら　レースしに来たのね{next}",
-   "en": "",
+   "en": "Oh, you came to race?{next}",
    "max": 15,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0E0216",
@@ -1096,10 +1096,10 @@
     2099
    ],
    "jp": "相手の車を探してあげる{next}{end}",
-   "en": "",
+   "en": "I'll find you an opponent.{next}{end}",
    "max": 19,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   }
  ]
 }
