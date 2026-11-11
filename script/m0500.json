@@ -557,7 +557,7 @@
     550
    ],
    "jp": "何を聞かれても　解らないものは{br}解らないんだ!{next}{end}",
-   "en": "No matter what you ask,{br}I don't know what I don't know!{next}{end}",
+   "en": "I can't tell you{br}what I don't know!{next}{end}",
    "max": 32,
    "notes": "",
    "status": "translated"
@@ -579,7 +579,7 @@
     552
    ],
    "jp": "何を聞かれても　解らないものは{br}解らないんだ!{next}{end}",
-   "en": "No matter what you ask,{br}I don't know what I don't know!{next}{end}",
+   "en": "I can't tell you{br}what I don't know!{next}{end}",
    "max": 32,
    "notes": "",
    "status": "translated"
@@ -744,7 +744,7 @@
     567
    ],
    "jp": "はい{br}上から86・58・83・・・{br}あっ・・・{next}{end}",
-   "en": "Oh, from the top, 86, 58, 83...{br}Oh...!{next}{end}",
+   "en": "Yes. From the top, 86, 58, 83...{br}Oh...!{next}{end}",
    "max": 30,
    "notes": "",
    "status": "translated"
@@ -788,7 +788,7 @@
     571
    ],
    "jp": "何を聞かれても　解らないものは{br}解らないんだ!{next}{end}",
-   "en": "No matter what you ask,{br}I don't know what I don't know!{next}{end}",
+   "en": "I can't tell you{br}what I don't know!{next}{end}",
    "max": 32,
    "notes": "",
    "status": "translated"

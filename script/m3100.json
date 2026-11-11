@@ -227,7 +227,7 @@
     3120
    ],
    "jp": "なんだ　こいつ{next}{end}",
-   "en": "What happened to him?{next}{end}",
+   "en": "What's with this guy?{next}{end}",
    "max": 11,
    "notes": "",
    "status": "translated"
@@ -491,7 +491,7 @@
     3144
    ],
    "jp": "まさか{br}そんな訳ないでしょ{next}{end}",
-   "en": "As if.{br}Don't be silly.{next}{end}",
+   "en": "Of course not.{br}Don't be silly.{next}{end}",
    "max": 19,
    "notes": "",
    "status": "translated"
@@ -689,7 +689,7 @@
     3162
    ],
    "jp": "これは　あなたへの謝礼よ{br}受け取って{next}{end}",
-   "en": "This is a thank-you for you.{br}Take it.{next}{end}",
+   "en": "This is a little thank-you.{br}Take it.{next}{end}",
    "max": 27,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     3182
    ],
    "jp": "そのかわり　バイト代は高いぜ{next}{end}",
-   "en": "But it's gonna cost you.{next}{end}",
+   "en": "But my pay's gonna be steep.{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"

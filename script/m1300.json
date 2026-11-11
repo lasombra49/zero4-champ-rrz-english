@@ -370,7 +370,7 @@
     1333
    ],
    "jp": "いらっしゃい{br}インチキ臭い店だよ{next}{end}",
-   "en": "Welcome to my phony{br}little shop.{next}{end}",
+   "en": "Welcome. It's a{br}phony-looking shop.{next}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"
@@ -436,7 +436,7 @@
     1339
    ],
    "jp": "持ち物がいっぱいだ{next}{end}",
-   "en": "Your hands are full.{next}{end}",
+   "en": "You can't carry any more.{next}{end}",
    "max": 15,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     1357
    ],
    "jp": "というと?{next}{end}",
-   "en": "Meaning?{next}{end}",
+   "en": "How so?{next}{end}",
    "max": 9,
    "notes": "",
    "status": "translated"
@@ -854,7 +854,7 @@
     1377
    ],
    "jp": "なんか　やりづれえなあ{br}この　おやじ{next}{end}",
-   "en": "This guy's kinda hard{br}to deal with...{next}{end}",
+   "en": "That old guy's kinda hard{br}to deal with...{next}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     1381
    ],
    "jp": "あんな店　2度と行かねえ!{next}{end}",
-   "en": "I'm never going to that shop again!{next}{end}",
+   "en": "I'm never going back to that shop!{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     1382
    ],
    "jp": "おお　{hero}か{br}今日は何の用じゃ{next}{end}",
-   "en": "Oh, {hero}.{br}What brings you here today?{next}{end}",
+   "en": "Oh, {hero}.{br}What do you want today?{next}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"

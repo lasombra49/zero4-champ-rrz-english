@@ -38,40 +38,40 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [x] 0E47C6 - ア・ゲ・ル teasing: "For you, I'll give you e-ve-ry-thing..." (optional)
 - [x] 0E4C14 - mock-theatrical: "Oh, how long the dawn took to come!"
 - [x] 0E4E71 - "Fancy meeting you here" British; "Hey, Aki. Small world, huh?"
-- [ ] 0E4D6E - explains the joke; "...Heh, just kidding." (optional)
-- [ ] 0E6FF4 - "This is a little thank-you. Take it."
-- [ ] 0E68B0 - cheer, not reply: "All right!"
-- [ ] 0E6ACA - "What's with this guy?"
-- [ ] 0E71C9 - "But my pay's gonna be steep."
-- [ ] 0E6DCC - "Of course not. Don't be silly." (optional)
-- [ ] 0E57B4 - "What I'm after? What do you mean? I just..."
-- [ ] 0E62FC - "I'm not gonna be a thief, you know."
-- [ ] 0E6853 - "Okay, we're up."
-- [ ] 0E6220 - "Then it's no good!" (optional)
-- [ ] 0E5681 - last page is a fragment; join (optional)
-- [ ] 0E75AE - "Yeah, I think so too."
-- [ ] 0E77DB - "I came back, that's all." (optional; sets up next line)
-- [ ] 0E76F7 - "Oh, {hero}. Glad you dropped by." (hero quotes it next; keep consistent)
-- [ ] 0E86D9 - "It's not even 8 PM yet."
-- [ ] 0E87D9 - Gan-san gruffer: "{hero}. That was a fine run, kid."
-- [ ] 0E88EB - Gan-san: "I never could stand cocky kids, you know."
-- [ ] 0E8744 - "all shook up" Elvis-era; "too happy to think straight"
-- [ ] 0E8173 - Yayoi's はい: "Yes. From the top, 86, 58, 83... Oh...!"
-- [ ] 0E7FE7 0E8015 0E81C4 - "I can't tell you what I don't know!"
-- [ ] 0E7CB0 - "next" added (harmless)
-- [ ] 0E850E - "sleepy-weepy" rhyme added (fits Tomo-chan; optional)
-- [ ] 0E9C62 - 臭い gag: "Welcome. It's a phony-looking shop."
-- [ ] 0E9CB6 - system line: "You can't carry any more."
-- [ ] 0E9F7D - "How so?"
-- [ ] 0EA157 0EA3A0 - Gan-san gruffer: "Oh, {hero}. What do you want today?"
-- [ ] 0EA3E4 - "He's rattled."
-- [ ] 0EA4A4 - "I'm never going back to that shop!"
-- [ ] 0E9E12 - "That old guy's kinda hard to deal with..." (optional)
-- [ ] 0E917B - "Idiot. I'm kidding."
-- [ ] 0E9682 - "Figures. But why buy a car that can't even race?"
-- [ ] 0E9168 - "That, I'll gladly accept!"
-- [ ] 0EC2B4 - "Not today. I just wanted to ask about something. Is Makoto here?"
-- [ ] 0EBBDA - "safer" added: "But it'd be better to just do what he says..."
+- [x] 0E4D6E - explains the joke; "...Heh, just kidding." (optional)
+- [x] 0E6FF4 - "This is a little thank-you. Take it."
+- [x] 0E68B0 - cheer, not reply: "All right!"
+- [x] 0E6ACA - "What's with this guy?"
+- [x] 0E71C9 - "But my pay's gonna be steep."
+- [x] 0E6DCC - "Of course not. Don't be silly." (optional)
+- [x] 0E57B4 - "What I'm after? What do you mean? I just..."
+- [x] 0E62FC - "I'm not gonna be a thief, you know."
+- [x] 0E6853 - "Okay, we're up."
+- [x] 0E6220 - "Then it's no good!" (optional)
+- [x] 0E5681 - last page is a fragment; join (optional)
+- [x] 0E75AE - "Yeah, I think so too."
+- [x] 0E77DB - "I came back, that's all." (optional; sets up next line)
+- [x] 0E76F7 - "Oh, {hero}. Glad you dropped by." (hero quotes it next; keep consistent)
+- [x] 0E86D9 - "It's not even 8 PM yet."
+- [x] 0E87D9 - Gan-san gruffer: "{hero}. That was a fine run, kid."
+- [x] 0E88EB - Gan-san: "I never could stand cocky kids, you know."
+- [x] 0E8744 - "all shook up" Elvis-era; "too happy to think straight"
+- [x] 0E8173 - Yayoi's はい: "Yes. From the top, 86, 58, 83... Oh...!"
+- [x] 0E7FE7 0E8015 0E81C4 - "I can't tell you what I don't know!"
+- [x] 0E7CB0 - "next" added (harmless)
+- [x] 0E850E - "sleepy-weepy" rhyme added (fits Tomo-chan; optional) - waived: it carries ネムネム's baby talk
+- [x] 0E9C62 - 臭い gag: "Welcome. It's a phony-looking shop."
+- [x] 0E9CB6 - system line: "You can't carry any more."
+- [x] 0E9F7D - "How so?"
+- [x] 0EA157 0EA3A0 - Gan-san gruffer: "Oh, {hero}. What do you want today?"
+- [x] 0EA3E4 - "He's rattled."
+- [x] 0EA4A4 - "I'm never going back to that shop!"
+- [x] 0E9E12 - "That old guy's kinda hard to deal with..." (optional)
+- [x] 0E917B - "Idiot. I'm kidding."
+- [x] 0E9682 - "Figures. But why buy a car that can't even race?"
+- [x] 0E9168 - "That, I'll gladly accept!"
+- [x] 0EC2B4 - "Not today. I just wanted to ask about something. Is Makoto here?"
+- [x] 0EBBDA - "safer" added: "But it'd be better to just do what he says..."
 - [ ] 0EC054 - "I promise" added (in character; optional)
 - [ ] 0EBB9A - "Only if worst comes to worst."
 - [ ] 0EC017 - "an amazing woman"

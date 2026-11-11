@@ -150,7 +150,7 @@
     13
    ],
    "jp": "おお　{hero}かい{br}よく来たね{next}{end}",
-   "en": "Oh, {hero}.{br}Good of you to come.{next}{end}",
+   "en": "Oh, {hero}.{br}Glad you dropped by.{next}{end}",
    "max": 19,
    "notes": "",
    "status": "translated"
@@ -249,7 +249,7 @@
     22
    ],
    "jp": "帰ってきたんだよ{next}{end}",
-   "en": "I'm BACK. From down there.{next}{end}",
+   "en": "I came back, that's all.{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"

@@ -140,7 +140,7 @@
     713
    ],
    "jp": "ワシャ　生意気な奴は{br}嫌いじゃったんじゃがのう{next}{end}",
-   "en": "And me, I can't stand{br}cocky kids.{next}{end}",
+   "en": "I never could stand{br}cocky kids, you know.{next}{end}",
    "max": 33,
    "notes": "",
    "status": "translated"
@@ -283,7 +283,7 @@
     726
    ],
    "jp": "本当に　わかっているのか?{br}ハハーン　あんまりうれしいもんで{br}気が動転してるな{next}{end}",
-   "en": "Do you, really?{br}Ah-ha, you're so happy{br}you're all shook up.{next}{end}",
+   "en": "Do you, really?{br}Ah-ha, you're so happy{br}you can't think straight.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -745,7 +745,7 @@
     768
    ],
    "jp": "{hero}{br}いい走りじゃったぞ{next}{end}",
-   "en": "{hero}.{br}That was a fine run.{next}{end}",
+   "en": "{hero}.{br}That was a fine run, kid.{next}{end}",
    "max": 18,
    "notes": "",
    "status": "translated"

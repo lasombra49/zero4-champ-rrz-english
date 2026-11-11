@@ -62,7 +62,7 @@
     1405
    ],
    "jp": "おお　{hero}か{br}今日は何の用じゃ{next}{end}",
-   "en": "Oh, {hero}.{br}What brings you here today?{next}{end}",
+   "en": "Oh, {hero}.{br}What do you want today?{next}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -95,7 +95,7 @@
     1408
    ],
    "jp": "うろたえやがったな{next}{end}",
-   "en": "He flinched.{next}{end}",
+   "en": "He's rattled.{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"

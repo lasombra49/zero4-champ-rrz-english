@@ -315,7 +315,7 @@
     3028
    ],
    "jp": "あの後　偶然亜紀にあったんだよ{page}亜紀のヤツ{br}中華街でレイコさんを見つけて{br}声をかけようと思ったらしいんだ{page}そしたらレイコさんの横に{br}自分の弟がいるだろ{page}だから　びっくりして声をかけそびれて{br}しばらく　後をつけてたらしいんだ{page}オレ達が　仲良く話しながら{br}歩いてるとこをね{next}{end}",
-   "en": "I ran into Aki after that.{page}She spotted you in Chinatown,{br}Reiko, and was going to say hi.{page}Then she saw her own brother{br}right next to you.{page}It threw her, so she didn't say{br}anything and followed us a while.{page}While we were walking along,{br}chatting away.{next}{end}",
+   "en": "I ran into Aki after that.{page}She spotted you in Chinatown,{br}Reiko, and was going to say hi.{page}Then she saw her own brother{br}right next to you.{page}It threw her, so she didn't say{br}anything and followed us a while.{page}She saw us walking along,{br}chatting away.{next}{end}",
    "max": 171,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     3033
    ],
    "jp": "目的って何のことかしら{br}私は　ただあなたを・・・{next}{end}",
-   "en": "After? What do you mean?{br}I just wanted you to...{next}{end}",
+   "en": "What I'm after? What do{br}you mean? I just...{next}{end}",
    "max": 33,
    "notes": "",
    "status": "translated"
@@ -645,7 +645,7 @@
     3058
    ],
    "jp": "だったら　ダメじゃん{next}{end}",
-   "en": "Then forget it.{next}{end}",
+   "en": "Then it's no good!{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     3065
    ],
    "jp": "まさか　彫刻を{br}盗み出そうってわけじゃ・・・{br}オレ　ドロボウはイヤだぜ{next}{end}",
-   "en": "You're not planning to steal{br}the statue, are you...?{br}I don't do burglary.{next}{end}",
+   "en": "You're not planning to steal{br}the statue, are you...?{br}I'm not gonna be a thief.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"
@@ -1030,7 +1030,7 @@
     3093
    ],
    "jp": "さあ　私達の番よ{next}{end}",
-   "en": "Okay, here's our turn.{next}{end}",
+   "en": "Okay, we're up.{next}{end}",
    "max": 15,
    "notes": "",
    "status": "translated"
@@ -1096,7 +1096,7 @@
     3099
    ],
    "jp": "よっしゃっ!{next}{end}",
-   "en": "You got it!{next}{end}",
+   "en": "All right!{next}{end}",
    "max": 10,
    "notes": "",
    "status": "translated"
