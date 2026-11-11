@@ -370,10 +370,10 @@
     4333
    ],
    "jp": "「やっぱ　コンピュータなんて　ちょろいちょろい・・{br24}　FTOに乗らせたら　オレはセOにも負けねえ!!」{wait}{br24}ほえる吉田くんだった{wait}{br24}さあ　このまま連勝だ!!{page}{end}",
-   "en": "",
+   "en": "\"See, a computer's a pushover... Put me in an FTO and I won't lose even to Se...a!!\"{wait}{br24}Yoshida roared.{wait}{br24}Now, keep the wins coming!!{page}{end}",
    "max": 92,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF420",
@@ -381,10 +381,10 @@
     4334
    ],
    "jp": "「がが{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}ん・・負けた・・・」{br24}ちょっとショックな　吉田くんだった{wait}{br24}・・が　すぐに立ち直った{wait}{br24}「残り2つは死んでも勝つ!!　そして寿司だ!!」{wait}{br24}死んだら寿司は食えないぞ・・吉田くん{page}{end}",
-   "en": "",
+   "en": "\"Ka-bloooooooey... I lost...\" Yoshida was a little shocked.{wait}{br24}...But he bounced right back.{wait}{br24}\"I'll win the other two if it kills me!! And then, sushi!!\"{wait}{br24}You can't eat sushi if you're dead, Yoshida...{page}{end}",
    "max": 128,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF4A0",
@@ -392,10 +392,10 @@
     4335
    ],
    "jp": "「これで五分五分か・・今日のところは{br24}　引き分けってことで　回転寿司にでも{br24}　連れてってくれないかな・・ダメか・・・」{wait}{br24}そんな弱気でどうする吉田!?{wait}{br24}「う{dashL}{dashM}{dashR}ん・・そうだな　泣いても笑っても{br24}　次が最後だ・・がんばろう!!」{br24}さあ　ファイナルバトルだっ!!{page}{end}",
-   "en": "",
+   "en": "\"So we're even... Maybe we could call it a draw for today and he'd take me out for conveyor-belt sushi... No good, huh...\"{wait}{br24}Where's your fighting spirit, Yoshida!?{wait}{br24}\"Hmmm... You're right. Win or lose, the next one's the last... Let's do it!!\" Now for the final battle!!{page}{end}",
    "max": 165,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE8A4",
@@ -469,10 +469,10 @@
     4342
    ],
    "jp": "{clear15}とりあえず吉田くんは　小柴教授の{br24}FTOのマフラーに　バナナを突っ込んだ・・・{wait}{br24}翌日　吉田くんのペット　サルのモン吉が倒れた{br24}原因は　ガソリンまみれのバナナを食べたかららしい{wait}{br24}「まさか・・だけど・・モ・モン吉{dashL}{dashM}{dashM}{dashM}{dashR}っっっ!!!」{wait}{br24}泣き崩れる吉田くんに　医者は静かに言った{wait}{br24}「食あたりです」{page}{end}",
-   "en": "",
+   "en": "{clear15}For starters, Yoshida stuffed a banana up the tailpipe of Professor Koshiba's FTO...{wait}{br24}The next day, Yoshida's pet monkey Monkichi collapsed. It seems he ate a banana covered in gasoline.{wait}{br24}\"It can't be... but...{p}M-Monkichiii!!!\"{wait}{br24}As Yoshida broke down sobbing, the doctor said quietly,{wait}{br24}\"Food poisoning.\"{page}{end}",
    "max": 193,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE97B",
@@ -524,10 +524,10 @@
     4347
    ],
    "jp": "{clear15}そんな　あなたが　私は好きです・・・♡{page}{end}",
-   "en": "",
+   "en": "{clear15}That's what I love about you...♡{page}{end}",
    "max": 27,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF545",
@@ -535,10 +535,10 @@
     4348
    ],
    "jp": "「ダメだ{dashL}{dashM}{dashR}っ　負けた{dashL}{dashM}{dashM}{dashM}{dashR}っ・・・{br24}　・・ということは　奴はセOより速え{dashL}{dashM}{dashM}{dashM}{dashR}っ!!」{wait}{br24}残念がりながらも　それでも何かあるだろうと期待して{br24}吉田くんは　小柴教授にあいさつに行った{wait}{br24}「残念だったね・・また来なさい」{wait}{br24}そいつぁ　ホントに残念だあ・・{wait}{br24}・・帰り道　吉田くんのFTOはガス欠になった・・・{page}{end}",
-   "en": "",
+   "en": "\"Nooo, I loooost... Which means... he's faster than Se...aaa!!\"{wait}{br24}Disappointed, but still hoping he might get something, Yoshida went to say goodbye to Professor Koshiba.{wait}{br24}\"Too bad...{p}Come again.\"{wait}{br24}That really is too bad...{wait}{br24}...On the way home, Yoshida's FTO ran out of gas...{page}{end}",
    "max": 197,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DF60A",
@@ -546,10 +546,10 @@
     4349
    ],
    "jp": "「よお{dashL}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashM}{dashR}し!!　特上寿司だっ!!{br24}　そして　オレのFTOはコンピュータにも負けねえ!!」{wait}{br24}吉田くんは　とても満足そうだ{wait}{br24}・・が　先週　ゼロヨンの地区大会で優勝した車に{br24}ゼロヨンを始めて　たった一週間で勝ってしまった{br24}自分の才能には　まったく気づいていないようだ・・・{page}・・3年後{wait}{br24}全日本F3000に{br24}独創的な超ハイテク装備を積んだ{br24}謎のプライベートマシンを駆る天才ドライバーが出現{wait}{br24}ワークスマシンを押さえて{br24}その年のシリーズチャンプを獲得する{wait}{br24}そのチャンプの横には　いつもサルがいたという・・・{page}{end}",
-   "en": "",
+   "en": "\"All riiiiiight!! Deluxe sushi!! And my FTO doesn't lose even to a computer!!\"{wait}{br24}Yoshida was very satisfied.{wait}{br24}...But he didn't seem to notice his own talent: just a week after taking up Zero-Yon, he'd beaten a car that won a regional Zero-Yon meet last week...{page}...Three years later.{wait}{br24}In All-Japan F3000, a genius driver appeared, piloting a mysterious privateer machine loaded with original ultra-high-tech gear.{wait}{br24}Holding off the factory machines,{p}he took that year's series title.{wait}{br24}They say there was always a monkey at the champ's side...{page}{end}",
    "max": 332,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE764",
@@ -590,10 +590,10 @@
     4353
    ],
    "jp": "{clear15}吉田くんは練習した・・ただ　がむしゃらに練習した{wait}{br24}練習メニューは　ギアチェンジの素振り1000回に{br24}始まり　腕立て200回　腹筋200回・・・{wait}{br24}そう　FTOのローンを払い終わってない吉田くんは{br24}カリカリにチューンした　燃費の悪いスペシャルFTOを{br24}練習ごときで走らせる金は　1円たりともないのだ・・・{page}そして試合当日がやってきた・・・{wait}{br24}「おお・・ずいぶん練習したようだね　顔つきが違うよ{br24}　しかも車重を落とすだけでなく　ダイエットまでして」{br24}小柴教授は　感心している{wait}{br24}本当は　お金がなくて　食事を減らしただけなのだが{br24}まあ　言う必要もないだろうと　吉田くんは黙っていた{wait}{br24}「それじゃ　3戦マッチくらいにするかの?」{br24}教授は聞いた{page}「いいですね・・それで行きましょう」{br24}吉田くんは答えた　それくらいならガソリンも持つだろう{wait}{br24}「もし君が勝ったら・・特上寿司をごちそうしよう」{br24}教授は笑いながら言ったが　吉田くんの目は輝いた{wait}{br24}ぜってー勝つ・・というオーラを発しながら　吉田くんは{br24}入念にギアチェンジの素振りを繰り返した{wait}{br24}吉田くんの　FTO最速の誇りと{br24}そして　特上寿司を賭けた戦いが始まる・・・{page}{end}",
-   "en": "",
+   "en": "{clear15}Yoshida practiced... He just practiced like crazy.{wait}{br24}His routine started with 1,000 practice shifts, then 200 push-ups, 200 sit-ups...{wait}{br24}Yes, Yoshida hadn't finished paying off his FTO loan, and he didn't have one yen to spare for running his gas-guzzling, hopped-up special FTO just for practice...{page}And race day came...{wait}{br24}\"Oh... looks like you practiced a lot. You look different. And you didn't just cut the car's weight, you went on a diet too,\" Professor Koshiba said, impressed.{wait}{br24}Really, he'd just been eating less because he was broke, but Yoshida kept quiet.{p}No need to mention it.{wait}{br24}\"So, shall we make it a best of three?\" the professor asked.{page}\"Sounds good... Let's do that,\" Yoshida answered. The gas should last that long.{wait}{br24}\"If you win...{p}I'll treat you to deluxe sushi,\" the professor said with a laugh, but Yoshida's eyes lit up.{wait}{br24}Giving off an aura of \"I'm winning, no matter what,\" Yoshida carefully went over his practice shifts again and again.{wait}{br24}The battle for Yoshida's pride as the fastest FTO, and for deluxe sushi,{p}begins...{page}{end}",
    "max": 640,
    "notes": "",
-   "status": "new"
+   "status": "translated"
   },
   {
    "id": "0DE4F2",

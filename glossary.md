@@ -130,6 +130,10 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 速水保 / 保 | Tamotsu Hayami / Tamotsu | mini story "The Cornering Wizard" | |
 | 中島サトシ / 監督 | Satoshi Nakajima / Boss | his F3000 manager | |
 | ティエリー | Thierry | F1 team | |
+| 黒沢進 | Susumu Kurosawa | Zero-Yon Japan Champ in that story | |
+| 南波杉作 / 村長 / ランディ | Sugisaku Nanba / the mayor / Randy | "The Rakunan Island Story"; Randy speaks broken English | |
+| 嵐堂士郎 / 尾張のウルフ / 川崎のウルフ | Shiro Arashido / the Owari Wolf / the Kawasaki Wolf | bay-area story; rivals the Yokohama God, Heiwajima's Geese, Makuhari's Shogun, Yokosuka's DJ, the Hamamatsu Jesus | |
+| 吉田くん / 小柴教授 / モン吉 | Yoshida / Professor Koshiba / Monkichi | FTO quiz story; Z4C computer | |
 
 ### Places and organisations
 | JP | EN | notes |
