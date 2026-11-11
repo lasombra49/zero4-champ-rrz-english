@@ -126,6 +126,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
      map row 21-22 col 31 changing 5005 -> 6005 (palette 4 -> 0 + priority; $06BC colour attr 20); the WRAM map
      $7E:2800 (DMA'd by $D0:75B0 to VRAM $7C00) is not written there (tools/lua/vramwatch.lua): find the writer
      of VRAM $7EBF/$7EDF (maybe DMA from another buffer or the {col}/clear routine), then clamp in asm.
+     2026-11-11 later: white frame bar FIXED in the engine (asm/vwf.asm vwf_attrcol: the colour-attribute
+     writer $D0:7073/7083 coloured columns past the box; 14/14 scenes clean), dialogue back to 178 px. Price
+     lists: ¥ after the price (D27). File select in English (tools/filesel.py, block #86 -> $FE:0000, OAM
+     records $C8:01A4..; verified in-game). Name entry (G2) still Japanese: the grid is a BG tilemap from layout
+     data in bank $84 (font copied to VRAM $2000 by $84:E0C9); ◀ ▶ 削 終 are sprites (records around $C4:E084,
+     tiles $1F4.. of another block); the column-major kana list at $C1:0036.. ("あいうえおかきくけこ..." with
+     separators) may be the cursor -> code table. Plan: English grid like RR (tools/rr/keyboard.py), DEL/END.
+     Third sweep running: work/qa/tour_en3 (all scenes, current build) -> review chunks en04.. + bar scan.
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
