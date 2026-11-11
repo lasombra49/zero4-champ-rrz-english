@@ -678,7 +678,7 @@
     4161
    ],
    "jp": "とりあえず　行ってくれる?{br}{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "Will you go for now?{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
+   "en": "Will you take the job?{br}{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 36,
    "notes": "",
    "status": "translated"
@@ -689,7 +689,7 @@
     4162
    ],
    "jp": "犯人は　1丁目から4丁目にかけて{br}犯行を続けているらしいの{next}{end}",
-   "en": "It seems he's been striking{br}all over 1- to 4-chome.{next}{end}",
+   "en": "It seems he's been striking{br}all over the 1st to 4th chome.{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"
