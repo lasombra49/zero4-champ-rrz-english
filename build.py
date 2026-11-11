@@ -28,7 +28,7 @@ ORIG = inventory.ROM_PATH
 TABLE, COUNT = inventory.TABLE, inventory.COUNT
 FREE_START, FREE_END = 0x300000, 0x3FE000      # banks $F0-$FF; $FF:E000 misc data (pachinko), $FF:F000+ engine
 ASAR = ROOT / "tools" / "asar" / "asar"
-ENGINE = ["gen/font.asm", "vwf.asm", "gen/pachinko.asm"]   # marker + English builds (tools/mkfont.py, pachinko.py)
+ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm"]    # marker + English builds (tools/mkfont.py, modtext.py)
 _EN = []
 
 
@@ -194,7 +194,7 @@ def build(mode):
     if mode in ("marker", "en") and "--no-engine" not in sys.argv:
         en_table()                            # (re)generates asm/gen/font.asm and build/vwf_tables.asm
         import subprocess
-        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "pachinko.py")], check=True)
+        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "modtext.py")], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
                                capture_output=True, text=True)
