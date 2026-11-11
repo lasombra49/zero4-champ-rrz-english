@@ -133,7 +133,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
      data in bank $84 (font copied to VRAM $2000 by $84:E0C9); ◀ ▶ 削 終 are sprites (records around $C4:E084,
      tiles $1F4.. of another block); the column-major kana list at $C1:0036.. ("あいうえおかきくけこ..." with
      separators) may be the cursor -> code table. Plan: English grid like RR (tools/rr/keyboard.py), DEL/END.
-     Third sweep running: work/qa/tour_en3 (all scenes, current build) -> review chunks en04.. + bar scan.
+     Name entry DONE (tools/keyboard.py: Latin layout in the cell glyphs of $C2:71E0, which the cursor also
+     reads at $C4:DD70; DEL / END in the raw sprite tiles $C3:0200). Fixed-cell module text uses the original
+     centred "I" copied into font slot $49 (mkfont FIXED). Third sweep (tour_en3, build from before the file
+     select / keyboard work): en04 59/60 ok (ch10 re-checked: fine), en05 issues fixed (Port Polish, centred I);
+     remaining graphics there: race-day card (s_EF0F66), car spec maker katakana + 円, W Chance reel, Perfect 7 回.
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
