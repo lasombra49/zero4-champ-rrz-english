@@ -150,7 +150,7 @@
     4113
    ],
    "jp": "トモちゃんの学校は丘の上にある{br24}とってもきれいな学校なの{wait}{br24}駅からは遠いけど{br24}偏差値が40番以内じゃないと入れない{br24}とっても優秀な高校なのよ{page}合格したとき先生は{br24}「トモちゃん　よく受かったね」て言ってたけど{br24}トモちゃんの偏差値は35番なんだもの{br24}受かって当然よね{br24}へんな先生{page}{end}",
-   "en": "Tomo-chan's school is up on a hill. It's a really pretty school.{wait}{br}It's far from the station, but it's a super elite high school: you have to be in the top 40 on the test scores to get in.{page}When I passed, my teacher said, \"Tomo-chan, I can't believe you got in,\" but Tomo-chan's score was 35, so naturally I got in.{br}What a weird teacher.{page}{end}",
+   "en": "Tomo-chan's school is up on a hill. It's a really pretty school.{wait}{br}It's far from the station, but it's a super elite high school: you have to place in the top 40 to get in.{page}When I passed, my teacher said, \"Tomo-chan, I can't believe you got in,\" but Tomo-chan's test score was 35, and 35 is in the top 40, so naturally I got in.{br}What a weird teacher.{page}{end}",
    "max": 185,
    "notes": "",
    "status": "translated"

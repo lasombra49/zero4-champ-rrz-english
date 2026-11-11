@@ -102,7 +102,12 @@ def wrap(sid, en):
     pages, seps = [], []
     parts = re.split(r"(\{p\}|\{next\}|\{page\})", body)
     for k in range(1, len(parts), 2):        # keep the author's break code: {page} stays {page}
-        seps.append("{next}" if parts[k] == "{p}" else parts[k])
+        # {next} does not clear the mini-story box (text overprints): there a page is wait + {clear15}
+        # (no second wait when the author's text already ends in {wait}: write "{wait}{p}" at a paragraph end)
+        if parts[k] == "{p}" and prose:
+            seps.append("{clear15}" if parts[k - 1].endswith("{wait}") else "{wait}{clear15}")
+        else:
+            seps.append("{next}" if parts[k] == "{p}" else parts[k])
     for pi, page in enumerate(parts[0::2]):
         lines = []
         for par in page.split("{br}"):

@@ -178,3 +178,17 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [ ] 0C9930 - smoother page split
 - [ ] 0CA8D4 - "Who am I kidding?"
 - 0DD6DB (Kawasaki Wolf loss): the JP has a stray {col20} (colour attr $20) mid-sentence; dropped in English. Check in-game that the text colour matches the rest of the story.
+
+## Mini-story review minors (2026-11-11)
+- 0D08B6 "apologized as contritely as I could"; 0D0000 "up against my thesis deadline"; 0D0C32 "the nerve of her";
+  0D241B "threw the car into first"; 0D24F3/0D2404/0D26B1 gloss the pelican (delivery truck) like the cat;
+  0D1564/0D1764 "nervous about whether"; 0D1ACD "Holding back your passion brings luck"; 0D1D6B "Give yourself
+  some slack"; 0D1E60 "love luck falls a bit short".
+- 0D6602 "Smiley would..."; 0D66F5 "you and the child"; 0D37A0 "Don't stop! Drive! Hurry!!"; 0D5ED0 "Nice, huh?";
+  0D58ED "No biggie" -> "Never mind"; 0D414F Kanpachi gloss, "public universities"; 0D5C25/0D6183 "straight
+  shot"; 0D5B09 "First place on my very first try!".
+- 0D708B "a token tip"; 0D7D01 "nationally ranked racer"; 0D7DA8 "What a brilliant deduction!!"; 0D9D16 "Hey!!"
+  -> call out to the senior.
+- 0DA834 disbelief + joy; 0DB19F "Looking forward to today", Kurosawa "isn't" not "ain't"; 0DB7A0 "pressured me";
+  0DC85C "win the day"; 0DD41C "Heiwajima's level is really high", "Of all the places to run into you!!";
+  0DEDFE "Welcome, welcome!"; 0DF144 "I'm gonna win, no matter what".
