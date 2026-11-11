@@ -105,14 +105,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
      Second sweep (tour_en2, 175 px build): en02 60 ok; en03 23 issues. Stale-pointer check (user request:
      "text that calls the Japanese even though there's English", RR's bug): static scans clean, stale.lua
      probe sweep 0 hits in 234 scenes (docs/re/text.md). But modules with their OWN text formats exist:
-       - pachinko machine screen, 16-bit glyph words at $82:E978: DONE (tools/pachinko.py/.json, $FF:E000).
-       - mahjong: $83:79E0 "メンツを選んで", $83:79F8 "このメンバーでいいですか?", opponent names +
-         descriptions $83:7A2A-$83:7C31 (pointer list at $83:7A14, 11 entries); same word format, own kanji set
-         (find its kanji base like $E6:1310 for pachinko: trace the drawer, tools/lua/pachi_text.lua pattern).
-       - post-game "mysteries explained" page $87:E8E8-$87:EFDF (~1500 bytes, word format, $7FFD/$7FFC codes,
-         leading full-width spaces for indent): explains the memo, Mayumi, Reiko, the Champ. Not translated.
-       - car spec screen: maker names in katakana (トヨタ...) and 円 after the price: format not found yet.
-       - tune list: prices clipped ("158500 ye") and a grey strip past the frame (s_EF21BA...).
+       All DONE with tools/modtext.py + tools/modtext.json (English at $FF:E000, loads repointed; caps, 8 px
+       cells; kanji set $E6:1310 shared by all three): pachinko machine screen ($82:E978, verified in-game),
+       mahjong opponent screen ($C3:79E0-7C31, list $C3:7A14, verified in-game), post-game "RR-Z mysteries"
+       page ($C7:E8EE + 4 answers via $C4:D056; not reachable by warp, bytes checked). The word-format scan
+       (scratch wordscan.py: kana strings of words ending $FFFF) found no other module text.
+       - car spec screen: maker names in katakana (トヨタ MR2 GT), labels and 円: not text in any encoding,
+         probably part of the car picture graphics -> graphics pass.
+       - tune list: prices clipped ("158500 ye"): " yen" dropped after the code-drawn digits (11 price lists;
+         RR used a ¥ in front with a code change, D12: possible later). Grey strip past the frame: check vs JP.
+       - choice prompts that wrapped past the box: fixed (0EF651, 0E0B5C, 0F41FA, 0DEDFE) + lint rule.
+       - s_EF0DE6 (race start): the warp cannot drive races; original falls back to the title, English shows a
+         race view. Not a translation issue unless a real play shows it.
      Other en03 items: s_EF0D9E prompt 0EF651 ("Should I go practice at Daisuke's?") wraps so the Yes/No row is a
      4th line; s_EF0DE6 after "Okay, take the starting line." goes to a top-down road view with black squares
      (original returns to the title: maybe a hang, check); race-day rainbow title card, W Chance display, Perfect
