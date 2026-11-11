@@ -33,6 +33,27 @@
     {"id": "837B9A", "jp": "大野　ナキ夫/鳴いてばかりいて場を乱す", "en": "NAKIO OHNO/ALWAYS CALLING. CHAOS."},
     {"id": "837BC2", "jp": "麻野　初子/麻雀の初心者　ほとんど　アガることはない", "en": "HATSUKO ASANO/A BEGINNER. RARELY WINS."},
     {"id": "837BF8", "jp": "出雲　フリ吉/誰かがリーチをかけると　すぐに振ってしまう", "en": "FURIKICHI IZUMO/DEALS IN AFTER ANY RIICHI."}
+   ]},
+  {"name": "mysteries", "maxline": 32,
+   "_doc": "post-game page 'Zero4 Champ RR-Z mysteries' ($C4:CFB9 loads bank $C7 into $BE, $C4:CFBE the question page, $C4:D056 the 4 answer pages chosen with the cursor). The question page keeps the Japanese line structure ({FFFD} half lines, {FFFC} end of the highlighted rows): the cursor highlights fixed rows. 赤沢 is written out (the original does not use the player's name).",
+   "bank_refs": ["C4CFBA"],
+   "inplace_tables": [{"at": "C4D056", "ids": ["87EAAE", "87EB8A", "87ED06", "87EEE4"]}],
+   "messages": [
+    {"id": "87E8EE", "refs": ["C4CFBF"],
+     "jp": "/ゼロヨンチャンプRRーZの謎//赤沢の家にスーパーEFIについての/メモを入れたのは誰?/{FFFD}チャンプは何をしに女の家に行った?/また　あの女は誰?/{FFFD}なぜレイコは　あんなに気前よくボーナスをくれたのか?/{FFFD}大輔が最後に言いかけたことは　どういう意味?{FFFC}/全部わかった人は相当のゼロヨン通だ/わからない人は　RPGをクリアしてみてくれ",
+     "en": "/　　　ZERO4 CHAMP RR-Z MYSTERIES//　　WHO LEFT AKAZAWA THE MEMO/　　ABOUT THE SUPER EFI?/{FFFD}　WHY DID THE CHAMP GO TO THAT/　　WOMAN'S HOUSE? WHO IS SHE?/{FFFD}　WHY WAS REIKO'S BONUS SO BIG?/{FFFD}　WHAT WAS DAISUKE TRYING TO SAY?{FFFC}/　　KNOW THEM ALL? YOU'RE A PRO./　　IF NOT, TRY CLEARING THE RPG."},
+    {"id": "87EAAE", "wrap": 30, "lead": 1, "first_blank": true, "max_lines": 13,
+     "jp": "赤沢の家にメモを入れたのは　実は　まゆみなんだ/ポストにメモを入れるだけなのに/ドアに帽子がはさまるのは不自然だよね/あれも　まゆみがやった事なんだ/ガンさんが女っぽい字を書いたら気持ち悪いでしょ",
+     "en": "THE ONE WHO LEFT THE MEMO AT AKAZAWA'S PLACE WAS REALLY MAYUMI. IT ONLY HAD TO GO IN THE MAILBOX, SO A CAP STUCK IN THE DOOR WAS ODD, RIGHT? MAYUMI DID THAT TOO. GAN-SAN WRITING IN A GIRLY HAND WOULD BE CREEPY, HUH?"},
+    {"id": "87EB8A", "wrap": 30, "lead": 1, "first_blank": true, "max_lines": 13,
+     "jp": "実は　あの家は　まゆみの家なんだ/抱きついてきた女は　まゆみの姉で名前は麻美/今までのゼロヨンシリーズをやってくれた人は/わかると思うけど　まゆみには麻美という/誰にでも抱きつくクセがある　元ゼロヨンレーサーの/姉がいたんだ　まゆみはチャンプを自宅に呼んで/赤沢のことを聞いたり　チャンプにスーパーEFIの/セッティング方法を教えたりしたって訳",
+     "en": "THAT HOUSE WAS REALLY MAYUMI'S. THE WOMAN WHO HUGGED HIM WAS HER SISTER ASAMI. IF YOU PLAYED THE EARLIER ZERO4 GAMES, YOU KNOW MAYUMI'S SISTER ASAMI, AN EX-RACER WHO HUGS EVERYBODY. MAYUMI HAD THE CHAMP OVER TO ASK ABOUT AKAZAWA AND TO TEACH HIM THE SUPER EFI SETUP."},
+    {"id": "87ED06", "wrap": 30, "lead": 1, "first_blank": true, "max_lines": 13,
+     "jp": "レイコは気前いいって?/とんでもない　レイコは金の亡者なんだ/山田を捕まえたときも　レイコは折半だと言って/100万円くれたけど/100万円で事務所が持てる訳ないよね/あのとき　レイコには数千万円のお金が入ったんだ/最後にボーナスをくれたのも/レイコは賭博組織のギャンブルに自分も参加して/組織がスッた分を　全て横取りしていたんだ/その額　なんと数億円!/だから　大輔からも金を取らなかったし/赤沢にも　ボーナスをくれたって訳",
+     "en": "REIKO, GENEROUS? NO WAY, SHE'S A MONEY-GRUBBER. WHEN YAMADA WAS CAUGHT SHE SAID 'HALF EACH' AND GAVE YOU 1,000,000 YEN. NO ONE OPENS AN OFFICE ON THAT: SHE GOT TENS OF MILLIONS. THE BONUS? SHE BET IN THE RING'S GAMBLING TOO AND POCKETED ALL IT LOST. HUNDREDS OF MILLIONS! SO SHE TOOK NO MONEY FROM DAISUKE AND GAVE AKAZAWA A BONUS."},
+    {"id": "87EEE4", "wrap": 30, "lead": 1, "first_blank": true, "max_lines": 13,
+     "jp": "大輔が　赤沢に言いかけたこと?/それはまだ教える訳にはいかないな/今　言えることは　赤沢は大輔の父親に/ドライバーとしての腕を　かなり買われてるってこと/藤原コンツェルンの社長にね/どういう事かは　いずれわかるかもしれないよ",
+     "en": "WHAT DAISUKE ALMOST TOLD AKAZAWA? WE CAN'T TELL YOU THAT YET. ALL WE CAN SAY IS THAT DAISUKE'S FATHER, THE HEAD OF THE FUJIWARA GROUP, THINKS VERY HIGHLY OF AKAZAWA AS A DRIVER. WHAT THAT MEANS, YOU MAY FIND OUT SOMEDAY..."}
    ]}
  ]
 }

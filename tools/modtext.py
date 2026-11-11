@@ -20,14 +20,35 @@ from tbl import Table  # noqa: E402
 BASE, LIMIT = 0xFFE000, 0xFFF000
 
 
+CODES = {"{FFFD}": 0xFFFD, "{FFFC}": 0xFFFC}   # half-step new line; end of the mysteries page's highlight block
+
+
+def wrapped(m):
+    """'wrap': N, 'lead': L, 'first_blank': bool -> '/'-joined lines: each '/'-paragraph word-wrapped to N
+    characters and indented with L full-width spaces (8 px cells)."""
+    out = [""] if m.get("first_blank") else []
+    for par in m["en"].split("/"):
+        cur = ""
+        for w in par.split(" "):
+            if cur and len(cur) + 1 + len(w) > m["wrap"]:
+                out.append(cur); cur = w
+            else:
+                cur = f"{cur} {w}" if cur else w
+        out.append(cur)
+    return "/".join(("　" * m.get("lead", 0) + ln) if ln else "" for ln in out)
+
+
 def words(tab, en, maxline, sid):
     out = []
     for k, line in enumerate(en.split("/")):
-        if len(line) > maxline:
+        parts = [p for p in __import__("re").split(r"(\{FFF[CD]\})", line) if p]
+        if sum(len(p) for p in parts if p not in CODES) > maxline:
             sys.exit(f"modtext {sid}: line over {maxline} characters: {line!r}")
         if k:
             out.append(0xFFFE)
-        for ch in line:
+        for ch in [c for p in parts for c in ([p] if p in CODES else p)]:
+            if ch in CODES:
+                out.append(CODES[ch]); continue
             b = tab.encode(ch)
             if len(b) != 1:
                 sys.exit(f"modtext {sid}: {ch!r} is not a 1-byte glyph")
@@ -49,7 +70,9 @@ def main():
         out.append(f"; --- {mod['name']}")
         at = {}
         for m in mod["messages"]:
-            w = words(tab, m["en"], mod["maxline"], m["id"])
+            w = words(tab, wrapped(m) if "wrap" in m else m["en"], mod["maxline"], m["id"])
+            if "max_lines" in m and w.count(0xFFFE) + 1 > m["max_lines"]:
+                sys.exit(f"modtext {m['id']}: over {m['max_lines']} lines")
             if "digits" in m and not m["en"][:m["digits"]].isdigit():
                 sys.exit(f"modtext {m['id']}: must start with {m['digits']} digits (overwritten at run time)")
             if "pad_words" in m:
@@ -61,6 +84,8 @@ def main():
                 out.append(f"org ${h(r):06X} : dw ${pos & 0xFFFF:04X}    ; {m['id']}")
             out.append(f"org ${pos:06X} : dw " + ",".join(f"${x:04X}" for x in w) + f"    ; {m['en']}")
             pos += 2 * len(w)
+        for t in mod.get("inplace_tables", []):      # rewrite an existing 16-bit pointer list's entries
+            out.append(f"org ${h(t['at']):06X} : dw " + ",".join(f"${at[i] & 0xFFFF:04X}" for i in t["ids"]))
         for t in mod.get("tables", []):
             out.append(f"org ${h(t['long_operand']):06X} : dl ${pos:06X}    ; pointer list")
             out.append(f"org ${h(t['bank_ref']):06X} : dw ${bank:04X}")
