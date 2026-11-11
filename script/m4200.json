@@ -414,7 +414,7 @@
     4237
    ],
    "jp": "ダダダダダダダダダダダダダダダダ・・・・・・・・・{page}・・これは　夢じゃなかったのか・・・?{wait}{br24}俺は・・し　死ぬ・の・・か・・・・・・・・・{page}{end}",
-   "en": "Rat-a-tat-tat-tat-tat-tat-tat-tat.........{page}...So this wasn't a dream...?{wait}{br}Am I... going... to... die.........{page}{end}",
+   "en": "{clear15}Rat-a-tat-tat-tat-tat-tat-tat-tat.........{page}...So this wasn't a dream...?{wait}{br}Am I... going... to... die.........{page}{end}",
    "max": 79,
    "notes": "",
    "status": "translated"
@@ -436,7 +436,7 @@
     4239
    ],
    "jp": "・・とにかく任務は成功し　麻薬シンジケートは全滅{br24}俺はスマイリーと共に　アメリカへ戻った{wait}{br24}そしてボガードの家族のところへ　あいさつに行った{wait}{br24}もちろん　本当のことなんか言わない{br24}あいつは10年前に　正義の名のもとに死んだのだ{page}俺が日本に帰った後{br24}スマイリーも特殊部隊を引退した・・{wait}{br24}今では俺と同じように{br24}ごく当たり前の　平和な生活をしている{wait}{br24}そして俺は　平和っていいなあと心の底から思う・・{wait}{br24}だけど　忘れちゃいけない{wait}{br24}世界のどこかでは　今日も　誰かが{br24}この平和のために戦っているのだ・・・{page}{end}",
-   "en": "...Anyway, the mission succeeded, the drug syndicate was wiped out, and I went back to America with Smiley.{wait}{br}Then I went to pay my respects to Bogart's family.{wait}{br}Of course, I didn't tell them the truth. He died ten years ago, in the name of justice.{page}After I went home to Japan, Smiley retired from special forces too...{wait} Now, like me, he leads a perfectly ordinary, peaceful life.{wait} And I think, from the bottom of my heart, how good peace is...{wait} But we must never forget.{wait} Somewhere in the world, even today, someone is fighting for this peace...{page}{end}",
+   "en": "{clear15}...Anyway, the mission succeeded, the drug syndicate was wiped out, and I went back to America with Smiley.{wait}{br}Then I went to pay my respects to Bogart's family.{wait}{br}Of course, I didn't tell them the truth. He died ten years ago, in the name of justice.{page}After I went home to Japan, Smiley retired from special forces too...{wait} Now, like me, he leads a perfectly ordinary, peaceful life.{wait} And I think, from the bottom of my heart, how good peace is...{wait} But we must never forget.{wait} Somewhere in the world, even today, someone is fighting for this peace...{page}{end}",
    "max": 329,
    "notes": "",
    "status": "translated"
@@ -447,7 +447,7 @@
     4240
    ],
    "jp": "俺は　なんとかポーカーフェイスで地下牢を出た・・{page}その後のことは思い出したくもない・・{wait}{br24}麻薬シンジケートの　最高幹部とはいえ{br24}昔の親友を　俺はこの手で殺したのだ!!{wait}{br24}{end}",
-   "en": "Somehow I kept a poker face and left the dungeon...{page}I don't even want to remember what came after...{wait}{br}Top boss of a drug syndicate or not, I killed my old best friend with my own hands!!{wait}{br24}{end}",
+   "en": "{clear15}Somehow I kept a poker face and left the dungeon...{page}I don't even want to remember what came after...{wait}{br}Top boss of a drug syndicate or not, I killed my old best friend with my own hands!!{wait}{br24}{end}",
    "max": 113,
    "notes": "",
    "status": "translated"
@@ -469,7 +469,7 @@
     4242
    ],
    "jp": "「はあっ　はあっ・・ゆ　夢か・・・」{br24}最近　よく夢を見る・・あの頃の夢だ{wait}{br24}しかし・・俺が特殊部隊を引退してから{br24}もう10年も経っている・・{wait}{br24}何で今さら　あの頃の夢を・・ちょっと嫌な予感{wait}{br24}{end}",
-   "en": "\"Huff, huff... A d-dream...\"{br}Lately I dream a lot... about those days.{wait}{br}But... it's been ten years since I retired from special forces...{wait}{br}Why dream of those days now... I've got a bad feeling.{wait}{br24}{end}",
+   "en": "{clear15}\"Huff, huff... A d-dream...\"{br}Lately I dream a lot... about those days.{wait}{br}But... it's been ten years since I retired from special forces...{wait}{br}Why dream of those days now... I've got a bad feeling.{wait}{br24}{end}",
    "max": 129,
    "notes": "",
    "status": "translated"
@@ -491,7 +491,7 @@
     4244
    ],
    "jp": "「はい　今中ですけど{wait}　あ　長官　どうも　お久し・・{wait}{br24}　え?　特殊任務?{wait}　いえ・・{wait}はい　いや　しかし・・{wait}{br24}　私が引退して　もう10年ですよ・・{wait}え?　MAP?{wait}{br24}　南米・麻薬シンジケートの・・{wait}はい　覚えてます{br24}　あそこのことは忘れませんよ　はい・・{wait}でも　それなら{br24}　スマイリーの奴が・・{wait}え?{wait}　スマイリーが・・{wait}死んだ?{wait}{br24}　・・はい　わかりました・・{wait}少し考えさせてください」{page}{end}",
-   "en": "\"Hello, Imanaka speaking.{wait} Ah, Director, it's been a long...{wait} What? A special mission?{wait} No...{wait} Yes, but...{wait} It's been ten years since I retired...{wait} What? MAP?{wait} The South American drug syndicate...{wait} Yes, I remember. I'll never forget that place. Yes...{wait} But then Smiley could...{wait} What?{wait} Smiley...{wait} is dead?{wait} ...Yes, I understand...{wait}{p}Let me think it over.\"{page}{end}",
+   "en": "{clear15}\"Hello, Imanaka speaking.{wait} Ah, Director, it's been a long...{wait} What? A special mission?{wait} No...{wait} Yes, but...{wait} It's been ten years since I retired...{wait} What? MAP?{wait} The South American drug syndicate...{wait} Yes, I remember. I'll never forget that place. Yes...{wait} But then Smiley could...{wait} What?{wait} Smiley...{wait} is dead?{wait} ...Yes, I understand...{wait}{p}Let me think it over.\"{page}{end}",
    "max": 243,
    "notes": "",
    "status": "translated"
@@ -667,7 +667,7 @@
     4260
    ],
    "jp": "部下の電話応対が終わるのを待つこと30秒{wait}{br24}{end}",
-   "en": "I waited thirty seconds for my subordinate to finish on the phone.{wait}{br24}{end}",
+   "en": "{clear15}I waited thirty seconds for my subordinate to finish on the phone.{wait}{br24}{end}",
    "max": 35,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     4282
    ],
    "jp": "・・ともかく2人はつきあい始めた{wait}{br24}ある日　彼女が言った{br24}「ねえ晃　いつまでも・・いつまでも{br24}　私のことが　世界でいちばん好き?」{wait}{br24}高飛車ではない　甘えるような優しい口調だ{page}晃は答えた{br24}「もちろん・・いつまでも世界でいちばん君が好きだよ」{wait}{br24}しかし彼は言葉の意味なんかよりも{br24}静香が彼だけに見せる　甘えた態度に酔っていた{wait}{br24}同級生ども　こんな静香を見たことあるまい・・?{wait}{br24}しかし彼女が晃だけに見せるのは　それだけじゃなかった{wait}{br24}「じゃあ・・それを証明してみせて」{wait}{br24}げげっっ・・・・・・{page}{end}",
-   "en": "...Anyway, the two started going out.{wait}{br}One day she said, \"Hey, Akira, will you always... always love me more than anything in the world?\"{wait}{br}Not haughty. Sweet and coaxing.{page}Akira answered, \"Of course... I'll always love you more than anything in the world.\"{wait} But more than the meaning of the words, he was drunk on the sweetness Shizuka showed only him.{wait} Those classmates of his had never seen Shizuka like this, had they...?{wait} But that wasn't all she showed only Akira.{wait} \"Then... prove it.\"{wait} Uh-oh......{page}{end}",
+   "en": "{clear15}...Anyway, the two started going out.{wait}{br}One day she said, \"Hey, Akira, will you always... always love me more than anything in the world?\"{wait}{br}Not haughty. Sweet and coaxing.{page}Akira answered, \"Of course... I'll always love you more than anything in the world.\"{wait} But more than the meaning of the words, he was drunk on the sweetness Shizuka showed only him.{wait} Those classmates of his had never seen Shizuka like this, had they...?{wait} But that wasn't all she showed only Akira.{wait} \"Then... prove it.\"{wait} Uh-oh......{page}{end}",
    "max": 317,
    "notes": "",
    "status": "translated"

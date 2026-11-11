@@ -964,7 +964,7 @@
     587
    ],
    "jp": "あれっ　ランプがついてない!{br}親父は　家にいるときも{br}いつも　留守電は入れっぱなしなのに・・・{next}{end}",
-   "en": "Huh? The light's not on! My dad always leaves the answering machine on, even when he's home...{next}{end}",
+   "en": "Huh? The light's not on!{p}My dad always leaves the answering machine on, even when he's home...{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"

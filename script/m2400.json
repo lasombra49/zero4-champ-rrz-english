@@ -51,7 +51,7 @@
     2404
    ],
    "jp": "いや　今日は違うんだ{br}ちょっと聞きたいことがあってね{br}まこといるかな{next}{end}",
-   "en": "Not today. I just wanted to ask{br}somebody something. Is Makoto here?{next}{end}",
+   "en": "Not today. I just wanted to ask somebody something. Is Makoto here?{next}{end}",
    "max": 44,
    "notes": "",
    "status": "translated"
@@ -150,7 +150,7 @@
     2413
    ],
    "jp": "それよりさらに前{br}10年近くも　チャンプだった人なんて{br}ガンさんの息子なんだから{next}{end}",
-   "en": "And before that, the guy who{br}was Champ for almost ten years{br}was Gan-san's own son!{next}{end}",
+   "en": "And before that, the guy who was Champ for almost ten years was Gan-san's own son!{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -865,7 +865,7 @@
     2478
    ],
    "jp": "訳すと　電子制御燃焼噴射装置{br}今の高性能車のほとんどが{br}使用してる　重要なパーツだな{next}{end}",
-   "en": "A computer-controlled fuel{br}injection system. It's a key part{br}in most high-performance cars.{next}{end}",
+   "en": "A computer-controlled fuel injection system.{p}It's a key part in most high-performance cars.{next}{end}",
    "max": 68,
    "notes": "",
    "status": "translated"

@@ -216,7 +216,7 @@
     1519
    ],
    "jp": "ああ　来週から始まることになった{br}それに合わせて　アイスコース自体{br}一般にも自由に使えるようになる{next}{end}",
-   "en": "Yeah, they start next week. And the ice course itself will be open to the public from then, too.{next}{end}",
+   "en": "Yeah, they start next week.{p}And the ice course itself will be open to the public from then, too.{next}{end}",
    "max": 66,
    "notes": "",
    "status": "translated"

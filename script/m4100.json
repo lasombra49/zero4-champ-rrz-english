@@ -733,7 +733,7 @@
     4168
    ],
    "jp": "これは車のコンピューターを改良して{br}180kmで働くリミッターを{br}解除するものだよ{next}{end}",
-   "en": "This reworks the car's computer{br}to remove the speed limiter{br}that kicks in at 180 km/h.{next}{end}",
+   "en": "This reworks the car's computer to remove the limiter that kicks in at 180 km/h.{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
@@ -799,7 +799,7 @@
     4174
    ],
    "jp": "エンジンをバラして組み直すことにより{br}本来のパワーを100%引き出すのじゃ{br}高回転までスムーズに回るようになるぞ{next}{end}",
-   "en": "Strip the engine down and rebuild{br}it to get 100% of its power. It'll{br}rev smooth right up to the top.{next}{end}",
+   "en": "Strip the engine down and rebuild it to get 100% of its power.{p}It'll rev smooth right up to the top.{next}{end}",
    "max": 72,
    "notes": "",
    "status": "translated"

@@ -371,7 +371,7 @@
     3234
    ],
    "jp": "走れば　たちまち　バックミラーの彼方に消えた{page}ボクのゼロワンの　走行距離は{br24}すでに　1万キロを超えていた{wait}{br24}ある日　ボクがいつものように{br24}ドライブインで　休憩していると{br24}1人の男が　話しかけてきた{wait}{br24}男の話では{br24}ボクは　地元で有名人になっているらしい{page}レディーには　いつ挑戦するのかと聞かれたが{br24}ボクには話の内容が　全く理解できなかった{wait}{br24}詳しく聞くと　この辺りには　レディーと呼ばれる{br24}ゼロワンを駆る美女が　いるらしいのだ{wait}{br24}レディーは　箱根では敵なしの速さで{br24}何人もの男たちが　彼女に勝負を挑んだが{br24}誰1人　勝てる者はいなかった{page}いつの間にか　レディーに勝てば{br24}何でも言うことをきいてもらえるという{br24}ルールが　できあがったらしい{wait}{br24}ボクは　その男に　彼女がいつもいるという{br24}喫茶店を教えてもらい{br24}さっそく　行ってみることにした{page}{end}",
-   "en": "it would vanish in my rearview mirror in no time.{page}My Zero1 was already past 10,000 km.{wait}{br}One day, as I was resting at the drive-in as usual, a man spoke to me.{wait}{br}According to him, I'd become something of a local celebrity.{page}He asked when I was going to challenge the Lady, but I had no idea what he was talking about.{wait} When I asked, he said there's a beautiful woman around here called the Lady, who drives a Zero1.{wait} The Lady is unbeatable in Hakone. Plenty of men have challenged her, but not one has ever won.{page}At some point, a rule grew up: beat the Lady, and she'll do anything you ask.{wait}{br}The man told me about a coffee shop where she usually hangs out, and I decided to go right away.{page}{end}",
+   "en": "{clear15}it would vanish in my rearview mirror in no time.{page}My Zero1 was already past 10,000 km.{wait}{br}One day, as I was resting at the drive-in as usual, a man spoke to me.{wait}{br}According to him, I'd become something of a local celebrity.{page}He asked when I was going to challenge the Lady, but I had no idea what he was talking about.{wait} When I asked, he said there's a beautiful woman around here called the Lady, who drives a Zero1.{wait} The Lady is unbeatable in Hakone. Plenty of men have challenged her, but not one has ever won.{page}At some point, a rule grew up: beat the Lady, and she'll do anything you ask.{wait}{br}The man told me about a coffee shop where she usually hangs out, and I decided to go right away.{page}{end}",
    "max": 461,
    "notes": "",
    "status": "translated"
@@ -415,7 +415,7 @@
     3238
    ],
    "jp": "男が手を　おろすと{br24}2台のゼロワンは　一斉にスタートした{page}車が同じだけに　互角の勝負になると思っていた{br24}が　しかし　彼女のゼロワンは{br24}あっという間に　ボクの視界から　消えてしまった{wait}{br24}コーナリングスピードが　全く違う{wait}{br24}ボクが　料金所に戻ると{br24}彼女は車から降り　一休みしているところだった{wait}{br24}ボクは彼女に　手も足も出なかったのだ{page}「約束は　守ってもらうわよ」彼女は言った{br24}ボクは　うなずき　上半身　裸になって{br24}芦ノ湖を走りだした{wait}{br24}日差しは　容赦なく照りつけ　ボクは{br24}3分の2を走ったところで　意識を失ってしまった{page}{end}",
-   "en": "The man dropped his hand, and the two Zero1s took off together.{page}Same car, so I'd figured it would be an even match. But her Zero1 vanished from my sight in no time.{wait}{br}Her cornering speed was in another league.{wait}{br}When I got back to the toll gate, she was out of her car, taking a break.{wait}{br}I hadn't stood a chance against her.{page}\"You'll keep your promise,\" she said.{br}I nodded, stripped to the waist, and started running around Lake Ashi.{wait}{br}The sun beat down without mercy, and two-thirds of the way around, I passed out.{page}{end}",
+   "en": "{clear15}The man dropped his hand, and the two Zero1s took off together.{page}Same car, so I'd figured it would be an even match. But her Zero1 vanished from my sight in no time.{wait}{br}Her cornering speed was in another league.{wait}{br}When I got back to the toll gate, she was out of her car, taking a break.{wait}{br}I hadn't stood a chance against her.{page}\"You'll keep your promise,\" she said.{br}I nodded, stripped to the waist, and started running around Lake Ashi.{wait}{br}The sun beat down without mercy, and two-thirds of the way around, I passed out.{page}{end}",
    "max": 336,
    "notes": "",
    "status": "translated"
@@ -1031,7 +1031,7 @@
     3294
    ],
    "jp": "1日で　しっぽ巻いて帰って来たお主が{br}偉そうに言うな{next}{end}",
-   "en": "You came running home with your{br}tail between your legs after one{br}day, and you dare talk big?{next}{end}",
+   "en": "You came running home with your tail between your legs after one day,{p}and you dare talk big?{next}{end}",
    "max": 38,
    "notes": "",
    "status": "translated"

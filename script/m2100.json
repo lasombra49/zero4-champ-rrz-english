@@ -194,7 +194,7 @@
     2117
    ],
    "jp": "くそう　オレのいない間に{br}勝手なことしやがって{br}見つけたら　ぶっ飛ばしてやる!{next}{end}",
-   "en": "Dammit! The minute I'm gone, they start pulling stunts like that. If I find 'em, they're toast!{next}{end}",
+   "en": "Dammit! The minute I'm gone, they pull stunts like that. If I find 'em, they're toast!{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -986,7 +986,7 @@
     2189
    ],
    "jp": "次に　お前と話すときは{br}オレは日本チャンプだぜ!{br}口のきき方に　気をつけろよ!{next}{end}",
-   "en": "Next time we talk, I'll be the{br}Champ of Japan! So you'd better{br}watch your mouth!{next}{end}",
+   "en": "Next time we talk, I'll be the Champ of Japan! So you'd better watch your mouth!{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"

@@ -216,7 +216,7 @@
     4319
    ],
    "jp": "病院に駆けつけた村長は　やさしい声で言った{br24}「ランディ・・君はこの島のためにようやってくれた{br24}　何も気にすることはない・・次の機会にがんばろう」{page}ベッドに横たわるランディは　少し考えてから言った{br24}「・・村長サン　村長サンガ　どらいばーヤラナイカ?{br24}　モチロン　せってぃんぐハ　スベテ　僕ガ　ヤルカラ・・」{wait}{br24}村長は一瞬ビックリしたが　すぐに笑い出した{br24}「はっはっは　それがアメリカンジョークというやつか?」{wait}{br24}ランディは真剣だ{br24}「じょーくチガウ・・村長サンナラ　キット　デキル」{page}「しかし・・ワシと君とではタイムが2秒も違うんだぞ」{br24}村長は言った{wait}{br24}「タッタ2秒ダヨ　1ヶ月前ハ　20秒ダッタ!!」{br24}ランディの言う通り　村長は確実に速くなっていた{wait}{br24}しばらく考えて・・そして村長が言った{br24}「明日1日　ワシを徹底的にコーチしてくれるか?」{wait}{br24}ランディは　うれしそうに答えた{br24}「モチロン!!　デモ　僕ノこーちハ　キビシイヨ・・」{page}{end}",
-   "en": "The mayor rushed to the hospital and said gently, \"Randy... you've done so much for this island. Don't worry about a thing... We'll try again next time.\"{page}Lying in bed, Randy thought a moment, then said, \"...Mayor, why not you be driver? Of course, setting, I do all...\"{wait}{br24}The mayor was startled for a moment, then burst out laughing. \"Ha ha ha, is that what they call an American joke?\"{wait}{br24}Randy was serious. \"Not joke... Mayor, you can do, for sure.\"{page}\"But... there's two whole seconds between your time and mine,\" the mayor said.{wait}{br24}\"Only two second! One month ago, was twenty!!\" Just as Randy said, the mayor had gotten steadily faster.{wait}{br24}He thought for a while... then the mayor said, \"Will you coach me all day tomorrow, as hard as you can?\"{wait}{p}Randy answered happily, \"Of course!! But my coaching, is tough...\"{page}{end}",
+   "en": "{clear15}The mayor rushed to the hospital and said gently, \"Randy... you've done so much for this island. Don't worry about a thing... We'll try again next time.\"{page}Lying in bed, Randy thought a moment, then said, \"...Mayor, why not you be driver? Of course, setting, I do all...\"{wait}{br24}The mayor was startled for a moment, then burst out laughing. \"Ha ha ha, is that what they call an American joke?\"{wait}{br24}Randy was serious. \"Not joke... Mayor, you can do, for sure.\"{page}\"But... there's two whole seconds between your time and mine,\" the mayor said.{wait}{br24}\"Only two second! One month ago, was twenty!!\" Just as Randy said, the mayor had gotten steadily faster.{wait}{br24}He thought for a while... then the mayor said, \"Will you coach me all day tomorrow, as hard as you can?\"{wait}{p}Randy answered happily, \"Of course!! But my coaching, is tough...\"{page}{end}",
    "max": 500,
    "notes": "",
    "status": "translated"
@@ -931,7 +931,7 @@
     4384
    ],
    "jp": "お前　バカじゃないの?{br}この車ドライ用だろ{br}そんなんで勝てるわけないじゃないかよ{next}あーあ　こんなタイヤはいちゃって・・・{br}これじゃあ　いいタイム出ないはずだよ{next}{end}",
-   "en": "Are you an idiot? This car's set up{br}for dry! You can't win with that!{next}Geez, look at these tires...{br}No wonder your times stink.{next}{end}",
+   "en": "Are you an idiot? This car's set up for dry! You can't win with that!{next}Geez, look at these tires...{br}No wonder your times stink.{next}{end}",
    "max": 92,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     4387
    ],
    "jp": "しょうがねえなあ・・・{next}いいか　ゼロヨンってのはな{br}いかに路面にパワーを多く{br}伝えるかなんだよ{next}いくらエンジンにパワーがあっても{br}それが路面に伝わらなくちゃ{br}しょうがないだろ{next}{end}",
-   "en": "Oh, brother...{next}Listen. Zero-Yon is all about{br}how much power you can put{br}down to the road.{next}No matter how much power your{br}engine makes, it's useless if{br}it doesn't reach the road.{next}{end}",
+   "en": "Oh, brother...{next}Listen. Zero-Yon is all about{br}how much power you can put{br}down to the road.{next}No matter how much power your engine makes, it's useless if it doesn't reach the road.{next}{end}",
    "max": 104,
    "notes": "",
    "status": "translated"

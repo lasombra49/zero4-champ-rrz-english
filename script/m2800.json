@@ -161,7 +161,7 @@
     2814
    ],
    "jp": "ミドルターボじゃ{br}かなりパワーは上がるが{br}中速域しか使えん{next}{end}",
-   "en": "A Medium Turbo gives you a good{br}deal more power, but only in{br}the mid range.{next}{end}",
+   "en": "A Medium Turbo gives you a good deal more power, but only in the mid range.{next}{end}",
    "max": 40,
    "notes": "",
    "status": "translated"
@@ -172,7 +172,7 @@
     2815
    ],
    "jp": "ビッグターボじゃ{br}パワーは1番あるが{br}高速域のみのピーキーな特性じゃ{next}{end}",
-   "en": "A Big Turbo has the most power,{br}but it's peaky, all at the{br}high end.{next}{end}",
+   "en": "A Big Turbo has the most power, but it's peaky, all at the high end.{next}{end}",
    "max": 46,
    "notes": "",
    "status": "translated"

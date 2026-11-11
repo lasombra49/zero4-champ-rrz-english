@@ -538,7 +538,7 @@
     1273
    ],
    "jp": "実はな・・・{br}地底の穴から　大量の妖魔が{br}湧き出してきたのだ{next}{end}",
-   "en": "The truth is...{br}a horde of demons has come{br}pouring out of a pit in the earth.{next}{end}",
+   "en": "The truth is... a horde of demons has come pouring out of a pit in the earth.{next}{end}",
    "max": 46,
    "notes": "",
    "status": "translated"
@@ -824,7 +824,7 @@
     1299
    ],
    "jp": "ワシだけが　妖魔系の術を{br}おぼえていっただろう{br}あれは　その修行を積んでいたからなのだ{next}{end}",
-   "en": "I was the only one who learned{br}the demon arts, was I not? That{br}was because I had that training.{next}{end}",
+   "en": "I was the only one who learned the demon arts, was I not?{p}That was because I had that training.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"

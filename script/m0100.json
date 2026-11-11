@@ -673,7 +673,7 @@
     170
    ],
    "jp": "オレはエレベーターを待つのも　もどかしく{br24}一気に階段をかけおり　エボⅢに乗り込んだ{wait}{br24}「往復で5分か　キツイな」{page}{end}",
-   "en": "Too impatient to wait for the elevator, I flew down the stairs and jumped into my Evo III.{wait}{br}\"Five minutes round trip? That's tight.\"{page}{end}",
+   "en": "{clear15}Too impatient to wait for the elevator, I flew down the stairs and jumped into my Evo III.{wait}{br}\"Five minutes round trip? That's tight.\"{page}{end}",
    "max": 73,
    "notes": "",
    "status": "translated"

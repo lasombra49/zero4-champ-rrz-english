@@ -645,7 +645,7 @@
     3158
    ],
    "jp": "あなたのおかげで{br}以前から目をつけていた刑事の山田を{br}つかまえることができたわ{page}その報酬で　私は事務所を{br}持つことができたの{next}{end}",
-   "en": "Thanks to you, I caught Yamada,{br}the detective I've had my eye on{br}for a long time.{page}With the reward money,{br}I opened my own office.{next}{end}",
+   "en": "Thanks to you, I caught Yamada, the detective I've had my eye on for a long time.{page}With the reward money,{br}I opened my own office.{next}{end}",
    "max": 84,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     3187
    ],
    "jp": "そんなの今は　めったに無いわ{br}警察が動くときは{br}探偵は手を出さないことになっているの{next}{end}",
-   "en": "Those hardly ever come up these days. When the police are on a case, detectives stay out of it.{next}{end}",
+   "en": "Those hardly ever come up these days.{p}When the police are on a case, detectives stay out of it.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     3197
    ],
    "jp": "ところがそのドロボウちょっと変わってて{br}毎日のように出没するのに{br}1回も捕まったことが無いのよ{page}だから警察には任せておけないってんで{br}地元のお金持ちが賞金を{br}かけたってわけ{next}{end}",
-   "en": "Except this burglar's a little odd. He strikes almost every day, and he's never been caught once.{page}So the rich folks there decided they couldn't leave it to the police, and put up a reward.{next}{end}",
+   "en": "Except this burglar's a little odd.{p}He strikes almost every day, and he's never been caught once.{page}So the rich folks there decided they couldn't leave it to the police, and put up a reward.{next}{end}",
    "max": 112,
    "notes": "",
    "status": "translated"

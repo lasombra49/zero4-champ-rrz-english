@@ -403,7 +403,7 @@
     3337
    ],
    "jp": "なんと!!{wait}{br}そりゃ　お主　すごいことじゃぞ{br}あのサスケに　認められたのじゃから{next}{end}",
-   "en": "What!!{wait}{br}Why, that's something amazing. It means Sasuke acknowledged you.{next}{end}",
+   "en": "What!!{wait} Why, that's something amazing. It means Sasuke acknowledged you.{next}{end}",
    "max": 49,
    "notes": "",
    "status": "translated"

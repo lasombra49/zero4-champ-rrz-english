@@ -172,7 +172,7 @@
     3615
    ],
    "jp": "待てよ{br}たしか　女の子にからんでた奴らが{br}金をかけて賭博やってるって・・・{next}{end}",
-   "en": "Wait a sec.{br}Those guys bugging that girl said{br}something about betting money...{next}{end}",
+   "en": "Wait a sec. Those guys bugging that girl said something about betting money...{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     3633
    ],
    "jp": "だって　ゼロヨンのレースは{br}トーナメント制だよ{br}当日に組合わせが発表されるんだ{next}{end}",
-   "en": "Zero-Yon races are tournaments, see? The matchups are only announced on the day.{next}{end}",
+   "en": "Zero-Yon races are tournaments, see?{p}The matchups are only announced on the day.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     3665
    ],
    "jp": "ちょっと　相談があるんだ{br}悪いけど　これからうちに{br}来てくれないか?{next}{end}",
-   "en": "There's something I want to talk{br}about. Sorry, but could you{br}come over to my place now?{next}{end}",
+   "en": "There's something I want to talk about. Sorry, but could you come over to my place now?{next}{end}",
    "max": 44,
    "notes": "",
    "status": "translated"

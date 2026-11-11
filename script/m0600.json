@@ -174,7 +174,7 @@
     613
    ],
    "jp": "オレに?{br}何だろ{next}どれどれ{next}「{hero}よ　お主のおかげで{br}地底の穴から　妖魔が出てくる{br}危険は無くなった{next}しかし　それは出口の一つが{br}封印されたというだけで{br}根本の解決に　なったわけではない{next}つまり　妖魔には妖魔の世界があり{br}奴らが　こちら側の世界に来たがって{br}いるという事実に　変わりはないのじゃ{next}ワシは今　なぜ妖魔がこちらの世界に{br}やって来るのかを　調査しておる{next}調査が進むにつれ　非常に恐ろしい{br}事実が判明してきた{next}その内容については　この手紙では{br}伏せておくことにするが　ワシのような{br}年寄りの手に負えるものではない{next}お主にも手伝ってもらいたいというのが{br}正直な気持ちじゃが{br}今はまだ　そうするわけにはいかん{next}なぜならば　お主にはお主の生活があり{br}目標があるじゃろう{br}今は　それに全力を傾けるべきじゃ{next}じゃがもし　ワシらの力だけでは{br}どうしようもならなくなったときには{br}ぜひ　お主の力を貸してもらいたい{next}その時まで　くいの残らぬよう{br}自分の夢を追いかけてくれ{br}　　　　　　　　　　　　　　　　さゆり」{next}・・・・・・{next}ばあちゃん・・・{next}無道{br}判明した事実って　一体なんなんだ?{next}{end}",
-   "en": "For me?{br}What's this?{next}Let's see...{next}\"{hero}, thanks to you, the{br}danger of demons coming out of{br}the pit is gone.{next}But only one exit has been{br}sealed. The root of the problem{br}is not solved.{next}In short, the demons have a world of their own, and they still want to come over to this side.{next}I am now looking into why the{br}demons come to this world.{next}As I dig deeper, I am finding out{br}some truly terrible things.{next}I won't write them in this letter,{br}but they are more than an old{br}woman like me can handle.{next}Truth be told, I'd like your help,{br}but I can't ask for it yet.{next}After all, you have a life of your{br}own, and goals of your own. You{br}should give them everything now.{next}But if ever the day comes when our strength alone isn't enough, I hope you will lend us yours.{next}Until then, chase your dream,{br}so you'll have no regrets.{br}{x:120}Sayuri\"{next}......{next}Granny...{next}Mudo,{br}what are these terrible things?{next}{end}",
+   "en": "For me?{br}What's this?{next}Let's see...{next}\"{hero}, thanks to you, the{br}danger of demons coming out of{br}the pit is gone.{next}But only one exit has been{br}sealed. The root of the problem{br}is not solved.{next}In short, the demons have a world of their own, and they still want to come over to this side.{next}I am now looking into why the{br}demons come to this world.{next}As I dig deeper, I am finding out{br}some truly terrible things.{next}I won't write them in this letter,{br}but they are more than an old{br}woman like me can handle.{next}Truth be told, I'd like your help,{br}but I can't ask for it yet.{next}After all, you have a life of your own, and goals of your own.{p}You should give them everything now.{next}But if ever the day comes when our strength alone isn't enough, I hope you will lend us yours.{next}Until then, chase your dream,{br}so you'll have no regrets.{br}{x:120}Sayuri\"{next}......{next}Granny...{next}Mudo,{br}what are these terrible things?{next}{end}",
    "max": 624,
    "notes": "",
    "status": "translated"
@@ -196,7 +196,7 @@
     629
    ],
    "jp": "そうか・・・{next}無道　今日のところは帰るよ{br}何かあったら　すぐ連絡してくれ{br}約束だぞ!{next}{end}",
-   "en": "I see...{next}Mudo, I'll head home for today.{br}If anything happens, call me right{br}away. Promise!{next}{end}",
+   "en": "I see...{next}Mudo, I'll head home for today. If anything happens, call me right away. Promise!{next}{end}",
    "max": 59,
    "notes": "",
    "status": "translated"
@@ -273,7 +273,7 @@
     639
    ],
    "jp": "おお　{hero}　{br}調度いいところに来た{br}今　連絡しようと思っていたところだ{next}{end}",
-   "en": "Oh, {hero}!{br}You came at just the right time.{br}I was about to call you.{next}{end}",
+   "en": "Oh, {hero}! You came at just the right time. I was about to call you.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"

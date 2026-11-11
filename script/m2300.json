@@ -249,7 +249,7 @@
     2322
    ],
    "jp": "今日の為に　チューンと練習を重ね{br}全力で向かってくる対戦相手との{br}勝負で八百長やって負けるんだ{next}{end}",
-   "en": "Against a guy who tuned and practiced for today and is giving it his all, I'd be throwing the race.{next}{end}",
+   "en": "Against a guy who tuned and practiced for today and is giving it his all,{p}I'd be throwing the race.{next}{end}",
    "max": 72,
    "notes": "",
    "status": "translated"

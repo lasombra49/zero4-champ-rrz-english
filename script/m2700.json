@@ -73,7 +73,7 @@
     2706
    ],
    "jp": "わかった!{br}あのじじい{br}オレのこと　試してやがるんだ!{page}一回　断られたからって{br}あきらめる様な奴には{br}チューンしない主義なんだ　きっと{next}{end}",
-   "en": "I got it! The old man was{br}testing me!{page}I bet it's a rule of his: he doesn't tune for anybody who gives up after getting turned down once.{next}{end}",
+   "en": "I got it! The old man was{br}testing me!{page}I bet it's a rule of his: he won't tune for anyone who gives up after one no.{next}{end}",
    "max": 84,
    "notes": "",
    "status": "translated"
@@ -95,7 +95,7 @@
     2708
    ],
    "jp": "うむ　近頃めずらしい若者じゃ{br}この間の無礼を許してくれい{br}もちろんチューンはさせてもらうぞ　タダで{next}{end}",
-   "en": "\"Hmm, you're a rare young man these days. Forgive my rudeness. Of course I'll tune your car.{p}For free.\"{next}{end}",
+   "en": "\"Hmm, you're a rare young man these days. Forgive my rudeness.{p}Of course I'll tune your car.{p}For free.\"{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     2788
    ],
    "jp": "そんなら　今　ワイがやっとった・・・{br}そや　こんなことしてる場合やあらへん{br}あんたのこと　無道はんが探しとったで{next}{end}",
-   "en": "Sure thing, the one I was just on... Whoa, wait, no time for that! Mudo's been lookin' for you, pal!{next}{end}",
+   "en": "Sure thing, the one I was just on... Whoa, wait, no time for that!{p}Mudo's been lookin' for you, pal!{next}{end}",
    "max": 68,
    "notes": "",
    "status": "translated"
