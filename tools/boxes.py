@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "tools" / "boxes.json"
 # origin "x,y" -> (name, max px per line, max lines per page)
 BOXES = {
-    "68,169": ("dialogue", 175, 3),      # 176+ px: white bar on the frame (QA 2026-11-11); waits: textfit ARROW_PX
+    "68,169": ("dialogue", 178, 3),      # (the white frame bar was the colour-attribute columns: asm vwf_attrcol)
     "12,169": ("dialogue_noportrait", 234, 3),
     "72,169": ("shop_prompt", 174, 3),
     "68,185": ("save_prompt", 178, 1),

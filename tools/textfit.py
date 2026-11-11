@@ -21,9 +21,9 @@ SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 
              "{sp4}": 4, "{sp6}": 6, "{ball}": 12}           # {ball}: drawn kanji slot (tools/mkfont.py)
 XTOK = re.compile(r"\{x:(\d+)\}")
 FW = "　"            # full-width space, code 86: 8 px
-# boxes whose waits draw a prompt arrow right after the line's last glyph: past maxw - 7 px the arrow lands on
-# the frame and is never erased (white bar, visual QA 2026-11-11)
-ARROW_BOXES = {"dialogue", "dialogue_noportrait", "shop_prompt", "save_prompt"}
+# boxes that keep ARROW_PX free on a line that waits (empty: the white frame bar this was meant for turned out
+# to be the colour-attribute columns, fixed in asm/vwf.asm vwf_attrcol)
+ARROW_BOXES = set()
 ARROW_PX = 7
 
 
