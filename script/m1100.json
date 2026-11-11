@@ -414,7 +414,7 @@
     1140
    ],
    "jp": "{col24}　　　　　　　　　　　　　　00円{br}{end}",
-   "en": "{col24}{x:112}00{br}{end}",
+   "en": "{col24}{x:112}00¥{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
