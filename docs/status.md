@@ -92,8 +92,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
      Mini stories translated (2026-11-11): all 264, so the whole script is done (4228 / 4228). Prose is
      {br24}-lined (textfit wraps mini_prose 224 px x 8). Choice rows inside prose use {x:N} from the JP
      spacing (8 px per full-width space, 8 px digits/kana); the one stray {col20} (0DD6DB) was dropped
-     (docs/polish.md). New names in glossary.md (RR-Z people). Next: review the mini stories (reviewer
-     agents, pairs files), visual QA of a mini story (warp.py m00..m14, titles' centring, choice rows),
+     (docs/polish.md). New names in glossary.md (RR-Z people). Mini review done (4 reviewers, 4 Important
+     fixes, minors in docs/polish.md). In-game (warp.py m04 on the build): {next} does NOT clear the
+     mini box, so textfit turns a mini {p} into {wait}{clear15} (just {clear15} after an authored {wait});
+     pages are split at {wait} boundaries (scratch tool minirefit.py logic: write "{wait}{p}").
+     Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
