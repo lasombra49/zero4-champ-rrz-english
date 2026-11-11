@@ -824,7 +824,7 @@
     377
    ],
    "jp": "{nowait}{col24}{num}　　　　　　空　　き{br}{br}{end}",
-   "en": "{nowait}{col24}{num}{x:48}Empty{br}{br}{end}",
+   "en": "{nowait}{col24}{num}{x:48}EMPTY{br}{br}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"

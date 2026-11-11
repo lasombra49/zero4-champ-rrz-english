@@ -86,9 +86,13 @@ Controls and screens learned (which button confirms, how to end a turn), for the
 
 ## This game (RR-Z)
 - SNES: A confirms / advances text, B cancels. The home screen is a room picture with a command menu on the
-  right (Go Out, Look at Car, Drag Race, Map, Items, Save/Load...); up/down + A. "Map" lists places to visit.
-- The hero is Aki Akazawa (the player's name, `{hero}`; the save's name may show as kana typed earlier, ignore
-  that). Names and terms: `glossary.md`. Prices show the yen sign after the number ("158500¥", decided).
+  right (Go Out, Look at Car, Drag Race, Map, Items, Save/Load...); up/down + A. "Map" is a city map with a
+  hand cursor (it accelerates while held); small active spots (~25 px, an icon's top-right) turn the hand red.
+- The hero is Akazawa with the player's first name (`{hero}`); Aki is his sister. Name him something else
+  (e.g. KEN) on name entry so every `{hero}` spot is checkable. Names and terms: `glossary.md`. Price lists show
+  the yen sign after the number ("158500¥", decided); the wallet box keeps "¥ 3500000" as the original.
+- A new game's first steps (2026-11-11): opening, room decorating, Go Out buys the map; the dealer did not
+  unlock in 125 calls (same in the original): resume from work/playtest/s_newgame/0094.mss (file 1 saved).
 - Known and not to report: the Stealth board minigame's own graphics text (banners, card names) is still
   Japanese (graphics pass pending); car spec screen maker names and 円 (graphics); mini-story 8-line pages that
   run onto the bottom art (as the original).
