@@ -138,6 +138,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
      centred "I" copied into font slot $49 (mkfont FIXED). Third sweep (tour_en3, build from before the file
      select / keyboard work): en04 59/60 ok (ch10 re-checked: fine), en05 issues fixed (Port Polish, centred I);
      remaining graphics there: race-day card (s_EF0F66), car spec maker katakana + 円, W Chance reel, Perfect 7 回.
+     Round 3 (tour_en3, 2026-11-11, one session; a second worker on the same repo does the graphics pass and
+     its own en04/en05 chunks - coordinate here): r3_00-03 reviewed. Fixed: white frame bar (engine,
+     asm vwf_attrcol: colour-attribute columns clamped; 14/14 scenes clean, dialogue back to 178 px, arrow rule
+     off), ¥ after the price (D27), car-name {sub58} reserve 56 px (textfit SUB58_CAR), "I-I lost", Buying /
+     Selling (highlight width), parlor rules pages, 36 mid-sentence page breaks reworded, polish list done
+     (all ticked or waived). Open from round 3:
+       - Stealth board minigame (s_EF2CE0/2D58/2D5E/2DBA) is all Japanese: banners 事件発生 / あかざわの番 /
+         カード / 逮捕, prompt "Aボタンで止まります", 逮捕しますか?, cards 1歩移動カード / 投げ縄 / 2歩移動カード,
+         使う / 捨てる. Not text data in any encoding and no font reads while it shows: its own tile graphics
+         and tilemaps -> graphics pass (find the tileset with lzlog.lua / vramfind.py on the scene).
+       - s_EF300E (RPG map with garbage), s_EF3CCC / s_EF3EA0 (garbage picture window, freeze): race /
+         minigame entries the warp cannot drive (the original falls back to the title instead). Needs a real
+         play check (playtester agent) before calling it a bug.
+       - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
+         pages are 8 lines too (m04 checked), so kept.
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
