@@ -103,6 +103,17 @@ byte for byte; the encoding is a cousin of RR's (hiragana in the same order, あ
   car descriptions. inventory.NEAR / build.put_near: their targets are packed back into bank $CC
   (0C06E7-0CEF86, freed by relocation) and the entries rewritten; verified in battle (enemy name, command).
 
+## Text reached outside the rewritten tables (checked 2026-11-11, after RR's [$04],y item-list bug)
+- The English build fills every old text region with $FF, so a missed pointer shows garbage, never Japanese.
+- Static (original ROM, scratch scans): no split LDA #lo / #hi / #bank loads into text (RR's pattern), no other
+  24-bit or 16-bit pointer table into the text (only coincidental byte runs in graphics data), no Japanese
+  string with an {end} outside the 6 regions. The 2 orphans (0C97BE, 0CD378: RPG lines) have no reference.
+- Runtime: `tools/lua/stale.lua` logs any CPU read of the old $CD-$CF regions (bank $CC is repacked, so not
+  watched): the original ROM trips it at the text VM ($D0:6FF4); the English build gave 0 hits in a story scene
+  and in the RPG field/menu route. Full-sweep run: `warp.py sweep --script tools/lua/stale.lua --tag stale_en`.
+- Still Japanese by design of the work left: tile-drawn graphics text and the small-font strings (graphics.md
+  G1-G24), which are not in the message table at all.
+
 ## Next
 - Exact table length (code bound), messages reached another way (menus, names, graphics text), event VM.
 - Table entries that are not text (decode as "zzzz..." runs): find and exclude at extraction.
