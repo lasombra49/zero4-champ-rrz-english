@@ -700,7 +700,7 @@
     4163
    ],
    "jp": "何丁目で捕まえる?{br}{br}{nowait}{col24}　1丁目　2丁目　3丁目　4丁目{end}",
-   "en": "Which chome will you catch him in?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
+   "en": "Which chome do we catch him in?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
    "max": 47,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     4184
    ],
    "jp": "{col24}CPUチューン　　　　　　　00円{br}{end}",
-   "en": "{col24}ECU Tune{x:112}00 yen{br}{end}",
+   "en": "{col24}ECU Tune{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -920,7 +920,7 @@
     4185
    ],
    "jp": "{col24}エアロチューン　　　　　　　00円{br}{end}",
-   "en": "{col24}Aero Tune{x:112}00 yen{br}{end}",
+   "en": "{col24}Aero Tune{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -931,7 +931,7 @@
     4186
    ],
    "jp": "{col24}ポート研磨　　　　　　　　00円{br}{end}",
-   "en": "{col24}Port Polishing{x:112}00 yen{br}{end}",
+   "en": "{col24}Port Polishing{x:112}00{br}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -942,7 +942,7 @@
     4187
    ],
    "jp": "{col24}軽量化{sp4}　　　　　　　　　00円{br}{end}",
-   "en": "{col24}Weight Cut{x:112}00 yen{br}{end}",
+   "en": "{col24}Weight Cut{x:112}00{br}{end}",
    "max": 27,
    "notes": "",
    "status": "translated"
@@ -953,7 +953,7 @@
     4188
    ],
    "jp": "{col24}ボアアップ　　　　　　　　　00円{br}{end}",
-   "en": "{col24}Bore-Up{x:112}00 yen{br}{end}",
+   "en": "{col24}Bore-Up{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     4189
    ],
    "jp": "{col24}TCS　　　　　　　　　　　00円{br}{end}",
-   "en": "{col24}TCS{x:112}00 yen{br}{end}",
+   "en": "{col24}TCS{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"

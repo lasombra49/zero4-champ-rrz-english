@@ -1008,7 +1008,7 @@
     2091
    ],
    "jp": "{col24}こわいお面{sp4}　　　　　　　　00円{br}{end}",
-   "en": "{col24}Scary Mask{x:112}00 yen{br}{end}",
+   "en": "{col24}Scary Mask{x:112}00{br}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
@@ -1030,7 +1030,7 @@
     2093
    ],
    "jp": "{col24}長寿の薬{sp4}　　　　　　　　00円{br}{end}",
-   "en": "{col24}Life Pills{x:112}00 yen{br}{end}",
+   "en": "{col24}Life Pills{x:112}00{br}{end}",
    "max": 27,
    "notes": "",
    "status": "translated"
@@ -1041,7 +1041,7 @@
     2094
    ],
    "jp": "{col24}エリクサー　　　　　　　　　00円{br}{end}",
-   "en": "{col24}Elixir{x:112}00 yen{br}{end}",
+   "en": "{col24}Elixir{x:112}00{br}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     2097
    ],
    "jp": "スーパーEFI　　　　　　　00円{br}{end}",
-   "en": "Super EFI{x:112}00 yen{br}{end}",
+   "en": "Super EFI{x:112}00{br}{end}",
    "max": 22,
    "notes": "",
    "status": "translated"

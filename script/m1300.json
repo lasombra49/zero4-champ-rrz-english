@@ -865,7 +865,7 @@
     1378
    ],
    "jp": "大輔のとこに練習しに行くか{br}{br}{nowait}{col24}　　　　　はい　　　　いいえ{end}",
-   "en": "Should I go practice at Daisuke's?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
+   "en": "Practice at Daisuke's?{br}{br}{nowait}{col24}{x:40}Yes{x:88}No{end}",
    "max": 42,
    "notes": "",
    "status": "translated"

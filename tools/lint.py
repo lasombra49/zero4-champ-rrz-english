@@ -44,6 +44,14 @@ def problems(seg, rules):
         w = textfit.wrap(seg["id"], en)
         if len(re.findall(r"\{(?:next|page)\}", w)) > len(re.findall(r"\{(?:next|page|p)\}", en)):
             out.append("overflow: a page needs more lines than the box (shorten it or add {p})")
+        import boxes                       # a choice prompt (menus never split) that outgrows the box
+        lim = boxes.limits(seg["id"])
+        jp_last = re.split(r"\{(?:next|page)\}", jp)[-1]
+        if lim and "{nowait}" in w:
+            pg = [p for p in re.split(r"\{(?:next|page)\}", w) if "{nowait}" in p][-1]
+            n = len(re.split(r"\{br(?:24)?\}", pg))
+            if n > lim[2] and n > len(re.split(r"\{br(?:24)?\}", jp_last)):
+                out.append(f"prompt: the question wraps, so the choice page has {n} lines (box {lim[2]})")
     except ValueError as e:
         out.append(f"width: {e}")
     return out

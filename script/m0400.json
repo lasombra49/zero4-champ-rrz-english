@@ -898,7 +898,7 @@
     481
    ],
    "jp": "あ　赤沢さんですか{br}チャンプに挑戦するんですね{br}{nowait}{col24}　　　　はい　　　いいえ{end}",
-   "en": "Oh, Mr. Akazawa.{br}You want to challenge the Champ?{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
+   "en": "Oh, Mr. Akazawa.{br}Challenging the Champ?{br}{nowait}{col24}{x:32}Yes{x:72}No{end}",
    "max": 48,
    "notes": "",
    "status": "translated"
