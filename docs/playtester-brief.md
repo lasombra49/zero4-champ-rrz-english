@@ -92,7 +92,8 @@ Controls and screens learned (which button confirms, how to end a turn), for the
 - Known and not to report: the Stealth board minigame's own graphics text (banners, card names) is still
   Japanese (graphics pass pending); car spec screen maker names and 円 (graphics); mini-story 8-line pages that
   run onto the bottom art (as the original).
-- Chapter home savestates (made from this build by tools/debug/warp.py --state-out): work/playtest/chNN.mss.
-  They start on the chapter's home screen; a chapter's events may need a few days (menu "Go Out") to trigger.
+- Do NOT use the warp-made chapter home savestates (work/playtest/chNN.mss) for normal play: they carry
+  fresh-game flags (no car, story not started), so menus misbehave and resets there are not real bugs. Start
+  from the title (new game) or from a savestate a playtester reached by real play.
 - Races: a Zero-Yon race is mashing the accelerator and shifting; the gearbox is usually automatic in the
   practice/test runs. Don't spend the budget on winning: reaching the race, its result screen and back is enough.
