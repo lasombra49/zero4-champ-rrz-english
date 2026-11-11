@@ -931,7 +931,7 @@
     4186
    ],
    "jp": "{col24}ポート研磨　　　　　　　　00円{br}{end}",
-   "en": "{col24}Port Polishing{x:112}00¥{br}{end}",
+   "en": "{col24}Port Polish{x:112}00¥{br}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"

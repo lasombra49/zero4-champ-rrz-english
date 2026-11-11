@@ -77,8 +77,15 @@ def from_art(art):
     return [sum(0x80 >> x for x, c in enumerate(r) if c == "#") for r in art], w
 
 
+# fixed-cell copies for text drawn in 8 px cells outside the VWF (tools/modtext.py: pachinko, mahjong, mysteries):
+# the game's original, uncropped glyph in a kana slot English never uses (a cropped narrow I left a gap there)
+FIXED = {0x49: 0x70}          # ぢ slot <- the original "I"
+
+
 def build(d):
     glyphs, adv, amap = {}, [8] * 256, {}
+    for code, src in FIXED.items():
+        glyphs[code] = glyph(d, src)
     for ch, code in REUSE.items():
         g, w = crop(glyph(d, code))
         glyphs[code], adv[code], amap[ch] = g, w + 1, code

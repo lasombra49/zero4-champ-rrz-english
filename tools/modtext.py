@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from tbl import Table  # noqa: E402
 
 BASE, LIMIT = 0xFFE000, 0xFFF000
+FIXED_I = 0x49                # tools/mkfont.py FIXED: the original, centred 8x16 "I"
 
 
 CODES = {"{FFFD}": 0xFFFD, "{FFFC}": 0xFFFC}   # half-step new line; end of the mysteries page's highlight block
@@ -49,7 +50,7 @@ def words(tab, en, maxline, sid):
         for ch in [c for p in parts for c in ([p] if p in CODES else p)]:
             if ch in CODES:
                 out.append(CODES[ch]); continue
-            b = tab.encode(ch)
+            b = bytes([FIXED_I]) if ch == "I" else tab.encode(ch)   # centred I for the 8 px cells (mkfont)
             if len(b) != 1:
                 sys.exit(f"modtext {sid}: {ch!r} is not a 1-byte glyph")
             out.append(b[0] - 6)
