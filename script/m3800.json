@@ -84,7 +84,7 @@
     3807
    ],
    "jp": "まこと君の妹さんを誘拐した男と{br}チャンプの調査の依頼主とは{br}同一人物なのよ{next}{end}",
-   "en": "The man who kidnapped Makoto's sister is the same man who hired me to look into the Champ.{next}{end}",
+   "en": "The man who kidnapped Makoto's sister is the man who hired me to look into the Champ.{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -590,7 +590,7 @@
     3853
    ],
    "jp": "暴力にも屈さないし{br}この間なんか　返り討ちにあって{br}うちの若い衆5人やられちまいました{next}{end}",
-   "en": "They don't scare, and just the other day one of 'em turned the tables and beat five of my boys.{next}{end}",
+   "en": "They don't scare,{p}and just the other day one of 'em turned the tables and beat five of my boys.{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"

@@ -139,7 +139,7 @@
     3412
    ],
    "jp": "さあね　探偵はそんなことに{br}首を突っ込んじゃいけないのよ{br}依頼されたことをやるだけ{next}{end}",
-   "en": "Who knows. A detective shouldn't{br}stick her nose into that.{br}We just do what we're hired for.{next}{end}",
+   "en": "Who knows. A detective shouldn't stick her nose into that. We just do what we're hired for.{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"

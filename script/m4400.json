@@ -392,7 +392,7 @@
     4435
    ],
    "jp": "よし　わかった{br}このオレが　ドライ　ウエット　アイス{br}全部まとめてブチ抜いてやる!{next}ウエットとアイスでも優勝して{br}チャンプに挑戦してやるぜ!!{next}{end}",
-   "en": "Okay, I get it. I'll blow 'em all{br}away, dry, wet and ice!{next}I'll win the wet and ice races too,{br}and then I'll take on the Champ!!{next}{end}",
+   "en": "Okay, I get it. I'll blow 'em all{br}away, dry, wet and ice!{next}I'll win the wet and ice races too, and then I'll take on the Champ!!{next}{end}",
    "max": 86,
    "notes": "",
    "status": "translated"
@@ -656,7 +656,7 @@
     4459
    ],
    "jp": "アイスコース開催までは{br}まだ少し時間があるんだ{br}またやってくれるだろ　テストドライバー{next}{end}",
-   "en": "There's still a little time before{br}the ice course opens. You'll do{br}it again, won't you, test driver?{next}{end}",
+   "en": "There's still a little time before the ice course opens. You'll do it again, won't you, test driver?{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"
@@ -942,7 +942,7 @@
     4485
    ],
    "jp": "二度と　こんなことしてみやがれ!{br}このゼロヨンレーサーのカガミ{br}赤沢様が容赦しねえぞ!!{next}{end}",
-   "en": "Try this again, and the model{br}Zero-Yon racer, the great{br}Akazawa, won't go easy on you!!{next}{end}",
+   "en": "Try this again, and the model Zero-Yon racer, the great Akazawa,{p}won't go easy on you!!{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"

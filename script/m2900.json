@@ -227,7 +227,7 @@
     2920
    ],
    "jp": "きっと今回も何か裏があるに違いない{br}保険の勧誘か　何かのセールス・・・{br}まさか宗教ってことは　ないよなあ{next}{end}",
-   "en": "There's gotta be a catch this time, too. Insurance, or some sales pitch... It's not a cult, is it?{next}{end}",
+   "en": "There's gotta be a catch this time, too. Insurance, or some sales pitch...{p}It's not a cult, is it?{next}{end}",
    "max": 70,
    "notes": "",
    "status": "translated"
@@ -282,7 +282,7 @@
     2925
    ],
    "jp": "オレに何か・・・{br}言っとくけどオレ　何も買わないし{br}保険にも　宗教にも入らないよ{next}{end}",
-   "en": "What do you want from me...{br}Just so you know, I'm not buying{br}anything. No insurance, no cults.{next}{end}",
+   "en": "What do you want from me... Just so you know, I'm not buying anything.{p}No insurance, no cults.{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"

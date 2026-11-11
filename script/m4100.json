@@ -755,7 +755,7 @@
     4170
    ],
    "jp": "車を軽くするのは　パワーを上げるのと{br}同じくらい効果があるんだ{br}ゼロヨンには不可欠なチューンだね{next}{end}",
-   "en": "Making a car lighter works just as well as adding power. For Zero-Yon, it's a must-have tune.{next}{end}",
+   "en": "Making a car lighter works just as well as adding power.{p}For Zero-Yon, it's a must-have tune.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
@@ -766,7 +766,7 @@
     4171
    ],
    "jp": "オーバーサイズのピストンを入れて{br}一度に燃やすガソリンの量を増やすんだ{br}チューンの要と言っていいね{next}{end}",
-   "en": "We put in oversize pistons so it{br}burns more gas at a time. You{br}could call it the heart of tuning.{next}{end}",
+   "en": "We put in oversize pistons so it burns more gas at a time.{p}You could call it the heart of tuning.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"

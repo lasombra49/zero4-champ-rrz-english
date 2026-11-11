@@ -558,7 +558,7 @@
     751
    ],
    "jp": "スーパーEFIをつけた後{br}オレのタイムは飛躍的に上がった{br}もう　誰にも負ける気はしなかった{next}{end}",
-   "en": "Once I put the Super EFI on, my{br}times shot way up. I didn't think{br}anybody could beat me anymore.{next}{end}",
+   "en": "Once I put the Super EFI on, my times shot way up.{p}I didn't think anybody could beat me anymore.{next}{end}",
    "max": 59,
    "notes": "",
    "status": "translated"

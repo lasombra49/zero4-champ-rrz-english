@@ -18,7 +18,7 @@
     4001
    ],
    "jp": "やよいちゃんは　安全なところに{br}預かってもらっているから{br}心配はいらないって{next}{end}",
-   "en": "Tell him Yayoi's being looked{br}after somewhere safe, so{br}there's nothing to worry about.{next}{end}",
+   "en": "Tell him Yayoi's being looked after somewhere safe,{p}so there's nothing to worry about.{next}{end}",
    "max": 49,
    "notes": "",
    "status": "translated"
@@ -117,7 +117,7 @@
     4010
    ],
    "jp": "よくやった　関選手!!{br}これであいつら3連敗だ!{br}相当ひどい損をしたハズだぞ!{next}{end}",
-   "en": "Way to go, Seki!!{br}That's three losses in a row{br}for them! They must be hurting!{next}{end}",
+   "en": "Way to go, Seki!! That's three losses in a row for them! They must be hurting!{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
@@ -744,7 +744,7 @@
     4067
    ],
    "jp": "そして　今日のレースの結果がでる{br}直前に　抜け出して{br}その足で　警察に向かったって訳{next}{end}",
-   "en": "Then, right before today's race{br}results came in, I slipped out{br}and went straight to the police.{next}{end}",
+   "en": "Then, right before today's race results came in, I slipped out and went straight to the police.{next}{end}",
    "max": 61,
    "notes": "",
    "status": "translated"

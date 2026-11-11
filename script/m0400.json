@@ -29,7 +29,7 @@
     402
    ],
    "jp": "{clear}{col00}ドイツのニュルブルリンク・サーキットでR32GTーRの{br}タイムを21秒も縮め　世界記録を出した速さは本物{br}誰が乗っても速いセッティングも一般人には魅力だ{end}",
-   "en": "{clear}{col00}It beat the R32 GT-R at the Nurburgring by 21 seconds for a world record. Real speed, and a setup that's fast for anyone.{end}",
+   "en": "{clear}{col00}It beat the R32 GT-R at the Nurburgring by 21 seconds for a world record.{p}Real speed, and a setup that's fast for anyone.{end}",
    "max": 102,
    "notes": "",
    "status": "translated"
@@ -1008,7 +1008,7 @@
     491
    ],
    "jp": "ああ{br}アイスコースは　まだだけどな{next}そこでお前にテストドライバーとして{br}ウエットコースで走ってもらいたいんだ{br}いろいろ取りたいデータがあるんでな{next}お前だって　他の連中より先に{br}練習できるんだ{br}悪い話じゃないだろ{next}{end}",
-   "en": "Yeah. The ice course isn't yet.{next}So I want you to run the wet{br}course as our test driver.{br}There's data we need to collect.{next}And you get to practice before{br}everybody else.{br}Not a bad deal, huh?{next}{end}",
+   "en": "Yeah. The ice course isn't yet.{next}So I want you to run the wet course as our test driver.{p}There's data we need to collect.{next}And you get to practice before{br}everybody else.{br}Not a bad deal, huh?{next}{end}",
    "max": 128,
    "notes": "",
    "status": "translated"

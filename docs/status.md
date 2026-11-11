@@ -102,6 +102,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
      the previous page get {clear15} when carry + lines > 8 (scratch carry.py logic). Border-bar scan:
      pixel (248,y) white while (249,190) is frame = glitch. Open: boot frames still Japanese (file select
      最初から, name-entry kana grid and 削/終: graphics/name-entry work, not yet done).
+     Second sweep (tour_en2, 175 px build): en02 60 ok; en03 23 issues. Stale-pointer check (user request:
+     "text that calls the Japanese even though there's English", RR's bug): static scans clean, stale.lua
+     probe sweep 0 hits in 234 scenes (docs/re/text.md). But modules with their OWN text formats exist:
+       - pachinko machine screen, 16-bit glyph words at $82:E978: DONE (tools/pachinko.py/.json, $FF:E000).
+       - mahjong: $83:79E0 "メンツを選んで", $83:79F8 "このメンバーでいいですか?", opponent names +
+         descriptions $83:7A2A-$83:7C31 (pointer list at $83:7A14, 11 entries); same word format, own kanji set
+         (find its kanji base like $E6:1310 for pachinko: trace the drawer, tools/lua/pachi_text.lua pattern).
+       - post-game "mysteries explained" page $87:E8E8-$87:EFDF (~1500 bytes, word format, $7FFD/$7FFC codes,
+         leading full-width spaces for indent): explains the memo, Mayumi, Reiko, the Champ. Not translated.
+       - car spec screen: maker names in katakana (トヨタ...) and 円 after the price: format not found yet.
+       - tune list: prices clipped ("158500 ye") and a grey strip past the frame (s_EF21BA...).
+     Other en03 items: s_EF0D9E prompt 0EF651 ("Should I go practice at Daisuke's?") wraps so the Yes/No row is a
+     4th line; s_EF0DE6 after "Okay, take the starting line." goes to a top-down road view with black squares
+     (original returns to the title: maybe a hang, check); race-day rainbow title card, W Chance display, Perfect
+     7 "64回" are graphics. White bar on the dialogue frame: still in 14 tour_en2 scenes with the 175 px rule
+     (s_EF181C, s_EF29AA..29FC, s_EF7848, s_EF796E, s_EF865E, s_EF8D3E/90/C4, s_EF9A16, s_EFA9EC); textfit now also
+     keeps 7 px for the prompt arrow on waiting lines (ARROW_PX) but that did not clear it. The bar = frame tile at
+     map row 21-22 col 31 changing 5005 -> 6005 (palette 4 -> 0 + priority; $06BC colour attr 20); the WRAM map
+     $7E:2800 (DMA'd by $D0:75B0 to VRAM $7C00) is not written there (tools/lua/vramwatch.lua): find the writer
+     of VRAM $7EBF/$7EDF (maybe DMA from another buffer or the {col}/clear routine), then clamp in asm.
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use

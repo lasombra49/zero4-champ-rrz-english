@@ -227,7 +227,7 @@
     1320
    ],
    "jp": "それから賞金のことじゃが{br}妖魔を倒すと「ギル」という{br}エネルギーのかたまりを出すことがある{next}{end}",
-   "en": "Now, about the bounty. Beat a demon, and sometimes it gives off a lump of energy called \"gil.\"{next}{end}",
+   "en": "Now, about the bounty.{p}Beat a demon, and sometimes it gives off a lump of energy called \"gil.\"{next}{end}",
    "max": 57,
    "notes": "",
    "status": "translated"
@@ -249,7 +249,7 @@
     1322
    ],
    "jp": "妖魔を倒す以外にも　フロアを{br}クリアすることでも　ギルは手に入る{br}フロアクリアボーナスといったところじゃ{next}{end}",
-   "en": "Besides beating demons, you also get gil for clearing a floor. A floor clear bonus, you might say.{next}{end}",
+   "en": "Besides beating demons, you also get gil for clearing a floor.{p}A floor clear bonus, you might say.{next}{end}",
    "max": 65,
    "notes": "",
    "status": "translated"

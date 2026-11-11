@@ -84,7 +84,7 @@
     3907
    ],
    "jp": "来週のノーマルコースのレースに{br}ランキング6位の{br}高田って奴が出場するハズだ{next}{end}",
-   "en": "In next week's normal course race, a guy named Takada, ranked sixth, should be entered.{next}{end}",
+   "en": "In next week's normal course race, a guy named Takada, ranked sixth,{p}should be entered.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     3997
    ],
    "jp": "作戦があるんだ{br}このオレに任せろ{br}今　お前が動き回ったら逆効果だ{next}{end}",
-   "en": "I've got a plan.{br}Leave it to me. If you go running{br}around now, you'll make it worse.{next}{end}",
+   "en": "I've got a plan. Leave it to me. If you go running around now, you'll make it worse.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"

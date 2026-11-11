@@ -62,7 +62,7 @@
     3005
    ],
    "jp": "違うんです{br}弟は　別に頭が悪い訳じゃないんです{br}私よりもずっと成績はよかったんです{page}高校の時もずっと{br}私が　勉強を教わっていたし{br}まあ　学年は同じだったんですけど・・{page}あいつ家でも　全く勉強なんか{br}してなかったのに{br}東大間違いなしって言われてたんです{next}{end}",
-   "en": "No, it's not like that. My brother's not dumb. His grades were way better than mine.{page}All through high school, I was the{br}one getting help from him. Well,{br}we were in the same grade, but...{page}He never studied at home, not once, and they said he was a sure thing for Tokyo University.{next}{end}",
+   "en": "No, it's not like that. My brother's not dumb. His grades were way better than mine.{page}All through high school, I was the one getting help from him.{p}Well, we were in the same grade, but...{page}He never studied at home, not once,{p}and they said he was a sure thing for Tokyo University.{next}{end}",
    "max": 165,
    "notes": "",
    "status": "translated"
@@ -183,7 +183,7 @@
     3016
    ],
    "jp": "どうして　私とあんたが兄弟だって{br}わかるのよ{page}彼女　あなたがゼロヨンやってるのも{br}知ってたのよ{br}それって　おかしいわ{next}{end}",
-   "en": "Then how did she know you{br}and I are related?{page}She even knew you race Zero-Yon.{br}Doesn't that seem weird to you?{next}{end}",
+   "en": "Then how did she know you{br}and I are related?{page}She even knew you race Zero-Yon. Doesn't that seem weird to you?{next}{end}",
    "max": 72,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     3045
    ],
    "jp": "・・・・・{br}私の父と母は{br}芸術大学で知り合ったわ{page}彫刻を専攻していた父が{br}ピアノ科の母に一目惚れしたの{page}父は母に彫刻のモデルに{br}なってくれるように頼んだわ{page}最初はイヤがっていた母も父のあまりの{br}熱心さに　ついに根負けして{br}モデルになることを引き受けたの{page}そのうち2人は愛し合うようになり{br}将来を誓い合った・・・{page}母の実家は仙台の名家で{br}相当の　お金持ちだったわ{page}1人娘の母は　溺愛され{br}何不自由なく育ったの{page}それにひきかえ　父は貧しい家に生まれ{br}幼い頃　両親を亡くして{page}親せきに　たらい回しにされ{br}やっかい者扱いを受けて育った{page}そんな父が　唯一心を許していたのが{br}中学校の美術の先生だったの{page}その先生は　彫刻が専門で{br}父はたちまち彫刻の　とりこになったわ{page}父には　その才能があり{br}数ヵのコンクールで　賞を取り{page}特待生扱いで高校　大学へと{br}進学することができたの{page}ある日　結婚を誓い合った父と母は{br}許しをもらいに　母の実家へと行った{page}母は　やさしい両親が{br}すぐに許してくれると思っていた{page}「お前の選んだ男なら{br}間違いはない」と{next}{end}",
-   "en": ".....{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first,{p}but he was so eager that she finally gave in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted on, and never wanted for anything.{page}My father, on the other hand, was born poor, and lost his parents when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to{br}was his junior high art teacher.{page}That teacher specialized in sculpture,{br}and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
+   "en": ".....{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first,{p}but he was so eager that she finally gave in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted on, and never wanted for anything.{page}My father, on the other hand, was born poor, and lost his parents when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to was his junior high art teacher.{page}That teacher specialized in sculpture, and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
    "max": 635,
    "notes": "",
    "status": "translated"
@@ -513,7 +513,7 @@
     3046
    ],
    "jp": "ところが母の両親は激怒し{br}父に　ひどいことを言った{page}「お前みたいな　ろくで無しに{br}かわいい娘がやれるか」と{next}{end}",
-   "en": "But her parents were furious, and said horrible things to my father.{page}\"How dare a good-for-nothing like you{br}ask for our precious daughter!\"{next}{end}",
+   "en": "But her parents were furious, and said horrible things to my father.{page}\"How dare a good-for-nothing like you ask for our precious daughter!\"{next}{end}",
    "max": 70,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     3047
    ],
    "jp": "そして父と母は　大学をやめ{br}駆け落ちしたの{page}2人は貧しかったけど{br}とても幸せだった{page}でも裕福に育った母には{br}とてもきびしい生活だったわ{page}母は私を身ごもり{br}私が生まれると同時に死んでしまった{page}父は泣きさけび　悲しみにくれたわ{br}多分　私がいなかったら{br}自殺してしまったに違いないでしょう{page}父は私をとても可愛がってくれたわ{br}お金になることなら　どんなことでもやり{br}私は何一つ不自由したことはなかった{page}父にとって　私は全てだった・・・{page}私が小学校1年生のとき{br}母の両親がやって来て{br}私を仙台の家に連れて行ったの{page}泣いてすがる父に　母の両親は{br}「お前が娘を殺したんだ」と言ったわ{page}「お前が娘に苦労をかけ{br}殺してしまったんだ」と{br}父には返す言葉はなかった・・・{page}私をうばわれた父にできることは{br}母の両親に認められる彫刻家になり{br}私を取り返すことだけだった{page}その日から父は鬼神のように{br}彫刻に打ち込んだわ{page}そして10年の歳月をかけ{br}その作品は完成したの{page}それは私を身ごもっていたときの{br}母の姿を模したものだった{page}その作品は美しく　それを発表すれば{br}確実に超一流の彫刻家としての{br}名声を得ることができるはずだったわ{next}{end}",
-   "en": "So my parents quit college{br}and eloped.{page}They were poor,{br}but very happy.{page}But for my mother, who had grown up{br}rich, it was a very hard life.{page}She became pregnant with me,{br}and died the moment I was born.{page}My father wept and grieved. If it weren't for me, I'm sure he would have taken his own life.{page}He doted on me. He'd do any work that paid, and I never wanted for anything.{page}I was everything to him...{page}When I was in first grade, my mother's parents came and took me away to their home in Sendai.{page}As my father wept and begged,{br}they told him, \"You killed{br}our daughter.\"{page}\"You made her suffer, and you killed her.\" My father had nothing to say to that...{page}All he could do, with me taken from him, was become a sculptor her parents would respect,{p}and win me back.{page}From that day on, he threw himself into his sculpture like a man possessed.{page}And after ten years,{br}the work was finished.{page}It was a statue of my mother,{br}while she was carrying me.{page}It was so beautiful that once he showed it, he was sure to win fame as a first-class sculptor.{next}{end}",
+   "en": "So my parents quit college{br}and eloped.{page}They were poor,{br}but very happy.{page}But for my mother, who had grown up{br}rich, it was a very hard life.{page}She became pregnant with me,{br}and died the moment I was born.{page}My father wept and grieved. If it weren't for me, I'm sure he would have taken his own life.{page}He doted on me. He'd do any work that paid, and I never wanted for anything.{page}I was everything to him...{page}When I was in first grade,{p}my mother's parents came and took me away to their home in Sendai.{page}As my father wept and begged,{br}they told him, \"You killed{br}our daughter.\"{page}\"You made her suffer, and you killed her.\" My father had nothing to say to that...{page}All he could do, with me taken from him, was become a sculptor her parents would respect,{p}and win me back.{page}From that day on, he threw himself into his sculpture like a man possessed.{page}And after ten years,{br}the work was finished.{page}It was a statue of my mother,{br}while she was carrying me.{page}It was so beautiful that once he showed it, he was sure to win fame as a first-class sculptor.{next}{end}",
    "max": 665,
    "notes": "",
    "status": "translated"
@@ -667,7 +667,7 @@
     3060
    ],
    "jp": "1つ目のゲートから緊急信号が{br}送られて　ゲートが閉まるまでに{br}約10秒のタイムラグがあるの{next}{end}",
-   "en": "When the first gate sends the alarm, there's a lag of about 10 seconds before the gates close.{next}{end}",
+   "en": "When the first gate sends the alarm,{p}there's a lag of about 10 seconds before the gates close.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"

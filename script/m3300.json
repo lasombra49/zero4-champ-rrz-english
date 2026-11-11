@@ -436,7 +436,7 @@
     3340
    ],
    "jp": "へえ　そうなの・・まあいいや{br}別に忍者なんかに　なりたくねえもの{br}他の仲間に　忍者に転職してもらおう{page}そういえば　あのサスケって忍者{br}さゆり殿によろしくって言ってたけど{br}「さゆり」って誰なんだろ　美人かな?{next}{end}",
-   "en": "Oh, really... Well, whatever. I don't wanna be a ninja anyway.{p}I'll have one of my friends become one.{page}Come to think of it, that ninja Sasuke said to give his regards to Lady Sayuri. Who's \"Sayuri\"?{p}Is she pretty?{next}{end}",
+   "en": "Oh, really... Well, whatever. I don't wanna be a ninja anyway.{p}I'll have one of my friends become one.{page}Come to think of it, that ninja Sasuke said to give his regards to Lady Sayuri.{p}Who's \"Sayuri\"?{p}Is she pretty?{next}{end}",
    "max": 129,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     3398
    ],
    "jp": "・・・・・{br}あなたに彼女ができないわけ{br}よ{dashL}{dashM}{dashR}っく　わかったわ・・・{next}{end}",
-   "en": ".....{br}Now I understand perfectly{br}why you don't have a girlfriend...{next}{end}",
+   "en": "..... Now I understand perfectly why you don't have a girlfriend...{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"

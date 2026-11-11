@@ -21,6 +21,10 @@ SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 
              "{sp4}": 4, "{sp6}": 6, "{ball}": 12}           # {ball}: drawn kanji slot (tools/mkfont.py)
 XTOK = re.compile(r"\{x:(\d+)\}")
 FW = "　"            # full-width space, code 86: 8 px
+# boxes whose waits draw a prompt arrow right after the line's last glyph: past maxw - 7 px the arrow lands on
+# the frame and is never erased (white bar, visual QA 2026-11-11)
+ARROW_BOXES = {"dialogue", "dialogue_noportrait", "shop_prompt", "save_prompt"}
+ARROW_PX = 7
 
 
 def expand_x(line):
@@ -124,6 +128,21 @@ def wrap(sid, en):
         if any(is_menu(par) for par in page.split("{br}")):
             chunk = ["{br}".join(lines)]          # a page with a menu is never split (lists outgrow the box)
         else:
+            if name in ARROW_BOXES:               # leave room for the prompt arrow after a waiting line
+                last_waits = (seps[pi] in ("{next}", "{page}", "{page7}") if pi < len(seps)
+                              else bool(re.match(r"\{(next|page|page7|wait)\}", tail)))
+                done = False
+                while not done:
+                    done = True
+                    ends = {i for i in range(maxl - 1, len(lines), maxl)} | {i for i, ln in enumerate(lines)
+                                                                             if ln.endswith("{wait}")}
+                    if last_waits:
+                        ends.add(len(lines) - 1)
+                    for i in sorted(ends):
+                        if width(lines[i]) > maxw - ARROW_PX and " " in lines[i]:
+                            lines[i:i + 1] = lines[i].rsplit(" ", 1)
+                            done = False
+                            break
             chunk = ["{br}".join(lines[i:i + maxl]) for i in range(0, len(lines), maxl)]
         pages.append("{next}".join(chunk))        # overflow pages of one authored page: {next}
     out = pages[0]
