@@ -29,7 +29,7 @@
     4402
    ],
    "jp": "まあな{next}{end}",
-   "en": "Guess not.{next}{end}",
+   "en": "Heh, true.{next}{end}",
    "max": 7,
    "notes": "",
    "status": "translated"
@@ -348,7 +348,7 @@
     4431
    ],
    "jp": "メチャメチャ　すげーじゃねーか{next}{end}",
-   "en": "That's freakin' incredible!{next}{end}",
+   "en": "That's incredible!{next}{end}",
    "max": 19,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     4433
    ],
    "jp": "そんなことねえよ{br}オレにだって　あと3秒くらい{br}縮められるぜ!{next}{end}",
-   "en": "No way!{br}I can cut 3 seconds,{br}no problem!{next}{end}",
+   "en": "No way! Even I can{br}shave off another{br}3 seconds!{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"

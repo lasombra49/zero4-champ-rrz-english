@@ -62,7 +62,7 @@
     2105
    ],
    "jp": "どうしちゃったの?{br}調子悪いじゃない{next}{end}",
-   "en": "What's the matter?{br}You're off your game tonight.{next}{end}",
+   "en": "What's the matter?{br}You're off your game.{next}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
@@ -139,7 +139,7 @@
     2112
    ],
    "jp": "ええ　まあね{br}ただ最近ここに水をまく奴らがいるけど{next}{end}",
-   "en": "Pretty much. Except lately{br}some guys keep watering{br}down the road here.{next}{end}",
+   "en": "Pretty much. Except lately{br}some guys keep dumping{br}water on the road here.{next}{end}",
    "max": 34,
    "notes": "",
    "status": "translated"
@@ -161,7 +161,7 @@
     2114
    ],
    "jp": "それが　違うみたいなのよ{br}奴ら　水をまいた上で{br}ゼロヨンやってるの{next}{end}",
-   "en": "Doesn't look like it.{br}They water the road and then{br}run Zero-Yon on it.{next}{end}",
+   "en": "Nope, doesn't look like it.{br}They water the road and then{br}run Zero-Yon on it.{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"

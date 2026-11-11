@@ -755,7 +755,7 @@
     4368
    ],
    "jp": "当たりめえよ{br}現役のすごさを思い知らせてやる{next}{end}",
-   "en": "You know it.{br}I'll show you what a pro can do.{next}{end}",
+   "en": "You know it.{br}I'll show you what a real racer can do.{next}{end}",
    "max": 32,
    "notes": "",
    "status": "translated"
@@ -854,7 +854,7 @@
     4377
    ],
    "jp": "しょうがねえな{br}もう一回やるか?{br}{nowait}{col24}　　　　　やる　　　　　やらない{end}",
-   "en": "Oh, brother.{br}Wanna go again?{br}{nowait}{col24}{x:40}Race{x:96}Pass{end}",
+   "en": "Oh, brother.{br}Wanna go again?{br}{nowait}{col24}{x:40}Race{x:96}Quit{end}",
    "max": 43,
    "notes": "",
    "status": "translated"
@@ -920,7 +920,7 @@
     4383
    ],
    "jp": "・・・・ん!?{next}おい　お前{br}ちょっと車　見せろ!{next}{end}",
-   "en": "....Huh?!{next}Hey, you.{br}Let me see your car!{next}{end}",
+   "en": "...Huh?!{next}Hey, you.{br}Let me see your car!{next}{end}",
    "max": 33,
    "notes": "",
    "status": "translated"

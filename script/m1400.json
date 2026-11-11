@@ -271,7 +271,7 @@
     1424
    ],
    "jp": "悪いのはオレの方だろ{br}ほら　謝ってやるから{br}早く立ち上がれよ{next}{end}",
-   "en": "Nah, it was my fault, right?{br}Come on, I'm apologizing.{br}Get up already.{next}{end}",
+   "en": "Yeah, I'm the one at fault, right?{br}Come on, I'm apologizing.{br}Get up already.{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -480,7 +480,7 @@
     1443
    ],
    "jp": "いや{br}そんなことはないハズなんだが・・・{next}{end}",
-   "en": "No, that shouldn't happen{br}again, really...{next}{end}",
+   "en": "No, that shouldn't be{br}a problem, really...{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"

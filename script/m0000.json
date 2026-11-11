@@ -458,7 +458,7 @@
     41
    ],
    "jp": "こっ　こんなところで{br}立ち話ってのも何ですから{br}場所を変えませんか?{next}{end}",
-   "en": "W-why don't we go somewhere{br}better than standing around{br}talking here?{next}{end}",
+   "en": "W-why don't we go somewhere{br}else? Standing around talking{br}here is kind of...{next}{end}",
    "max": 46,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     97
    ],
    "jp": "約束は守ってもらうぜ{next}{end}",
-   "en": "You'll keep your word.{next}{end}",
+   "en": "Now keep your word.{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"

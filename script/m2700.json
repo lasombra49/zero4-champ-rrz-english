@@ -139,7 +139,7 @@
     2712
    ],
    "jp": "あんなムカつく　じじいの店なんて{br}絶対行かねえ!{next}{end}",
-   "en": "I'm never going to that old{br}crank's shop again!{next}{end}",
+   "en": "I'm never going to that jerk{br}of a geezer's shop again!{next}{end}",
    "max": 33,
    "notes": "",
    "status": "translated"
@@ -282,7 +282,7 @@
     2725
    ],
    "jp": "じゃあ　じいさん{br}これから　よろしく頼むよ{br}くれぐれも　ていねいに扱ってくれ{next}{end}",
-   "en": "Okay, gramps.{br}Take good care of me from{br}now on. Handle with care.{next}{end}",
+   "en": "Okay, gramps.{br}Look after my ride from now{br}on. Handle her with care.{next}{end}",
    "max": 46,
    "notes": "",
    "status": "translated"
@@ -491,7 +491,7 @@
     2745
    ],
    "jp": "ズルッ{next}{end}",
-   "en": "WHOA!{next}{end}",
+   "en": "Slip!{next}{end}",
    "max": 7,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     2758
    ],
    "jp": "あんなことや{next}{end}",
-   "en": "this happened...{next}{end}",
+   "en": "All sorts of things...{next}{end}",
    "max": 10,
    "notes": "",
    "status": "translated"
@@ -645,7 +645,7 @@
     2759
    ],
    "jp": "あんなことまで・・・{next}{end}",
-   "en": "and even this happened...{next}{end}",
+   "en": "And even stuff like THIS...{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"

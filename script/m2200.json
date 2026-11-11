@@ -370,7 +370,7 @@
     2233
    ],
    "jp": "そうですね{next}{end}",
-   "en": "You bet.{next}{end}",
+   "en": "Right.{next}{end}",
    "max": 9,
    "notes": "",
    "status": "translated"
@@ -766,7 +766,7 @@
     2269
    ],
    "jp": "ノーマル車で行っても{br}勝てっこないしなあ・・・{next}{end}",
-   "en": "No way I can win{br}in a stock car...{next}{end}",
+   "en": "No way I can win{br}in an unmodified car...{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"

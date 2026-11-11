@@ -528,7 +528,7 @@
     666
    ],
    "jp": "{clear}ほかの車を売ってくれますか?{br}{br}{nowait}{col24}　　　　　　はい　　　いいえ{end}",
-   "en": "{clear}Will you sell me another car?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
+   "en": "{clear}Got another car to sell me?{br}{br}{nowait}{col24}{x:48}Yes{x:88}No{end}",
    "max": 42,
    "notes": "",
    "status": "translated"

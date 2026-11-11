@@ -84,7 +84,7 @@
     2907
    ],
    "jp": "おい　今日のバイト代　{num}00円{br}いらないのかい?{next}{end}",
-   "en": "Hey, don't you want{br}today's {num}00 yen?{next}{end}",
+   "en": "Hey, don't you want your pay{br}for today, {num}00 yen?{next}{end}",
    "max": 34,
    "notes": "",
    "status": "translated"
@@ -183,7 +183,7 @@
     2916
    ],
    "jp": "そんでもって　さらに{br}あなたになら　ア・ゲ・ル{next}{end}",
-   "en": "And on top of that...{br}\"For you, I'll give it all up...\"{next}{end}",
+   "en": "And on top of that...{br}\"For you, I'll give you e-ve-ry-thing...\"{next}{end}",
    "max": 28,
    "notes": "",
    "status": "translated"
@@ -568,7 +568,7 @@
     2951
    ],
    "jp": "おお　なんと夜明けの長かったことよ{next}{end}",
-   "en": "Oh, what a long night that was.{next}{end}",
+   "en": "Oh, how long the dawn took to come!{next}{end}",
    "max": 24,
    "notes": "",
    "status": "translated"
@@ -832,7 +832,7 @@
     2975
    ],
    "jp": "よお亜紀　偶然だな{next}{end}",
-   "en": "Hey, Aki. Fancy meeting you here.{next}{end}",
+   "en": "Hey, Aki. Small world, huh?{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"

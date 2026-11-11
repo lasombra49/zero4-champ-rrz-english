@@ -117,7 +117,7 @@
     110
    ],
    "jp": "ゼロヨンやってて{br}おまえの親父を知らない奴はいねえよ{next}「藤原大作」ったら{br}日本のゼロヨンレース全てを取りしきる{br}超大物プロモーターだろ{next}{end}",
-   "en": "Nobody who races Zero-Yon{br}doesn't know your old man.{next}Daisaku Fujiwara. The big-shot promoter who runs every Zero-Yon race in Japan, right?{next}{end}",
+   "en": "Anyone who races Zero-Yon{br}knows your old man.{next}Daisaku Fujiwara. The big-shot promoter who runs every Zero-Yon race in Japan, right?{next}{end}",
    "max": 90,
    "notes": "",
    "status": "translated"
@@ -216,7 +216,7 @@
     119
    ],
    "jp": "ズルッ{next}{end}",
-   "en": "WHOA!{next}{end}",
+   "en": "Slip!{next}{end}",
    "max": 7,
    "notes": "",
    "status": "translated"
@@ -227,7 +227,7 @@
     120
    ],
    "jp": "お　おまえなあ・・・{next}{end}",
-   "en": "Y-you gotta be kidding me...{next}{end}",
+   "en": "You've gotta be kidding me...{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"
@@ -260,7 +260,7 @@
     123
    ],
    "jp": "なんだ　どうした?{br}続けるぞ{next}{end}",
-   "en": "What's the matter?{br}Anyway, I'll go on.{next}{end}",
+   "en": "What's the matter?{br}Moving on.{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -315,7 +315,7 @@
     128
    ],
    "jp": "それはな{br}例えばウエットコースができるってことを{br}前もって知ったら{next}コースができる前に{br}道路に水をまいたりして練習する奴が{br}絶対でてくるだろ{next}できたばかりのコースだと{br}自分にもチャンプになれる可能性が{br}あるなんて思う奴が多いだろうし{next}まあ　そんなんでチャンプになれる程{br}甘いもんじゃ無いけどな{next}{end}",
-   "en": "Well, if people knew ahead of time{br}that a wet course was coming,{next}some guys would start watering{br}down roads to practice before{br}it even opened.{next}With a brand-new course, lots{br}of guys would figure they had{br}a shot at being Champ, too.{next}Not that it's easy enough to{br}become Champ that way.{next}{end}",
+   "en": "Well, if people knew ahead of time{br}that a wet course was coming,{next}some guys would start watering{br}down roads to practice before{br}it even opened.{next}With a brand-new course, lots{br}of guys would figure they had{br}a shot at being Champ, too.{next}Not that you become Champ{br}that easily.{next}{end}",
    "max": 183,
    "notes": "",
    "status": "translated"
@@ -937,7 +937,7 @@
     194
    ],
    "jp": "オ　オレのこと知らないのか・・・{next}{end}",
-   "en": "H-he doesn't know who I am...{next}{end}",
+   "en": "He doesn't even know who I am...{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"

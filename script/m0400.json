@@ -953,7 +953,7 @@
     486
    ],
    "jp": "ちえっ　冷てえなあ{next}{end}",
-   "en": "Tch. Cold.{next}{end}",
+   "en": "Tch. That's cold.{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"
@@ -1008,7 +1008,7 @@
     491
    ],
    "jp": "ああ{br}アイスコースは　まだだけどな{next}そこでお前にテストドライバーとして{br}ウエットコースで走ってもらいたいんだ{br}いろいろ取りたいデータがあるんでな{next}お前だって　他の連中より先に{br}練習できるんだ{br}悪い話じゃないだろ{next}{end}",
-   "en": "Yeah. The ice course isn't yet.{next}So I want you to run the wet course as our test driver.{p}There's data we need to collect.{next}And you get to practice before{br}everybody else.{br}Not a bad deal, huh?{next}{end}",
+   "en": "Yeah. The ice course isn't, though.{next}So I want you to run the wet course as our test driver.{p}There's data we need to collect.{next}And you get to practice before{br}everybody else.{br}Not a bad deal, huh?{next}{end}",
    "max": 128,
    "notes": "",
    "status": "translated"
