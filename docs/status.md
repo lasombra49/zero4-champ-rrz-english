@@ -96,6 +96,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
      fixes, minors in docs/polish.md). In-game (warp.py m04 on the build): {next} does NOT clear the
      mini box, so textfit turns a mini {p} into {wait}{clear15} (just {clear15} after an authored {wait});
      pages are split at {wait} boundaries (scratch tool minirefit.py logic: write "{wait}{p}").
+     Visual QA sweep of the English build (2026-11-11, `warp.py sweep --tag tour_en`, chunks in
+     work/qa/chunks, verdicts in work/qa/verdicts; original sheets are work/qa/warp): en01 done. Fixed from it:
+     dialogue lines 176 px+ draw a white bar over the frame (box now 175 px); mini segments that continue
+     the previous page get {clear15} when carry + lines > 8 (scratch carry.py logic). Border-bar scan:
+     pixel (248,y) white while (249,190) is frame = glitch. Open: boot frames still Japanese (file select
+     最初から, name-entry kana grid and 削/終: graphics/name-entry work, not yet done).
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
