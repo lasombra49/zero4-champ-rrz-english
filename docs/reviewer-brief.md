@@ -44,6 +44,13 @@ the controller saves it.
   Kansai salesman patter (pal, ya, D26); Ahriman speaks in broken capitals with "..."; Sayuri and the Sages
   are old-timers; Mudo and Sasuke archaic-lite. Hindu / yokai / racehorse names are deliberate.
 
+## Mini-story batches (mini01-mini04)
+- Short standalone stories, one per car (list in `docs/synopsis.md`), each with its own narrator and cast
+  (names in glossary.md, RR-Z people). Prose box 224 px x 8 lines; `{br24}` is a line break, `{clear15}` clears it.
+  Several stories branch on races or numbered choices: `{nowait}{col24}{x:N}1{x:N}2...` / `{x:N}Yes{x:N}No` rows.
+- Censored real names in the JP (セOの魂, ターOネーター2, 内田有O) stay censored ("Se...a", "Ter...nator 2").
+- Puns are reworked rather than footnoted; judge whether the English joke lands, not whether it is literal.
+
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say
   what it means.
