@@ -72,46 +72,46 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [x] 0E9168 - "That, I'll gladly accept!"
 - [x] 0EC2B4 - "Not today. I just wanted to ask about something. Is Makoto here?"
 - [x] 0EBBDA - "safer" added: "But it'd be better to just do what he says..."
-- [ ] 0EC054 - "I promise" added (in character; optional)
-- [ ] 0EBB9A - "Only if worst comes to worst."
-- [ ] 0EC017 - "an amazing woman"
-- [ ] 0EA7B7 - "Is that so?"
-- [ ] 0EABF1 - "Can I just sit in on a game by myself?" (optional)
-- [ ] 0EB0C1 - "I'm better than anybody at EVERYTHING! Ka ka ka ka ka!!"
-- [ ] 0EB116 - "Quit thinking about garbage."
-- [ ] 0EB74E - "You're asking ME to throw the race?!"
-- [ ] 0EB908 - spell the stretch: "Uuugh..."
-- [ ] 0EB8DC - Makoto softer: "That's not it! But..."
-- [ ] 0EB6D5 - "Hey, you!" (optional)
-- [ ] staff "Mr. Akazawa" vs friends' "Akazawa": check the convention holds everywhere
-- [ ] 0EC9CC - keep the trailing "but": "You'll want to search for the setting that suits you best,"
-- [ ] 0EC497 - "Are you kidding? Gan-san's the one who..."
-- [ ] 0ECE67 - "But why would anyone send this..." (optional)
-- [ ] Announcer/staff "Mr. Akazawa" (0ED801-0ED8BB etc.): check against RR's system lines
-- [ ] 0EF6C0 - "Please go to the starting line."
-- [ ] 0F0176 - "had the Champ investigated" (optional)
-- [ ] 0EE7ED - "Seeing how chummy he was with the old geezer, they must go way back."
-- [ ] 0EE851 - "somebody who knows this part of town" (optional)
-- [ ] 0EDC92 - keep the "hot" joke: "Things are heating up, you two!"
-- [ ] 0EE281 - "a cheaper-looking house than I expected"
-- [ ] 0EE509 - stammer "H-he's wiping off lipstick!"
-- [ ] 0EDFA5 - "You don't have to say it with a straight face..."
-- [ ] 0F0DC1 - Yayoi refined: "Oh! Thank you so much for helping me that day. I never thanked you properly."
-- [ ] 0F0FB3 - "Well... he said I'm not to go out for a while, starting today..."
-- [ ] 0F0F44 - "What's wrong?"
-- [ ] 0F12DA - "Okay, then..." (optional)
-- [ ] 0F1406 - "Jeez, she sure changes her tune fast..."
-- [ ] 0F14B7 - "rescued his sister"
-- [ ] 0F1A5D - "the only thing left is to get rid of 'em"
-- [ ] 0F1C7C - 付けねらう: "we'll be on your girl's tail"
-- [ ] 0F1847 - "Don't mess with me!"
-- [ ] 0F1F8C - "Since when is that praise?!" (optional)
-- [ ] 0F07A0 - "Remember the day Makoto's sister was kidnapped?"
-- [ ] 0F0AAA - Daisuke 悪いな: "Sorry about this."
-- [ ] 0F0BA2 - "That shouldn't be the case..."
-- [ ] 0F0C2A - "Do you want to make my father the villain that badly?!"
-- [ ] 0F078E - Reiko: "..........You're right."
-- [ ] 0F2634 - さっそく: "I've got a favor to ask you right off."
+- [x] 0EC054 - "I promise" added (in character; optional)
+- [x] 0EBB9A - "Only if worst comes to worst."
+- [x] 0EC017 - "an amazing woman"
+- [x] 0EA7B7 - "Is that so?"
+- [x] 0EABF1 - "Can I just sit in on a game by myself?" (optional) - waived: current line is fine
+- [x] 0EB0C1 - "I'm better than anybody at EVERYTHING! Ka ka ka ka ka!!"
+- [x] 0EB116 - "Quit thinking about garbage."
+- [x] 0EB74E - "You're asking ME to throw the race?!"
+- [x] 0EB908 - spell the stretch: "Uuugh..."
+- [x] 0EB8DC - Makoto softer: "That's not it! But..."
+- [x] 0EB6D5 - "Hey, you!" (optional)
+- [x] staff "Mr. Akazawa" vs friends' "Akazawa": check the convention holds everywhere - checked 2026-11-11: officials, staff and announcers say "Mr. Akazawa"; friends, fans and Makoto's family plain "Akazawa" (D1); 15 of 50 赤沢さん lines are staff
+- [x] 0EC9CC - keep the trailing "but": "You'll want to search for the setting that suits you best,"
+- [x] 0EC497 - "Are you kidding? Gan-san's the one who..."
+- [x] 0ECE67 - "But why would anyone send this..." (optional)
+- [x] Announcer/staff "Mr. Akazawa" (0ED801-0ED8BB etc.): check against RR's system lines - kept: same convention as above
+- [x] 0EF6C0 - "Please go to the starting line."
+- [x] 0F0176 - "had the Champ investigated" (optional) - waived: current line is fine
+- [x] 0EE7ED - "Seeing how chummy he was with the old geezer, they must go way back."
+- [x] 0EE851 - "somebody who knows this part of town" (optional)
+- [x] 0EDC92 - keep the "hot" joke: "Things are heating up, you two!"
+- [x] 0EE281 - "a cheaper-looking house than I expected"
+- [x] 0EE509 - stammer "H-he's wiping off lipstick!"
+- [x] 0EDFA5 - "You don't have to say it with a straight face..."
+- [x] 0F0DC1 - Yayoi refined: "Oh! Thank you so much for helping me that day. I never thanked you properly."
+- [x] 0F0FB3 - "Well... he said I'm not to go out for a while, starting today..."
+- [x] 0F0F44 - "What's wrong?"
+- [x] 0F12DA - "Okay, then..." (optional) - waived: current line is fine
+- [x] 0F1406 - "Jeez, she sure changes her tune fast..."
+- [x] 0F14B7 - "rescued his sister"
+- [x] 0F1A5D - "the only thing left is to get rid of 'em"
+- [x] 0F1C7C - 付けねらう: "we'll be on your girl's tail"
+- [x] 0F1847 - "Don't mess with me!"
+- [x] 0F1F8C - "Since when is that praise?!" (optional) - waived: current line is fine
+- [x] 0F07A0 - "Remember the day Makoto's sister was kidnapped?"
+- [x] 0F0AAA - Daisuke 悪いな: "Sorry about this."
+- [x] 0F0BA2 - "That shouldn't be the case..."
+- [x] 0F0C2A - "Do you want to make my father the villain that badly?!"
+- [x] 0F078E - Reiko: "..........You're right."
+- [x] 0F2634 - さっそく: "I've got a favor to ask you right off."
 - [ ] 0F2665 - "a racer named Shirai, ranked fourth, is entered."
 - [ ] 0F25ED - "There it is."
 - [ ] 0F24FD - "So you don't want to leave evidence..." (optional)

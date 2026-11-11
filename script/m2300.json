@@ -128,7 +128,7 @@
     2311
    ],
    "jp": "おい{br}そりゃ　どういうことだ!?{br}このオレに八百長やれって言ってんのか{next}{end}",
-   "en": "Hey! What's that supposed to mean?! You want me to throw the race?!{next}{end}",
+   "en": "Hey! What's that supposed to mean?! You're asking ME to throw the race?!{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"
@@ -282,7 +282,7 @@
     2325
    ],
    "jp": "そうじゃありません{br}でも・・・{next}{end}",
-   "en": "No, I didn't!{br}But...{next}{end}",
+   "en": "That's not it!{br}But...{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -315,7 +315,7 @@
     2328
    ],
    "jp": "う{dashL}{dashM}{dashR}{br}どうすりゃいいんだ{next}{end}",
-   "en": "Ugh...{br}What do I do...{next}{end}",
+   "en": "Uuugh...{br}What do I do...{next}{end}",
    "max": 19,
    "notes": "",
    "status": "translated"
@@ -590,7 +590,7 @@
     2353
    ],
    "jp": "最悪の場合な{next}{end}",
-   "en": "If it comes to that.{next}{end}",
+   "en": "Only if worst comes to worst.{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"

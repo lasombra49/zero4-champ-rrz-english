@@ -18,7 +18,7 @@
     2401
    ],
    "jp": "元気出せよ　まこと{br}あのレイコさんって人はな{br}すっごい人なんだぜ　安心しろって{next}{end}",
-   "en": "Chin up, Makoto. That Reiko is{br}really something. You can relax.{next}{end}",
+   "en": "Chin up, Makoto. That Reiko is{br}an amazing woman. You can relax.{next}{end}",
    "max": 52,
    "notes": "",
    "status": "translated"
@@ -117,7 +117,7 @@
     2410
    ],
    "jp": "すごいも何も{br}いまのチャンプに　チューニングのいろはを{br}たたき込んだのが　ガンさんなんですから{next}{end}",
-   "en": "Big? Gan-san's the one who{br}drilled the basics of tuning{br}into the current Champ!{next}{end}",
+   "en": "Are you kidding? Gan-san{br}drilled the basics of tuning{br}into the current Champ!{next}{end}",
    "max": 55,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     2457
    ],
    "jp": "その中で　自分の好みのものを{br}探し出せばよいのだが{next}{end}",
-   "en": "Find the one that suits you{br}among them.{next}{end}",
+   "en": "You'll want to search for{br}the one that suits you best,{br}but...{next}{end}",
    "max": 36,
    "notes": "",
    "status": "translated"
@@ -876,7 +876,7 @@
     2479
    ],
    "jp": "でも　何でこんなものを・・・{next}{end}",
-   "en": "But why would I need one...{next}{end}",
+   "en": "But why would anyone send this...{next}{end}",
    "max": 19,
    "notes": "",
    "status": "translated"

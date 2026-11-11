@@ -29,7 +29,7 @@
     3802
    ],
    "jp": "ったく　調子いいよなあ・・・{next}{end}",
-   "en": "Jeez, talk about convenient...{next}{end}",
+   "en": "Jeez, she sure changes her tune fast...{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -117,7 +117,7 @@
     3810
    ],
    "jp": "調査依頼のときに聞いた{br}連絡先のおかげで{br}妹さんを助け出せたってわけ{next}{end}",
-   "en": "The contact number he gave me{br}when he hired me is how we{br}rescued the sister.{next}{end}",
+   "en": "The contact number he gave me{br}when he hired me is how we{br}rescued his sister.{next}{end}",
    "max": 51,
    "notes": "",
    "status": "translated"
@@ -447,7 +447,7 @@
     3840
    ],
    "jp": "ふざけるな!{next}{end}",
-   "en": "Don't toy with me!{next}{end}",
+   "en": "Don't mess with me!{next}{end}",
    "max": 10,
    "notes": "",
    "status": "translated"
@@ -601,7 +601,7 @@
     3854
    ],
    "jp": "こうなったらもう{br}死んでもらうしか無いですかねえ{next}{end}",
-   "en": "At this point, maybe the only{br}thing left is to have 'em die.{next}{end}",
+   "en": "At this point, maybe the only{br}thing left is to get rid of 'em.{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"
@@ -1041,7 +1041,7 @@
     3894
    ],
    "jp": "お前か　とはずいぶんですね{br}さっそくお願いしたいことができましてね{next}{end}",
-   "en": "\"It's you\"? That's a bit cold.{br}I've got a favor to ask you{br}already.{next}{end}",
+   "en": "\"It's you\"? That's a bit cold.{br}I've got a favor to ask you{br}right off.{next}{end}",
    "max": 40,
    "notes": "",
    "status": "translated"

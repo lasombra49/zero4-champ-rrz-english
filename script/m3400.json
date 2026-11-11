@@ -249,7 +249,7 @@
     3422
    ],
    "jp": "あそこだな・・・{br}思ったより　安っぽい家に{br}住んでるんだな{next}{end}",
-   "en": "That's the place...{br}He lives in a cheaper house{br}than I expected.{next}{end}",
+   "en": "That's the place...{br}He lives in a cheaper-looking{br}house than I expected.{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     3447
    ],
    "jp": "キ　キスマークを　消してんだな!{br}くっそう　なんて奴だ!!{next}{end}",
-   "en": "He-he's wiping off lipstick!{br}Dang it, what a creep!!{next}{end}",
+   "en": "H-he's wiping off lipstick!{br}Dang it, what a creep!!{next}{end}",
    "max": 36,
    "notes": "",
    "status": "translated"
@@ -777,7 +777,7 @@
     3470
    ],
    "jp": "じじいと親しそうにしてたところを見ると{br}かなり以前からの知り合いだな{next}{end}",
-   "en": "The way he and the old geezer{br}were chummy, they must go{br}way back.{next}{end}",
+   "en": "Seeing how chummy he was with{br}the old geezer, they must go{br}way back.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"
@@ -821,7 +821,7 @@
     3474
    ],
    "jp": "誰か　このへんのことに{br}詳しい奴は　いないかな{next}{end}",
-   "en": "Isn't there somebody who knows{br}all about this stuff?{next}{end}",
+   "en": "Isn't there somebody who knows{br}this part of town?{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"

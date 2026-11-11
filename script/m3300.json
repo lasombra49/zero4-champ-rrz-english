@@ -51,7 +51,7 @@
     3304
    ],
    "jp": "ヒュー　ヒュー{br}熱いよ　お2人さん!{next}{end}",
-   "en": "Whoo-hoo!{br}You two lovebirds!{next}{end}",
+   "en": "Whoo-hoo!{br}Things are heating up, you two!{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -1085,7 +1085,7 @@
     3399
    ],
    "jp": "真顔で　そんな・・・{br}ちょっとした　ジョークじゃん{next}{end}",
-   "en": "Don't look at me like that...{br}It was just a little joke.{next}{end}",
+   "en": "You don't have to say it{br}with a straight face...{br}It was just a little joke.{next}{end}",
    "max": 32,
    "notes": "",
    "status": "translated"

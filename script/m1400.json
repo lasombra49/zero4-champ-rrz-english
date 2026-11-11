@@ -953,7 +953,7 @@
     1486
    ],
    "jp": "そうなのか?{next}{end}",
-   "en": "There isn't?{next}{end}",
+   "en": "Is that so?{next}{end}",
    "max": 10,
    "notes": "",
    "status": "translated"

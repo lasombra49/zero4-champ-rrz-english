@@ -612,7 +612,7 @@
     2155
    ],
    "jp": "赤沢さん　時間です{br}日本一決定戦を開始します{br}スタートラインについてください{next}{end}",
-   "en": "Mr. Akazawa, it's time. The Japan title match is starting. Please take the starting line.{next}{end}",
+   "en": "Mr. Akazawa, it's time. The Japan title match is starting. Please go to the starting line.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -821,7 +821,7 @@
     2174
    ],
    "jp": "いつもの　お前なら{br}オレの方が　全てにおいて上だぜ{br}カカカカカ!!　なんて言うくせに{next}{end}",
-   "en": "Normally you'd be all, \"I'm better{br}than him at EVERYTHING!{br}Ka ka ka ka ka!!\"{next}{end}",
+   "en": "Normally you'd be all, \"I'm better{br}than anybody at EVERYTHING!{br}Ka ka ka ka ka!!\"{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
@@ -843,7 +843,7 @@
     2176
    ],
    "jp": "なに言ってんだ　お前{br}バッカじゃねえの!{br}くだらないこと考えてんなよ{next}{end}",
-   "en": "What are you talking about?{br}Are you stupid or something?!{br}Quit thinking such garbage.{next}{end}",
+   "en": "What are you talking about?{br}Are you stupid or something?!{br}Quit thinking about garbage.{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"

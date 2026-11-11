@@ -392,7 +392,7 @@
     3635
    ],
    "jp": "・・・・・・・・・・そうねえ{next}{end}",
-   "en": "..........I see.{next}{end}",
+   "en": "..........You're right.{next}{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -403,7 +403,7 @@
     3636
    ],
    "jp": "この間　まこと君の妹さんが{br}誘拐された日があったわよねえ{next}{end}",
-   "en": "The other day, there was the day Makoto's sister was kidnapped, wasn't there?{next}{end}",
+   "en": "Remember the day Makoto's sister was kidnapped?{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -766,7 +766,7 @@
     3669
    ],
    "jp": "悪いな{next}{end}",
-   "en": "Thanks.{next}{end}",
+   "en": "Sorry about this.{next}{end}",
    "max": 8,
    "notes": "",
    "status": "translated"
@@ -854,7 +854,7 @@
     3677
    ],
    "jp": "俺達は別に急がねえ{br}1年でも　2年でも　10年でも{br}あんたの娘を付けねらってやるよ{next}{end}",
-   "en": "We're in no hurry.{br}One year, two years, ten years,{br}we'll be watching your girl.{next}{end}",
+   "en": "We're in no hurry.{br}One year, two years, ten years,{br}we'll be on your girl's tail.{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"

@@ -304,7 +304,7 @@
     3532
    ],
    "jp": "そんなことはないハズなんだが・・・{next}{end}",
-   "en": "It shouldn't be...{next}{end}",
+   "en": "That shouldn't be the case...{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"
@@ -348,7 +348,7 @@
     3536
    ],
    "jp": "なんだよ{br}そんなに親父を悪者にしたいのか!?{next}{end}",
-   "en": "What? You really want my father to be the bad guy that bad?!{next}{end}",
+   "en": "What? Do you want to make my father the villain that badly?!{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"
@@ -546,7 +546,7 @@
     3554
    ],
    "jp": "あっ{br}あのときは　どうもありがとうございました{br}ちゃんとお礼も申しませんで{next}{end}",
-   "en": "Oh! Thank you so much for that day. I never properly thanked you.{next}{end}",
+   "en": "Oh! Thank you so much for helping me that day. I never thanked you properly.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"
@@ -678,7 +678,7 @@
     3566
    ],
    "jp": "どうした?{next}{end}",
-   "en": "How so?{next}{end}",
+   "en": "What's wrong?{next}{end}",
    "max": 9,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     3570
    ],
    "jp": "それが・・・{br}今日から　しばらくの間{br}外出してはいけないって・・・{next}{end}",
-   "en": "Well...{br}that starting today, I'm not{br}to go out for a while...{next}{end}",
+   "en": "Well... he said I'm not to go{br}out for a while, starting{br}today...{next}{end}",
    "max": 44,
    "notes": "",
    "status": "translated"
