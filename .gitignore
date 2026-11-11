@@ -48,3 +48,4 @@ asm/gen/roachlogo.asm
 asm/gen/setupicons.asm
 asm/gen/font.asm
 asm/gen/hud.asm
+asm/gen/modtext.asm
