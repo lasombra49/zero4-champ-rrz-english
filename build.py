@@ -26,9 +26,10 @@ import inventory  # noqa: E402
 
 ORIG = inventory.ROM_PATH
 TABLE, COUNT = inventory.TABLE, inventory.COUNT
-FREE_START, FREE_END = 0x300000, 0x3FE000      # banks $F0-$FF; $FF:E000 misc data (pachinko), $FF:F000+ engine
+FREE_START, FREE_END = 0x300000, 0x3E0000      # banks $F0-$FD text; $FE graphics; $FF:E000 module text; $FF:F000+ engine
 ASAR = ROOT / "tools" / "asar" / "asar"
-ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm"]    # marker + English builds (tools/mkfont.py, modtext.py)
+ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm"]   # marker + English (tools/mkfont,
+                                                                                # modtext, filesel .py)
 _EN = []
 
 
@@ -194,13 +195,14 @@ def build(mode):
     if mode in ("marker", "en") and "--no-engine" not in sys.argv:
         en_table()                            # (re)generates asm/gen/font.asm and build/vwf_tables.asm
         import subprocess
-        subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "modtext.py")], check=True)
+        for tool in ("modtext.py", "filesel.py"):
+            subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
                                capture_output=True, text=True)
             if r.returncode:
                 sys.exit(f"asar {f}: {r.stdout}{r.stderr}")
-        writes += [[0xD07014 & 0x3FFFFF, 0x107019], [0x107031, 0x10703A], [0x3FE000, 0x400000],
+        writes += [[0xD07014 & 0x3FFFFF, 0x107019], [0x107031, 0x10703A], [0x3E0000, 0x400000],
                    [0x02DABA, 0x02DACF], [0x02DF28, 0x02DF41]]
     (OUT / "writes.json").write_text(json.dumps([[f"{a:06X}", f"{b:06X}"] for a, b in writes]))
     if mode == "identity":
