@@ -161,7 +161,7 @@
     4014
    ],
    "jp": "何度言っても　わからないようだな{br}いいもの聞かせてやる!{next}{end}",
-   "en": "I guess telling you doesn't work.{br}Let me play you something!{next}{end}",
+   "en": "I guess telling you doesn't work.{br}I'll let you hear something nice!{next}{end}",
    "max": 37,
    "notes": "",
    "status": "translated"
@@ -282,7 +282,7 @@
     4025
    ],
    "jp": "ギャ{dashL}{dashM}{dashR}ッハッハ{br}残念だったな{br}やよいちゃんは　そこにはいねえよ{next}{end}",
-   "en": "Bwahahaha!{br}Too bad! Yayoi's not there!{next}{end}",
+   "en": "Bwahahaha!{br}Too bad! Little Yayoi{br}isn't there!{next}{end}",
    "max": 41,
    "notes": "",
    "status": "translated"
@@ -986,7 +986,7 @@
     4089
    ],
    "jp": "いや{dashL}{dashR}{br}やれやれだね{next}{end}",
-   "en": "Whew...{br}What a job, huh?{next}{end}",
+   "en": "Whew...{br}Well, that's that.{next}{end}",
    "max": 16,
    "notes": "",
    "status": "translated"
@@ -1063,7 +1063,7 @@
     4096
    ],
    "jp": "そう?{br}そんなに言うならもらうけど・・・{br}あとで返せって言っても知らないよ{next}{end}",
-   "en": "Yeah?{br}Well, if you insist... But don't{br}ask for it back later.{next}{end}",
+   "en": "Really?{br}Well, if you insist... But don't{br}ask for it back later.{next}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"

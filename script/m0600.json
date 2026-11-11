@@ -295,7 +295,7 @@
     641
    ],
    "jp": "お師匠様から　お前を呼ぶように{br}言われたのだ{next}お師匠様は地底の穴の16階に{br}おられる{br}会ってさしあげてくれ{next}このカギで　16階直通階段の{br}ドアが開く　渡しておこう{br}では　行ってくれ{next}{end}",
-   "en": "My master told me{br}to call for you.{next}My master is on the 16th floor{br}of the pit. Please go{br}and see her.{next}This key opens the door to{br}the stairs straight to B16.{br}Take it, and go.{next}{end}",
+   "en": "My master told me{br}to call for you.{next}My master is on B16{br}of the pit. Please go{br}and see her.{next}This key opens the door to{br}the stairs straight to B16.{br}Take it, and go.{next}{end}",
    "max": 123,
    "notes": "",
    "status": "translated"
@@ -339,7 +339,7 @@
     648
    ],
    "jp": "じゃ　ちょっくら　行って来るわ{next}{end}",
-   "en": "Well, I'll go take a look.{next}{end}",
+   "en": "Well, I'll go see her, then.{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"

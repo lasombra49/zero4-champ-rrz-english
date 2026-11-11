@@ -54,7 +54,7 @@
     1206
    ],
    "jp": "どこからか　さゆりばあさんの声が聞こえる・・・{page7}さすがのワシも　妖魔の世界のお主を助けることはできん{page7}もう1度　がんばってみてくれ{page7}ワシは信じておるぞ　お主の　勇気と力を{page7}{end}",
-   "en": "From somewhere, you hear Granny Sayuri...{page7}Even I can't save you in the demon world.{page7}Try once more.{page7}I believe in you, in your courage and strength.{page7}{end}",
+   "en": "From somewhere, you hear Granny Sayuri...{page7}Even I can't save you in the demon world, lad.{page7}Try once more.{page7}I believe in you, in your courage and strength.{page7}{end}",
    "max": 106,
    "notes": "",
    "status": "translated"
@@ -340,7 +340,7 @@
     1255
    ],
    "jp": "まぁよい{br}お主が赤沢か{br}ふむ　いい目をしておるが・・・{next}{end}",
-   "en": "Never mind.{br}So you're Akazawa.{br}Hmm. Good eyes, but...{next}{end}",
+   "en": "Very well.{br}So you're Akazawa.{br}Hmm. Good eyes, but...{next}{end}",
    "max": 37,
    "notes": "",
    "status": "translated"
@@ -560,7 +560,7 @@
     1275
    ],
    "jp": "妖怪変化やちみもうりょうだ{next}{end}",
-   "en": "Spooks and goblins. Fiends{br}of every kind.{next}{end}",
+   "en": "Ghouls and goblins. Fiends{br}of every kind.{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"
@@ -571,7 +571,7 @@
     1276
    ],
    "jp": "ちみもうりょうって　化け物のことだろ{br}これレーシングゲームだよね・・・{next}{end}",
-   "en": "Spooks and goblins? You mean{br}monsters? This is a racing game,{br}right...?{next}{end}",
+   "en": "Ghouls and goblins? You mean{br}monsters? This is a racing game,{br}right...?{next}{end}",
    "max": 42,
    "notes": "",
    "status": "translated"
@@ -582,7 +582,7 @@
     1277
    ],
    "jp": "真面目に聞け!{br}今はお師匠様が結界をはって{br}妖魔が地上に出るのを防いでおるのだ{next}{end}",
-   "en": "Listen seriously! My master has put up a barrier to keep the demons from the surface.{next}{end}",
+   "en": "Be serious! My master has put up a barrier to keep the demons from reaching the surface.{next}{end}",
    "max": 61,
    "notes": "",
    "status": "translated"
@@ -747,7 +747,7 @@
     1292
    ],
    "jp": "どうじゃった?{br}ババアの結界も破れんような{br}弱い妖魔と戦った感想は{next}{end}",
-   "en": "Well? How did you like fighting demons too weak to break an old lady's barrier?{next}{end}",
+   "en": "Well? How did you like fighting demons too weak to break this old bag's barrier?{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"

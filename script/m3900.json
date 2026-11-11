@@ -117,7 +117,7 @@
     3910
    ],
    "jp": "誰がてめえの言うことなんかきくもんか!{next}{end}",
-   "en": "Like I'd ever do what you say!{next}{end}",
+   "en": "Like I'd ever do what you say, jerk!{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     3945
    ],
    "jp": "バ{dashL}{dashR}カ!{br}やんねえよ{dashL}{dashM}{dashR}だ!{next}{end}",
-   "en": "You dummy!{br}Like I'd ever do it!{next}{end}",
+   "en": "You dummy!{br}I'm not gonna do it, nyah!{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"
@@ -579,7 +579,7 @@
     3952
    ],
    "jp": "ああ{br}なんとかって言ってたな{next}{end}",
-   "en": "Yeah.{br}He said some guy's name...{next}{end}",
+   "en": "Yeah.{br}He said something or other...{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -997,7 +997,7 @@
     3990
    ],
    "jp": "大輔か{next}{end}",
-   "en": "Daisuke.{next}{end}",
+   "en": "Oh, Daisuke.{next}{end}",
    "max": 9,
    "notes": "",
    "status": "translated"
@@ -1030,7 +1030,7 @@
     3993
    ],
    "jp": "落ち着けって　お前!{next}{end}",
-   "en": "Calm down? Are you crazy?!{next}{end}",
+   "en": "Calm down?! Come on, man!{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"

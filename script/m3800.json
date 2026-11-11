@@ -788,7 +788,7 @@
     3871
    ],
    "jp": "おっ　きたな{br}ア{dashL}{dashR}　ア{dashL}{dashR}{br}よし　のどの調子はいいぞ{next}{end}",
-   "en": "Oh, here it is.{br}Ahh... ahhh...{br}Okay, my voice is in good shape.{next}{end}",
+   "en": "There it is.{br}Ahh... ahhh...{br}Okay, my voice is in good shape.{next}{end}",
    "max": 35,
    "notes": "",
    "status": "translated"
@@ -1063,7 +1063,7 @@
     3896
    ],
    "jp": "明日のウェットコースのレースに{br}ランキング4位の白井って選手が{br}出場しますよね{next}{end}",
-   "en": "In tomorrow's wet course race,{br}there's a racer named Shirai,{br}ranked fourth, entered.{next}{end}",
+   "en": "In tomorrow's wet course race,{br}a racer named Shirai,{br}ranked fourth, is entered.{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"

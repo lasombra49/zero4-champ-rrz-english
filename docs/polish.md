@@ -72,7 +72,7 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [x] 0E9168 - "That, I'll gladly accept!"
 - [x] 0EC2B4 - "Not today. I just wanted to ask about something. Is Makoto here?"
 - [x] 0EBBDA - "safer" added: "But it'd be better to just do what he says..."
-- [x] 0EC054 - "I promise" added (in character; optional)
+- [x] 0EC054 - "I promise" added (in character; optional) - waived: current line is fine
 - [x] 0EBB9A - "Only if worst comes to worst."
 - [x] 0EC017 - "an amazing woman"
 - [x] 0EA7B7 - "Is that so?"
@@ -112,53 +112,53 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [x] 0F0C2A - "Do you want to make my father the villain that badly?!"
 - [x] 0F078E - Reiko: "..........You're right."
 - [x] 0F2634 - さっそく: "I've got a favor to ask you right off."
-- [ ] 0F2665 - "a racer named Shirai, ranked fourth, is entered."
-- [ ] 0F25ED - "There it is."
-- [ ] 0F24FD - "So you don't want to leave evidence..." (optional)
-- [ ] 0F355D - "Now the fun show begins."
-- [ ] 0F363B - mocking ちゃん: "Too bad! Little Yayoi isn't there!"
-- [ ] 携帯電話 "cell phone" (glossary) vs 1995 "cellular / portable phone": decide once, apply everywhere
-- [ ] 0F3D1F - "Whew... Well, that's that."
-- [ ] 0F4290 - トホホ: "Aw, man..."
-- [ ] 0F486B - "a Zero-Yon racer who's a credit to the sport, the great Akazawa"
-- [ ] 0F3E0A - "Really?" (optional)
-- [ ] 0F2E68 - sing-song taunt: "You dummy! I'm not gonna do it, nyah!"
-- [ ] 0F2F26 - "He said something or other..."
-- [ ] 0F32C8 - "Oh, Daisuke."
-- [ ] 0F32F6 - "Calm down?! Come on, man!" (optional)
-- [ ] 0F3130 - "I'll let you hear something nice!"
-- [ ] 0F2AE4 - "Like I'd ever do what you say, jerk!" (optional)
+- [x] 0F2665 - "a racer named Shirai, ranked fourth, is entered."
+- [x] 0F25ED - "There it is."
+- [x] 0F24FD - "So you don't want to leave evidence..." (optional) - waived: current line is fine
+- [x] 0F355D - "Now the fun show begins."
+- [x] 0F363B - mocking ちゃん: "Too bad! Little Yayoi isn't there!"
+- [x] 携帯電話 "cell phone" (glossary) vs 1995 "cellular / portable phone": decide once, apply everywhere - waived: "cell phone" was in use by 1995 (glossary keeps it)
+- [x] 0F3D1F - "Whew... Well, that's that."
+- [x] 0F4290 - トホホ: "Aw, man..."
+- [x] 0F486B - "a Zero-Yon racer who's a credit to the sport, the great Akazawa"
+- [x] 0F3E0A - "Really?" (optional)
+- [x] 0F2E68 - sing-song taunt: "You dummy! I'm not gonna do it, nyah!"
+- [x] 0F2F26 - "He said something or other..."
+- [x] 0F32C8 - "Oh, Daisuke."
+- [x] 0F32F6 - "Calm down?! Come on, man!" (optional)
+- [x] 0F3130 - "I'll let you hear something nice!"
+- [x] 0F2AE4 - "Like I'd ever do what you say, jerk!" (optional)
 
 ## RPG (batch review 2026-11-05)
-- [ ] 0C1464 - Sayuri's voice from afar: old-timer flavour ("...in the demon world, lad.")
-- [ ] 0C1893 - "Delete {sub58}? Are you sure?" if it fits
-- [ ] 0C17BF - 失神 label "Down" vs "KO" (optional)
-- [ ] 0C0AEB/0C0B00 - echo only half of Mudo's phrase ("Ghouls and goblins? You mean monsters?")
-- [ ] 0C0B2A - "Be serious! ...to keep the demons from reaching the surface."
-- [ ] 0C0CFC - Sayuri throws back "old bag's barrier"
-- [ ] 0C0817 / 0C0CB0 - a touch more old-timer / archaic (optional)
-- [ ] 0C2190 - "Gangadhara Sword" if it fits
-- [ ] 0C22F9 - "Battle Gi"
-- [ ] 0C23B6 - "Inferno Armor" to match the art
-- [ ] 0C2599 - "Doppel" -> "Double" / "Clone"
-- [ ] 0C25E9/0C25F3 - "Quick Draw" / "Super Draw" (optional)
-- [ ] 0C27AB - ブルセラ joke: "Bloomer Attack"?
-- [ ] 0C27B5 - "Ultimate Butt Writing" if it fits
-- [ ] 0C2754 - "Summon Fire Dragon" if it fits
-- [ ] 0C1DDF - "Yamata Orochi" if it fits
-- [ ] 0C20D6 - "Chakram Knife" if it fits
-- [ ] 0C1BC0 - "Toxic Bog Man" (optional)
-- [ ] 0C1E88 - "Pachi-Pro Skill" (optional)
-- [ ] 0C5BFD - "You killed him, didn't you!!"
-- [ ] 0C5EF9 - "Here's today's bounty."
-- [ ] 0C6469 - "At about 10 million yen"
-- [ ] 0C640C/0C64D1 - ps -> "PS" (measurement as in the JP)?
-- [ ] 0C6AD1 - "My master is on B16 of the pit."
-- [ ] 0C6BA1 - "Well, I'll go see her, then."
-- [ ] 0C7437 - "could hit harder than a grown man"
-- [ ] 0C7B69 - "has at least not been a 'god'"
-- [ ] 0CE48F - Sasuke: "Never been flung to a place like this before."
-- [ ] 0CE10E/0CE09F/0CE181 - Granny's lines a touch more old-timer (optional)
+- [x] 0C1464 - Sayuri's voice from afar: old-timer flavour ("...in the demon world, lad.")
+- [x] 0C1893 - "Delete {sub58}? Are you sure?" if it fits
+- [x] 0C17BF - 失神 label "Down" vs "KO" (optional) - waived: "Down" reads fine in the battle status
+- [x] 0C0AEB/0C0B00 - echo only half of Mudo's phrase ("Ghouls and goblins? You mean monsters?")
+- [x] 0C0B2A - "Be serious! ...to keep the demons from reaching the surface."
+- [x] 0C0CFC - Sayuri throws back "old bag's barrier"
+- [x] 0C0817 / 0C0CB0 - a touch more old-timer / archaic (optional)
+- [x] 0C2190 - "Gangadhara Sword" if it fits - waived: no room (102 px; item names fit 86 px)
+- [x] 0C22F9 - "Battle Gi"
+- [x] 0C23B6 - "Inferno Armor" to match the art
+- [x] 0C2599 - "Doppel" -> "Double" / "Clone"
+- [x] 0C25E9/0C25F3 - "Quick Draw" / "Super Draw" (optional)
+- [x] 0C27AB - ブルセラ joke: "Bloomer Attack"?
+- [x] 0C27B5 - "Ultimate Butt Writing" if it fits - waived: no room (114 px)
+- [x] 0C2754 - "Summon Fire Dragon" if it fits - waived: no room (108 px)
+- [x] 0C1DDF - "Yamata Orochi" if it fits
+- [x] 0C20D6 - "Chakram Knife" if it fits
+- [x] 0C1BC0 - "Toxic Bog Man" (optional)
+- [x] 0C1E88 - "Pachi-Pro Skill" (optional)
+- [x] 0C5BFD - "You killed him, didn't you!!"
+- [x] 0C5EF9 - "Here's today's bounty."
+- [x] 0C6469 - "At about 10 million yen"
+- [x] 0C640C/0C64D1 - ps -> "PS" (measurement as in the JP)?
+- [x] 0C6AD1 - "My master is on B16 of the pit."
+- [x] 0C6BA1 - "Well, I'll go see her, then."
+- [x] 0C7437 - "could hit harder than a grown man"
+- [x] 0C7B69 - "has at least not been a 'god'" - waived: current line already says it
+- [x] 0CE48F - Sasuke: "Never been flung to a place like this before."
+- [x] 0CE10E/0CE09F/0CE181 - Granny's lines a touch more old-timer (optional)
 - [ ] 0CE81F/0CE8C9/0CE924 - the woman shopkeeper's lines more playful
 - [ ] 0CEA8C - restore "it's worth the price" if it fits
 - [ ] 0CB35A - "Roman...?" (no stutter)

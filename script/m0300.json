@@ -51,7 +51,7 @@
     304
    ],
    "jp": "ブルセラアタック{end}",
-   "en": "Uniform Attack{end}",
+   "en": "Bloomer Attack{end}",
    "max": 10,
    "notes": "",
    "status": "translated"
@@ -359,7 +359,7 @@
     332
    ],
    "jp": "{hero}:{br}貴様が殺したんじゃないか!!{next}{end}",
-   "en": "{hero}:{br}You killed him, that's what!!{next}{end}",
+   "en": "{hero}:{br}You killed him, didn't you!!{next}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     345
    ],
    "jp": "今日の賞金を渡そう{br}{num32}00円じゃ{next}{end}",
-   "en": "Here is today's bounty.{br}{num32}00 yen.{next}{end}",
+   "en": "Here's today's bounty.{br}{num32}00 yen.{next}{end}",
    "max": 28,
    "notes": "",
    "status": "translated"

@@ -51,7 +51,7 @@
     4104
    ],
    "jp": "やってくれたな{br}これから楽しいショーの始まりだ{next}{end}",
-   "en": "You've done it now.{br}Time for the fun show to start.{next}{end}",
+   "en": "You've done it now.{br}Now the fun show begins.{next}{end}",
    "max": 30,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     4157
    ],
    "jp": "トホホ・・・{next}{end}",
-   "en": "Boo hoo...{next}{end}",
+   "en": "Aw, man...{next}{end}",
    "max": 10,
    "notes": "",
    "status": "translated"

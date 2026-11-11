@@ -833,7 +833,7 @@
     2677
    ],
    "jp": "{sub58}を削除します　いいですか?{nowait}{br}{col24}　　　　はい　　　　いいえ{end}",
-   "en": "Delete {sub58}? OK?{nowait}{br}{col24}{x:32}Yes{x:80}No{end}",
+   "en": "Delete {sub58}? Are you sure?{nowait}{br}{col24}{x:32}Yes{x:80}No{end}",
    "max": 38,
    "notes": "",
    "status": "translated"

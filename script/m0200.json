@@ -260,7 +260,7 @@
     223
    ],
    "jp": "分身の術{end}",
-   "en": "Doppel{end}",
+   "en": "Clone{end}",
    "max": 9,
    "notes": "",
    "status": "translated"
@@ -359,7 +359,7 @@
     232
    ],
    "jp": "超居合斬{end}",
-   "en": "Super Iai{end}",
+   "en": "Super Draw{end}",
    "max": 10,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     233
    ],
    "jp": "居合斬{end}",
-   "en": "Iai Slash{end}",
+   "en": "Quick Draw{end}",
    "max": 8,
    "notes": "",
    "status": "translated"

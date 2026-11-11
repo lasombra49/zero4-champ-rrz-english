@@ -690,7 +690,7 @@
     3263
    ],
    "jp": "お主　帰る方法は知ってるのかい?{next}{end}",
-   "en": "Do you know how to get home?{next}{end}",
+   "en": "Do ye know how to get home?{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -734,7 +734,7 @@
     3267
    ],
    "jp": "お主も達者でな・・・{next}{end}",
-   "en": "You take care, too...{next}{end}",
+   "en": "Ye take care too, now...{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"
@@ -866,7 +866,7 @@
     3279
    ],
    "jp": "ワシャ　「せつな」の術を使って{br}ここに飛ばされたんじゃ{page}あの術は　絶大な力があるんじゃが{br}使った者がどこかに飛ばされるんじゃ{page}でも　こんなとこに飛ばされたのは初めてじゃ{br}お前　帰り道　知っとるか?{br}ワシャ　3年も迷っとる{next}{end}",
-   "en": "I used the art of \"Setsuna\" and got blown here.{page}That art has tremendous power, but it flings the user off somewhere.{page}But this is the first time it's flung me here. Do you know the way home? I've been lost for three years.{next}{end}",
+   "en": "I used the art of \"Setsuna\" and got blown here.{page}That art has tremendous power, but it flings the user off somewhere.{page}Never been flung to a place like this before. Do you know the way home? I've been lost for three years.{next}{end}",
    "max": 138,
    "notes": "",
    "status": "translated"
