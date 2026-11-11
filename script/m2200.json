@@ -183,7 +183,7 @@
     2216
    ],
    "jp": "ま　負けた・・・{next}{end}",
-   "en": "I l-lost...{next}{end}",
+   "en": "I-I lost...{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     2247
    ],
    "jp": "ま　負けた・・・{br}完敗だ・・・{next}{end}",
-   "en": "I l-lost...{br}He crushed me...{next}{end}",
+   "en": "I-I lost...{br}He crushed me...{next}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"

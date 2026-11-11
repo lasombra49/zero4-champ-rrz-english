@@ -865,7 +865,7 @@
     2879
    ],
    "jp": "ま　負けた{next}{end}",
-   "en": "I l-lost...{next}{end}",
+   "en": "I-I lost...{next}{end}",
    "max": 10,
    "notes": "",
    "status": "translated"

@@ -95,7 +95,7 @@
     1108
    ],
    "jp": "な　何だか知らねえけど{br}熱くなっちゃってんなあ{next}{end}",
-   "en": "I don't know what you're on about,{br}but you're sure worked up.{next}{end}",
+   "en": "No clue what you're on about,{br}but you're sure worked up.{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"
@@ -403,7 +403,7 @@
     1139
    ],
    "jp": "{clear}{nowait}{col24}　　　　　　　　買いに来た{br}{br}　　　　　　　　売りに来た{end}",
-   "en": "{clear}{nowait}{col24}{x:64}Here to buy{br}{br}{x:64}Here to sell{end}",
+   "en": "{clear}{nowait}{col24}{x:64}Buying{br}{br}{x:64}Selling{end}",
    "max": 42,
    "notes": "",
    "status": "translated"

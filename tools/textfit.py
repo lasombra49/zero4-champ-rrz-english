@@ -19,6 +19,9 @@ import boxes  # noqa: E402
 TAIL = re.compile(r"(?:\{[a-z0-9]+\})+$")
 SPLICE_PX = {"{hero}": 42, "{num}": 28, "{num32}": 49, "{snum}": 35, "{sub58}": 96,   # names: 6 letters
              "{sp4}": 4, "{sp6}": 6, "{ball}": 12}           # {ball}: drawn kanji slot (tools/mkfont.py)
+# {sub58} is a car name in these (widest: "Funny Car", 56 px); elsewhere an item or enemy name (96 px reserve)
+SUB58_CAR = {"0ED9B1", "0E023D"}
+_SUB58 = [96]
 XTOK = re.compile(r"\{x:(\d+)\}")
 FW = "　"            # full-width space, code 86: 8 px
 # boxes that keep ARROW_PX free on a line that waits (empty: the white frame bar this was meant for turned out
@@ -66,7 +69,7 @@ def width(s):
         if not part:
             continue
         if part.startswith("{"):
-            px += SPLICE_PX.get(part, 0)
+            px += _SUB58[0] if part == "{sub58}" else SPLICE_PX.get(part, 0)
             continue
         for b in tab.encode(part):
             px += adv[b] if b >= 7 else 0
@@ -93,6 +96,7 @@ def _lines(par, maxw):
 def wrap(sid, en):
     """Authored English -> encoded form with {br}/{next}; raises ValueError when a word can't fit."""
     lim = boxes.limits(sid)
+    _SUB58[0] = 56 if sid in SUB58_CAR else SPLICE_PX["{sub58}"]
     tail = TAIL.search(en)
     tail = tail.group(0) if tail else ""
     body = en[:len(en) - len(tail)] if tail else en
