@@ -95,5 +95,8 @@ Controls and screens learned (which button confirms, how to end a turn), for the
 - Do NOT use the warp-made chapter home savestates (work/playtest/chNN.mss) for normal play: they carry
   fresh-game flags (no car, story not started), so menus misbehave and resets there are not real bugs. Start
   from the title (new game) or from a savestate a playtester reached by real play.
-- Races: a Zero-Yon race is mashing the accelerator and shifting; the gearbox is usually automatic in the
-  practice/test runs. Don't spend the budget on winning: reaching the race, its result screen and back is enough.
+- Races (learned 2026-11-11): A = accelerator (revs in N), B = brake, Y = gauge style; shift = X held + a
+  direction, one gate per press, like an H pattern (from centre N: X+up 3rd, X+down 4th; X+left to the left
+  N, then X+up 1st, X+down 2nd). Stay in N until green (a gear before green creeps: "FLYING"; two lose the
+  race). There is no result table: the winner shows "WIN" on track, then the pits dialogue gives the prize.
+  Don't spend the budget on winning.
