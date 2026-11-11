@@ -513,7 +513,7 @@
     1149
    ],
    "jp": "失神者が残っています{br}あまり無理はされないように・・・{next}{end}",
-   "en": "Some are still fainted. Don't push yourselves too hard...{next}{end}",
+   "en": "Some of you are still unconscious. Don't push yourselves too hard...{next}{end}",
    "max": 38,
    "notes": "",
    "status": "translated"
@@ -690,7 +690,7 @@
     1218
    ],
    "jp": "オラ・・じゃねえ　私はこの町で{br}僧侶になるための修行をしようと{br}思うだよ・・うー・・思います{page}そして　新しい町を作るために{br}働きたいと思います{next}{end}",
-   "en": "I... I mean, I aim to train in this town to become a priest... er, I intend to.{page}And I'd like to work to build a new town.{next}{end}",
+   "en": "Ah... I mean, I reckon I'll... er, I aim to train in this town to become a priest... er, I intend to.{page}And I'd like to work to build a new town.{next}{end}",
    "max": 92,
    "notes": "",
    "status": "translated"
@@ -716,7 +716,7 @@
     1221
    ],
    "jp": "・・・・・・・・・・・・・・・・・・・・・・・・・・・・・{page}おお　お主か・・ワシが大長老じゃ!!{page}じゃが今　ワシは{br}めい想中ということになっているから{br}あまり話かけんでくれ・・・{next}{end}",
-   "en": ".............................{page}Oh, it's you... I'm the Grand Elder!!{page}But right now I'm supposed to be meditating, so don't talk to me too much...{next}{end}",
+   "en": ".............................{page}Oh, it's you... I'm the Grand Elder!!{page}But right now I'm supposed to be meditating, so don't go pesterin' me, eh...{next}{end}",
    "max": 105,
    "notes": "",
    "status": "translated"
@@ -818,7 +818,7 @@
     1234
    ],
    "jp": "世界をおおっていた　邪悪なる「気」が消えた・・{br}そして気のせいか　世界が少し明るくなった気がする{br}これも伝説の勇者・・あなたのおかげなのか・・?{next}{end}",
-   "en": "The evil \"aura\" that covered the world is gone... And maybe it's my imagination, but the world seems a little brighter.{p}Is this thanks to you, the hero of legend...?{next}{end}",
+   "en": "The evil \"miasma\" that covered the world is gone... And maybe it's my imagination, but the world seems a little brighter.{p}Is this thanks to you, the hero of legend...?{next}{end}",
    "max": 94,
    "notes": "",
    "status": "translated"
@@ -885,7 +885,7 @@
     1191
    ],
    "jp": "おお　伝説の勇者{hero}よ!!{br}この世界が滅びるかどうかは　お前の双肩に{br}かかっているのじゃ{page}頼む・・破壊神を倒してくれ!!{page}ワシら三賢者は　もう何の力にもなれん・・{br}しかし　これまでのように　お前を試したりはせん{br}心の底から　応援しておるぞ!!{next}{end}",
-   "en": "Oh, {hero}, hero of legend!! Whether this world falls rests on your shoulders.{page}Please... defeat the God of Destruction!!{page}We Three Sages can't help you anymore... But we won't test you like before.{p}We're rooting for you from the bottom of our hearts!!{next}{end}",
+   "en": "Oh, {hero}, hero of legend!! Whether this world is destroyed rests on your shoulders.{page}Please... defeat the God of Destruction!!{page}We Three Sages can't help you anymore... But we won't test you like before.{p}We're rooting for you from the bottom of our hearts!!{next}{end}",
    "max": 157,
    "notes": "",
    "status": "translated"

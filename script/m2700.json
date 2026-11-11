@@ -898,7 +898,7 @@
     2782
    ],
    "jp": "一応　タイプ別に3人登録してあるが{br}気にいらんかったら　自分で好きな{br}キャラを登録するがよい{next}{end}",
-   "en": "I've signed up three, one of each type, but if you don't like them,{p}register any characters you like yourself.{next}{end}",
+   "en": "I've signed up three, one of each type, If you don't like them,{p}register any characters you like yourself.{next}{end}",
    "max": 64,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     2783
    ],
    "jp": "職業は途中で変えることもできるが{br}変えたい職業に必要なパラメータを{br}満たしていなければ転職できん{next}{end}",
-   "en": "You can change jobs along the way,{p}but you can't switch unless you meet the stats the new job needs.{next}{end}",
+   "en": "You can change jobs along the way.{p}But you can't switch unless you meet the stats the new job needs.{next}{end}",
    "max": 67,
    "notes": "",
    "status": "translated"

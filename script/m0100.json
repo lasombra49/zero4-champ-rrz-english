@@ -563,7 +563,7 @@
     160
    ],
    "jp": "「誰だ　人が気持ちよく寝てるときに{br24}　電話なんか　かける奴は」{wait}{br24}オレは　卒論の提出期限におわれ{br24}ここのところ　徹夜続きだった{wait}{br24}今日　中間発表を終え{br24}やっと眠りについた直後の電話だった{page}「10時半か　まだ30分しか寝てねえじゃねえか{br24}　くだらない用事だったら　ただじゃおかねえ!」{br24}オレは怒りをぶつけるように　激しく受話器を取った{wait}{br24}「あれ　鳴り止まない　携帯の方か」{br24}オレはあわてて立ち上がり　携帯電話を取りに行った{page}{end}",
-   "en": "\"Who the hell calls a guy when he's finally getting some sleep?\"{wait}{br}I'd been chasing the deadline for my thesis, pulling all-nighters for days on end.{wait}{br}I'd just given my midterm presentation today, and the phone rang right after I finally dozed off.{page}\"10:30? I've only slept 30 minutes! If this is something stupid, there'll be hell to pay!\"{br}I grabbed the receiver like I was taking my anger out on it.{wait}{br}\"Huh? It's still ringing. It's the cell phone.\"{br}I jumped up and went for my cell phone.{page}{end}",
+   "en": "\"Who the hell calls a guy when he's finally getting some sleep?\"{wait}{br}I'd been up against my thesis deadline, pulling all-nighters for days on end.{wait}{br}I'd just given my midterm presentation today, and the phone rang right after I finally dozed off.{page}\"10:30? I've only slept 30 minutes! If this is something stupid, there'll be hell to pay!\"{br}I grabbed the receiver like I was taking my anger out on it.{wait}{br}\"Huh? It's still ringing. It's the cell phone.\"{br}I jumped up and went for my cell phone.{page}{end}",
    "max": 281,
    "notes": "",
    "status": "translated"
@@ -629,7 +629,7 @@
     166
    ],
    "jp": "「やべえ　遅れちまった!」{br24}オレが　ハーレムの前に車を停めると{br24}リサは　ちょうど他の男の車に乗り込むところだった{page}「リサちゃん　来たよ　遅れてゴメンね」{br24}オレは　せいいっぱい済まなそうに謝った{wait}{br24}「私　約束破る男は大っキライなの{br24}　もう　あなたとは絶交よ　サヨナラ」{br24}{end}",
-   "en": "\"Crap, I'm late!\"{br}When I pulled up in front of Harlem, Lisa was just getting into another guy's car.{page}\"Lisa, I'm here! Sorry I'm late.\"{br}I apologized as sorry as I could sound.{wait}{br}\"I really hate men who break their promises. We're through. Goodbye.\"{br24}{end}",
+   "en": "\"Crap, I'm late!\"{br}When I pulled up in front of Harlem, Lisa was just getting into another guy's car.{page}\"Lisa, I'm here! Sorry I'm late.\"{br}I apologized as contritely as I could.{wait}{br}\"I really hate men who break their promises. We're through. Goodbye.\"{br24}{end}",
    "max": 165,
    "notes": "",
    "status": "translated"
@@ -662,7 +662,7 @@
     169
    ],
    "jp": "初めて入ったリサの部屋は　意外にも　こぎれいだった{br24}南欧風のインテリア　黄色を基調とした部屋には{br24}観葉植物のポトスが置いてある{page}「私　これからケーキ作るの{br24}　材料を買って来てちょうだい{br24}　このメモに書いてあるものを　1つ残らず買ってきて」{wait}{br24}こういうことか　この女がオレを部屋に上げるなんて{br24}おかしいと思ったんだ{page}「まっすぐ400m位　行ったところに{br24}　24時間営業のスーパーがあるわ{br24}　5分以内に帰ってくるのよ　じゃないと絶交よ」{wait}{br24}まったく　ムチャ言いやがる{br24}{end}",
-   "en": "Lisa's place, my first time inside, was surprisingly neat. Southern European decor, a room done in yellow, with a pothos plant.{page}\"I'm going to bake a cake now. Go buy the ingredients. Get every single thing on this list.\"{wait}{br}So that's it. I knew it was weird for her to invite me up.{page}\"There's a 24-hour supermarket about 400 meters straight down the road. Be back within five minutes, or we're through.\"{wait}{br}Unbelievable, the stuff she asks.{br24}{end}",
+   "en": "Lisa's place, my first time inside, was surprisingly neat. Southern European decor, a room done in yellow, with a pothos plant.{page}\"I'm going to bake a cake now. Go buy the ingredients. Get every single thing on this list.\"{wait}{br}So that's it. I knew it was weird for her to invite me up.{page}\"There's a 24-hour supermarket about 400 meters straight down the road. Be back within five minutes, or we're through.\"{wait}{br}Unbelievable, the nerve of her.{br24}{end}",
    "max": 295,
    "notes": "",
    "status": "translated"

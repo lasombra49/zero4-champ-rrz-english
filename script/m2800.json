@@ -304,7 +304,7 @@
     2828
    ],
    "jp": "かつて浮島での実験が　ひんぱんに行われていた頃は{br}巨大な僧院があって　僧侶も今の3倍はいたらしい{wait}{br}しかし今では　遺跡として残っているのみだ{page}そこにあるといわれる「秘伝の書」には{br}失われた「時空の術」の数ヵがのっているらしい{wait}{br}しかし遺跡には　多くの守護妖魔がいて危険なのだ{next}{end}",
-   "en": "Back when experiments on the floating island were common, there was a huge monastery,{p}with three times as many priests as now.{wait}{p}But now only the ruins remain.{page}They say the \"Secret Book\" there holds many of the lost \"time arts.\"{wait}{p}But the ruins are full of guardian demons, so it's dangerous.{next}{end}",
+   "en": "Back when experiments on the floating island were common, there was a huge monastery.{p}It had three times as many priests as now.{wait}{p}But now only the ruins remain.{page}They say the \"Secret Book\" there holds many of the lost \"time arts.\"{wait}{p}But the ruins are full of guardian demons, so it's dangerous.{next}{end}",
    "max": 183,
    "notes": "",
    "status": "translated"
@@ -469,7 +469,7 @@
     2843
    ],
    "jp": "大僧正様の留守の間に{br}ブルボン僧正様とライアン僧正様の仲が{br}どんどん　険悪になっている気がする{page}西の賢者様は　この手の問題には{br}手を貸してくれない人だし・・困った困った{next}{end}",
-   "en": "With the High Priest away, it feels like Priest Bourbon and Priest Ryan get more and more at odds.{page}And the West Sage is the type who won't help with this sort of problem... What a mess.{next}{end}",
+   "en": "With the High Priest away, it feels like Priest Bourbon and Priest Ryan are getting more and more at odds.{page}And the West Sage is the type who won't help with this sort of problem... What a mess.{next}{end}",
    "max": 121,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     2888
    ],
    "jp": "私達は　雨が段ヵと強くなる中{br24}結構なスピードで　136号線を北上しました{wait}{br24}136号線は　川沿いの道なので{br24}コーナーは　そんなに　きつくありません{wait}{br24}私は　だまったまま　運転に集中しました{page}10分程走り　大仁の駅を過ぎると{br24}リアシートの女性は　左に曲がるように言いました{wait}{br24}私は　右折して熱海方面に向かいたかったのですが{br24}別に急ぐ必要もないので{br24}言う通りにすることにしました{page}5キロ程走ると　道路わきに{br24}自動販売機があったので　私はリアシートの女性に{br24}「何か　飲み物でも買ってきましょう」{br24}と言って　車を止めました{wait}{br24}すると　リアシートの女性は{br24}「止めないで!　早く走って!!」{br24}と　大きな声で叫びました{page}私は驚き　あわてて車を走らせました{page}{end}",
-   "en": "As the rain grew heavier, we headed north on Route 136 at a good clip.{wait}{br}Route 136 follows the river, so the corners aren't very tight.{wait}{br}I said nothing and concentrated on driving.{page}After about ten minutes, past Ohito station, the woman in the back told me to turn left.{wait}{br}I had wanted to turn right toward Atami, but I was in no hurry, so I did as she said.{page}After about 5 km, there was a vending machine by the road, so I said to her, \"Let me buy us something to drink,\" and stopped.{wait}{br}Then the woman in the back seat shouted, \"Don't stop! Hurry, drive!!\"{page}Startled, I hastily drove on.{page}{end}",
+   "en": "As the rain grew heavier, we headed north on Route 136 at a good clip.{wait}{br}Route 136 follows the river, so the corners aren't very tight.{wait}{br}I said nothing and concentrated on driving.{page}After about ten minutes, past Ohito station, the woman in the back told me to turn left.{wait}{br}I had wanted to turn right toward Atami, but I was in no hurry, so I did as she said.{page}After about 5 km, there was a vending machine by the road, so I said to her, \"Let me buy us something to drink,\" and stopped.{wait}{br}Then the woman in the back seat shouted, \"Don't stop! Drive! Hurry!!\"{page}Startled, I hastily drove on.{page}{end}",
    "max": 424,
    "notes": "",
    "status": "translated"

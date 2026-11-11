@@ -7,7 +7,7 @@
     0
    ],
    "jp": "剣士ランドルフと大僧正様{br}そして　我らが最強の妖術師ブライアンが{br}全員　絶対者の塔に行ってしまっている{page}今のユニバスは　完全に戦力不足なのだ{page}本当は彼らが　戦わずに{br}絶対者を説得できれば　それがいちばんなのだが{br}そう　うまくも行かないだろう{page}よろしく頼む{br}ユニバスは　この町のほぼ真東だ{next}{end}",
-   "en": "Randolph the swordsman, the High Priest, and Brian, our strongest sorcerer,{p}have all gone off to the Tower of the Absolute.{page}Unibus is badly short of fighters right now.{page}Ideally they could talk the Absolute around without a fight,{p}but it probably won't go that smoothly.{page}Please, we're counting on you. Unibus is almost due east of this town.{next}{end}",
+   "en": "Randolph the swordsman, the High Priest, and Brian, our strongest sorcerer...{p}They've all gone off to the Tower of the Absolute.{page}Unibus is badly short of fighters right now.{page}Ideally they could talk the Absolute around without a fight.{p}But it probably won't go that smoothly.{page}Please, we're counting on you. Unibus is almost due east of this town.{next}{end}",
    "max": 195,
    "notes": "",
    "status": "translated"
@@ -84,7 +84,7 @@
     7
    ],
    "jp": "大長老様は　ずっとめい想に入られたままだ{page}ユニバスの妖術師と　レジスタンスを結成するにあたり{br}ぜひとも参加していただきたかったのだが・・・{page}しかし　かつての大戦で　悪しき絶対者を倒した{br}修行者の子孫たる我らと　ユニバスの妖術師が{br}手を組んだのだ・・絶対者なぞ恐るるに足りん!!{next}{end}",
-   "en": "The Grand Elder has been in meditation all this time.{page}We so wanted him to join when we formed the resistance with the sorcerers of Unibus...{page}But we, descendants of the trainees who beat the evil Absolute in the great war,{p}have joined hands with the sorcerers of Unibus...{p}The Absolute is nothing to fear!!{next}{end}",
+   "en": "The Grand Elder has been in meditation all this time.{page}We so wanted him to join when we formed the resistance with the sorcerers of Unibus...{page}But we, descendants of the trainees who beat the evil Absolute in the great war...{p}We've joined hands with the sorcerers of Unibus... The Absolute is nothing to fear!!{next}{end}",
    "max": 183,
    "notes": "",
    "status": "translated"
@@ -106,7 +106,7 @@
     9
    ],
    "jp": "ここアンシアの町は　1000年近い昔に{br}絶対者になるための修行者たちが作った町だ{page}そして　かつての大戦では{br}レジスタンスの本拠地だったという・・・{page}しかし　悪人が絶対者になったこと{br}その絶対者が自分たちに敗れ去ったことで{br}修行では絶対者になれないことがわかった{page}そして町は　すたれていった・・・ということだ{next}{end}",
-   "en": "This town of Ancia was built nearly 1000 years ago by trainees seeking to become the Absolute.{page}And in the great war, they say it was the resistance's base...{page}But when a wicked man became the Absolute, and that Absolute was beaten by them,{p}they learned training can't make you the Absolute.{page}And the town fell into decline... so the story goes.{next}{end}",
+   "en": "This town of Ancia was built nearly 1000 years ago by trainees seeking to become the Absolute.{page}And in the great war, they say it was the resistance's base...{page}But when a wicked man became the Absolute, and that Absolute was beaten by them...{p}They learned training can't make you the Absolute.{page}And the town fell into decline... so the story goes.{next}{end}",
    "max": 199,
    "notes": "",
    "status": "translated"

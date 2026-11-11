@@ -159,24 +159,24 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - [x] 0C7B69 - "has at least not been a 'god'" - waived: current line already says it
 - [x] 0CE48F - Sasuke: "Never been flung to a place like this before."
 - [x] 0CE10E/0CE09F/0CE181 - Granny's lines a touch more old-timer (optional)
-- [ ] 0CE81F/0CE8C9/0CE924 - the woman shopkeeper's lines more playful
-- [ ] 0CEA8C - restore "it's worth the price" if it fits
-- [ ] 0CB35A - "Roman...?" (no stutter)
-- [ ] 0CBEAE - Ahriman "FOOL... YOU... FOOL..."
-- [ ] 0CC686 - dialect slip joke: "Ah... I mean, I reckon I'll... er, I intend to."
-- [ ] 0CC7E4/0CC84D - Grand Elder old-man voice
-- [ ] 0CCB8B - "aura" -> "miasma"
-- [ ] 0CD011/0CD0AE - Sages' voice, "whether this world is destroyed"
-- [ ] 0CD9D8 - "Some of you are still unconscious."
-- [ ] 0CDB1E - "Yeeess, Granny..."
-- [ ] 0CDA99 - Mudo: "My apologies..."
-- [ ] 0CDE69/0CDEAC - "Sayuri's my name, boy." / "Ah, how nostalgic..."
-- [ ] 0C9D48 - "I, Professor Rice, together with Professor Creek..."
-- [ ] 0C7E9D - "Are you... of a people from yet another world...?"
-- [ ] 0C89D0 - "are getting more and more at odds"
-- [ ] 0C80FE - keep the "..." beat
-- [ ] 0C9930 - smoother page split
-- [ ] 0CA8D4 - "Who am I kidding?"
+- [x] 0CE81F/0CE8C9/0CE924 - the woman shopkeeper's lines more playful
+- [x] 0CEA8C - restore "it's worth the price" if it fits
+- [x] 0CB35A - "Roman...?" (no stutter)
+- [x] 0CBEAE - Ahriman "FOOL... YOU... FOOL..."
+- [x] 0CC686 - dialect slip joke: "Ah... I mean, I reckon I'll... er, I intend to."
+- [x] 0CC7E4/0CC84D - Grand Elder old-man voice
+- [x] 0CCB8B - "aura" -> "miasma"
+- [x] 0CD011/0CD0AE - Sages' voice, "whether this world is destroyed"
+- [x] 0CD9D8 - "Some of you are still unconscious."
+- [x] 0CDB1E - "Yeeess, Granny..."
+- [x] 0CDA99 - Mudo: "My apologies..."
+- [x] 0CDE69/0CDEAC - "Sayuri's my name, boy." / "Ah, how nostalgic..."
+- [x] 0C9D48 - "I, Professor Rice, together with Professor Creek..."
+- [x] 0C7E9D - "Are you... of a people from yet another world...?"
+- [x] 0C89D0 - "are getting more and more at odds"
+- [x] 0C80FE - keep the "..." beat
+- [x] 0C9930 - smoother page split
+- [x] 0CA8D4 - "Who am I kidding?"
 - 0DD6DB (Kawasaki Wolf loss): the JP has a stray {col20} (colour attr $20) mid-sentence; dropped in English. Check in-game that the text colour matches the rest of the story.
 
 ## Mini-story review minors (2026-11-11)

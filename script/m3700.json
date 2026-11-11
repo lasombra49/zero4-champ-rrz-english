@@ -73,7 +73,7 @@
     3706
    ],
    "jp": "短気　短足　単細胞のあなたも{br}少しは考えるってことを覚えたのかしら{next}{end}",
-   "en": "Short-fused, short-legged and short on brains as you are,{p}maybe you've learned to think a little.{next}{end}",
+   "en": "Short-fused, short-legged and short on brains as you are...{p}Maybe you've learned to think a little.{next}{end}",
    "max": 48,
    "notes": "",
    "status": "translated"
@@ -1052,7 +1052,7 @@
     3795
    ],
    "jp": "今回　親父さんが組織がらみの{br}賭博の疑いがあるってんでレイコさんに{br}調査を依頼したいって言うんだ{next}{end}",
-   "en": "And now his dad's suspected of organized gambling, so Daisuke wants to hire you, Reiko,{p}to look into it.{next}{end}",
+   "en": "And now his dad's suspected of organized gambling, so Daisuke wants to hire you, Reiko.{p}To look into it.{next}{end}",
    "max": 68,
    "notes": "",
    "status": "translated"

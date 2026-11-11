@@ -711,7 +711,7 @@
     3464
    ],
    "jp": "誰が何の為に{br}チャンプの調査をしてるのか知らねえが{br}これであいつの評判は落ちるに違いない{next}{end}",
-   "en": "I don't know who's investigating the Champ or why,{p}but this oughta knock his reputation down a peg.{next}{end}",
+   "en": "I don't know who's investigating the Champ or why.{p}But this oughta knock his reputation down a peg.{next}{end}",
    "max": 60,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     3465
    ],
    "jp": "いずれ佳代さんの耳にも入るだろうけど{br}あんな男とは早く別れた方がいいからな{next}{end}",
-   "en": "Kayo will hear about it sooner or later, but the sooner she dumps a guy like that,{p}the better.{next}{end}",
+   "en": "Kayo will hear about it sooner or later, but the sooner she dumps a guy like that, the better.{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"

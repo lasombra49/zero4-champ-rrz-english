@@ -139,7 +139,7 @@
     3313
    ],
    "jp": "申し訳ない・・・{next}{end}",
-   "en": "Sorry...{next}{end}",
+   "en": "My apologies...{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"
@@ -183,7 +183,7 @@
     3317
    ],
    "jp": "は{dashL}{dashM}{dashR}い{next}{end}",
-   "en": "Yes, ma'am...{next}{end}",
+   "en": "Yeeess, Granny...{next}{end}",
    "max": 9,
    "notes": "",
    "status": "translated"
@@ -447,7 +447,7 @@
     3341
    ],
    "jp": "さゆりはワシの名じゃ{next}{end}",
-   "en": "Sayuri is my name.{next}{end}",
+   "en": "Sayuri's my name, boy.{next}{end}",
    "max": 15,
    "notes": "",
    "status": "translated"
@@ -480,7 +480,7 @@
     3344
    ],
    "jp": "失敬な・・・{page}それにしても　サスケの奴{br}今だに　このワシに　ホレとるようじゃな{page}しかし　ワシは　頼りがいのある{br}年上の男が　好きじゃからのう{page}残念じゃがサスケは{br}ワシより2歳も年下なのじゃ{page}そう・・初めて告白されたのは{br}ワシが二十歳{br}サスケが十八歳のときじゃった・・・{page}なつかしいのお・・・{next}{end}",
-   "en": "How rude...{page}Still, that Sasuke. He still seems to be sweet on me.{page}But I like older men I can lean on.{page}Too bad, but Sasuke is two years younger than me.{page}Yes... The first time he confessed, I was twenty, and Sasuke was eighteen...{page}How nostalgic...{next}{end}",
+   "en": "How rude...{page}Still, that Sasuke. He still seems to be sweet on me.{page}But I like older men I can lean on.{page}Too bad, but Sasuke is two years younger than me.{page}Yes... The first time he confessed, I was twenty, and Sasuke was eighteen...{page}Ah, how nostalgic...{next}{end}",
    "max": 182,
    "notes": "",
    "status": "translated"
@@ -722,7 +722,7 @@
     3366
    ],
    "jp": "{clear}何を買ってくれるのかな?{end}",
-   "en": "{clear}What will you buy from me?{end}",
+   "en": "{clear}Whatcha gonna buy from me?{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -777,7 +777,7 @@
     3371
    ],
    "jp": "{clear}何個　買ってくれるの?{end}",
-   "en": "{clear}How many will you buy?{end}",
+   "en": "{clear}How many ya want?{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -821,7 +821,7 @@
     3375
    ],
    "jp": "{clear}何個　売ってくれるの?{end}",
-   "en": "{clear}How many will you sell?{end}",
+   "en": "{clear}How many ya sellin'?{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -920,7 +920,7 @@
     3384
    ],
    "jp": "{clear}残念ですがお金が不足しています{br}しかし金額に見合うだけの一品ですので{br}どうぞお金を準備できるときにお求めください{wait}{end}",
-   "en": "{clear}I'm sorry, but you're short of money.{br}Do come back when you can.{wait}{end}",
+   "en": "{clear}I'm sorry, but you're short of money.{br}It's worth every yen, so do come back{br}when you have enough.{wait}{end}",
    "max": 79,
    "notes": "",
    "status": "translated"

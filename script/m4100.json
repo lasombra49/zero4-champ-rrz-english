@@ -128,7 +128,7 @@
     4111
    ],
    "jp": "電車に乗る必要ないんだわ{br24}ドンマイ　ドンマイ　さあ学校に向かいましょ{page}{end}",
-   "en": "I don't need to take the train at all!{br}No biggie, no biggie. Off to school we go!{page}{end}",
+   "en": "I don't need to take the train at all!{br}Never mind, never mind. Off to school we go!{page}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"
@@ -172,7 +172,7 @@
     4115
    ],
    "jp": "「すっご{dashL}{dashR}いっ!　トモちゃん1番になっちゃった♡」{br24}初めて走るのに　1番なんて{br24}将来はきっと　F1レーサーね{page}{end}",
-   "en": "\"Wooow! Tomo-chan's in first place!♡\"{br}First place the very first time I drive it! I'm sure to be an F1 racer someday.{page}{end}",
+   "en": "\"Wooow! Tomo-chan's in first place!♡\"{br}First place on my very first try! I'm sure to be an F1 racer someday.{page}{end}",
    "max": 67,
    "notes": "",
    "status": "translated"
@@ -194,7 +194,7 @@
     4117
    ],
    "jp": "「キャイ{dashL}{dashR}ン!　あとちょっとで学校が始まっちゃう!」{br24}ここから学校まで　約400m　幸いまっすぐよ{wait}{br24}「よーし　こうなったら!」{page}{end}",
-   "en": "\"Eeek! School's about to start!\"{br}It's about 400 meters from here to school, and luckily it's a straight line.{wait}{br}\"Okay, here goes!\"{page}{end}",
+   "en": "\"Eeek! School's about to start!\"{br}It's about 400 meters from here to school, and luckily it's a straight shot.{wait}{br}\"Okay, here goes!\"{page}{end}",
    "max": 79,
    "notes": "",
    "status": "translated"
@@ -304,7 +304,7 @@
     4127
    ],
    "jp": "ハハハ　まあいいじゃない{br24}今日は自習よ　かたいこと言いっこなし{page}この車?　いいでしょ　セリ坊っていうの{br24}トモちゃんの　お兄ちゃんのなんだけど{br24}ちょっと借りちゃった{page}セリ坊　よかったね　みんなが君のことほめてるよ{br24}カッコいいってさ{br24}トモちゃんは　かわいいと思うんだけどなあ{page}3時間目は国語　4時間目は社会{br24}あっという間に　今日の授業はおしまい{br24}だって土曜日なんだもん{page}さてセリ坊クン　おまっとさん{br24}いい子で待っててくれたかな?{br24}今からいいところに連れてってあげるね{page}ほんとは　より道しちゃいけないんだけど{br24}今日のトモちゃんは　ちょっぴり大胆{wait}{br24}「お母さん　ごめんなさい{br24}　今日はトモちゃん　悪い子です」{page}目的地は　家の近くのショッピングモール{br24}新しいお店が　できたんだ{page}帰り道でも　峠は1番{br24}こりゃ　ほんとにF1レーサーになるかも{wait}{br24}また後ろには　こわい顔のおじさんがいるけど{br24}トモちゃんには関係ないわ　シカトシカト{page}{end}",
-   "en": "Hahaha, oh, who cares? It's study hall today. No being stuffy.{page}This car? Cute, huh? It's called Seri-bo. It's Tomo-chan's big brother's, but I borrowed it a little.{page}Seri-bo, isn't that great? Everybody's praising you. They say you're cool. Tomo-chan thinks you're cute, though.{page}Third period is Japanese, fourth is social studies. School's over in no time. 'Cause it's Saturday!{page}Now, Mister Seri-bo, sorry to keep you waiting. Were you a good boy? Now I'll take you someplace nice.{page}I'm really not supposed to stop anywhere on the way home, but today Tomo-chan's a teeny bit daring.{wait}{br}\"Sorry, Mom. Today Tomo-chan is a bad girl.\"{page}Where to? The shopping mall near home. A new shop just opened there.{page}On the way back, first through the pass again. I might really become an F1 racer.{wait}{br}That scary-faced man is behind me again, but that's got nothing to do with Tomo-chan. Ignore, ignore.{page}{end}",
+   "en": "Hahaha, oh, who cares? It's study hall today. No being stuffy.{page}This car? Nice, huh? It's called Seri-bo. It's Tomo-chan's big brother's, but I borrowed it a little.{page}Seri-bo, isn't that great? Everybody's praising you. They say you're cool. Tomo-chan thinks you're cute, though.{page}Third period is Japanese, fourth is social studies. School's over in no time. 'Cause it's Saturday!{page}Now, Mister Seri-bo, sorry to keep you waiting. Were you a good boy? Now I'll take you someplace nice.{page}I'm really not supposed to stop anywhere on the way home, but today Tomo-chan's a teeny bit daring.{wait}{br}\"Sorry, Mom. Today Tomo-chan is a bad girl.\"{page}Where to? The shopping mall near home. A new shop just opened there.{page}On the way back, first through the pass again. I might really become an F1 racer.{wait}{br}That scary-faced man is behind me again, but that's got nothing to do with Tomo-chan. Ignore, ignore.{page}{end}",
    "max": 496,
    "notes": "",
    "status": "translated"
@@ -469,7 +469,7 @@
     4142
    ],
    "jp": "{clear16}{clear}かしこまりました{br}当店のシステムについて{br}ご説明させていただきます{next}当店には3種類の台がございまして{br}それらの操作方法はすべて同じに{br}なっています{next}Xボタンを押すと玉を借りることが{br}できます　1回押すごとに{br}100円分の玉　25個が出てきます{next}玉が無くなりますと　打ち出しが{br}できなくなりますので　玉の残数には{br}常に注意をしてください{next}打ち出す玉の強弱は十字の左右で{br}行います　LRキーでも同じですが{br}よりびみょうな調節を行うことができます{next}Yボタンを押している間は{br}玉の打ち出しは行われません{br}止め打ちのときなどに使用してください{next}終了したいときや　台を移りたいときは{br}Bボタンを押してください{next}店内での玉の移動は自由にできます{br}ただし　お帰りになるときは景品に{br}交換するか貯玉していただきます{next}貯玉は玉の貯金だと考えてください{br}引き出すことはできませんが{br}景品と交換することができます{next}持ち玉が100000個になりますと{br}打ち止めとなり　その時は必ず{br}貯玉していただくことになっております{next}{end}",
-   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}When you run out of balls, you can't shoot any more,{p}so always keep an eye on how many you have.{next}Set how hard the balls shoot with left and right on the Control Pad.{p}L and R work too, for finer control.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}You can move balls freely around the parlor.{p}But when you leave, trade them for prizes or save them.{next}Think of saved balls as a ball bank account.{p}You can't take them out, but you can trade them for prizes.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
+   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}Once you're out of balls, you can't shoot, so keep an eye on how many you have.{next}Press left or right to set how hard balls shoot. L and R fine-tune it.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}Take your balls anywhere in the parlor, but when you leave, trade them or save them.{next}Saved balls are a bank account: you can't take them out, but you can trade them.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
    "max": 580,
    "notes": "",
    "status": "translated"
@@ -1008,7 +1008,7 @@
     4193
    ],
    "jp": "約100年前　3人の天才妖術師によって{br}妖術学校が作られたときは{br}大草原の中に　この校舎のみが建っていました{page}それが今では{br}世界最大の都市になりました{page}しかし十数年前{br}突然3人は　ほこらにこもってしまったのです{page}まあ　こちらから出向けば相談には乗ってくれますが{br}それでも妖術の進歩は10年は遅れています{page}今のところは　私　ライス教授と{br}絶壁の洞窟に行っているクリーク教授で{br}なんとかきりもりしてはいます{page}しかし早く彼らに帰ってきてもらいたいものです{next}{end}",
-   "en": "About 100 years ago, when three genius sorcerers founded the School of Sorcery,{p}this building stood alone in the middle of a great plain.{page}Now it's the biggest city in the world.{page}But a dozen-odd years ago, the three suddenly shut themselves away in shrines.{page}Well, if you go to them, they'll give advice, but sorcery has fallen at least 10 years behind.{page}For now, I, Professor Rice, and Professor Creek, who's gone to the Cliff Cave, are managing somehow.{page}But I do wish they'd come back soon.{next}{end}",
+   "en": "About 100 years ago, when three genius sorcerers founded the School of Sorcery...{p}This building stood alone in the middle of a great plain.{page}Now it's the biggest city in the world.{page}But a dozen-odd years ago, the three suddenly shut themselves away in shrines.{page}Well, if you go to them, they'll give advice, but sorcery has fallen at least 10 years behind.{page}For now, I, Professor Rice, together with Professor Creek, who's gone to the Cliff Cave, are managing somehow.{page}But I do wish they'd come back soon.{next}{end}",
    "max": 300,
    "notes": "",
    "status": "translated"
