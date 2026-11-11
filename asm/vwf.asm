@@ -14,8 +14,41 @@ org $D07031
     jsl vwf_adv_pen
     nop #5              ; 9 bytes replaced
 
+; Text colour attributes ($D0:7073/7083, when $06BC != 0): the attribute map $7E:2800 gets columns pen/8 .. +1
+; (X=0), .. +2 (X=2) or just pen/8 (X=4). With the VWF the pen can reach x 240+, so the last column hit the box
+; frame (column 31): a white bar on the frame that stayed (visual QA 2026-11-11). Clamp the start column so the
+; last coloured column is at most 30.
+org $D0709E
+    jsl vwf_attrcol     ; LDA $069A / LSR / LSR / LSR (6 bytes) replaced
+    nop #2
+
 org $FFF000
-vwf_pre:                ; A = code - 6 (16-bit A/X); out: $00 = draw x; A kept
+vwf_attrcol:            ; 16-bit A; X = 0 / 2 / 4 (2 / 3 / 1 columns); out: A = start column
+    lda $069A
+    lsr
+    lsr
+    lsr
+    cpx #$0002
+    beq .three
+    cpx #$0004
+    beq .one
+    cmp.w #29           ; two columns: start <= 29
+    bcc .ok
+    lda.w #29
+    rtl
+.three:
+    cmp.w #28           ; three columns: start <= 28
+    bcc .ok
+    lda.w #28
+    rtl
+.one:
+    cmp.w #30           ; one column: start <= 30
+    bcc .ok
+    lda.w #30
+.ok:
+    rtl
+
+vwf_pre:               ; A = code - 6 (16-bit A/X); out: $00 = draw x; A kept
     pha
     tax
     lda.l vwf_left+6,x
