@@ -112,9 +112,14 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   $7E:1242, the opponent's speed). Say in the report that the session used it. It soft-locks races the
   player doesn't drive (chapter 3: the Champ vs the thug never ends): start a new session without the script
   from a state before such a race. Scripted losses (the wharf race) are still lost with it.
+- Better for story progress: `--script tools/lua/winrace.lua` makes every race / minigame result the script
+  tests a win (sets $7E:006A = $0E00 at event op 7A), so races run normally (no soft-lock) and rubber-band
+  races (Daisuke runs 1 km/h above you) are still won. Just let the race finish (sitting in N works; the
+  result comes when both timers stop, ~3000 frames after green). Say in the report that you used it.
 - Story triggers found so far: chapter 3 after the arcade shift, Drag Race > Circuit > Yes starts the Class A
   tournament. Chapter 4 after Daisuke's first wet lesson: Drag Race > Wet Practice again and WIN against
   Daisuke (script $EF:3C80 sets flag $2C), then the home screen plays the phone call about the party and
-  the hero's walk past Nerima Auto ($EF:0A6C).
+  the hero's walk past Nerima Auto ($EF:0A6C; it also needs flag $05 = the Stealth job accepted from the
+  fixer, $EF:C932).
 - The Automax "Buy parts" grid and the wallet box show "¥ 300000" with the sign in front at a fixed spot:
   that is the original layout (D27 covers the text price lists only); don't report it.
