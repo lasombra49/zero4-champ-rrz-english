@@ -188,7 +188,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
        hero's car IDIOT / SLOW and Fujiharu's shop sign FUJI / HARU (tools/scenepics.py, a pixel editor for
        scene pictures).
        Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
-       W Chance / Perfect 7, mahjong, result banners, scene signage, the rest of docs/re/graphics.md.
+       W Chance / Perfect 7, mahjong, result banners, scene signage, VS mode (all menus, ranking, card
+       mode: survey work/playtest/g_vs), the rest of docs/re/graphics.md.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
