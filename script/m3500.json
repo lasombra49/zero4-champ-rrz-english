@@ -612,7 +612,7 @@
     3560
    ],
    "jp": "やよいは　あのとき{br}お前の親父のせいで　大損したから{br}責任を取れと　言われたそうなんだ{next}{end}",
-   "en": "Back then, they told Yayoi your dad cost them a fortune, and that she had to make up for it.{next}{end}",
+   "en": "Back then, they told Yayoi,{br}\"Your old man cost us a fortune.{br}You're gonna make up for it.\"{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
