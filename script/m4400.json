@@ -546,7 +546,7 @@
     4449
    ],
    "jp": "そうか{br}調子が悪いときは　やらない方がいい{next}でも　ウエットコースの開催まで{br}あまり時間が無いぞ{next}{end}",
-   "en": "Okay. Better not to race{br}when you're off your game.{next}But the wet-course races{br}start pretty soon.{next}{end}",
+   "en": "Okay. No sense racing{br}when you're off your game.{next}But the wet-course races{br}start pretty soon.{next}{end}",
    "max": 63,
    "notes": "",
    "status": "translated"
