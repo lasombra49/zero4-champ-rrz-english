@@ -165,6 +165,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
          the whole Class A tournament won, Aiko's cafe, the wharf (resume work/playtest/s_story2/0064.mss).
          Fixed the Aiko pun (0E2094). "Hey, AKI!ウ" was the in-progress page of a state made on the previous
          build (warp on the current build shows "Hey, AKI!" clean). The pits tune screen = graphics item above.
+         s_story3-6d (2026-11-12): wharf loss, Daisuke's wet course (won with tools/lua/winrace.lua: op 7A
+         always takes the win branch; Daisuke's race is rubber-banded), Nerima Auto refusals, Reiko's arc to
+         her office (resume work/playtest/s_story6d/0042.mss). Fixed: wet-course wording, 46 ellipsis runs
+         -> "...", Reiko-arc wording; textfit now reflows an overflowing authored line with its neighbours and
+         balances 3+ line paragraphs (456 segments re-wrapped); font p/q dropped 2 rows (p read as capital P).
+         Open: the party call needs flag $05 (Stealth job accepted, $EF:C932) - not taken in this save chain.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
