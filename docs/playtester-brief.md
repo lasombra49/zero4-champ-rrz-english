@@ -128,6 +128,9 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   $35 and later practices are generic (MR2), so $34 can never be set after that. Rule of thumb: a first
   practice race against Daisuke is meant to be lost; play it without the script.
   Real-play state past it: work/playtest/s_story9a/0023.mss (home, tail job ready via Go Out > Reiko's).
+  Then: tail job (Go Out > Reiko's), Makoto (Drag Race > Street Race > Yes), the Gan-san confrontation
+  (Go Out > Nerima Auto); after that, Drag Race > Ice Practice again and WIN against Daisuke (winrace.lua is
+  fine now): flag $35, and back home the chapter-12 loop ($EF:0AB8) plays the Super EFI note ($EF:9CCC).
   In tournament races the player must drive the 400 m (sitting in N leaves the race running): use the
   shift macro.
 - The Automax "Buy parts" grid and the wallet box show "¥ 300000" with the sign in front at a fixed spot:
