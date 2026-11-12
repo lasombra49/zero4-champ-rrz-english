@@ -117,7 +117,7 @@
     3810
    ],
    "jp": "調査依頼のときに聞いた{br}連絡先のおかげで{br}妹さんを助け出せたってわけ{next}{end}",
-   "en": "The contact number he gave me{br}when he hired me is how we{br}rescued his sister.{next}{end}",
+   "en": "That contact number he gave me{br}when he hired me is how we found{br}Makoto's sister.{next}{end}",
    "max": 51,
    "notes": "",
    "status": "translated"
@@ -183,7 +183,7 @@
     3816
    ],
    "jp": "この店は今　営業時間外だ{br}中にいること自体おかしい{next}{end}",
-   "en": "This shop's closed right now.{br}Being inside at all is strange.{next}{end}",
+   "en": "This shop's closed right now.{br}Nobody should even be in there.{next}{end}",
    "max": 40,
    "notes": "",
    "status": "translated"

@@ -667,7 +667,7 @@
     3960
    ],
    "jp": "そ　そのう　あれよ{br}優勝者がわかっても　奴らが{br}損したかどうか　わからないじゃないの{next}{end}",
-   "en": "W-well, it's like this...{br}Even if we find out who won,{br}we can't tell if they lost money{p}unless we know who they wanted{br}to lose.{next}{end}",
+   "en": "W-well, it's like this...{br}Even if we find out who won,{p}we can't tell if they lost money{br}unless we know who they wanted{br}to lose.{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
