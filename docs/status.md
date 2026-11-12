@@ -172,6 +172,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
          balances 3+ line paragraphs (456 segments re-wrapped); font p/q dropped 2 rows (p read as capital P).
          s_story7: Reiko's office ($05 is set there, so the Stealth board isn't needed), Gan-san agrees,
          the party call, then the Circuit tournament (resume work/playtest/s_story7/0023.mss). 丁目 -> District N.
+         s_story8-16 (2026-11-12): wet title, ice (first Ice Practice must be lost: flag $34), tail job,
+         Makoto, Super EFI notes, cap, ice title, the study, Kamakura, the sting, the funny car, the title
+         match and the ending, all read in real play; wording fixed per report. Staff credits now English
+         (tools/credits.py, D28; blocks #102/#103 -> $FE:2000). Ending state: work/playtest/s_story16/0082.mss.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
