@@ -109,4 +109,12 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   race). There is no result table: the winner shows "WIN" on track, then the pits dialogue gives the prize.
   Don't spend the budget on winning. To push the story on, start a session with
   `--script tools/lua/slowrival.lua` (the opponent never moves, so finishing 400 m wins; it pins
-  $7E:1242, the opponent's speed). Say in the report that the session used it.
+  $7E:1242, the opponent's speed). Say in the report that the session used it. It soft-locks races the
+  player doesn't drive (chapter 3: the Champ vs the thug never ends): start a new session without the script
+  from a state before such a race. Scripted losses (the wharf race) are still lost with it.
+- Story triggers found so far: chapter 3 after the arcade shift, Drag Race > Circuit > Yes starts the Class A
+  tournament. Chapter 4 after Daisuke's first wet lesson: Drag Race > Wet Practice again and WIN against
+  Daisuke (script $EF:3C80 sets flag $2C), then the home screen plays the phone call about the party and
+  the hero's walk past Nerima Auto ($EF:0A6C).
+- The Automax "Buy parts" grid and the wallet box show "¥ 300000" with the sign in front at a fixed spot:
+  that is the original layout (D27 covers the text price lists only); don't report it.

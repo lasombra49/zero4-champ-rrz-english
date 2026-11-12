@@ -238,7 +238,7 @@
     121
    ],
    "jp": "まあいい{br}いいか　ゼロヨンのコースには{br}大きく分けて　3種類あるんだ{next}1つはドライコース{br}乾燥したアスファルトの路面で行う{br}おまえがいつもやってるやつだ{next}2つ目はウエットコース{br}水をまいた路面で行う{br}まあ雨の日にゼロヨンやるようなもんだ{next}{end}",
-   "en": "Okay, listen. There are three{br}basic kinds of Zero-Yon course.{next}One is the dry course: dry asphalt.{br}What you always race on.{next}Second is the wet course, run on a watered-down road. Like racing Zero-Yon in the rain.{next}{end}",
+   "en": "Okay, listen. There are three{br}basic kinds of Zero-Yon course.{next}One is the dry course: dry asphalt.{br}What you always race on.{next}Second is the wet course, run on a road hosed down with water. Like racing Zero-Yon in the rain.{next}{end}",
    "max": 146,
    "notes": "",
    "status": "translated"
@@ -315,7 +315,7 @@
     128
    ],
    "jp": "それはな{br}例えばウエットコースができるってことを{br}前もって知ったら{next}コースができる前に{br}道路に水をまいたりして練習する奴が{br}絶対でてくるだろ{next}できたばかりのコースだと{br}自分にもチャンプになれる可能性が{br}あるなんて思う奴が多いだろうし{next}まあ　そんなんでチャンプになれる程{br}甘いもんじゃ無いけどな{next}{end}",
-   "en": "Well, if people knew ahead of time{br}that a wet course was coming,{next}some guys would start watering{br}down roads to practice before{br}it even opened.{next}With a brand-new course, lots{br}of guys would figure they had{br}a shot at being Champ, too.{next}Not that you become Champ{br}that easily.{next}{end}",
+   "en": "Well, if people knew ahead of time{br}that a wet course was coming,{next}some guys would start hosing{br}down roads to practice before{br}it even opened.{next}With a brand-new course, lots{br}of guys would figure they had{br}a shot at being Champ, too.{next}Not that you become Champ{br}that easily.{next}{end}",
    "max": 183,
    "notes": "",
    "status": "translated"
@@ -337,7 +337,7 @@
     130
    ],
    "jp": "それは絶対に無い{br}なぜなら　この事は親父とオレと{br}あと数人の幹部しか知らないんだ{next}現にお前だって知らなかっただろう{br}当然この事は内緒だぞ{br}お前だからこそ話してるんだ{next}{end}",
-   "en": "No way. Only my dad, me and{br}a few executives know about it.{next}You didn't know, did you? Keep this quiet, of course. I'm only telling you because it's you.{next}{end}",
+   "en": "No way. Only my dad, me and{br}a few executives know about it.{next}See? Even you didn't know. Keep this quiet, of course. I'm only telling you because it's you.{next}{end}",
    "max": 112,
    "notes": "",
    "status": "translated"
