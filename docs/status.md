@@ -161,7 +161,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
          Real-play saves: work/playtest/s_newgame2/0127.mss (car, tuned, street races open).
          Story playtest with tools/lua/slowrival.lua (opponent pinned): won the street races, lost the Champ
          title match (as the story), reached chapter 3's arcade job (work/playtest/s_story1/0098.mss); one
-         wording fix (0E1877/0E18B5 "a minute ago"). s_story2 continues from there.
+         wording fix (0E1877/0E18B5 "a minute ago"). s_story2 continued: arcade shift, the void-title call,
+         the whole Class A tournament won, Aiko's cafe, the wharf (resume work/playtest/s_story2/0064.mss).
+         Fixed the Aiko pun (0E2094). "Hey, AKI!ウ" was the in-progress page of a state made on the previous
+         build (warp on the current build shows "Hey, AKI!" clean). The pits tune screen = graphics item above.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
