@@ -172,7 +172,7 @@
     3115
    ],
    "jp": "めいどのみやげに教えてやろう{page}レイコ　お前の思った通りだ{br}絵のわくや銅像の中に麻薬を入れ{br}密輸していたのよ{page}重要絵画には　麻薬捜査犬も{br}手を出せないからな{br}日本に持ち込むのは簡単だったよ{next}{end}",
-   "en": "I'll tell you, since you're about{br}to die.{page}You figured right, Reiko. We hid drugs in picture frames and statues and smuggled them in.{page}Drug dogs won't touch valuable{br}paintings. Getting it into Japan{br}was a piece of cake.{next}{end}",
+   "en": "I'll tell you, since you're about{br}to die.{page}You figured right, Reiko. We hid drugs in picture frames and statues and smuggled them in.{page}Drug dogs won't touch valuable{br}paintings. Getting them into Japan{br}was a piece of cake.{next}{end}",
    "max": 133,
    "notes": "",
    "status": "translated"
@@ -293,7 +293,7 @@
     3126
    ],
    "jp": "こ　この野郎!{br}なに　ウソ言ってんだ!!{next}{end}",
-   "en": "Wh-why you...!{br}Who are you calling a liar?!!{next}{end}",
+   "en": "Wh-why you...!{br}What a load of lies!!{next}{end}",
    "max": 28,
    "notes": "",
    "status": "translated"

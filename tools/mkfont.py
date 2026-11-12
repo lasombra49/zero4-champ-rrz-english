@@ -82,12 +82,23 @@ def from_art(art):
 FIXED = {0x49: 0x70}          # ぢ slot <- the original "I"
 
 
+# the game's p and q sit almost on the baseline (bowl rows 5-9, stem to row 13), so "p" reads as a small capital
+# P (playtest 2026-11-12): moved down 2 rows, stem cut back to row 13, because a box's bottom border covers rows
+# 14-15 of its last line (g, y, j keep the original shape: their hooks need those rows)
+DROP = {"p": 2, "q": 2}
+LAST_ROW = 13
+
+
 def build(d):
     glyphs, adv, amap = {}, [8] * 256, {}
     for code, src in FIXED.items():
         glyphs[code] = glyph(d, src)
     for ch, code in REUSE.items():
         g, w = crop(glyph(d, code))
+        if ch in DROP:
+            n = DROP[ch]
+            assert not any(g[16 - n:]), ch
+            g = ([0] * n + g[:16 - n])[:LAST_ROW + 1] + [0] * (15 - LAST_ROW)
         glyphs[code], adv[code], amap[ch] = g, w + 1, code
     for code, (ch, art) in ART.items():
         g, w = from_art(art)

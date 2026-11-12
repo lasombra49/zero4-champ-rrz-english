@@ -557,7 +557,7 @@
     3050
    ],
    "jp": "それでも父は返すと言った{br}必ず返すから　作品だけは{br}持って行かないでくれと懇願した{next}{end}",
-   "en": "Even so, my father said he'd pay.{p}He begged him: I'll pay it all back, just don't take the statue.{next}{end}",
+   "en": "Even so, my father said he'd pay.{p}He begged, \"I'll pay it all back. Just don't take the statue!\"{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -865,7 +865,7 @@
     3078
    ],
    "jp": "や　やあね{br}例えばよ　例えばの話{br}警察なんか出てくる訳ないでしょ{next}{end}",
-   "en": "Oh, d-don't be silly.{br}I only meant as an example.{br}The police won't come into it.{next}{end}",
+   "en": "Oh, d-don't be silly.{br}I only meant it as an example.{br}The police won't come into it.{next}{end}",
    "max": 45,
    "notes": "",
    "status": "translated"

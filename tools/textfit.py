@@ -86,10 +86,69 @@ def _lines(par, maxw):
             cur = t
     if cur:
         out.append(cur)
-    if len(out) >= 2 and " " not in out[-1] and " " in out[-2]:          # balance a one-word last line
+    if len(out) >= 3:                     # 3+ lines: same count, breaks chosen so no line is left short
+        return _balanced(words, len(out), maxw) or out
+    if len(out) == 2 and " " not in out[-1] and " " in out[-2]:          # balance a one-word last line
         head, last = out[-2].rsplit(" ", 1)
         if width(f"{last} {out[-1]}") <= maxw:
             out[-2:] = [head, f"{last} {out[-1]}"]
+    return out
+
+
+def _balanced(words, n, maxw):
+    """Split words into exactly n lines <= maxw, minimising the summed squared slack (the last line counts
+    half), so a wrapped paragraph doesn't end on a stub or leave a short line in the middle."""
+    W = len(words)
+    seg = lambda i, j: width(" ".join(words[i:j]))
+    INF = float("inf")
+    best = [[INF] * (W + 1) for _ in range(n + 1)]
+    back = [[0] * (W + 1) for _ in range(n + 1)]
+    best[0][0] = 0
+    for k in range(1, n + 1):
+        for j in range(1, W + 1):
+            for i in range(j - 1, -1, -1):
+                w = seg(i, j)
+                if w > maxw:
+                    break
+                if best[k - 1][i] == INF:
+                    continue
+                c = best[k - 1][i] + (maxw - w) ** 2 * (0.5 if k == n else 1)
+                if c < best[k][j]:
+                    best[k][j], back[k][j] = c, i
+    if best[n][W] == INF:
+        return None
+    out, j = [], W
+    for k in range(n, 0, -1):
+        i = back[k][j]
+        out.append(" ".join(words[i:j])); j = i
+    return out[::-1]
+
+
+def _reflow(pars, maxw):
+    """An authored {br} line too wide for the box wraps on its own and leaves a ragged page ("her / kind
+    parents / would say yes"): join it with its neighbouring prose lines and wrap them together. Lines that fit
+    keep their authored breaks; menu lines, empty lines and speaker labels ("{hero}:") stay put."""
+    def plain(p):
+        return p.strip() and not is_menu(p) and not p.rstrip().endswith(":") and "{" not in p.replace(
+            "{hero}", "").replace("{num}", "")
+    out, i = [], 0
+    while i < len(pars):
+        if not plain(pars[i]):
+            out.append(pars[i]); i += 1; continue
+        j = i
+        while j < len(pars) and plain(pars[j]):
+            j += 1
+        run = pars[i:j]
+        if len(run) > 1 and any(width(p.strip()) > maxw for p in run):
+            merged = " ".join(p.strip() for p in run)
+            old = [ln for p in run for ln in _lines(p.strip(), maxw)]
+            new = _lines(merged, maxw)
+            # fewer lines, or as many with no short line left in the middle of the page
+            short = lambda ls: min(width(ln) for ln in ls[:-1]) if len(ls) > 1 else maxw
+            if len(new) < len(old) or (len(new) == len(old) and short(new) > short(old)):
+                run = [merged]
+        out += run
+        i = j
     return out
 
 
@@ -118,7 +177,7 @@ def wrap(sid, en):
             seps.append("{next}" if parts[k] == "{p}" else parts[k])
     for pi, page in enumerate(parts[0::2]):
         lines = []
-        for par in page.split("{br}"):
+        for par in (page.split("{br}") if prose else _reflow(page.split("{br}"), maxw)):
             if is_menu(par):
                 ls = [expand_x(par)]          # choice line: placed, never wrapped
                 if width(ls[0]) > maxw:
