@@ -931,7 +931,7 @@
     3984
    ],
    "jp": "来週のウェットコースに出場する{br}伊東だ　伊東を負けさせろ{br}失敗したら　わかってるな{next}{end}",
-   "en": "Ito, in next week's wet course race. Make Ito lose. And if you fail, you know what happens.{next}{end}",
+   "en": "Next week's wet course race: Ito.{br}Make him lose. Fail, and you{br}know what happens.{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
