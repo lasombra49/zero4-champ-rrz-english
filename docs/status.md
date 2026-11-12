@@ -178,10 +178,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
          (tools/credits.py, D28; blocks #102/#103 -> $FE:2000). Ending state: work/playtest/s_story16/0082.mss.
      GRAPHICS PASS (2026-11-12, two workers - claim an item here before starting it):
        Bank $FE map: $FE:0000 filesel, $FE:1000 racecard, $FE:2000-3FFF credits, $FE:4000-7FFF stealth,
-       $FE:8000-BFFF tunescreen (665 + 669); next free $FE:C000.
+       $FE:8000-BFFF tunescreen (665 + 669), $FE:C000-FFFF specscreen (670 + 672-687, ~9.8 KB).
+       Text uses $F0-$F4 (~300 KB, 594 KB left): banks $FC-$FD can hold more graphics (lower build.py
+       FREE_END to $3C0000 first). Next free: $FC:0000.
        Done: file select, name entry, race-day card, credits, Stealth board (other worker), tune screen
        (tools/tunescreen.py: car-name plates for all 16 cars, the six tune buttons, Super EFI button, part icon
-       labels SUPER/HYPER/INTER/NORM/SLICK/RAIN/STUD).
+       labels SUPER/HYPER/INTER/NORM/SLICK/RAIN/STUD), car spec screen (tools/specscreen.py: 16 car names
+       "TOYOTA CELICA GT-FOUR"..., two Japanese engine lines, 円 -> ¥ in font 670).
        Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
        W Chance / Perfect 7, mahjong, result banners, scene signage, the rest of docs/re/graphics.md.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
