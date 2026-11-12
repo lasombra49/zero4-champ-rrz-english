@@ -744,7 +744,7 @@
     2467
    ],
    "jp": "通常の状態でのセッティングは{br}気温25度のときを想定してある為{next}{end}",
-   "en": "The normal setting assumes{br}an air temperature of 25 degrees.{next}{end}",
+   "en": "The normal setting assumes an{br}air temperature of 25 degrees C.{next}{end}",
    "max": 46,
    "notes": "",
    "status": "translated"
@@ -887,7 +887,7 @@
     2480
    ],
    "jp": "CPUチューンして{br}コンピュータの情報を書き換えれば{br}いいはずなのに{next}{end}",
-   "en": "An ECU tune that rewrites{br}the computer's data should{br}do the job...{next}{end}",
+   "en": "An ECU tune that rewrites the{br}computer's data should be{br}enough, though...{next}{end}",
    "max": 44,
    "notes": "",
    "status": "translated"
