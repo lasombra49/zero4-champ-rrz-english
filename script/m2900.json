@@ -689,7 +689,7 @@
     2962
    ],
    "jp": "・・・・・{hero}さん{next}{end}",
-   "en": "... {hero}...{next}{end}",
+   "en": "...{hero}...{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"

@@ -107,7 +107,7 @@
     710
    ],
    "jp": "それはな{br}こいつに頼まれたんじゃ{next}{end}",
-   "en": "Because{br}this fella asked me to.{next}{end}",
+   "en": "Because this fella asked me to.{next}{end}",
    "max": 22,
    "notes": "",
    "status": "translated"
@@ -173,7 +173,7 @@
     716
    ],
    "jp": "・・・・・そうだったのか{next}{end}",
-   "en": "... So that's how it was.{next}{end}",
+   "en": "...So that's what happened.{next}{end}",
    "max": 16,
    "notes": "",
    "status": "translated"
@@ -558,7 +558,7 @@
     751
    ],
    "jp": "スーパーEFIをつけた後{br}オレのタイムは飛躍的に上がった{br}もう　誰にも負ける気はしなかった{next}{end}",
-   "en": "Once I put the Super EFI on, my times shot way up.{p}I didn't think anybody could beat me anymore.{next}{end}",
+   "en": "Once I put the Super EFI on, my times dropped like a rock.{p}I didn't think anybody could beat me anymore.{next}{end}",
    "max": 59,
    "notes": "",
    "status": "translated"
@@ -580,7 +580,7 @@
     753
    ],
    "jp": "そうか　そうだったのか・・・{next}{end}",
-   "en": "So... that's how it was...{next}{end}",
+   "en": "I see... So that's it...{next}{end}",
    "max": 18,
    "notes": "",
    "status": "translated"

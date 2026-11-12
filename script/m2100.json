@@ -821,7 +821,7 @@
     2174
    ],
    "jp": "いつもの　お前なら{br}オレの方が　全てにおいて上だぜ{br}カカカカカ!!　なんて言うくせに{next}{end}",
-   "en": "Normally you'd be all, \"I'm better{br}than anybody at EVERYTHING!{br}Ka ka ka ka ka!!\"{next}{end}",
+   "en": "Normally you'd be all, \"I'm better{br}than anybody at EVERYTHING!{br}Ha ha ha ha ha!!\"{next}{end}",
    "max": 53,
    "notes": "",
    "status": "translated"
@@ -843,7 +843,7 @@
     2176
    ],
    "jp": "なに言ってんだ　お前{br}バッカじゃねえの!{br}くだらないこと考えてんなよ{next}{end}",
-   "en": "What are you talking about?{br}Are you stupid or something?!{br}Quit thinking about garbage.{next}{end}",
+   "en": "What are you talking about?{br}Are you stupid or something?!{br}Quit thinking such nonsense.{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"
@@ -854,7 +854,7 @@
     2177
    ],
    "jp": "くだらないってことは　ねえだろ!{br}こっちは真剣なんだぜ!{next}{end}",
-   "en": "It's not garbage!{br}I'm serious here!{next}{end}",
+   "en": "It's not nonsense!{br}I'm serious here!{next}{end}",
    "max": 35,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     2181
    ],
    "jp": "だったら　燃えないなんて{br}くだらないこと言ってないで{br}1戦　1戦を確実に勝つことを考えろ{next}{end}",
-   "en": "Then quit saying garbage like \"I'm not fired up,\" and think about winning one race at a time!{next}{end}",
+   "en": "Then quit spouting stuff like \"I'm not fired up,\" and think about winning one race at a time!{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -920,7 +920,7 @@
     2183
    ],
    "jp": "・・・・・そうだな{br}お前の言う通りだ{next}{end}",
-   "en": "... You're right.{br}You're absolutely right.{next}{end}",
+   "en": "...You're right.{br}You're absolutely right.{next}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
