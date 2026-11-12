@@ -31,7 +31,7 @@ ASAR = ROOT / "tools" / "asar" / "asar"
 ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm",   # marker + English (tools/mkfont,
           "gen/keyboard.asm", "gen/racecard.asm", "gen/credits.asm",          # modtext, filesel, keyboard,
           "gen/stealth.asm", "gen/tunescreen.asm", "gen/specscreen.asm",       # racecard, credits, stealth,
-          "gen/scenepics.asm", "gen/vsmenu.asm"]
+          "gen/scenepics.asm", "gen/vsmenu.asm", "gen/vsplates.asm"]
                                                                                 # tunescreen .py)
 _EN = []
 
@@ -199,7 +199,8 @@ def build(mode):
         en_table()                            # (re)generates asm/gen/font.asm and build/vwf_tables.asm
         import subprocess
         for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py",
-                     "tunescreen.py", "specscreen.py", "scenepics.py", "vsmenu.py"):
+                     "tunescreen.py", "specscreen.py", "scenepics.py", "vsmenu.py",
+                     "vsplates.py"):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
