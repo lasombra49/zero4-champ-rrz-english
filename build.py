@@ -32,7 +32,7 @@ ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm",   # m
           "gen/keyboard.asm", "gen/racecard.asm", "gen/credits.asm",          # modtext, filesel, keyboard,
           "gen/stealth.asm", "gen/tunescreen.asm", "gen/specscreen.asm",       # racecard, credits, stealth,
           "gen/scenepics.asm", "gen/vsmenu.asm", "gen/vsplates.asm",
-          "gen/vsrank.asm", "gen/cardmode.asm"]
+          "gen/vsrank.asm", "gen/cardmode.asm", "gen/mjrules.asm"]
                                                                                 # tunescreen .py)
 _EN = []
 
@@ -201,7 +201,7 @@ def build(mode):
         import subprocess
         for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py",
                      "tunescreen.py", "specscreen.py", "scenepics.py", "vsmenu.py",
-                     "vsplates.py", "vsrank.py", "cardmode.py"):
+                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py"):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
