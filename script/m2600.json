@@ -635,7 +635,7 @@
     2659
    ],
    "jp": "えっ　{num}万円ですか{br}・・・・・・・・{end}",
-   "en": "Wh-what? {num}0,000 yen?{br}........{end}",
+   "en": "Wh-what? {num}0,000 yen?{br}...{end}",
    "max": 24,
    "notes": "",
    "status": "translated"

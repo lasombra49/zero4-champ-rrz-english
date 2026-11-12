@@ -543,7 +543,7 @@
     956
    ],
    "jp": "{hero}:{br}おいおいおい・・・・・・{wait}{br}何だかなあ　もおっっ!!{next}{end}",
-   "en": "{hero}:{br}Hey, hey, hey......{wait}{br}Oh, come ON already!!{next}{end}",
+   "en": "{hero}:{br}Hey, hey, hey...{wait}{br}Oh, come ON already!!{next}{end}",
    "max": 38,
    "notes": "",
    "status": "translated"

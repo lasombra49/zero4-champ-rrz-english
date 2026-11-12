@@ -117,7 +117,7 @@
     1410
    ],
    "jp": "・・・・・{br}そうか　知っとったのか・・・{next}{end}",
-   "en": ".....{br}So you found out...{next}{end}",
+   "en": "...{br}So you found out...{next}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
@@ -139,7 +139,7 @@
     1412
    ],
    "jp": "やっぱり・・・・・{next}{end}",
-   "en": "I knew it.....{next}{end}",
+   "en": "I knew it...{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     1497
    ],
    "jp": "・・・・・そうか{next}{end}",
-   "en": "..... I see.{next}{end}",
+   "en": "... I see.{next}{end}",
    "max": 12,
    "notes": "",
    "status": "translated"

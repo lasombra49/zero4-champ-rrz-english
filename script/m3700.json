@@ -370,7 +370,7 @@
     3733
    ],
    "jp": "・・・・・{hero}君ね{next}{end}",
-   "en": ".....It's you, {hero}.{next}{end}",
+   "en": "...It's you, {hero}.{next}{end}",
    "max": 14,
    "notes": "",
    "status": "translated"

@@ -150,7 +150,7 @@
     3314
    ],
    "jp": "う{dashL}{dashM}{dashM}{dashM}{dashM}{dashR}ん・・・・・{next}{end}",
-   "en": "Uuuuunnh.....{next}{end}",
+   "en": "Uuuuunnh...{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"
@@ -1074,7 +1074,7 @@
     3398
    ],
    "jp": "・・・・・{br}あなたに彼女ができないわけ{br}よ{dashL}{dashM}{dashR}っく　わかったわ・・・{next}{end}",
-   "en": "..... Now I understand perfectly why you don't have a girlfriend...{next}{end}",
+   "en": "... Now I understand perfectly why you don't have a girlfriend...{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"

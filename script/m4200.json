@@ -359,7 +359,7 @@
     4232
    ],
    "jp": "「ふう・・まあ　こんなもんか・・・」{wait}{br24}一息つくと　俺は再び{br24}最悪の状況ってやつのシミュレートを始めた{wait}{br24}ここで　こーなって　あーなって{br24}囲まれて　仲間は全滅・・さらに　こーなって・・・{wait}{br24}・・・・・・よし!!　2回目　行くぞ!!{page}{end}",
-   "en": "\"Whew... Well, that'll do...\"{wait}{br}Catching my breath, I started simulating the worst-case scenario again.{wait}{br}Here this happens, then that, then I'm surrounded, my team's wiped out... and then this...{wait}{br}......All right!! Run two, here I go!!{page}{end}",
+   "en": "\"Whew... Well, that'll do...\"{wait}{br}Catching my breath, I started simulating the worst-case scenario again.{wait}{br}Here this happens, then that, then I'm surrounded, my team's wiped out... and then this...{wait}{br}...All right!! Run two, here I go!!{page}{end}",
    "max": 144,
    "notes": "",
    "status": "translated"
@@ -370,7 +370,7 @@
     4233
    ],
    "jp": "・・しゃべる気力もないほど　疲れた・・・{wait}{br24}敗色濃厚なシミュレーションをするのは{br24}本当に嫌なものだ・・が　あと1回・・あと1回だ{wait}{br24}・・・・・・よし!!　3回目ラスト　行くぞ!!{page}{end}",
-   "en": "...So tired I can't even talk...{wait}{br}Running simulations where you're losing really is awful... but one more... just one more.{wait}{br}......All right!! Run three, the last, here I go!!{page}{end}",
+   "en": "...So tired I can't even talk...{wait}{br}Running simulations where you're losing really is awful... but one more... just one more.{wait}{br}...All right!! Run three, the last, here I go!!{page}{end}",
    "max": 113,
    "notes": "",
    "status": "translated"
@@ -414,7 +414,7 @@
     4237
    ],
    "jp": "ダダダダダダダダダダダダダダダダ・・・・・・・・・{page}・・これは　夢じゃなかったのか・・・?{wait}{br24}俺は・・し　死ぬ・の・・か・・・・・・・・・{page}{end}",
-   "en": "{clear15}Rat-a-tat-tat-tat-tat-tat-tat-tat.........{page}...So this wasn't a dream...?{wait}{br}Am I... going... to... die.........{page}{end}",
+   "en": "{clear15}Rat-a-tat-tat-tat-tat-tat-tat-tat...{page}...So this wasn't a dream...?{wait}{br}Am I... going... to... die...{page}{end}",
    "max": 79,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     4245
    ],
    "jp": "そう　あれは10年前・・俺の最後の任務だった{wait}{br24}最高にして最強の仲間　スマイリー　ボガードと共に{br24}潜入した　南米・麻薬シンジケート・・・{wait}{br24}当時　史上最強のチームと呼ばれ　任務成功率{br24}100%を誇っていた俺達が　唯一　失敗し・・{wait}{br24}そして　ボガードの命を奪った作戦だった・・・{wait}{br24}あの夏の暑さは　忘れられない・・・・・・{wait}{br24}そして　今度はスマイリーまでが　奴らの手に・・?{page}しかし・・今の俺には　妻も子もいるし{br24}それなりの　社会的地位もある・・・{wait}{br24}何も今さら　任務を引き受ける必要なんかない{wait}{br24}それに　あの作戦のチームで　生き残ったのは{br24}これで俺1人だ・・死んだ2人の分まで生きなきゃな{wait}{br24}・・寝よ寝よ　おやすみなさ・・お?{wait}{br24}妻が　俺の方を　じ{dashL}{dashM}{dashR}っと見ている?{page}「どうした?　今の電話の話なら断るから・・・」{wait}{br24}「でも　本当は　行きたいんでしょ?」{wait}{br24}「え・・?」{wait}{br24}「あなたは昔から　とても仲間を大切にする人だったわ{br24}　だから　ボガードさんが死んだときには　引退した・・{wait}{br24}　でも　スマイリーさんまで死んだと聞かされちゃ{br24}　絶対　仇をとりたいはずよ・・そうでしょ?」{page}言われた通りだった・・しかし　お前と子供が・・{wait}{br24}「大丈夫・・仇は他の若い奴がとってくれるよ」{wait}{br24}「でも　そこに行ったことあるの　あなただけなんでしょ?{br24}　それに麻薬で苦しむ人ヵをなくすための大事な任務{wait}{br24}　・・行ってらっしゃいよ・・私が　ちゃーんと{br24}　お留守番してるから♡　その代わり・・・」{wait}{br24}「その代わり?」{wait}{br24}「・・おみやげは　忘れないでね♡」{page}俺は　少しふるえてる　彼女を抱きしめて言った{br24}「必ず生きて帰ってくる　大丈夫　無理はしないよ」{wait}{br24}そうだとも　お前達を残して死ねるもんか!!{br24}　　　　　　　　　　　　　　・{br24}　　　　　　　　　　　　　　・{br24}　　　　　　　　　　　　　　・{br24}{end}",
-   "en": "Yes, that was ten years ago... my last mission.{wait} With the best and strongest partners there were, Smiley and Bogart, I infiltrated a South American drug syndicate...{wait} Back then they called us the strongest team ever, with a 100% success rate. It was the one mission we failed...{wait} the one that took Bogart's life...{wait}{p}I'll never forget the heat of that summer......{wait} And now Smiley, too, at their hands...?{page}But... I have a wife and child now, and a decent place in society...{wait}{br}There's no need to take on a mission now.{wait}{br}Besides, I'm the only one left from that team. I have to live for the two who died.{wait}{br}...Bed, bed. Good ni... Oh?{wait}{br}My wife is staring right at me?{page}\"What is it? If it's about that call, I'm turning it down...\"{wait} \"But you really want to go, don't you?\"{wait} \"Huh...?\"{wait} \"You always cared so much for your friends. That's why you retired when Bogart died...{wait} But now that you've heard Smiley is dead too, you must want to avenge him... Right?\"{page}She was right... But you and the child...{wait} \"It's all right... Some younger guy will avenge him.\"{wait} \"But you're the only one who's ever been there, aren't you? And it's an important mission, to stop people suffering from drugs.{wait} ...Go on... I'll mind the house just fine.♡ But in return...\"{wait} \"In return?\"{wait} \"...don't forget my souvenir.♡\"{page}I hugged her, trembling a little, and said, \"I'll come back alive, I promise. Don't worry, I won't overdo it.\"{wait}{br}That's right, I'm not dying and leaving you two behind!!{br}...{br24}{end}",
+   "en": "Yes, that was ten years ago... my last mission.{wait} With the best and strongest partners there were, Smiley and Bogart, I infiltrated a South American drug syndicate...{wait} Back then they called us the strongest team ever, with a 100% success rate. It was the one mission we failed...{wait} the one that took Bogart's life...{wait}{p}I'll never forget the heat of that summer...{wait} And now Smiley, too, at their hands...?{page}But... I have a wife and child now, and a decent place in society...{wait}{br}There's no need to take on a mission now.{wait}{br}Besides, I'm the only one left from that team. I have to live for the two who died.{wait}{br}...Bed, bed. Good ni... Oh?{wait}{br}My wife is staring right at me?{page}\"What is it? If it's about that call, I'm turning it down...\"{wait} \"But you really want to go, don't you?\"{wait} \"Huh...?\"{wait} \"You always cared so much for your friends. That's why you retired when Bogart died...{wait} But now that you've heard Smiley is dead too, you must want to avenge him... Right?\"{page}She was right... But you and the child...{wait} \"It's all right... Some younger guy will avenge him.\"{wait} \"But you're the only one who's ever been there, aren't you? And it's an important mission, to stop people suffering from drugs.{wait} ...Go on... I'll mind the house just fine.♡ But in return...\"{wait} \"In return?\"{wait} \"...don't forget my souvenir.♡\"{page}I hugged her, trembling a little, and said, \"I'll come back alive, I promise. Don't worry, I won't overdo it.\"{wait}{br}That's right, I'm not dying and leaving you two behind!!{br}...{br24}{end}",
    "max": 994,
    "notes": "",
    "status": "translated"
@@ -524,7 +524,7 @@
     4247
    ],
    "jp": "1ヶ月に渡る特訓の最後の仕上げとして{br24}俺はアイスコースでのゼロヨンに挑戦した{wait}{br24}アイスコースには最高の運転技術が必要だからだ{wait}{br24}本当は全長5kmくらいが　すべてアイスコースの{br24}サーキットでもあればベストなのだが{br24}まあそんなものは　あるわけがない・・・{page}とにかく　このコースで3回タイムを計って{br24}自分の運転技術の参考にしよう・・{wait}{br24}やはり　自分の実力は　正確に知っておきたい{wait}{br24}俺は　頭の中で　実際に　最高の運転技術が{br24}必要な状況を　シミュレートした・・{wait}{br24}あまり気分のいいものではない{wait}{br24}・・・・・よし!!　1回目　行くぞ!!{page}{end}",
-   "en": "As the final touch to a month of training, I took on Zero-Yon on an ice course.{wait}{br}Because an ice course demands the very best driving.{wait}{br}Ideally I'd have a circuit five kilometers long, all of it ice, but, well, nothing like that exists...{page}Anyway, I'll time three runs on this course to gauge my driving.{wait} I want to know exactly where my skills stand.{wait} In my head, I simulated the real situations that would call for the very best driving...{wait} Not a pleasant feeling.{wait} .....All right!! Run one, here I go!!{page}{end}",
+   "en": "As the final touch to a month of training, I took on Zero-Yon on an ice course.{wait}{br}Because an ice course demands the very best driving.{wait}{br}Ideally I'd have a circuit five kilometers long, all of it ice, but, well, nothing like that exists...{page}Anyway, I'll time three runs on this course to gauge my driving.{wait} I want to know exactly where my skills stand.{wait} In my head, I simulated the real situations that would call for the very best driving...{wait} Not a pleasant feeling.{wait} ...All right!! Run one, here I go!!{page}{end}",
    "max": 345,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     4257
    ],
    "jp": "げげげげっっ・・・・・・{page}{end}",
-   "en": "Oh, nooooo......{page}{end}",
+   "en": "Oh, nooooo...{page}{end}",
    "max": 16,
    "notes": "",
    "status": "translated"
@@ -733,7 +733,7 @@
     4266
    ],
    "jp": "「オレ・・レーサーになっても成功してただろうな」{br24}了太は　満足そうに言った{wait}{br24}「でも　お前はレーサーじゃなくてボクサーを選んだ」{br24}水城は　あまり満足そうではない{wait}{br24}「・・・・・・」{br24}考え込む了太の肩を　水城がたたく{wait}{br24}「まあいいさ・・がんがんいこうぜ!!」{page}{end}",
-   "en": "\"I'd have made it as a racer, too, y'know,\" Ryota said, satisfied.{wait}{br}\"But you chose to be a boxer, not a racer.\" Mizuki didn't look so satisfied.{wait}{br}\"......\"{br}As Ryota fell to thinking, Mizuki slapped him on the shoulder.{wait}{br}\"Ah, never mind... Let's keep it rolling!!\"{page}{end}",
+   "en": "\"I'd have made it as a racer, too, y'know,\" Ryota said, satisfied.{wait}{br}\"But you chose to be a boxer, not a racer.\" Mizuki didn't look so satisfied.{wait}{br}\"...\"{br}As Ryota fell to thinking, Mizuki slapped him on the shoulder.{wait}{br}\"Ah, never mind... Let's keep it rolling!!\"{page}{end}",
    "max": 161,
    "notes": "",
    "status": "translated"
@@ -766,7 +766,7 @@
     4269
    ],
    "jp": "「よし　今日は終わりにしようか・・で　どうだった?{br24}　ゼロヨンやってみた感想は・・?」{br24}水城が話しかけた{wait}{br24}「そうだな　オレは何やっても天才ってことがわかった」{br24}自慢しつつも　了太は少し寂しそうだ{wait}{br24}「でもよ・・お前ぐらいのドライバーなら全国に{br24}　ゴロゴロいるぜ・・例えばオレだってそうだ」{br24}水城は　ゆっくりと言った{page}「なんだとっ!!」{br24}怒る了太をなだめつつ　水城は続ける{wait}{br24}「けどな　お前くらいのボクサーは日本・・{br24}　いや　世界でも1人・・オレはそう思う」{wait}{br24}「・・・・・・」{br24}了太は黙っている・・水城が続ける{wait}{br24}「1回　負けたくらいがなんだよ・・{br24}　いや　あれは負けなんかじゃねえよ・・そうだろ?」{page}「水城・・・」{br24}了太の目が輝き始めた{wait}{br24}「やれよ　もう1回・・オッサンが待ってるぜ!!」{br24}水城の視線の先　倉庫の影にはマスクとサングラスを{br24}はずした老トレーナー柴崎が立っている{wait}{br24}「オッサン・・・・・!?　てめえら・・グルだな?」{br24}了太の言葉を　水城が軽く流す{wait}{br24}「さて・・何のことだ?」{page}「てめえ・・・」{br24}口では怒っても　了太の目は笑っている{wait}{br24}「いいから行けよ　そして日本チャンピオン・・なんて{br24}　ケチなこと言ってねえで　獲れよ・・世界を!!」{wait}{br24}水城に送り出されて　了太は走り出した{wait}{br24}マシンではなく　自分の足で・・・{page}{end}",
-   "en": "\"Okay, let's call it a day... So? How'd you like Zero-Yon?\" Mizuki asked.{wait}{br}\"Well, I found out I'm a genius at anything I do.\" For all his bragging, Ryota looked a little lonely.{wait}{br}\"But y'know... drivers as good as you are a dime a dozen across Japan... Me, for one,\" Mizuki said slowly.{page}\"What'd you say!!\" Calming the angry Ryota, Mizuki went on.{wait} \"But a boxer as good as you... there's one in Japan... no, in the world. That's what I think.\"{wait} \"......\" Ryota said nothing... Mizuki went on.{wait} \"So what if you lost once... No, that wasn't even a loss... Right?\"{page}\"Mizuki...\" Ryota's eyes began to shine.{wait} \"Go for it. One more time... Pops is waiting!!\" Where Mizuki was looking, in the shadow of the warehouse, stood the old trainer Shibasaki, mask and sunglasses off.{wait} \"Pops......!? You guys... You were in on this?\" Mizuki shrugged it off.{wait} \"Now... what're you talking about?\"{page}\"Why, you...\" His words were angry, but Ryota's eyes were smiling.{wait} \"Just go. And don't settle for something as small as Japan champion... Take the world!!\"{wait} Sent off by Mizuki, Ryota started to run...{wait} not in a machine, but on his own two feet...{page}{end}",
+   "en": "\"Okay, let's call it a day... So? How'd you like Zero-Yon?\" Mizuki asked.{wait}{br}\"Well, I found out I'm a genius at anything I do.\" For all his bragging, Ryota looked a little lonely.{wait}{br}\"But y'know... drivers as good as you are a dime a dozen across Japan... Me, for one,\" Mizuki said slowly.{page}\"What'd you say!!\" Calming the angry Ryota, Mizuki went on.{wait} \"But a boxer as good as you... there's one in Japan... no, in the world. That's what I think.\"{wait} \"...\" Ryota said nothing... Mizuki went on.{wait} \"So what if you lost once... No, that wasn't even a loss... Right?\"{page}\"Mizuki...\" Ryota's eyes began to shine.{wait} \"Go for it. One more time... Pops is waiting!!\" Where Mizuki was looking, in the shadow of the warehouse, stood the old trainer Shibasaki, mask and sunglasses off.{wait} \"Pops...!? You guys... You were in on this?\" Mizuki shrugged it off.{wait} \"Now... what're you talking about?\"{page}\"Why, you...\" His words were angry, but Ryota's eyes were smiling.{wait} \"Just go. And don't settle for something as small as Japan champion... Take the world!!\"{wait} Sent off by Mizuki, Ryota started to run...{wait} not in a machine, but on his own two feet...{page}{end}",
    "max": 708,
    "notes": "",
    "status": "translated"
@@ -909,7 +909,7 @@
     4282
    ],
    "jp": "・・ともかく2人はつきあい始めた{wait}{br24}ある日　彼女が言った{br24}「ねえ晃　いつまでも・・いつまでも{br24}　私のことが　世界でいちばん好き?」{wait}{br24}高飛車ではない　甘えるような優しい口調だ{page}晃は答えた{br24}「もちろん・・いつまでも世界でいちばん君が好きだよ」{wait}{br24}しかし彼は言葉の意味なんかよりも{br24}静香が彼だけに見せる　甘えた態度に酔っていた{wait}{br24}同級生ども　こんな静香を見たことあるまい・・?{wait}{br24}しかし彼女が晃だけに見せるのは　それだけじゃなかった{wait}{br24}「じゃあ・・それを証明してみせて」{wait}{br24}げげっっ・・・・・・{page}{end}",
-   "en": "{clear15}...Anyway, the two started going out.{wait}{br}One day she said, \"Hey, Akira, will you always... always love me more than anything in the world?\"{wait}{br}Not haughty. Sweet and coaxing.{page}Akira answered, \"Of course... I'll always love you more than anything in the world.\"{wait} But more than the meaning of the words, he was drunk on the sweetness Shizuka showed only him.{wait} Those classmates of his had never seen Shizuka like this, had they...?{wait} But that wasn't all she showed only Akira.{wait} \"Then... prove it.\"{wait} Uh-oh......{page}{end}",
+   "en": "{clear15}...Anyway, the two started going out.{wait}{br}One day she said, \"Hey, Akira, will you always... always love me more than anything in the world?\"{wait}{br}Not haughty. Sweet and coaxing.{page}Akira answered, \"Of course... I'll always love you more than anything in the world.\"{wait} But more than the meaning of the words, he was drunk on the sweetness Shizuka showed only him.{wait} Those classmates of his had never seen Shizuka like this, had they...?{wait} But that wasn't all she showed only Akira.{wait} \"Then... prove it.\"{wait} Uh-oh...{page}{end}",
    "max": 317,
    "notes": "",
    "status": "translated"

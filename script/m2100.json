@@ -546,7 +546,7 @@
     2149
    ],
    "jp": "「うわあああ{dashL}{dashM}{dashR}っ!!!{br24}　助けてくれえええ{dashL}{dashM}{dashR}っ!!!!!」{wait}{br24}オレは半狂乱になり　アクセルをさらに踏みこもうとした{br24}その時　黒猫はウインカーをつけ　車線変更した{wait}{br24}宅配便の車だったのだ{page}「・・・・・・・・・・」{wait}{br24}オレは放心状態になった{br24}そして　笑いと　怒りがこみ上げてきた{wait}{br24}「ハハ・・・　ハハハハ・・・・・{br24}　ハァ{dashL}{dashM}{dashR}ッハッハッハ!!{br24}　バカ野郎　まぎらわしい車に乗ってんじゃねえよ!」{br24}オレは心の底から　ため息をついた{page}「そうだよな　そんな訳ねえよな」と思ったとき{br24}オレの視界に黄色いものが飛びこんできた{wait}{br24}「ペ　ペリカンだ!!」{page}{end}",
-   "en": "\"Aaaaaaagh!!! Somebody heeelp meee!!!!!\"{wait}{br}Half crazed, I tried to floor it even harder. Just then, the black cat put on its turn signal and changed lanes.{wait}{br}It was a delivery truck. The kind with a black cat and kitten painted on the back.{page}\"...........\"{wait}{br}I just sat there, stunned. Then laughter and anger came welling up.{wait}{br}\"Ha ha... Hahahaha..... Ahahahahaha!! You idiot, don't drive around in such a confusing truck!\"{br}I let out a sigh from the bottom of my heart.{page}\"Right, of course it couldn't be,\" I thought, and just then something yellow leapt into view.{wait}{br}\"A p-pelican!! The delivery truck!!\"{page}{end}",
+   "en": "\"Aaaaaaagh!!! Somebody heeelp meee!!!!!\"{wait}{br}Half crazed, I tried to floor it even harder. Just then, the black cat put on its turn signal and changed lanes.{wait}{br}It was a delivery truck. The kind with a black cat and kitten painted on the back.{page}\"...........\"{wait}{br}I just sat there, stunned. Then laughter and anger came welling up.{wait}{br}\"Ha ha... Hahahaha... Ahahahahaha!! You idiot, don't drive around in such a confusing truck!\"{br}I let out a sigh from the bottom of my heart.{page}\"Right, of course it couldn't be,\" I thought, and just then something yellow leapt into view.{wait}{br}\"A p-pelican!! The delivery truck!!\"{page}{end}",
    "max": 333,
    "notes": "",
    "status": "translated"
@@ -920,7 +920,7 @@
     2183
    ],
    "jp": "・・・・・そうだな{br}お前の言う通りだ{next}{end}",
-   "en": "..... You're right.{br}You're absolutely right.{next}{end}",
+   "en": "... You're right.{br}You're absolutely right.{next}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"

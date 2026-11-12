@@ -18,7 +18,7 @@
     2901
    ],
    "jp": "紙クズ?{br}・・・・・・・・・・{page}03ー3704・・・・{page}こ　これ{br}電話番号じゃあ・・・{next}{end}",
-   "en": "Litter?{br}..........{page}03-3704....{page}Th-this is...{br}a phone number...{next}{end}",
+   "en": "Litter?{br}..........{page}03-3704...{page}Th-this is...{br}a phone number...{next}{end}",
    "max": 56,
    "notes": "",
    "status": "translated"
@@ -216,7 +216,7 @@
     2919
    ],
    "jp": "・・・・・・・・・・{br}まてよ{page}今までのケースだと　こういう場合{br}だいたい期待を裏切られる{br}ことになるんだよな・・・・・{next}{end}",
-   "en": "..........{br}Wait a sec...{page}Every time something like this{br}happens, it never turns out{br}like I hope.....{next}{end}",
+   "en": "..........{br}Wait a sec...{page}Every time something like this{br}happens, it never turns out{br}like I hope...{next}{end}",
    "max": 74,
    "notes": "",
    "status": "translated"
@@ -689,7 +689,7 @@
     2962
    ],
    "jp": "・・・・・{hero}さん{next}{end}",
-   "en": "..... {hero}...{next}{end}",
+   "en": "... {hero}...{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"

@@ -227,7 +227,7 @@
     3020
    ],
    "jp": "それは・・・{br}わからないけど・・・・{next}{end}",
-   "en": "Well...{br}I don't know, but....{next}{end}",
+   "en": "Well...{br}I don't know, but...{next}{end}",
    "max": 23,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     3045
    ],
    "jp": "・・・・・{br}私の父と母は{br}芸術大学で知り合ったわ{page}彫刻を専攻していた父が{br}ピアノ科の母に一目惚れしたの{page}父は母に彫刻のモデルに{br}なってくれるように頼んだわ{page}最初はイヤがっていた母も父のあまりの{br}熱心さに　ついに根負けして{br}モデルになることを引き受けたの{page}そのうち2人は愛し合うようになり{br}将来を誓い合った・・・{page}母の実家は仙台の名家で{br}相当の　お金持ちだったわ{page}1人娘の母は　溺愛され{br}何不自由なく育ったの{page}それにひきかえ　父は貧しい家に生まれ{br}幼い頃　両親を亡くして{page}親せきに　たらい回しにされ{br}やっかい者扱いを受けて育った{page}そんな父が　唯一心を許していたのが{br}中学校の美術の先生だったの{page}その先生は　彫刻が専門で{br}父はたちまち彫刻の　とりこになったわ{page}父には　その才能があり{br}数ヵのコンクールで　賞を取り{page}特待生扱いで高校　大学へと{br}進学することができたの{page}ある日　結婚を誓い合った父と母は{br}許しをもらいに　母の実家へと行った{page}母は　やさしい両親が{br}すぐに許してくれると思っていた{page}「お前の選んだ男なら{br}間違いはない」と{next}{end}",
-   "en": ".....{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first.{p}But he was so eager that she finally gave in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted on, and never wanted for anything.{page}My father, on the other hand, was born poor, and lost his parents when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to was his junior high art teacher.{page}That teacher specialized in sculpture, and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
+   "en": "...{br}My father and mother met{br}at an art college.{page}My father, a sculpture student,{br}fell for my mother, who studied{br}piano, at first sight.{page}He asked her to model{br}for his sculpture.{page}She didn't want to at first.{p}But he was so eager that she finally gave in and agreed to be his model.{page}Before long, they fell in love{br}and promised to marry...{page}My mother's family was an old,{br}distinguished family in Sendai,{br}and very wealthy.{page}She was their only daughter, doted on, and never wanted for anything.{page}My father, on the other hand, was born poor, and lost his parents when he was little.{page}He was passed from relative to{br}relative, treated as a burden.{page}The only one he ever opened up to was his junior high art teacher.{page}That teacher specialized in sculpture, and my father fell in love with it.{page}He had a gift for it, and he won{br}prizes in all sorts of contests.{page}He went on to high school and{br}college on scholarships.{page}One day, my parents went to{br}my mother's family to ask for{br}permission to marry.{page}My mother was sure her kind parents{br}would say yes right away.{page}\"If he's the man you've chosen,{br}he must be right for you.\"{next}{end}",
    "max": 635,
    "notes": "",
    "status": "translated"

@@ -755,7 +755,7 @@
     3668
    ],
    "jp": "・・・・・わかった　すぐ行くよ{next}{end}",
-   "en": ".....Okay. I'll be right over.{next}{end}",
+   "en": "...Okay. I'll be right over.{next}{end}",
    "max": 20,
    "notes": "",
    "status": "translated"
@@ -975,7 +975,7 @@
     3688
    ],
    "jp": "・・・・・わかった{next}{end}",
-   "en": ".....All right.{next}{end}",
+   "en": "...All right.{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"
