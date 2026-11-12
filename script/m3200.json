@@ -249,7 +249,7 @@
     3222
    ],
    "jp": "相手は{sub58}になります{br}がんばってください{next}{end}",
-   "en": "Your opponent will be {sub58}.{br}Good luck!{next}{end}",
+   "en": "Your opponent: {sub58}.{br}Good luck!{next}{end}",
    "max": 27,
    "notes": "",
    "status": "translated"

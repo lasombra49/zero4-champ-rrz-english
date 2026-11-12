@@ -121,6 +121,10 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   Daisuke (script $EF:3C80 sets flag $2C), then the home screen plays the phone call about the party and
   the hero's walk past Nerima Auto ($EF:0A6C; it also needs flag $05, set in Reiko's office scene,
   $EF:C932). The Stealth board never ends with winrace.lua pressing A: don't play it on a story run.
+  Chapter 6 after the wet title: some story flags are set only by LOSING a practice race (Ice Practice vs
+  Daisuke: a loss sets flag $34 at $EF:3E6C, which opens the next scenes via Nerima Auto ($EF:2572) and
+  Reiko's tail job ($EF:2D0E)); winrace.lua always wins, so run that race in a session without --script
+  and lose it, then go back to winrace.lua in a new session.
   In tournament races the player must drive the 400 m (sitting in N leaves the race running): use the
   shift macro.
 - The Automax "Buy parts" grid and the wallet box show "¥ 300000" with the sign in front at a fixed spot:

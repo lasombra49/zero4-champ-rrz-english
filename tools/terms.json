@@ -4,6 +4,7 @@
   "\\bquarter[- ]mile\\b": "the scene is metric: 400 m (style reference)",
   "\\bgrass race": "草レース = street/amateur race",
   "\\bJDM\\b": "later Western term, not in a 1994 script",
+  "\\bmeh\\b": "slang from about 2000 on, not 1995 (D8)",
   "\\b240SX\\b|\\bAcura\\b|\\bMX-5\\b|\\bMiata\\b|\\bLexus\\b|\\bInfiniti\\b": "US market names; use the Japanese-market name (Integra and 300ZX are fine: the game prints them)",
   "\\b(lol|lmao|omg|vibes?|lowkey|sus|noob|OP|literally|cringe|epic fail|my bad)\\b": "modern slang (my bad: popular from 1995 on)",
   "\\bbro\\b": "modern slang (style reference)",
