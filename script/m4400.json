@@ -370,7 +370,7 @@
     4433
    ],
    "jp": "そんなことねえよ{br}オレにだって　あと3秒くらい{br}縮められるぜ!{next}{end}",
-   "en": "No way! I can shave{br}off another 3 seconds{br}too!{next}{end}",
+   "en": "No way! I can shave off{br}another 3 seconds too!{next}{end}",
    "max": 39,
    "notes": "",
    "status": "translated"
@@ -480,7 +480,7 @@
     4443
    ],
    "jp": "いきなり走って　いいタイムが出せる程{br}やさしいコースじゃないんだけどなあ・・・{next}{end}",
-   "en": "It's not an easy enough course to just show up and post good times...{next}{end}",
+   "en": "That course isn't easy. You can't just show up and post good times...{next}{end}",
    "max": 47,
    "notes": "",
    "status": "translated"

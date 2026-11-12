@@ -513,7 +513,7 @@
     3146
    ],
    "jp": "何ブツブツ言ってんのよ{next}ちょっと話があるの{br}2丁目のグレースマンションまで{br}来てくれる?　206号室よ{next}とにかく早く来てね{br}待ってるから{next}{end}",
-   "en": "What are you grumbling about?{next}I need to talk to you. Can you{br}come to the Grace Mansion in{br}2-chome? Room 206.{next}Anyway, come quick.{br}I'll be waiting.{next}{end}",
+   "en": "What are you grumbling about?{next}I need to talk to you. Can you{br}come to the Grace Mansion in{br}District 2? Room 206.{next}Anyway, come quick.{br}I'll be waiting.{next}{end}",
    "max": 88,
    "notes": "",
    "status": "translated"

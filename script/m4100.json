@@ -689,7 +689,7 @@
     4162
    ],
    "jp": "犯人は　1丁目から4丁目にかけて{br}犯行を続けているらしいの{next}{end}",
-   "en": "It seems he's been striking{br}all over the 1st to 4th chome.{next}{end}",
+   "en": "It seems he's been striking{br}all over Districts 1 to 4.{next}{end}",
    "max": 43,
    "notes": "",
    "status": "translated"
@@ -700,7 +700,7 @@
     4163
    ],
    "jp": "何丁目で捕まえる?{br}{br}{nowait}{col24}　1丁目　2丁目　3丁目　4丁目{end}",
-   "en": "Which chome do we catch him in?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
+   "en": "Which district do we nab him in?{br}{br}{nowait}{col24}{x:8}1st{x:48}2nd{x:88}3rd{x:128}4th{end}",
    "max": 47,
    "notes": "",
    "status": "translated"

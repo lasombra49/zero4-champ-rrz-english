@@ -144,7 +144,8 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 高木探偵事務所 | Takagi Detective Agency | |
 | グレースマンション 206号室 | Grace Mansion, room 206 | |
 | 喫茶店「KIKI」 | KIKI (café) | |
-| ゲーセン / ゲームセンター | the arcade / game center | |
+| ゲーセン / ゲームセンター | the arcade (the Go Out label; "game center" dropped 2026-11-12) | |
+| N丁目 | District N (Stealth board, addresses; "chome" means nothing to a 1995 US player) | |
 | ディーラー | the dealer | |
 | 金成町 | Kanenari | rich district (pun: 金成り "rolling in money") |
 | 鎌倉 / ダンカズラ | Kamakura / Dankazura | 段葛, real avenue in Kamakura |

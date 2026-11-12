@@ -170,7 +170,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
          her office (resume work/playtest/s_story6d/0042.mss). Fixed: wet-course wording, 46 ellipsis runs
          -> "...", Reiko-arc wording; textfit now reflows an overflowing authored line with its neighbours and
          balances 3+ line paragraphs (456 segments re-wrapped); font p/q dropped 2 rows (p read as capital P).
-         Open: the party call needs flag $05 (Stealth job accepted, $EF:C932) - not taken in this save chain.
+         s_story7: Reiko's office ($05 is set there, so the Stealth board isn't needed), Gan-san agrees,
+         the party call, then the Circuit tournament (resume work/playtest/s_story7/0023.mss). 丁目 -> District N.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
