@@ -91,8 +91,10 @@ Controls and screens learned (which button confirms, how to end a turn), for the
 - The hero is Akazawa with the player's first name (`{hero}`); Aki is his sister. Name him something else
   (e.g. KEN) on name entry so every `{hero}` spot is checkable. Names and terms: `glossary.md`. Price lists show
   the yen sign after the number ("158500¥", decided); the wallet box keeps "¥ 3500000" as the original.
-- A new game's first steps (2026-11-11): opening, room decorating, Go Out buys the map; the dealer did not
-  unlock in 125 calls (same in the original): resume from work/playtest/s_newgame/0094.mss (file 1 saved).
+- A new game's first steps (2026-11-11, from the chapter scripts $EF:0344-0476): opening, room decorating;
+  chapter 2 "Look at Car" ("I need a car"), chapter 3 "Go Out" buys the map, chapter 4 the Map: the dealer
+  is a small building left of centre in the lower half once the map is scrolled down and right (hold the
+  hand at the edges). Real-play save: work/playtest/s_newgame/0094.mss (first home screen with the Map).
 - Known and not to report: the Stealth board minigame's own graphics text (banners, card names) is still
   Japanese (graphics pass pending); car spec screen maker names and 円 (graphics); mini-story 8-line pages that
   run onto the bottom art (as the original).
