@@ -159,6 +159,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
          flags, so the resets seen from them are not real (same menu paths replayed on the original behave
          the same). s_EF300E / s_EF3CCC / s_EF3EA0 garbage = warp into race entries, not seen in real play.
          Real-play saves: work/playtest/s_newgame2/0127.mss (car, tuned, street races open).
+         Story playtest with tools/lua/slowrival.lua (opponent pinned): won the street races, lost the Champ
+         title match (as the story), reached chapter 3's arcade job (work/playtest/s_story1/0098.mss); one
+         wording fix (0E1877/0E18B5 "a minute ago"). s_story2 continues from there.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
