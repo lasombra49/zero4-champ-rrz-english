@@ -176,6 +176,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
          Makoto, Super EFI notes, cap, ice title, the study, Kamakura, the sting, the funny car, the title
          match and the ending, all read in real play; wording fixed per report. Staff credits now English
          (tools/credits.py, D28; blocks #102/#103 -> $FE:2000). Ending state: work/playtest/s_story16/0082.mss.
+     GRAPHICS PASS (2026-11-12, two workers - claim an item here before starting it):
+       Bank $FE map: $FE:0000 filesel, $FE:1000 racecard, $FE:2000-3FFF credits, $FE:4000-7FFF stealth,
+       $FE:8000-BFFF tunescreen (665 + 669); next free $FE:C000.
+       Done: file select, name entry, race-day card, credits, Stealth board (other worker), tune screen
+       (tools/tunescreen.py: car-name plates for all 16 cars, the six tune buttons, Super EFI button, part icon
+       labels SUPER/HYPER/INTER/NORM/SLICK/RAIN/STUD).
+       Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
+       W Chance / Perfect 7, mahjong, result banners, scene signage, the rest of docs/re/graphics.md.
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +

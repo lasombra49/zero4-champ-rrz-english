@@ -30,7 +30,8 @@ FREE_START, FREE_END = 0x300000, 0x3E0000      # banks $F0-$FD text; $FE graphic
 ASAR = ROOT / "tools" / "asar" / "asar"
 ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm",   # marker + English (tools/mkfont,
           "gen/keyboard.asm", "gen/racecard.asm", "gen/credits.asm",          # modtext, filesel, keyboard,
-          "gen/stealth.asm"]                                                   # racecard, credits, stealth .py)
+          "gen/stealth.asm", "gen/tunescreen.asm"]                             # racecard, credits, stealth,
+                                                                                # tunescreen .py)
 _EN = []
 
 
@@ -196,7 +197,8 @@ def build(mode):
     if mode in ("marker", "en") and "--no-engine" not in sys.argv:
         en_table()                            # (re)generates asm/gen/font.asm and build/vwf_tables.asm
         import subprocess
-        for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py"):
+        for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py",
+                     "tunescreen.py"):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
