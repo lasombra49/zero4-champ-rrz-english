@@ -348,7 +348,7 @@
     1431
    ],
    "jp": "えっ　君が?{br}本当かい?{br}いや{dashL}{dashR}　助かるよ{next}いや　実はね{br}たった今　バイトがやめたとこなんだよ{next}{end}",
-   "en": "What, you? Really?{br}Boy, that'd be a big help!{next}You see, my part-timer{br}just quit on me this minute.{next}{end}",
+   "en": "What, you? Really?{br}Boy, that'd be a big help!{next}You see, my part-timer{br}quit on me just a minute ago.{next}{end}",
    "max": 62,
    "notes": "",
    "status": "translated"
@@ -359,7 +359,7 @@
     1432
    ],
    "jp": "たった今ですか?{next}{end}",
-   "en": "This minute?{next}{end}",
+   "en": "A minute ago?{next}{end}",
    "max": 13,
    "notes": "",
    "status": "translated"
