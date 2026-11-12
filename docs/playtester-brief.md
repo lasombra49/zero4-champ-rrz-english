@@ -92,9 +92,11 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   (e.g. KEN) on name entry so every `{hero}` spot is checkable. Names and terms: `glossary.md`. Price lists show
   the yen sign after the number ("158500¥", decided); the wallet box keeps "¥ 3500000" as the original.
 - A new game's first steps (2026-11-11, from the chapter scripts $EF:0344-0476): opening, room decorating;
-  chapter 2 "Look at Car" ("I need a car"), chapter 3 "Go Out" buys the map, chapter 4 the Map: the dealer
-  is a small building left of centre in the lower half once the map is scrolled down and right (hold the
-  hand at the edges). Real-play save: work/playtest/s_newgame/0094.mss (first home screen with the Map).
+  chapter 2 "Look at Car" ("I need a car"), chapter 3 "Go Out" buys the map, chapter 4 the Map: scroll it
+  fully down and right; the dealer is the small grey-and-red shop icon in the upper-left area (~25% across,
+  18% down the map window). Street Race then plays the pier scene, which unlocks Automax under Go Out.
+  Real-play saves: work/playtest/s_newgame/0094.mss (first home screen with the Map),
+  work/playtest/s_newgame2/0127.mss (RX-7 bought and tuned, street races open).
 - Known and not to report: the Stealth board minigame's own graphics text (banners, card names) is still
   Japanese (graphics pass pending); car spec screen maker names and 円 (graphics); mini-story 8-line pages that
   run onto the bottom art (as the original).

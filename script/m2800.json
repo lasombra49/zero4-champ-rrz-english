@@ -40,7 +40,7 @@
     2803
    ],
    "jp": "これはスモールターボだ{br}パワーの出方がスムーズで{br}低速域のパワーが上がるよ{next}{end}",
-   "en": "This is a Small Turbo.{br}Smooth power delivery, and it{br}boosts power at low speed.{next}{end}",
+   "en": "This is a Small Turbo.{br}Smooth power delivery, and it{br}boosts power at low revs.{next}{end}",
    "max": 49,
    "notes": "",
    "status": "translated"

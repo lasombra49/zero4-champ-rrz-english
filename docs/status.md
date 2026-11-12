@@ -147,10 +147,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
        - Stealth board minigame (s_EF2CE0/2D58/2D5E/2DBA) is all Japanese: banners 事件発生 / あかざわの番 /
          カード / 逮捕, prompt "Aボタンで止まります", 逮捕しますか?, cards 1歩移動カード / 投げ縄 / 2歩移動カード,
          使う / 捨てる. Not text data in any encoding and no font reads while it shows: its own tile graphics
-         and tilemaps -> graphics pass (find the tileset with lzlog.lua / vramfind.py on the scene).
-       - s_EF300E (RPG map with garbage), s_EF3CCC / s_EF3EA0 (garbage picture window, freeze): race /
-         minigame entries the warp cannot drive (the original falls back to the title instead). Needs a real
-         play check (playtester agent) before calling it a bug.
+         and tilemaps -> graphics pass (find the tileset with lzlog.lua / vramfind.py on the scene). Also
+         犯人逃走中, そこに犯人はいない, あかざわはお休み中, cards 3歩移動 / 4歩移動 / たれこみ / とりもち /
+         ドーピング / ジョークカード (playtest 2026-11-11).
+       - More graphics text found by playtests (graphics pass): Look at Car / pits tuning screen buttons
+         ボアアップ CPUチューン ポート研磨 エアロチューン 軽量化 トラクションC スーパーEFI, "ノーマル" in PARTS and the
+         car name in katakana ("アンフィニ RX-7"); the graffiti on the car in the opening montage picture.
+       - Playtests (docs/playtester-brief.md, work/playtest/): real play from a new game reached the dealer,
+         a car purchase, Automax (parts + tune), two street races, a Circuit drag race, the Aiko scene and the
+         Stealth job dialogue with no freeze or garbage. The warp-made chapter states (chNN.mss) have fresh-game
+         flags, so the resets seen from them are not real (same menu paths replayed on the original behave
+         the same). s_EF300E / s_EF3CCC / s_EF3EA0 garbage = warp into race entries, not seen in real play.
+         Real-play saves: work/playtest/s_newgame2/0127.mss (car, tuned, street races open).
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),

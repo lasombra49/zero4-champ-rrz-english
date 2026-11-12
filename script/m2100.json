@@ -238,7 +238,7 @@
     2121
    ],
    "jp": "そいつは　イヤミか{br}オレはもうチャンプじゃねえんだよ!{next}{end}",
-   "en": "Is that some kind of crack?{br}I'm not the Champ anymore!{next}{end}",
+   "en": "Is that some kind of wisecrack?{br}I'm not street champ anymore!{next}{end}",
    "max": 32,
    "notes": "",
    "status": "translated"
@@ -392,7 +392,7 @@
     2135
    ],
    "jp": "あたぼうよ{br}今度は　大丈夫だ{br}すぐにチャンプに返り咲いてやるぜ{next}今日はすまなかったな{br}もう　行っていいぜ{next}{end}",
-   "en": "You bet!{br}I'll be fine this time.{br}I'll be Champ again in no time.{next}Sorry about earlier.{br}You can go now.{next}{end}",
+   "en": "You bet!{br}I'll be fine this time.{br}I'll be street champ again soon.{next}Sorry about earlier.{br}You can go now.{next}{end}",
    "max": 70,
    "notes": "",
    "status": "translated"
