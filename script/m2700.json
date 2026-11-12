@@ -51,7 +51,7 @@
     2704
    ],
    "jp": "うーん　やっぱりここしかねえなあ・・・{page}でも　あのじじい{br}相当のガンコもんみたいだしなあ・・・{page}もう一度行ったって{br}どうせ取り合ってくれないかも・・・{next}{end}",
-   "en": "Hmm... His place really is the only{br}one around...{page}But that old man looks like{br}one stubborn geezer...{page}Even if I went back, he'd probably{br}just throw me out again...{next}{end}",
+   "en": "Hmm... His place really is the only{br}one around...{page}But that old man looks like{br}one stubborn geezer...{page}Even if I went back,{br}he'd probably just throw{br}me out again...{next}{end}",
    "max": 90,
    "notes": "",
    "status": "translated"
