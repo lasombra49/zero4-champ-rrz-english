@@ -124,7 +124,10 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   Chapter 6 after the wet title: some story flags are set only by LOSING a practice race (Ice Practice vs
   Daisuke: a loss sets flag $34 at $EF:3E6C, which opens the next scenes via Nerima Auto ($EF:2572) and
   Reiko's tail job ($EF:2D0E)); winrace.lua always wins, so run that race in a session without --script
-  and lose it, then go back to winrace.lua in a new session.
+  and lose it, then go back to winrace.lua in a new session. It must be the FIRST Ice Practice: a win sets
+  $35 and later practices are generic (MR2), so $34 can never be set after that. Rule of thumb: a first
+  practice race against Daisuke is meant to be lost; play it without the script.
+  Real-play state past it: work/playtest/s_story9a/0023.mss (home, tail job ready via Go Out > Reiko's).
   In tournament races the player must drive the 400 m (sitting in N leaves the race running): use the
   shift macro.
 - The Automax "Buy parts" grid and the wallet box show "¥ 300000" with the sign in front at a fixed spot:
