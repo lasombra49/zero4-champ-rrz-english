@@ -937,7 +937,7 @@
     194
    ],
    "jp": "オ　オレのこと知らないのか・・・{next}{end}",
-   "en": "He doesn't even know who I am...{next}{end}",
+   "en": "He... he doesn't know who I am?{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"
@@ -959,7 +959,7 @@
     196
    ],
    "jp": "へえ{br}こいつ　思ったより　いい奴だな{next}{end}",
-   "en": "Huh. This guy's nicer{br}than he looks.{next}{end}",
+   "en": "Huh. This guy's nicer{br}than I expected.{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"

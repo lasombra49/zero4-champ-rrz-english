@@ -414,7 +414,7 @@
     2137
    ],
    "jp": "まずいなあ・・・{br}まゆみのチューンが{br}そんなに　スゴかったとはなあ・・・{next}そういえば　あの車　売ったときも{br}中古屋のおやじベタぼめしてたものなあ{br}だからあんなに高く売れたのか・・・{next}{end}",
-   "en": "Uh-oh...{br}I didn't know Mayumi's tune{br}was THAT good...{next}Come to think of it, when I sold that car, the used-car guy raved about it.{p}No wonder I got so much...{next}{end}",
+   "en": "Uh-oh...{br}I didn't know Mayumi's tune{br}was THAT good...{next}Come to think of it, when I sold that car, the used-car guy raved about it.{p}No wonder it went for so much.{next}{end}",
    "max": 106,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     2181
    ],
    "jp": "だったら　燃えないなんて{br}くだらないこと言ってないで{br}1戦　1戦を確実に勝つことを考えろ{next}{end}",
-   "en": "Then quit saying junk like \"I'm not fired up,\" and think about winning one race at a time!{next}{end}",
+   "en": "Then quit saying garbage like \"I'm not fired up,\" and think about winning one race at a time!{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"

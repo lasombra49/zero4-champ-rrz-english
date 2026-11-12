@@ -117,7 +117,7 @@
     3710
    ],
    "jp": "どこがやねん!{next}{end}",
-   "en": "How is THAT a compliment?!{next}{end}",
+   "en": "Where's the compliment, ya goof?!{next}{end}",
    "max": 11,
    "notes": "",
    "status": "translated"
@@ -634,7 +634,7 @@
     3757
    ],
    "jp": "ああ　ちょっくら行ってくるぜ{next}{end}",
-   "en": "Yeah. I'll be back in a jiffy.{next}{end}",
+   "en": "Yeah. Be back in a flash.{next}{end}",
    "max": 19,
    "notes": "",
    "status": "translated"
@@ -667,7 +667,7 @@
     3760
    ],
    "jp": "クソッ　いい気になりやがって・・・{br}ブッ飛ばしてやりたいけど{br}ここはガマンして・・・{next}{end}",
-   "en": "Dang, he's getting cocky...{br}I'd love to knock him flat,{br}but I've gotta hold it in...{next}{end}",
+   "en": "Damn, he's getting cocky...{br}I'd love to knock him flat,{br}but I've gotta hold it in...{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"

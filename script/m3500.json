@@ -128,7 +128,7 @@
     3516
    ],
    "jp": "あなた　ウソの報告したでしょ!{next}{end}",
-   "en": "You turned in a phony report!{next}{end}",
+   "en": "You turned in a false report!{next}{end}",
    "max": 21,
    "notes": "",
    "status": "translated"
@@ -403,7 +403,7 @@
     3541
    ],
    "jp": "・・・・・そんなことがあったのか{br}お前や　チャンプにまで・・・{next}{end}",
-   "en": ".....So that happened.{br}Even to you and the Champ...{next}{end}",
+   "en": ".....So that's what's been going on.{br}Even to you and the Champ...{next}{end}",
    "max": 37,
    "notes": "",
    "status": "translated"
@@ -612,7 +612,7 @@
     3560
    ],
    "jp": "やよいは　あのとき{br}お前の親父のせいで　大損したから{br}責任を取れと　言われたそうなんだ{next}{end}",
-   "en": "Back then, they told Yayoi her father cost them a fortune, and that she had to make up for it.{next}{end}",
+   "en": "Back then, they told Yayoi your dad cost them a fortune, and that she had to make up for it.{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -898,7 +898,7 @@
     3586
    ],
    "jp": "チカンに下着泥棒{br}女装マニアってやつさ{next}{end}",
-   "en": "That he's a pervert, a panty thief{br}and a cross-dresser.{next}{end}",
+   "en": "That he's a groper, a panty thief{br}and a cross-dresser.{next}{end}",
    "max": 30,
    "notes": "",
    "status": "translated"

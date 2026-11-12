@@ -359,7 +359,7 @@
     3132
    ],
    "jp": "当たり前だよ{br}ピストルで撃たれるとわかってたら{br}絶対協力なんかしなかったぜ{next}{end}",
-   "en": "Of course not! If I knew I'd get shot at, there's no way I would've helped!{next}{end}",
+   "en": "Of course not! If I'd known I'd get shot at, there's no way I would've helped!{next}{end}",
    "max": 50,
    "notes": "",
    "status": "translated"
@@ -381,7 +381,7 @@
     3134
    ],
    "jp": "お礼といえば・・・{br}レイコさん　あの約束おぼえてる?{next}{end}",
-   "en": "Speaking of making it up to me...{br}Reiko, remember what you promised?{next}{end}",
+   "en": "Speaking of paying me back...{br}Reiko, remember what you promised?{next}{end}",
    "max": 34,
    "notes": "",
    "status": "translated"

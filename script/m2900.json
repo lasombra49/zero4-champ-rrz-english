@@ -183,7 +183,7 @@
     2916
    ],
    "jp": "そんでもって　さらに{br}あなたになら　ア・ゲ・ル{next}{end}",
-   "en": "And on top of that...{br}\"For you, I'll give you e-ve-ry-thing...\"{next}{end}",
+   "en": "And on top of that...{br}\"I'll g-i-ve m-y-self to you...\"{next}{end}",
    "max": 28,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     2945
    ],
    "jp": "駅前の「KIKI」って　喫茶店{br}知ってます?{next}{end}",
-   "en": "You know the coffee shop{br}\"KIKI\" by the station?{next}{end}",
+   "en": "You know the cafe{br}\"KIKI\" by the station?{next}{end}",
    "max": 33,
    "notes": "",
    "status": "translated"
@@ -964,7 +964,7 @@
     2987
    ],
    "jp": "・・・ちょっと気になることがあったの{page}あのね　この間　彼女{br}私の学校にやってきたのよ{br}そして私に話しかけてきたわ{page}彼女　私の大学の先輩なの{br}私が2年になったときに卒業したから{br}3コ上かな{page}彼女　美人でしょ{br}すごく目立ってたから{br}学校でも有名だったわ{next}{end}",
-   "en": "...Something's been bugging me.{page}See, the other day, she came to{br}my school and started talking{br}to me.{page}She was my senior at college.{p}She graduated when I was a sophomore, so she's 3 years older.{page}She's gorgeous, right? She really stood out, so everybody at school knew who she was.{next}{end}",
+   "en": "...Something's been bugging me.{page}See, the other day, she came to{br}my school and started talking{br}to me.{page}She was my senior at college.{p}She graduated when I started my sophomore year, so she's 3 years older.{page}She's gorgeous, right? She really stood out, so everybody at school knew who she was.{next}{end}",
    "max": 168,
    "notes": "",
    "status": "translated"
