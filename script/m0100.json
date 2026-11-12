@@ -425,7 +425,7 @@
     138
    ],
    "jp": "{hero}:{br}じゃ　ちょっくら行ってくるぜ!{next}{end}",
-   "en": "{hero}:{br}Well, I'm off!{next}{end}",
+   "en": "{hero}:{br}Okay, be right back!{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -502,7 +502,7 @@
     145
    ],
    "jp": "バカモン!{br}妖魔の世界がどんな恐ろしいところかも知らんで{br}のん気なことを言いおって{page}お主のような　いいかげんな男が{br}妖魔の世界に行ったら　それこそ・・・{next}{end}",
-   "en": "You fool! You don't know how terrible the demon world is, and you talk so carelessly.{page}If a sloppy man like you went to the{br}demon world, why, you'd...{next}{end}",
+   "en": "Blockhead! You don't know how terrible the demon world is, and you talk so carelessly.{page}If a sloppy man like you went to the{br}demon world, why, you'd...{next}{end}",
    "max": 99,
    "notes": "",
    "status": "translated"

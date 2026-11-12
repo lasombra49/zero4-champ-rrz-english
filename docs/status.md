@@ -161,6 +161,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
          Real-play saves: work/playtest/s_newgame2/0127.mss (car, tuned, street races open).
        - 8-line mini-story pages put the 8th line on the bottom art (m04, m06, m07, m11, m14): the original's
          pages are 8 lines too (m04 checked), so kept.
+     Story pass DONE (2026-11-11, docs/story-reviewer-brief.md, parts work/review/story/main01-09 +
+     rpg03-05 in address order): 1 Critical (0E5154 "Miss Akazawa", Reiko's slip) and 2 Important (the
+     hero's lost Champ title at 0E04CE/0E076D; the fixer's soft voice 0F19B6-0F1A23) fixed, minors applied
+     (work/review/story_minors.md; report wording groper / panty thief / cross-dresser, Dammit, Dad, dry
+     course, the RPG clerk polite as the JP).
      Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
      then the per-chapter story pass and the polish pass.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use

@@ -898,7 +898,7 @@
     2782
    ],
    "jp": "一応　タイプ別に3人登録してあるが{br}気にいらんかったら　自分で好きな{br}キャラを登録するがよい{next}{end}",
-   "en": "I've signed up three, one of each type, If you don't like them,{p}register any characters you like yourself.{next}{end}",
+   "en": "I've signed up three, one of each type. If you don't like them,{p}register any characters you like yourself.{next}{end}",
    "max": 64,
    "notes": "",
    "status": "translated"

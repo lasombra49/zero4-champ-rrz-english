@@ -359,7 +359,7 @@
     332
    ],
    "jp": "{hero}:{br}貴様が殺したんじゃないか!!{next}{end}",
-   "en": "{hero}:{br}You killed him, didn't you!!{next}{end}",
+   "en": "{hero}:{br}You killed him, you monster!!{next}{end}",
    "max": 26,
    "notes": "",
    "status": "translated"
@@ -436,7 +436,7 @@
     339
    ],
    "jp": "そうか・・・　サスケが・・・・・{br}ごくろうじゃったの{next}{end}",
-   "en": "I see... Sasuke...{br}You've had a hard time of it.{next}{end}",
+   "en": "I see... Sasuke...{br}Thank you for all your trouble.{next}{end}",
    "max": 31,
    "notes": "",
    "status": "translated"

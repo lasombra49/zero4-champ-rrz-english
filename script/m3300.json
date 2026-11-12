@@ -722,7 +722,7 @@
     3366
    ],
    "jp": "{clear}何を買ってくれるのかな?{end}",
-   "en": "{clear}Whatcha gonna buy from me?{end}",
+   "en": "{clear}What would you like to buy?{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -777,7 +777,7 @@
     3371
    ],
    "jp": "{clear}何個　買ってくれるの?{end}",
-   "en": "{clear}How many ya want?{end}",
+   "en": "{clear}How many would you like?{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -821,7 +821,7 @@
     3375
    ],
    "jp": "{clear}何個　売ってくれるの?{end}",
-   "en": "{clear}How many ya sellin'?{end}",
+   "en": "{clear}How many are you selling?{end}",
    "max": 18,
    "notes": "",
    "status": "translated"

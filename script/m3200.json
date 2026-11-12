@@ -690,7 +690,7 @@
     3263
    ],
    "jp": "お主　帰る方法は知ってるのかい?{next}{end}",
-   "en": "Do ye know how to get home?{next}{end}",
+   "en": "Do you know how to get home, lad?{next}{end}",
    "max": 25,
    "notes": "",
    "status": "translated"
@@ -734,7 +734,7 @@
     3267
    ],
    "jp": "お主も達者でな・・・{next}{end}",
-   "en": "Ye take care too, now...{next}{end}",
+   "en": "You take care too, now...{next}{end}",
    "max": 17,
    "notes": "",
    "status": "translated"
