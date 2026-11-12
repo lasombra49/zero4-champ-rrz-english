@@ -107,4 +107,6 @@ Controls and screens learned (which button confirms, how to end a turn), for the
   direction, one gate per press, like an H pattern (from centre N: X+up 3rd, X+down 4th; X+left to the left
   N, then X+up 1st, X+down 2nd). Stay in N until green (a gear before green creeps: "FLYING"; two lose the
   race). There is no result table: the winner shows "WIN" on track, then the pits dialogue gives the prize.
-  Don't spend the budget on winning.
+  Don't spend the budget on winning. To push the story on, start a session with
+  `--script tools/lua/slowrival.lua` (the opponent never moves, so finishing 400 m wins; it pins
+  $7E:1242, the opponent's speed). Say in the report that the session used it.
