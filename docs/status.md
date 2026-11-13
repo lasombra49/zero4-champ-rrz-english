@@ -239,8 +239,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
      hero's lost Champ title at 0E04CE/0E076D; the fixer's soft voice 0F19B6-0F1A23) fixed, minors applied
      (work/review/story_minors.md; report wording groper / panty thief / cross-dresser, Dammit, Dad, dry
      course, the RPG clerk polite as the JP).
-     Next: visual QA of more mini stories (titles' centring, choice rows: m07 stunt Yes/No, FTO 1-4),
-     then the per-chapter story pass and the polish pass.
+     Step 3 DONE (2026-11-13): story pass of every part (`tools/storyparts.py` -> work/qa/story/chapters,
+     20 parts incl. rpg01/02, mini01-05, gamble; gate `qa_gate.py check work/qa/story/manifest.tsv
+     work/qa/story/verdicts` exits 0). One Important (Randy's broken English drifting fluent, 0DCA92 /
+     0DC5BF) fixed; all reviewer minors applied or waived (work/review/polish_20261113*.tsv), docs/polish.md
+     has no unticked line. Mini visual QA: titles centre on screen x 128 (= {x:N} + width/2 = 64 px), so
+     the two wider than 128 px were shortened ("Rakunan Island Story", "I Love You Most of All!!");
+     "Operation: Cooking Jitters" (6 px right) and "Hanako in the Back Seat" (3 px) kept. Choice rows
+     (stunt Yes/No, FTO 1-4) use the JP pixel columns, FTO row checked in-game (warp m05); the stunt row
+     needs a driven run (the car sits at 0 km/h under mash), same columns as the JP.
+     Step 4 DONE: `tools/release.py` (see AGENTS.md); test run v0.9_test made a 4 MB patched image,
+     BPS verified. Step 5: `warp.py sweep --tag sweep` -> work/qa/sweep, gate manifest work/qa/sweep/manifest.tsv.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
