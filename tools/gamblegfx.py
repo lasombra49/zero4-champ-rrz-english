@@ -12,7 +12,8 @@ destination; loader $81:892C, codecs as tools/gfx2.py):
         GAMBLING / DEMON, set in TeX Gyre Bonum Bold (GUST e-foundry, GFL licence; installed in the work
         container) antialiased onto those greys. Map cells outside the logo keep their tiles; the logo's cells
         get deduplicated new tiles in the slots nothing else uses.
-New blocks go to $F8:E000 (HUD) and $FA:0000 (title); the table entries point there.
+  #$2A  sprites (tile codec, VRAM $0000): the closing おしまい -> THE END (see ending()).
+New blocks go to $F8:E000 (HUD), $FA:0000 (title) and $F9:C000 (sprites); the table entries point there.
 """
 import re
 import sys
@@ -27,7 +28,8 @@ from tbl import Table  # noqa: E402
 ROM = ROOT / "rom" / "Zero 4 Champ RR-Z (Japan).sfc"
 BUILT = ROOT / "build" / "zero4rrz_en.sfc"
 TABLE = 0x090000
-DEST, DEST_END = 0xF8E000, 0xF90000
+DEST, DEST_END = 0xF8E000, 0xF8E800          # $F8:E800 mgmenus, $F8:F000 mjtitle
+ENDING_DEST = 0xF9C000
 LABELS = {0x25: [(range(2, 8), "CASH"), (range(8, 12), "GOAL")]}
 
 
@@ -130,6 +132,35 @@ def tile_bytes4(px):
     return bytes(b)
 
 
+def ending(rom):
+    """#$2A (sprites, tile codec, VRAM $0000; 16 tiles a row): the closing おしまい (fill 5, outline 1; tile
+    rows 12-15, cols 6-15) -> THE END."""
+    import luminous
+    src, dst = entry(rom, 0x2A)
+    d = bytearray(gfx2.decode(rom, src, dst)[1])
+    x0, y0, x1, y1 = 48, 96, 128, 128
+    core = set()
+    gw, gh, pitch = 7, 14, 11
+    x = x0 + (x1 - x0 - (7 * pitch - (pitch - gw))) // 2
+    for ch in "THE END":
+        if ch != " ":
+            g = luminous.F5[ch]
+            for r in range(gh):
+                for c in range(gw):
+                    if g[r * 7 // gh][c * 5 // gw] == "#":
+                        core |= {(x + c, 103 + r), (x + c + 1, 103 + r)}
+        x += pitch
+    ring = {(a + dx, b + dy) for a, b in core for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - core
+    for y in range(y0, y1):
+        for xx in range(x0, x1):
+            v = 5 if (xx, y) in core else 1 if (xx, y) in ring else 0
+            t = (y // 8) * 16 + xx // 8
+            for p in range(4):
+                i = t * 32 + (p // 2) * 16 + 2 * (y % 8) + (p & 1)
+                d[i] = (d[i] & ~(1 << (7 - xx % 8)) & 0xFF) | (((v >> p) & 1) << (7 - xx % 8))
+    return bytes(d)
+
+
 def main():
     rom = ROM.read_bytes()
     blob, addr = bytearray(), DEST
@@ -153,6 +184,12 @@ def main():
         blob += packed
         addr += len(packed)
     assert addr <= DEST_END
+    data = ending(rom)
+    packed = gfx2.tile_encode(data, rom[entry(rom, 0x2A)[0] & 0x3FFFFF])
+    assert gfx2.tile_decode(packed, 0)[0] == data and ENDING_DEST + len(packed) <= 0xFA0000
+    (ROOT / "build" / "gfxgambleend.bin").write_bytes(packed)
+    lines += [f"org ${ENDING_DEST:06X} : incbin \"../../build/gfxgambleend.bin\"",
+              f"org ${0xC00000 | TABLE + 6 * 0x2A:06X} : dl ${ENDING_DEST:06X}"]
     (ROOT / "build" / "gfxgamble.bin").write_bytes(blob)
     (ROOT / "asm" / "gen" / "gamblegfx.asm").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"gamblegfx: {len(blob)} bytes at ${DEST:06X}")
