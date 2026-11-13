@@ -256,7 +256,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      highlight (Buying / Selling like 0E2xxx); "Luminous" in the hall menu; "L and R" break; 0EAC91 one
      page; 0EAD6A "Total so far". Re-sweep work/qa/sweep2 running; first sweep kept in work/qa/sweep_old.
      "{num}0,000 yen" (5 lines) is safe: the {num} prize (0E1D22) is the runner-up / best 4 / best 8 money
-     (50 / 25 / 10 万, 0E1C47; the 500万 win has its own line) and the dealer discounts are tens of 万. Stealth board: done (the open note in round 3 is stale).
+     (50 / 25 / 10 万, 0E1C47; the 500万 win has its own line) and the dealer discounts are tens of 万.
+     Second sweep (work/qa/sweep, r2_chunk_*): 7 of 8 chunks reviewed, 1 issue (0F486B page split, fixed);
+     mahjong caption "UNSTOPPABLE ONCE PER GAME". Caveat found: a leftover battery save
+     (tools/mesen/Saves/zero4rrz_en.srm) skipped name entry, so warps landed early and the boot route's
+     presses skipped some pages; warp.py now deletes the save before each run. ch00-18 + s_EF3680 re-swept
+     clean in work/qa/sweep3 (not yet reviewed). TEST PATCH v0.9_test sent to the user (2026-11-13,
+     CRC32 145B0729). For the release gate: one more full sweep without the save + review. Stealth board: done (the open note in round 3 is stale).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
