@@ -262,7 +262,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
      (tools/mesen/Saves/zero4rrz_en.srm) skipped name entry, so warps landed early and the boot route's
      presses skipped some pages; warp.py now deletes the save before each run. ch00-18 + s_EF3680 re-swept
      clean in work/qa/sweep3 (not yet reviewed). TEST PATCH v0.9_test sent to the user (2026-11-13,
-     CRC32 145B0729). For the release gate: one more full sweep without the save + review. Stealth board: done (the open note in round 3 is stale).
+     CRC32 145B0729). For the release gate: one more full sweep without the save + review.
+     Sweep 4 (work/qa/sweep4, clean boot, all 234) running on the 16:00 build. r2 chunk 003 flagged the Automax
+     shop picture's katakana (entries 547/549): banner コーナー -> SALE, sale sign オフ -> OFF (2d0f0f0;
+     scenepics Pic.fresh appends 6 tiles past the old end of the $7E:8000 buffer and rewrites the map) - NOT
+     yet built or checked in game: after sweep 4, build, warp s_EF2060, look at the picture, re-sweep that scene. Stealth board: done (the open note in round 3 is stale).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
