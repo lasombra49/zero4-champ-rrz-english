@@ -34,7 +34,8 @@ ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm",   # m
           "gen/scenepics.asm", "gen/vsmenu.asm", "gen/vsplates.asm",
           "gen/vsrank.asm", "gen/cardmode.asm", "gen/mjrules.asm",
           "gen/pachinko.asm", "gen/luminous.asm", "gen/mjresult.asm",
-          "gen/mjcalls.asm", "gen/mjpanel.asm", "gen/mjdraw.asm"]
+          "gen/mjcalls.asm", "gen/mjpanel.asm", "gen/mjdraw.asm",
+          "gen/rpgnames.asm"]
                                                                                 # tunescreen .py)
 _EN = []
 
@@ -203,7 +204,7 @@ def build(mode):
         import subprocess
         for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py",
                      "tunescreen.py", "specscreen.py", "scenepics.py", "vsmenu.py",
-                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py", "pachinko.py", "luminous.py", "mjresult.py", "mjcalls.py", "mjpanel.py", "mjdraw.py"):
+                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py", "pachinko.py", "luminous.py", "mjresult.py", "mjcalls.py", "mjpanel.py", "mjdraw.py", "rpgnames.py"):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
