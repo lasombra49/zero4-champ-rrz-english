@@ -160,6 +160,22 @@ def tile_decode(d, off):
     return bytes(out), p, end_modes
 
 
+def tile_encode(data, b0=0x01):
+    """Tile codec encoder (modes 0 = zero tile and 1 = mask + literals only; b0 & 15 picks the tile size)."""
+    size = (16, 32, 64)[b0 & 0x0F]
+    assert b0 & 0x0F and len(data) % size == 0, "2bpp (1 bit per tile) streams are not supported"
+    count = len(data) // size
+    body, modes = bytearray(), bytearray((count + 3) // 4)
+    for i in range(count):
+        t = data[i * size:(i + 1) * size]
+        if not any(t):
+            continue
+        modes[i // 4] |= 1 << (2 * (i % 4))
+        body += sum(1 << k for k in range(size) if t[k]).to_bytes(size // 8, "little")
+        body += bytes(b for b in t if b)
+    return bytes([b0]) + count.to_bytes(2, "little") + (5 + len(body)).to_bytes(2, "little") + body + modes
+
+
 def sys1_decode(d, src, flag, vram):
     """A $C5:0000 entry: its 'flag' byte is the destination bank (loader $81:899E, same scheme as this table)."""
     return decode(d, src, flag << 16 | vram)

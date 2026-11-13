@@ -37,6 +37,7 @@ asm/gen/vsmenu.asm
 asm/gen/vsrank.asm
 asm/gen/cardmode.asm
 asm/gen/mjrules.asm
+asm/gen/pachinko.asm
 asm/gen/rankbanner.asm
 asm/gen/carpanel.asm
 asm/gen/shortarts.asm
