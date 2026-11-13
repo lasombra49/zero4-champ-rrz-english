@@ -16,6 +16,8 @@ codec, VRAM $5400, 14 rows) with a girl in the dialogue box. Two things say Japa
                 into 12 x 12 cells; the cells go after a copy of the first 256 glyphs of the $E6 font in a new
                 font at $FB:C000 (the fourteen font reads of the printer at $C2:E89A-$E969 point there) and
                 the strings move to $FB:A000 (each picker's LDA / LDX #$0082 or MVN bank patched).
+  Win scene     the LIMIT TRIAL result ($C2:DE89, string 4) shows two brush glyphs from sys1 #62 -> BIG / WIN
+                (see cheer()).
 """
 import re
 import struct
@@ -31,7 +33,8 @@ from tbl import Table  # noqa: E402
 ROM = ROOT / "rom" / "Zero 4 Champ RR-Z (Japan).sfc"
 BUILT = ROOT / "build" / "zero4rrz_en.sfc"
 TABLE = 0x050000
-TILES, MAP = 58, 59
+TILES, MAP, CHEER = 58, 59, 62
+CHEER_DEST = 0xFB5000
 OLD_FONT, NEW_FONT, COPY = 0x261310, 0xFBC000, 256
 STR_DEST, TILE_DEST, DEST_END = 0xFBA000, 0xFB2000, 0xFB8000
 LIST = [(1, "W Chance!!"), (4, "Luminous"), (7, "Perfect 7")]   # (map row of the line's top, text); the
@@ -129,6 +132,32 @@ def panel(rom, g):
     return bytes(tiles), struct.pack("<448H", *words)
 
 
+def cheer(rom):
+    """sys1 #62 (sprites, tile codec, VRAM $6000): the two brush glyphs over the LIMIT TRIAL win scene (tiles
+    $00-$07 / $20-$27, OAM table $C2:EC96: 32x32 at x 72 and x 152) -> BIG / WIN in the same colours (fill F,
+    ring 3, outer ring 9)."""
+    import luminous
+    st, ft, vt = entry(rom, CHEER)
+    d = bytearray(gfx2.sys1_decode(rom, st, ft, vt)[1])
+    for k, word in enumerate(("BIG", "WIN")):
+        core = set()
+        for n, ch in enumerate(word):
+            for r in range(20):
+                for c in range(7):
+                    if luminous.F5[ch][r * 7 // 20][c * 5 // 7] == "#":
+                        core |= {(2 + 10 * n + c, 6 + r), (3 + 10 * n + c, 6 + r)}
+        r1 = {(x + dx, y + dy) for x, y in core for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - core
+        r2 = {(x + dx, y + dy) for x, y in core | r1 for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - core - r1
+        for y in range(32):
+            for x in range(32):
+                v = 0xF if (x, y) in core else 3 if (x, y) in r1 else 9 if (x, y) in r2 else 0
+                t = 4 * k + (y // 8) * 16 + x // 8
+                for p in range(4):
+                    i = t * 32 + (p // 2) * 16 + 2 * (y % 8) + (p & 1)
+                    d[i] = (d[i] & ~(1 << (7 - x % 8)) & 0xFF) | (((v >> p) & 1) << (7 - x % 8))
+    return bytes(d)
+
+
 def entry(rom, idx):
     o = TABLE + 6 * idx
     return 0xC00000 | (rom[o + 2] & 0x3F) << 16 | rom[o + 1] << 8 | rom[o], rom[o + 5], rom[o + 4]
@@ -158,7 +187,13 @@ def main():
               f"org ${NEW_FONT:06X} : incbin \"../../build/gfxpachhall_font.bin\"",
               f"org ${STR_DEST:06X} : incbin \"../../build/gfxpachhall_str.bin\"",
               f"org ${TILE_DEST:06X} : incbin \"../../build/gfxpachhall_bg.bin\""]
-    for idx, a in ((TILES, TILE_DEST), (MAP, TILE_DEST + len(pt))):
+    ch = cheer(rom)
+    pc = gfx2.tile_encode(ch, rom[entry(rom, CHEER)[0] & 0x3FFFFF])
+    assert gfx2.tile_decode(pc, 0)[0] == ch and TILE_DEST + len(pt) + len(pm) <= CHEER_DEST
+    assert CHEER_DEST + len(pc) <= DEST_END
+    (out / "gfxpachhall_cheer.bin").write_bytes(pc)
+    lines_.append(f"org ${CHEER_DEST:06X} : incbin \"../../build/gfxpachhall_cheer.bin\"")
+    for idx, a in ((TILES, TILE_DEST), (MAP, TILE_DEST + len(pt)), (CHEER, CHEER_DEST)):
         lines_.append(f"org ${0xC00000 | TABLE + 6 * idx:06X} : db ${a & 0xFF:02X},${a >> 8 & 0xFF:02X},${a >> 16:02X}")
     for at in range(0x02E89A, 0x02E970):                     # the printer's 12 x 12 font reads
         if rom[at] == 0xBF and rom[at + 2:at + 4] == b"\x13\xE6" and rom[at + 1] in (0x10, 0x11, 0x12):
