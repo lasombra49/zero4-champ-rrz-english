@@ -193,9 +193,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
        LCD texts: prologue, staff roll, defeat (tools/luminous.py; reach the machine with warp.lua
        SCRIPT=0xEF282C CH=4, docs there).
        Final sweep 2026-11-12 (work/qa/final1, 234 scenes, unique frames reviewed): story scenes clean.
-       Left: mahjong in play (yaku list, 東一局 / ドラ panel, seats, calls, 子 40符 満貫 line: tile strings at
-       $C3:0380-0ED0 over font #36, panel font #1); blocks never loaded in the story sweep: #53 (2bpp menu
-       words under PUSH START), #54, #58, #62, #70-73 (連勝 / 優勝 / 2位 / 無念じゃ banners), #34 tiles 6-11.
+       Mahjong DONE except the drawn-hand announcements: result screen (tools/mjresult.py: yaku, limits,
+       seats, KO/OYA, FU/HAN/PTS, DORA/URA/RON/SELF, GAME OVER / YAKITORI / UMA strips), call buttons
+       (tools/mjcalls.py), panel E1..N4 + DORA (tools/mjpanel.py), rules (tools/mjrules.py). Compass winds
+       東南西北 kept (they match the tile faces). Graphics may use banks $F8-$FE now (build.py FREE_END
+       $380000; $F8:0000 mjresult, $F8:2000 mjcalls, $F8:4000-7FFF mjpanel; next free $F8:8000).
+       Left: mahjong 流局 / テンパイ / ノーテン brush lettering (sys1 #37, not yet seen in play: auto-play
+       rarely draws a hand; map unknown); blocks never loaded in the story sweep: #53 (2bpp menu words under
+       PUSH START), #54, #58, #62, #70-73 (連勝 / 優勝 / 2位 / 無念じゃ banners), #34 tiles 6-11. Reaching
+       a mahjong game: warp.py mahjong_parlor --state-out, then the lineup / rules route in
+       tools/mjresult.py's history (A, right, A, right, A, A; 5 x down + A on the rules); auto-play = --mash 20.
        Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
        W Chance / Perfect 7, mahjong, result banners, scene signage, VS mode (all menus, ranking, card
        mode: survey work/playtest/g_vs), the rest of docs/re/graphics.md.
