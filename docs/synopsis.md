@@ -15,8 +15,14 @@ the sources; where they disagree it is noted. Ids are segment ids (`script/*.jso
   pachinko (three machines: W Chance!, Luminous Road, Perfect 7), the Stealth-catching detective job (アレスト in the
   wiki), the Fujiharu jobs Factory / Borderline, and the big RPG under Daisanji.
 - **Mini Story** mode: 15 short sound-novel stories, one per car, each with a Zero-Yon run that branches the ending
-  (titles at 0D5611 ff.; summary below). **Mini Game** mode after clearing the story, incl. ギャンブルの鬼 (Yasu's
-  gambling adventure; the wiki's name, no text found for it yet). VS and card-battle modes.
+  (titles at 0D5611 ff.; summary below). **Minigames** mode (title menu, after clearing the story): ARREST,
+  Borderline, Factory, the pachinko parlor (LIMIT TRIAL / FREE PLAY / RANKING), the mahjong Paarenchan
+  ("Mahjong Legend": HALF GAME / FULL GAME / STREAK TRIAL / RANKING) and ギャンブルの鬼 = **Gambling Demon**, a
+  "Famicom Theater" text adventure on its own engine (script/gamble/gamble.json): Yasu (Yasuhiko), a work-shy
+  shitamachi gambler, blows his wife Mika's savings, pays off a yakuza, and when Mika collapses from overwork
+  (a 15 million yen operation) sets out to make 100 million; Matsu is his gambling buddy, Maho their small
+  daughter. Ending: Mika leaves a letter, Yasu quits gambling and opens a soba shop; she comes back, and the
+  family (with baby Yasuta) greets the customers. VS and card-battle modes.
 
 ## Main story (chapters as in the atwiki summary, wording from the script)
 1. **Opening, the fall** (0DF870-0DFA2F). Akazawa wins the title at the end of RR, lets the fame go to his head
