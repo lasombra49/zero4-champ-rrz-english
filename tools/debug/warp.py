@@ -125,6 +125,9 @@ def resolve(name, t):
 def run(name, t, rom=ORIG, frames=None, mash=40, out=None, state_out=None, extra=()):
     e = t[name]
     out = out or ROOT / "work" / "qa" / "warp" / name
+    # a battery save left by an earlier run skips name entry, so the warp lands ~600 frames early and the boot
+    # route's presses skip pages: always boot without one
+    (ROOT / "tools" / "mesen" / "Saves" / (Path(rom).stem + ".srm")).unlink(missing_ok=True)
     if e.get("mini") is not None:
         cmd = EMU + [str(rom), "--out", str(out), "--route", str(ROOT / "tools" / "routes" / "ministory.txt"),
                      "--mash", str(mash), "--frames", str(frames or 4000), "--shot-every", "300", "--sheet",
