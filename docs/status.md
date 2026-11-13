@@ -2,9 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5 (marker build + width gate) done for the story, menus and mini stories (2026-11-05); the RPG's
-  own windows are still unmeasured. Phases 3 (identity, a test) and 4 (extract) done. Next: the translation
-  pilot (skill step 2: translate a short slice myself, insert, user approves it in-game), then batches.
+- **Phase (2026-11-13):** script fully translated (story, RPG, mini stories, Gambling Demon), graphics pass
+  done incl. the Minigames mode. Agreed next steps (user, 2026-11-13): 1. graphics loose ends (done, see
+  GRAPHICS PASS), 2. review of the Gambling Demon script (script/gamble/gamble.json), 3. per-chapter story
+  pass + polish pass + mini-story visual QA, 4. port release tooling from RR (tools/rr/), 5. final sweep and a
+  test patch for the user (never publish without the user). Older phase notes below are history.
 - **Done:**
   - Repo seeded from the RR translation (commit 5cae514 there): glossary, style reference, decisions D1-D20,
     subagent types and briefs. RR's game-specific tools moved to `tools/rr/` (reference only).
@@ -215,9 +217,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
        $F8:E000 gamble HUD, $F8:E800 mgmenus, $F8:F000 mjtitle, $F9:0000 / $F9:8000 mjlogo, $F9:C000 gamble
        sprites, $FA:0000 gamble title, $FA:8000 mgcards, $FB:0000 pachfront, $FB:8000 gamblepics, $CC:A000
        gamble script; free: rest of $FB, $FC:0000 scenepics reserve.
-       Left: the Gambling Demon ending (G38, needs 100 million) and THE END sprite not yet seen in play; the
-       pachinko card past its front; #34 tiles 6-11, #58, #62 (blocks of the $C2:EF71 / EF78 / EF7F lists,
-       loaded by $C2:DE89 = a minigame-mode game, likely the pachinko card's machine stage). Reaching
+       2026-11-13: pachinko card done past its front (the front needs Start mashed; see pf runs: --mash 45
+       --mash-key start): title menu LIMIT TRIAL / FREE PLAY / RANKING (sys1 #53 is shared with the mahjong
+       title, whose menu is now HALF GAME / FULL GAME / STREAK TRIAL / RANKING; tools/mjtitle.py), the hall's
+       machine list + its five lines on their own printer, and the LIMIT TRIAL win glyphs BIG / WIN
+       (tools/pachhall.py). Gambling Demon ending seen by forcing scene 38 (Lua: $7E:0706 = 38, $0708 = 0
+       once a scene runs): SOBA MIKA, THE END, FAMICOM THEATER all English. Graphics tools take English
+       glyphs from mkfont.english_glyphs() (the built ROM only has them after asar).
+       Left (not seen in play, built and checked offline): the pachinko card's result screens (string 4 limit
+       + BIG / WIN, string 5 game over; $C2:DE89 after the machine, needs a limit or running out of balls);
+       #34 tiles 6-11 (small kana on the LUMINOUS plate, not shown in play). Reaching
        a mahjong game: warp.py mahjong_parlor --state-out, then the lineup / rules route in
        tools/mjresult.py's history (A, right, A, right, A, A; 5 x down + A on the rules); auto-play = --mash 20.
        Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
