@@ -42,6 +42,7 @@ asm/gen/luminous.asm
 asm/gen/mjresult.asm
 asm/gen/mjcalls.asm
 asm/gen/mjpanel.asm
+asm/gen/mjdraw.asm
 asm/gen/rankbanner.asm
 asm/gen/carpanel.asm
 asm/gen/shortarts.asm
