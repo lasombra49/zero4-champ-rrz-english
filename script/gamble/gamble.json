@@ -1,0 +1,405 @@
+{
+ "doc": "ギャンブルの鬼 (Yasu's gambling adventure, Minigames mode): its own script and text engine, in English.",
+ "scenes": [
+  {
+   "id": "G00",
+   "addr": "CB3E89",
+   "bytes": 317,
+   "jp": "{face:00}{c09:00}ヤス　「{c05}三香!　どこ行きやがった{c06}…?」{p}\nヤス　「{c05}三香{c06}?{n}\n　　　　…{c05}サイフもない{c06}…{n}\n　　　　{c05}まさか{c06}…」{p}\n{c09:01}ヤス　「{c05}三香{c06}!　{c05}三香{c06}!{n}\n　　　　…」{p}\nヤス　「{c05}おめぇの貯金を使い込んじまっ{n}\n　　　　たからか{c06}?」{p}\nヤス　「{c05}ちきしょう　そんなもんいくらでも{n}\n　　　　返してやらぁっ{c06}!」{p}\nヤス　「{c05}三香{c06}…」{c0A:00}{p}\n{c09:02}ヤス　「{c05}あっ{c06}…」{p}\n三香「あんたお帰り～」{p}\nヤス　「{c05}三香　おめぇ　どこ行ってや{n}\n　　　　がった{c06}?」{p}\n三香「どこって　ちょっと醤油買いに{n}\n　　　行ってたんだけど?{n}\n　　　何かあったのかい?」{p}\nヤス　「{c05}な、なんでもねぇよ{c06}…」{c02}",
+   "en": "{face:00}{c09:00}Yasu: {c05}Mika! Where'd she go?{c06}{p}\nYasu: {c05}Mika{c06}...?{n}\n...{c05}Her purse is gone too{c06}...{n}\n{c05}She wouldn't{c06}...{p}\n{c09:01}Yasu: {c05}Mika{c06}! {c05}Mika{c06}!{n}\n...{p}\nYasu: {c05}Is it 'cause I blew all{n}\nher savings{c06}?{p}\nYasu: {c05}Dammit, I'll pay that{n}\nback ten times over{c06}!{p}\nYasu: {c05}Mika{c06}...{c0A:00}{p}\n{c09:02}Yasu: {c05}Oh{c06}...{p}\nMika: Welcome home, dear!{p}\nYasu: {c05}Mika, where the heck{n}\nwere you{c06}?{p}\nMika: Where? I just went out{n}\nto buy some soy sauce.{n}\nDid something happen?{p}\nYasu: {c05}N-nothin'{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G01",
+   "addr": "CB3FC6",
+   "bytes": 169,
+   "jp": "{face:00}{c09:01}ヤス　「{c05}いてっ{c06}」{p}\nヤス　「{c05}ちきしょう　人にぶつかっといて{n}\n　　　　謝りもしねぇのかっ{n}\n　　　　まったく近頃のわけぇもんは{c06}…」{c0A:00}{p}\n{face:00}{c09:0E}ヤス　「{face:02}{c05}あっ{c06}!!」{p}\n真保「ど　どうしたの　おとうちゃん?」{p}\n{face:01}ヤス　「{c05}ちきしょうやられた　さっきの奴{n}\n　　　　スリだったんだ{c06}～!」{p}\n{pic:0F}真保「きゃ～」{c02}",
+   "en": "{face:00}{c09:01}Yasu: {c05}Ow{c06}!{p}\nYasu: {c05}Dammit, bumps into me{n}\nand don't even say sorry?{n}\nKids these days{c06}...{c0A:00}{p}\n{face:00}{c09:0E}Yasu: {face:02}{c05}Hey{c06}!!{p}\nMaho: What's wrong, Daddy?{p}\n{face:01}Yasu: {c05}Dammit, he got me!{n}\nThat guy was a pickpocket{c06}!{p}\n{pic:0F}Maho: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G02",
+   "addr": "CB406F",
+   "bytes": 236,
+   "jp": "{face:00}{c09:04}ヤス　「{c05}よう　真保{n}\n　　　　どうした{c06}」{p}\n真保「おとうちゃん、お家が、お家が{n}\n　　　燃えているの…」{p}\n{face:02}ヤス　「{c05}えぇっ{c06}?!」{p}\n{c0D:02}{c0A:00}{face:00}三香「放火だなんて世の中悪い奴{n}\n　　　がいるんだねぇ　あんた…」{p}\nヤス　「{c05}ふんっ{c06}」{p}\n三香「…にしてもあんた　家をこんな{n}\n　　　きれいに建てなおすそんなお金{n}\n　　　いったいどこから…?」{p}\n三香「まさか　あんた…」{p}\n{face:01}{pic:03}ヤス　「{c05}うるせぇ～い{c06}!」{p}\n三香「きゃ～」{c02}",
+   "en": "{face:00}{c09:04}Yasu: {c05}Hey, Maho.{n}\nWhat's up{c06}?{p}\nMaho: Daddy, the house...{n}\nthe house is on fire...{p}\n{face:02}Yasu: {c05}Whaaat{c06}?!{p}\n{c0D:02}{c0A:00}{face:00}Mika: Arson! What awful{n}\npeople there are, dear...{p}\nYasu: {c05}Hmph{c06}.{p}\nMika: ...But dear, where did{n}\nyou get the money to rebuild{n}\nthe house this nicely...?{p}\nMika: Don't tell me...{p}\n{face:01}{pic:03}Yasu: {c05}Shaddaaap{c06}!{p}\nMika: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G03",
+   "addr": "CB415B",
+   "bytes": 235,
+   "jp": "{face:00}{c09:02}ヤス　「{c05}三香、メシはまだか{c06}」{p}\n三香「…あんたぁ、毎日お酒ばっかり{n}\n　　　　飲んでないで、仕事探してくだ{n}\n　　　　さいよォ」{p}\n{pic:03}{face:01}ヤス　「{c05}ごたごたぬかすなぁ{c06}～!」{n}\n三香「きゃ～」{p}\n{pic:05}{face:00}ヤス　「{c05}ちっ、{n}\n　　　　景気付けだぁ{c06}…」{p}\n三香「あんた、そのお金、そのお金だけ{n}\n　　　　はよしておくれ。真保が小学{n}\n　　　　校へ上がるときの…」{c0A:01}{p}\n{pic:03}{face:01}ヤス　「{c05}やかましぃ{c06}～!」{n}\n三香「きゃ～」{c02}",
+   "en": "{face:00}{c09:02}Yasu: {c05}Mika, where's dinner{c06}?{p}\nMika: ...Dear, quit drinking{n}\nevery day and go look{n}\nfor a job, please...{p}\n{pic:03}{face:01}Yasu: {c05}Quit your naggin'{c06}!{n}\nMika: Eeek!{p}\n{pic:05}{face:00}Yasu: {c05}Tch.{n}\nGotta liven things up{c06}...{p}\nMika: Dear, not that money!{n}\nAnything but that. It's for{n}\nMaho's first school year...{c0A:01}{p}\n{pic:03}{face:01}Yasu: {c05}Pipe down{c06}!{n}\nMika: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G04",
+   "addr": "CB4246",
+   "bytes": 44,
+   "jp": "{face:00}{c09:01}ヤス　「{c05}さて、どうするかな{c06}…」{n}\n　　ギャンブルをする。{n}\n　　家へ帰る。{choice2}",
+   "en": "{face:00}{c09:01}Yasu: {c05}Now, what'll it be{c06}...{n}\n    Go gamble.{n}\n    Go home.{choice2}",
+   "notes": ""
+  },
+  {
+   "id": "G05",
+   "addr": "CB4272",
+   "bytes": 45,
+   "jp": "{face:00}{pic:01}　　パチンコ屋へ行く。{n}\n　　雀荘へ行く。{n}\n　　賭レース場へ行く。{choice3}",
+   "en": "{face:00}{pic:01}    Pachinko parlor.{n}\n    Mahjong parlor.{n}\n    Race betting.{choice3}",
+   "notes": ""
+  },
+  {
+   "id": "G06",
+   "addr": "CB429F",
+   "bytes": 551,
+   "jp": "{face:02}{c09:04}ヤス　「{c05}真保じゃねぇか。{n}\n　　　　どうした、こんな所で{c06}。」{p}\n真保「おとうちゃん、大変だよう!{n}\n　　　　家にへんなおじちゃんが来て、{n}\n　　　　暴れているの…」{p}\n{face:01}ヤス　「{c05}なにぃ{c06}?!」{p}\n{c09:06}ヤクザ「奥さぁん、旦那が金返せない{n}\n　　　　のなら、あんたに返してもらうし{n}\n　　　　かないんだがねぇ…」{p}\nヤス　「{c05}おいっ!{n}\n　　　　俺のカミさんに{c06}…」{p}\n{pic:07}ヤス　「{c05}何しやがんでぇ～い{c06}!」{n}\nヤクザ「ひぃ～」{n}\n三香「きゃ～」{p}\nヤス　「{c05}借金なら、耳そろえて返してや{n}\n　　　　らぁっ{c06}!」{p}\nヤクザ「た、確かにぃ」{c0A:02}{c0B:00}{p}\n{face:00}ヤス　「{c05}とっとと失せやがれ、ちくしょう{n}\n　　　　めっ{c06}」{p}\nヤクザ「ひぃ～」{p}\nヤス　「…{c05}おいっ、{n}\n　　　　慰謝料置いていかねぇかっ{c06}」{p}\nヤクザ「ひ、ひぃ～!」{c0A:03}{p}\n{c09:02}ヤス　「{c05}そら、これで真保に服でも買っ{n}\n　　　　てやんなっ{c06}」{c0A:04}{p}\n三香「あ、あんた…。{n}\n　　　　嬉しいよォ」{p}\nヤス　「…。{n}\n　　　　{c05}ちょっと待った{c06}」{p}\n{pic:05}ヤス　「{c05}やっぱり返せっ{c06}」{p}\n三香「あ、あんたァ!」{c0A:05}{p}\nヤス　「{c05}倍にしてきてやらぁっ。{n}\n　　　　お前たちのために、してやってる{n}\n　　　　んでいっ{c06}」{c02}",
+   "en": "{face:02}{c09:04}Yasu: {c05}Maho, what're you{n}\ndoin' here{c06}?{p}\nMaho: Daddy, it's terrible!{n}\nA weird man came to the{n}\nhouse and he's wrecking it...{p}\n{face:01}Yasu: {c05}Whaaat{c06}?!{p}\n{c09:06}Yakuza: Ma'am, if your man{n}\ncan't pay up, guess you'll{n}\nhave to pay for him...{p}\nYasu: {c05}Hey!{n}\nThat's my wife{c06}...{p}\n{pic:07}Yasu: {c05}Get your hands off{c06}!{n}\nYakuza: Eek!{n}\nMika: Eeek!{p}\nYasu: {c05}If it's the debt, here's{n}\nevery last yen of it{c06}!{p}\nYakuza: Y-yep, it's all here.{c0A:02}{c0B:00}{p}\n{face:00}Yasu: {c05}Now beat it, ya creep{c06}!{p}\nYakuza: Eek!{p}\nYasu: ...{c05}Hey!{n}\nAin't ya gonna leave{n}\nsomethin' for my trouble{c06}?{p}\nYakuza: Y-yes sir!{c0A:03}{p}\n{c09:02}Yasu: {c05}Here, buy Maho some{n}\nnew clothes{c06}.{c0A:04}{p}\nMika: D-dear...{n}\nI'm so happy...{p}\nYasu: ...{n}\n{c05}Hold on a sec{c06}.{p}\n{pic:05}Yasu: {c05}Come to think of it,{n}\ngimme that back{c06}.{p}\nMika: D-dear!{c0A:05}{p}\nYasu: {c05}I'll double it for ya.{n}\nI'm doin' this for you two,{n}\ny'know{c06}!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G07",
+   "addr": "CB44C6",
+   "bytes": 262,
+   "jp": "{face:00}{c09:08}マツ　「よう、ヤスさん。{n}\n　　　　どうだい、景気は?」{p}\nヤス　「{c05}ふんっ。{n}\n　　　　そんなこたぁ風にでも聞いてく{n}\n　　　　れっ{c06}」{p}\nマツ　「はははっ。{n}\n　　　　風のウワサじゃ、ずいぶん借金{n}\n　　　　してるっていうじゃないか」{p}\n{face:01}ヤス　「{c05}べらんめぇ!{n}\n　　　　300万ぽっち、借金の内に{n}\n　　　　入りゃしねぇよっ{c06}」{p}\nマツ　「300万!?{n}\n　　　　…ま、陰ながら応援させてもら{n}\n　　　　うよ。それじゃあな」{p}\n{pic:0B}{face:00}ヤス　「{c05}ちっ。{n}\n　　　　嫌な奴に会っちまったぜっ{c06}」{c0B:01}{c02}",
+   "en": "{face:00}{c09:08}Matsu: Hey, Yasu.{n}\nHow's business?{p}\nYasu: {c05}Hmph.{n}\nGo ask the wind{c06}.{p}\nMatsu: Ha ha ha!{n}\nThe wind says you're in debt{n}\nup to your neck.{p}\n{face:01}Yasu: {c05}Says who! A measly 3{n}\nmillion yen ain't even what{n}\nI call debt{c06}!{p}\nMatsu: 3 million!?{n}\n...Well, I'm rootin' for you{n}\nfrom the sidelines. See ya.{p}\n{pic:0B}{face:00}Yasu: {c05}Tch.{n}\nHad to run into that guy{c06}.{c0B:01}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G08",
+   "addr": "CB45CC",
+   "bytes": 262,
+   "jp": "{face:00}{c09:09}マツ　「よう、ヤスさん。{n}\n　　　　どうだい、景気は?」{p}\nヤス　「{c05}ふんっ。{n}\n　　　　そんなこたぁ風にでも聞いてく{n}\n　　　　れっ{c06}」{p}\nマツ　「はははっ。{n}\n　　　　風のウワサじゃ、ずいぶん借金{n}\n　　　　してるっていうじゃないか」{p}\n{face:01}ヤス　「{c05}べらんめぇ!{n}\n　　　　300万ぽっち、借金の内に{n}\n　　　　入りゃしねぇよっ{c06}」{p}\nマツ　「300万!?{n}\n　　　　…ま、陰ながら応援させてもら{n}\n　　　　うよ。それじゃあな」{p}\n{pic:0C}{face:00}ヤス　「{c05}ちっ。{n}\n　　　　嫌な奴に会っちまったぜっ{c06}」{c0B:01}{c02}",
+   "en": "{face:00}{c09:09}Matsu: Hey, Yasu.{n}\nHow's business?{p}\nYasu: {c05}Hmph.{n}\nGo ask the wind{c06}.{p}\nMatsu: Ha ha ha!{n}\nThe wind says you're in debt{n}\nup to your neck.{p}\n{face:01}Yasu: {c05}Says who! A measly 3{n}\nmillion yen ain't even what{n}\nI call debt{c06}!{p}\nMatsu: 3 million!?{n}\n...Well, I'm rootin' for you{n}\nfrom the sidelines. See ya.{p}\n{pic:0C}{face:00}Yasu: {c05}Tch.{n}\nHad to run into that guy{c06}.{c0B:01}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G09",
+   "addr": "CB46D2",
+   "bytes": 262,
+   "jp": "{face:00}{c09:0A}マツ　「よう、ヤスさん。{n}\n　　　　どうだい、景気は?」{p}\nヤス　「{c05}ふんっ。{n}\n　　　　そんなこたぁ風にでも聞いてく{n}\n　　　　れっ{c06}」{p}\nマツ　「はははっ。{n}\n　　　　風のウワサじゃ、ずいぶん借金{n}\n　　　　してるっていうじゃないか」{p}\n{face:01}ヤス　「{c05}べらんめぇ!{n}\n　　　　300万ぽっち、借金の内に{n}\n　　　　入りゃしねぇよっ{c06}」{p}\nマツ　「300万!?{n}\n　　　　…ま、陰ながら応援させてもら{n}\n　　　　うよ。それじゃあな」{p}\n{pic:0D}{face:00}ヤス　「{c05}ちっ。{n}\n　　　　嫌な奴に会っちまったぜっ{c06}」{c0B:01}{c02}",
+   "en": "{face:00}{c09:0A}Matsu: Hey, Yasu.{n}\nHow's business?{p}\nYasu: {c05}Hmph.{n}\nGo ask the wind{c06}.{p}\nMatsu: Ha ha ha!{n}\nThe wind says you're in debt{n}\nup to your neck.{p}\n{face:01}Yasu: {c05}Says who! A measly 3{n}\nmillion yen ain't even what{n}\nI call debt{c06}!{p}\nMatsu: 3 million!?{n}\n...Well, I'm rootin' for you{n}\nfrom the sidelines. See ya.{p}\n{pic:0D}{face:00}Yasu: {c05}Tch.{n}\nHad to run into that guy{c06}.{c0B:01}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G10",
+   "addr": "CB47D8",
+   "bytes": 74,
+   "jp": "{face:00}{c09:0B}ヤス　「{c05}いっちょやってやるかっ{c06}」{p}\nヤス　「{c05}さて、どの台でやるかな{c06}…」{p}\n　　ダブルチャンス{n}\n　　ルミナスロード{n}\n　　パーフェクト7{choice3}",
+   "en": "{face:00}{c09:0B}Yasu: {c05}Let's give it a whirl{c06}!{p}\nYasu: {c05}Now, which machine{c06}...{p}\n    W Chance!{n}\n    Luminous Road{n}\n    Perfect 7{choice3}",
+   "notes": ""
+  },
+  {
+   "id": "G11",
+   "addr": "CB4822",
+   "bytes": 91,
+   "jp": "{face:00}{c09:0B}ヤス　「{c05}今日は、一発来そうな予感{n}\n　　　　でぃっ{c06}…」{p}\nヤス　「{c05}さて、どの台にするかな{c06}…」{p}\n　　ダブルチャンス{n}\n　　ルミナスロード{n}\n　　パーフェクト7{choice3}",
+   "en": "{face:00}{c09:0B}Yasu: {c05}I got a feelin' I'm gonna{n}\nhit it big today{c06}...{p}\nYasu: {c05}Now, which machine{c06}...{p}\n    W Chance!{n}\n    Luminous Road{n}\n    Perfect 7{choice3}",
+   "notes": ""
+  },
+  {
+   "id": "G12",
+   "addr": "CB487D",
+   "bytes": 99,
+   "jp": "{face:00}{c09:0B}ヤス　「{c05}ふんっ。{n}\n　　　　俺の、ギャンブル師魂を見せて{n}\n　　　　やらぁっ{c06}」{p}\nヤス　「{c05}さて、どの台にするかな{c06}…」{p}\n　　ダブルチャンス{n}\n　　ルミナスロード{n}\n　　パーフェクト7{choice3}",
+   "en": "{face:00}{c09:0B}Yasu: {c05}Hmph.{n}\nTime to show 'em a real{n}\ngambler's spirit{c06}!{p}\nYasu: {c05}Now, which machine{c06}...{p}\n    W Chance!{n}\n    Luminous Road{n}\n    Perfect 7{choice3}",
+   "notes": ""
+  },
+  {
+   "id": "G13",
+   "addr": "CB48E0",
+   "bytes": 23,
+   "jp": "{face:00}{pic:0C}ヤス　「{c05}いっちょやってやるかっ{c06}」{c02}",
+   "en": "{face:00}{pic:0C}Yasu: {c05}Let's give it a whirl{c06}!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G14",
+   "addr": "CB48F7",
+   "bytes": 40,
+   "jp": "{face:00}{pic:0C}ヤス　「{c05}今日は、一発来そうな予感{n}\n　　　　でぃっ{c06}…」{c02}",
+   "en": "{face:00}{pic:0C}Yasu: {c05}I got a feelin' I'm gonna{n}\nhit it big today{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G15",
+   "addr": "CB491F",
+   "bytes": 48,
+   "jp": "{face:00}{pic:0C}ヤス　「{c05}ふんっ。{n}\n　　　　俺の、ギャンブル師魂を見せて{n}\n　　　　やらぁっ{c06}」{c02}",
+   "en": "{face:00}{pic:0C}Yasu: {c05}Hmph.{n}\nTime to show 'em a real{n}\ngambler's spirit{c06}!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G16",
+   "addr": "CB494F",
+   "bytes": 23,
+   "jp": "{face:00}{pic:0D}ヤス　「{c05}いっちょやってやるかっ{c06}」{c02}",
+   "en": "{face:00}{pic:0D}Yasu: {c05}Let's give it a whirl{c06}!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G17",
+   "addr": "CB4966",
+   "bytes": 40,
+   "jp": "{face:00}{pic:0D}ヤス　「{c05}今日は、一発来そうな予感{n}\n　　　　でぃっ{c06}…」{c02}",
+   "en": "{face:00}{pic:0D}Yasu: {c05}I got a feelin' I'm gonna{n}\nhit it big today{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G18",
+   "addr": "CB498E",
+   "bytes": 48,
+   "jp": "{face:00}{pic:0D}ヤス　「{c05}ふんっ。{n}\n　　　　俺の、ギャンブル師魂を見せて{n}\n　　　　やらぁっ{c06}」{c02}",
+   "en": "{face:00}{pic:0D}Yasu: {c05}Hmph.{n}\nTime to show 'em a real{n}\ngambler's spirit{c06}!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G19",
+   "addr": "CB49BE",
+   "bytes": 137,
+   "jp": "{face:00}{c09:08}マツ　「よう、ヤスさん」{p}\nマツ　「今日は、おいら全くダメだよ。{n}\n　　　　もう、こないこない…。リーチばっ{n}\n　　　　かで当たりゃしない」{p}\nヤス　「{c05}おめぇも、腕が鈍ったんじゃねぇ{n}\n　　　　のか?{c06}」{p}\nマツ　「はははっ、そうかもな。{n}\n　　　　じゃ、またな」{c02}",
+   "en": "{face:00}{c09:08}Matsu: Hey, Yasu.{p}\nMatsu: I got nothin' today.{n}\nNothin', nothin'... Reach after{n}\nreach and not one hit.{p}\nYasu: {c05}Maybe you lost your{n}\ntouch{c06}.{p}\nMatsu: Ha ha, maybe so.{n}\nSee ya.{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G20",
+   "addr": "CB4A47",
+   "bytes": 200,
+   "jp": "{face:00}{c09:09}マツ　「よぉ、ヤスさん。{n}\n　　　　景気はどうだい?」{p}\nマツ　「そういえば、借金の方は返済{n}\n　　　　のめど、たったのかい?」{p}\nマツ　「もしアレなんだったら、少しくら{n}\n　　　　い貸してもいいよ」{p}\nヤス　「{c05}ふんっ。大きなお世話でいっ{c06}」{p}\nマツ　「はははっ、そうか。{n}\n　　　　ま、がんばってくれよ。{n}\n　　　　じゃぁなっ」{p}\n{pic:0C}ヤス　「{c05}まったく、お節介な奴だぜ{c06}…」{c02}",
+   "en": "{face:00}{c09:09}Matsu: Hey there, Yasu.{n}\nHow's business?{p}\nMatsu: Say, you figured out{n}\nhow you're gonna pay off{n}\nthat debt yet?{p}\nMatsu: If you're in a bind,{n}\nI could lend you a little.{p}\nYasu: {c05}Hmph. Mind your own{n}\nbusiness{c06}.{p}\nMatsu: Ha ha, okay.{n}\nWell, hang in there.{n}\nSee ya!{p}\n{pic:0C}Yasu: {c05}What a busybody{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G21",
+   "addr": "CB4B0F",
+   "bytes": 142,
+   "jp": "{face:00}{c09:0A}マツ　「おっ、ヤスさんじゃないか」{p}\nマツ　「今日は、おいらついてるよぉ～。{n}\n　　　　間違って買ったやつが、大穴{n}\n　　　　きちゃって、もう大変!」{p}\nマツ　「ふっふっふっ。{n}\n　　　　じゃなっ」{p}\n{pic:0D}ヤス　「{c05}ふんっ。{n}\n　　　　俺も負けちゃいられねぇなっ{c06}」{c02}",
+   "en": "{face:00}{c09:0A}Matsu: Oh, if it ain't Yasu!{p}\nMatsu: I'm on a roll today!{n}\nBought the wrong ticket by{n}\nmistake and it hit big!{p}\nMatsu: Heh heh heh.{n}\nSee ya!{p}\n{pic:0D}Yasu: {c05}Hmph.{n}\nCan't let him beat me{c06}.{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G22",
+   "addr": "CB4B9D",
+   "bytes": 133,
+   "jp": "{face:00}{c09:05}三香「あんた、そのお金だけは…」{p}\nヤス　「{c05}うるせぇ、借りるだけでぃ。{n}\n　　　　倍にして返してやらぁ{c06}」{p}\n三香「あんた、そう言って今まで何度{n}\n　　　　すってきたことか…」{p}\n{c0A:01}{face:01}{pic:03}ヤス　「{c05}やかましぃ{c06}～!」{n}\n三香「きゃ～」{c02}",
+   "en": "{face:00}{c09:05}Mika: Dear, not that money...{p}\nYasu: {c05}Shaddap, I'm only{n}\nborrowin' it. I'll pay ya{n}\nback double{c06}.{p}\nMika: That's what you always{n}\nsay, and then you lose it...{p}\n{c0A:01}{face:01}{pic:03}Yasu: {c05}Pipe down{c06}!{n}\nMika: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G23",
+   "addr": "CB4C22",
+   "bytes": 82,
+   "jp": "{face:00}{c09:02}三香「あんたァ、仕事は見つかったの{n}\n　　　　かい?{n}\n　　　　ギャンブルばっかりして…」{p}\n{face:01}{pic:03}ヤス　「{c05}やかましぃ{c06}～!」{n}\n三香「きゃ～」{c02}",
+   "en": "{face:00}{c09:02}Mika: Dear, have you found{n}\na job yet? All you ever{n}\ndo is gamble...{p}\n{face:01}{pic:03}Yasu: {c05}Pipe down{c06}!{n}\nMika: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G24",
+   "addr": "CB4C74",
+   "bytes": 32,
+   "jp": "{face:00}{c09:00}　　街へ出る。{n}\n　　セーブする。{n}\n　　ロードする。{choice3}",
+   "en": "{face:00}{c09:00}    Go into town.{n}\n    Save.{n}\n    Load.{choice3}",
+   "notes": ""
+  },
+  {
+   "id": "G25",
+   "addr": "CB4C94",
+   "bytes": 290,
+   "jp": "{c09:0E}{face:00}真保「おとうちゃんっ!　おかぁちゃん、{n}\n　　　　おかぁちゃんが…」{p}\nヤス　「{c05}どうしたっ。{n}\n　　　　はっきり言わねぇかっ{c06}」{p}\n{c0E}ヤス　「{c05}なんだ、…病院?{n}\n　　　　そんな所に用はねぇ。じゃぁなっ{n}\n　　　　…ん?{c06}」{p}\n{face:02}ヤス　「{c05}三香が!?{n}\n　　　　それを早く言わねぇかっ!{c06}」{p}\nヤス　「{c05}悪いのか?　治るのか?　おい、{n}\n　　　　はっきりしろぃ!{n}\n　　　　手術?{c06}」{p}\nヤス　「…{c05}むぅ。{n}\n　　　　で、いくらかかるんだ?{c06}」{p}\n{face:01}ヤス　「{c05}1500万!?　ばかやろうっ!{n}\n　　　　払えるわけねぇだろっ{c06}!!」{c0F}{p}\n真保「おとうちゃん…」{c02}",
+   "en": "{c09:0E}{face:00}Maho: Daddy! Mommy...{n}\nMommy is...{p}\nYasu: {c05}What is it?{n}\nSpit it out{c06}!{p}\n{c0E}Yasu: {c05}What, the hospital?{n}\nI got no business there. See{n}\nya. ...Huh{c06}?{p}\n{face:02}Yasu: {c05}Mika!?{n}\nWhy didn't ya say so!{c06}{p}\nYasu: {c05}Is it bad? Will she get{n}\nbetter? Hey, out with it!{n}\nSurgery{c06}?{p}\nYasu: ...{c05}Hmm.{n}\nSo how much'll it cost{c06}?{p}\n{face:01}Yasu: {c05}15 million!? You nuts!{n}\nLike I could pay that{c06}!!{c0F}{p}\nMaho: Daddy...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G26",
+   "addr": "CB4DB6",
+   "bytes": 107,
+   "jp": "{c09:0E}{face:00}ヤス　「{c05}おい、メシはまだか{c06}」{p}\n真保「…」{p}\nヤス　「{c05}おい{c06}!」{p}\n真保「おとうちゃん…。{n}\n　　　　おかあちゃんの手術代…」{p}\n{pic:0F}{face:01}ヤス　「{c05}つべこべ言うなぁ{c06}～!」{n}\n真保「きゃ～」{c02}",
+   "en": "{c09:0E}{face:00}Yasu: {c05}Hey, where's dinner{c06}?{p}\nMaho: ...{p}\nYasu: {c05}Hey{c06}!{p}\nMaho: Daddy...{n}\nMommy's operation money...{p}\n{pic:0F}{face:01}Yasu: {c05}Quit your whinin'{c06}!{n}\nMaho: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G27",
+   "addr": "CB4E21",
+   "bytes": 26,
+   "jp": "{c09:01}{face:00}{c0B:02}ヤス　「{c05}ちぃ…。1500万か{c06}…」{c02}",
+   "en": "{c09:01}{face:00}{c0B:02}Yasu: {c05}Tch... 15 million{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G28",
+   "addr": "CB4E3B",
+   "bytes": 373,
+   "jp": "{c09:01}{face:00}ヤス　「{c05}ふん。やっと1500万になりや{n}\n　　　　がったぜ{c06}…」{c0A:06}{c0B:00}{p}\n{c09:02}{face:00}三香「あんた、会いたかったよォ。{n}\n　　　　見舞いにも来てくれないんだか{n}\n　　　　ら…」{p}\nヤス　「{c05}ふんっ{c06}」{p}\n三香「そう、手術代、誰かが払って{n}\n　　　　くれたんだよ。あんな大金、いっ{n}\n　　　　たい、誰なんだろうねェ…?」{p}\nヤス　「{c05}さぁなっ{c06}」{p}\n三香「あ、食事の支度しといたから、{n}\n　　　　食べてね。…さ、早く仕事に{n}\n　　　　行かなくちゃぁ…」{p}\n{pic:05}ヤス　「{c05}なんだ、ずいぶん大金を持って{n}\n　　　　るじゃねぇか{c06}」{p}\n三香「保険がおりて…。ああ、あんた、{n}\n　　　　そのお金だけは…。それがなく{n}\n　　　　なったら…」{p}\n{pic:03}{face:01}{c0A:07}ヤス　「{c05}つべこべ言うなぁ{c06}～!」{n}\n三香「きゃ～」{c02}",
+   "en": "{c09:01}{face:00}Yasu: {c05}Hmph. Finally made{n}\n15 million{c06}...{c0A:06}{c0B:00}{p}\n{c09:02}{face:00}Mika: Dear, I missed you.{n}\nYou never even came to see{n}\nme in the hospital...{p}\nYasu: {c05}Hmph{c06}.{p}\nMika: Oh, somebody paid for{n}\nmy operation. All that{n}\nmoney... I wonder who?{p}\nYasu: {c05}Beats me{c06}.{p}\nMika: Oh, I made dinner, so{n}\ngo ahead and eat. ...Now{n}\nI'd better get to work...{p}\n{pic:05}Yasu: {c05}Whoa, you're carryin'{n}\na lotta dough there{c06}.{p}\nMika: The insurance paid out...{n}\nOh, dear, not that money!{n}\nWithout it, we'll...{p}\n{pic:03}{face:01}{c0A:07}Yasu: {c05}Quit your whinin'{c06}!{n}\nMika: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G29",
+   "addr": "CB4FB0",
+   "bytes": 114,
+   "jp": "{c09:0B}{face:00}ヤス　「{c05}おいっ。{n}\n　　　　こんなレートでやってられるかっ。{n}\n　　　　金はあるんだっ{c06}」{p}\n{pic:10}係員「シ～ッ!　お客さんっ、困ります{n}\n　　　　ねぇそんな大声で…。{n}\n　　　　どうぞっ」{p}\nヤス「{c05}ふん{c06}…」{c0C:00}{c02}",
+   "en": "{c09:0B}{face:00}Yasu: {c05}Hey! I ain't playin' at{n}\nthese stakes. I got the{n}\nmoney{c06}!{p}\n{pic:10}Clerk: Shhh! Sir, please, not{n}\nso loud...{n}\nThis way, please.{p}\nYasu: {c05}Hmph{c06}...{c0C:00}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G30",
+   "addr": "CB5022",
+   "bytes": 141,
+   "jp": "{c09:08}{face:00}マツ　「お、ヤスさんじゃないか。{n}\n　　　　元気かい?」{p}\nマツ　「いやぁ～、今日はついてるっ。{n}\n　　　　3連チャンした後に、500円{n}\n　　　　で5連チャンきちゃったよ～」{p}\nマツ　「そ、れ、じゃ、あ、な～!{n}\n　　　　ふっふっふっ…」{p}\n{pic:0B}ヤス　「…{c05}ふんっ{c06}」{c02}",
+   "en": "{c09:08}{face:00}Matsu: Hey, if it ain't Yasu.{n}\nHow ya doin'?{p}\nMatsu: Man, I'm on a roll!{n}\n3 jackpots in a row, then{n}\n500 yen got me 5 more!{p}\nMatsu: See... ya... la... ter!{n}\nHeh heh heh...{p}\n{pic:0B}Yasu: ...{c05}Hmph{c06}.{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G31",
+   "addr": "CB50AF",
+   "bytes": 131,
+   "jp": "{c09:0C}{face:00}ヤス　「{c05}おいっ、責任者出せっ。{n}\n　　　　ここじゃ、こんなケチな勝負しか{n}\n　　　　できねぇのか{c06}?」{p}\n{pic:11}係員「お客さん、お静かにっ。{n}\n　　　　こちらへどうぞ…、高いレートで{n}\n　　　　勝負ができますよ」{p}\nヤス「{c05}ふん{c06}…」{c0C:01}{c02}",
+   "en": "{c09:0C}{face:00}Yasu: {c05}Get me the manager!{n}\nThese cheap games all you{n}\ngot here{c06}?{p}\n{pic:11}Clerk: Sir, please keep it{n}\ndown. This way... you can{n}\nplay at higher stakes.{p}\nYasu: {c05}Hmph{c06}...{c0C:01}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G32",
+   "addr": "CB5132",
+   "bytes": 175,
+   "jp": "{c09:09}{face:00}マツ　「あ、ヤスさ～ん。{n}\n　　　　おいらもうダメだよぉ…」{p}\nヤス　「{c05}どうした、マツ{c06}?」{p}\nマツ　「親ッパネ2回も振り込んじゃっ{n}\n　　　　て、もぅすっからかんだよぉ…」{p}\nヤス　「{c05}なんだ、そんなことか{c06}」{p}\nマツ　「そんなこと?{n}\n　　　　…くぅ～、もぅ泣くしか…。{n}\n　　　　それじゃぁね…」{p}\n{pic:0C}ヤス　「{c05}日頃の行いだな{c06}…」{c02}",
+   "en": "{c09:09}{face:00}Matsu: Oh, Yasu...{n}\nI'm done for...{p}\nYasu: {c05}What's up, Matsu{c06}?{p}\nMatsu: I dealt into the{n}\ndealer's big hand twice.{n}\nI'm flat broke...{p}\nYasu: {c05}Is that all{c06}?{p}\nMatsu: \"Is that all\"?{n}\n...Waah, all I can do is cry.{n}\nSee ya...{p}\n{pic:0C}Yasu: {c05}Serves him right{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G33",
+   "addr": "CB51E1",
+   "bytes": 75,
+   "jp": "{c09:12}{face:00}係員「お客様、どうぞこちらへ…。{n}\n　　　　お客様にふさわしいレートで、{n}\n　　　　楽しんでいただけます」{p}\nヤス「{c05}ふむ{c06}…」{c0C:02}{c02}",
+   "en": "{c09:12}{face:00}Clerk: Sir, this way please...{n}\nYou can enjoy stakes more{n}\nbefitting a man like you.{p}\nYasu: {c05}Hmm{c06}...{c0C:02}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G34",
+   "addr": "CB522C",
+   "bytes": 320,
+   "jp": "{c09:0A}{face:00}マツ　「ヤスさんっ、聞いたよっ。{n}\n　　　　三香さん、倒れて入院したん{n}\n　　　　だって?」{p}\nマツ　「過労だっていうじゃないか…。{n}\n　　　　まったく、少しは大事にしてあ{n}\n　　　　げなよ」{p}\nマツ　「ヤスさん、見舞いくらい行って{n}\n　　　　やってるのかい?」{p}\nヤス　「…」{p}\nマツ　「あ～、やっぱり。ヤスさんのことだ{n}\n　　　　から、そんなことじゃないかと{n}\n　　　　思ったよ、まったく」{p}\nマツ　「しょうがないなぁ…。{n}\n　　　　今度おいら見舞いに行くから{n}\n　　　　ヤスさんも行ってやりなよっ」{p}\nマツ　「それじゃぁ…」{p}\n{pic:0D}ヤス　「{c05}ふんっ。{n}\n　　　　言いたい放題、言ってきやがっ{n}\n　　　　て{c06}…」{c02}",
+   "en": "{c09:0A}{face:00}Matsu: Yasu, I heard! Mika{n}\ncollapsed and went into the{n}\nhospital?{p}\nMatsu: They say overwork...{n}\nJeez, you oughta treat her{n}\na little better.{p}\nMatsu: Yasu, have you at{n}\nleast been visitin' her?{p}\nYasu: ...{p}\nMatsu: Ah, I knew it. I figured{n}\nyou'd be like that.{n}\nHonestly.{p}\nMatsu: Can't be helped...{n}\nI'll go see her soon. You{n}\ngo see her too, Yasu!{p}\nMatsu: Well, see ya...{p}\n{pic:0D}Yasu: {c05}Hmph.{n}\nShootin' his mouth off{n}\nlike that{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G35",
+   "addr": "CB536C",
+   "bytes": 101,
+   "jp": "{c09:01}{face:00}ヤス　「{c05}三香に、苦労ばかりかけてられ{n}\n　　　　ねぇな{c06}…」{p}\nヤス　「…{c05}よしっ!　俺は決心したぞ。{n}\n　　　　1億稼いで、遊び放題楽させ{n}\n　　　　てやらぁっ!{c06}」{c0B:03}{c02}",
+   "en": "{c09:01}{face:00}Yasu: {c05}Can't keep puttin' Mika{n}\nthrough all this{c06}...{p}\nYasu: ...{c05}Right! I've decided.{n}\nI'll make 100 million and{n}\nlet her live it up{c06}!{c0B:03}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G36",
+   "addr": "CB53D1",
+   "bytes": 57,
+   "jp": "{c09:01}{face:03}ヤス　「{c05}はっはっはっ!　ついに1億か。{n}\n　　　　これで、おもしろおかしく暮らせ{n}\n　　　　るぜっ{c06}」{c02}",
+   "en": "{c09:01}{face:03}Yasu: {c05}Ha ha ha! 100 million at{n}\nlast. Now we can live the{n}\ngood life{c06}!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G37",
+   "addr": "CB540A",
+   "bytes": 124,
+   "jp": "{c09:02}{face:00}ヤス　「{c05}三香、がっぽり稼いできてやる{n}\n　　　　からなっ{c06}」{p}\n三香「…あんた。あたしは別にお金が{n}\n　　　　欲しいわけじゃないんだよ。{n}\n　　　　あんたに、仕事を…」{p}\n{pic:03}{face:01}ヤス　「{c05}うるせぇ{c06}～!」{n}\n三香「きゃ～」{c02}",
+   "en": "{c09:02}{face:00}Yasu: {c05}Mika, I'm gonna go rake{n}\nin a fortune for ya{c06}.{p}\nMika: ...Dear, it's not money{n}\nI want. I just want you to{n}\nget a job...{p}\n{pic:03}{face:01}Yasu: {c05}Shaddap{c06}!{n}\nMika: Eeek!{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G38",
+   "addr": "CB5486",
+   "bytes": 755,
+   "jp": "{c09:13}{face:00}ヤス　「{c05}三香!　どこ行きやがった{c06}?」{p}\n{face:01}ヤス　「{c05}三香!　三香{c06}!」{p}\n{face:02}ヤス　「?」{p}\n{face:00}ヤス　「{c05}なんだこの手紙は{c06}…」{p}\n{pic:00}ヤス　「{c05}なになに{c06}…」{p}\n三香『靖彦さん。{n}\n　　　　私は、お金が欲しいわけでも、{n}\n　　　　楽をしたいわけでもありません』{p}\n三香『ただ、靖彦さんに以前のように{n}\n　　　　真面目に働いてもらいたかった{n}\n　　　　だけ…』{p}\n三香『靖彦さんは、分かってくれな{n}\n　　　　かった…。さようなら、あんた…。{n}\n　　　　　　　　　　　　　　　　三香』{p}\nヤス　「{c05}三香{c06}…」{p}\n{c0A:08}{c0B:00}{c0D:14}{face:00}マツ　「ズズズ…。{n}\n　　　　ヤスさんも変わったねぇ。{n}\n　　　　こんなソバ屋まで始めて…」{p}\nマツ　「もうギャンブルはしないのかい?」{p}\nヤス　「{c05}おう!　あたぼうよっ{c06}」{p}\nマツ　「…こんなだったら、三香さんも{n}\n　　　　出てくことなかったのにねぇ…」{p}\nヤス　「{c05}へい、らっしゃい{c06}!」{p}\n{face:02}ヤス　「!!」{p}\n{pic:15}三香「あんた…」{p}\n{face:00}ヤス　「…」{p}\n三香「あたし…」{p}\n{face:01}ヤス　「{c05}こんちくしょうっ{c06}!」{p}\nマツ　「ヤスさんっ!」{p}\n三香「…やっぱり、許してくれないわよ{n}\n　　　　ね…。{n}\n　　　　ごめんなさい。それじゃ…」{p}\n{face:03}ヤス　「…{c05}おうおう、何突っ立ってるん{n}\n　　　　でぃ!　とっとと店に入って、{n}\n　　　　手伝わねえかっ{c06}」{p}\n三香「!」{p}\n三香「あんた…」{p}\n{c09:16}ヤス「{c05}へい、らっしゃい{c06}!」{p}\n三香「いらっしゃいませ」{p}\n真保「いらっしゃいぃ」{p}\n靖太「らしゃいィ!」{p}\n{c09:17}　　　　　　　ファミコン劇場{n}\n　　　　　　　『ギャンブルの鬼』{n}\n　　　　　　　　　　…END…{c0A:09}",
+   "en": "{c09:13}{face:00}Yasu: {c05}Mika! Where'd she go{c06}?{p}\n{face:01}Yasu: {c05}Mika! Mika{c06}!{p}\n{face:02}Yasu: ?{p}\n{face:00}Yasu: {c05}What's this letter{c06}...{p}\n{pic:00}Yasu: {c05}Let's see{c06}...{p}\nMika: \"Yasuhiko,{n}\nI never wanted money,{n}\nor an easy life.\"{p}\nMika: \"All I wanted was{n}\nfor you to work hard again,{n}\nlike you used to...\"{p}\nMika: \"You never understood.{n}\nGoodbye, dear...{n}\n                    Mika\"{p}\nYasu: {c05}Mika{c06}...{p}\n{c0A:08}{c0B:00}{c0D:14}{face:00}Matsu: Sluuurp...{n}\nYou sure changed, Yasu.{n}\nEven opened a noodle shop...{p}\nMatsu: No more gamblin'?{p}\nYasu: {c05}Yup! You bet{c06}!{p}\nMatsu: ...If you'd been like{n}\nthis, Mika never woulda{n}\nleft...{p}\nYasu: {c05}Hey, welcome{c06}!{p}\n{face:02}Yasu: !!{p}\n{pic:15}Mika: Dear...{p}\n{face:00}Yasu: ...{p}\nMika: I...{p}\n{face:01}Yasu: {c05}Why, you{c06}!{p}\nMatsu: Yasu!{p}\nMika: ...I knew you'd never{n}\nforgive me...{n}\nI'm sorry. Goodbye...{p}\n{face:03}Yasu: ...{c05}Hey, hey, what're ya{n}\nstandin' around for? Get in{n}\nhere and give me a hand{c06}!{p}\nMika: !{p}\nMika: Dear...{p}\n{c09:16}Yasu: {c05}Hey, welcome{c06}!{p}\nMika: Welcome!{p}\nMaho: Welcome!{p}\nYasuta: Wewcome!{p}\n{c09:17}          FAMICOM THEATER{n}\n        \"Gambling Demon\"{n}\n              ...END...{c0A:09}",
+   "notes": ""
+  },
+  {
+   "id": "G39",
+   "addr": "CB5779",
+   "bytes": 101,
+   "jp": "{c09:0B}{face:00}ヤス　「{c05}おいっ、もっとレート上げろっ!{n}\n　　　　上げろ上げろっ{c06}!」{p}\n{pic:10}係員「お、お客さん～っ!{n}\n　　　　わかりました、わかりましたか{n}\n　　　　らぁっ」{p}\nヤス「{c05}ふん{c06}…」{c0C:03}{c02}",
+   "en": "{c09:0B}{face:00}Yasu: {c05}Hey, raise the stakes!{n}\nHigher, higher{c06}!{p}\n{pic:10}Clerk: S-sir!{n}\nAll right, all right,{n}\nI get it...{p}\nYasu: {c05}Hmph{c06}...{c0C:03}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G40",
+   "addr": "CB57DE",
+   "bytes": 217,
+   "jp": "{c09:08}{face:00}マツ　「あ、ヤスさん。{n}\n　　　　ちょっと話があるんだが…」{p}\nマツ　「相変わらず、三香さんに暴力{n}\n　　　　ばかりふるってるって話じゃない{n}\n　　　　か」{p}\nマツ　「もっと大事にしてあげなくちゃ、{n}\n　　　　ばちがあたるよ」{p}\nマツ　「三香さん、そのうち出てっ{n}\n　　　　ちゃっても知らないよっ」{p}\nマツ　「それじゃ、また…」{p}\n{pic:0B}ヤス　「{c05}ふんっ。{n}\n　　　　まったく、いちいちうるせぇ奴だ{n}\n　　　　なぁ{c06}…」{c02}",
+   "en": "{c09:08}{face:00}Matsu: Oh, Yasu.{n}\nGot a minute...?{p}\nMatsu: I hear you're still{n}\npushin' Mika around.{p}\nMatsu: You gotta treat her{n}\nbetter, or you'll get what's{n}\ncomin' to you.{p}\nMatsu: Don't come cryin' if{n}\nshe walks out on you.{p}\nMatsu: Well, see ya...{p}\n{pic:0B}Yasu: {c05}Hmph.{n}\nAlways naggin' about{n}\nsomethin'{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G41",
+   "addr": "CB58B7",
+   "bytes": 107,
+   "jp": "{c09:0C}{face:00}ヤス　「{c05}おいっ、今までみたいな勝負{n}\n　　　　じゃ、俺にはちぃとばかし物足{n}\n　　　　りないんだがなっ{c06}」{p}\n{pic:11}係員「そうですか…。{n}\n　　　　それでは、こちらへ…」{p}\nヤス　「{c05}ふん{c06}…」{c0C:04}{c02}",
+   "en": "{c09:0C}{face:00}Yasu: {c05}Hey, games like these{n}\njust ain't enough for{n}\na guy like me{c06}.{p}\n{pic:11}Clerk: I see...{n}\nThen this way, please...{p}\nYasu: {c05}Hmph{c06}...{c0C:04}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G42",
+   "addr": "CB5922",
+   "bytes": 185,
+   "jp": "{c09:09}{face:00}マツ　「いや～、ついてるついてる～」{p}\nヤス　「{c05}マツ。{n}\n　　　　ずいぶんご機嫌じゃねぇか{c06}」{p}\nマツ　「あ、ヤスさん。{n}\n　　　　ふっふっふ。{n}\n　　　　今日はついてるよ～」{p}\nマツ　「九連宝燈、2回も上がっ{n}\n　　　　ちゃってさ、もうホクホクよぉ」{p}\nヤス　「…」{p}\nマツ　「それじゃぁね～。{n}\n　　　　ふふふ～っ…」{p}\n{pic:0C}ヤス　(マツ…。死ぬなよ…){c02}",
+   "en": "{c09:09}{face:00}Matsu: Whoo, I'm on a roll!{p}\nYasu: {c05}Matsu.{n}\nYou're in a good mood{c06}.{p}\nMatsu: Oh, Yasu.{n}\nHeh heh heh.{n}\nLady Luck loves me today!{p}\nMatsu: Got Nine Gates twice!{n}\nI'm sittin' pretty!{p}\nYasu: ...{p}\nMatsu: See ya!{n}\nHee hee hee...{p}\n{pic:0C}Yasu: (Matsu... Don't go{n}\ndroppin' dead on me...){c02}",
+   "notes": ""
+  },
+  {
+   "id": "G43",
+   "addr": "CB59DB",
+   "bytes": 80,
+   "jp": "{c09:12}{face:00}係員「お客様…。もしよろしければ、{n}\n　　　　さらにエキサイティングな賭けを{n}\n　　　　楽しむことができますが…?」{p}\nヤス　「{c05}ふむ{c06}…」{c0C:05}{c02}",
+   "en": "{c09:12}{face:00}Clerk: Sir... If you like, you{n}\ncould enjoy some even more{n}\nexciting wagers...?{p}\nYasu: {c05}Hmm{c06}...{c0C:05}{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G44",
+   "addr": "CB5A2B",
+   "bytes": 144,
+   "jp": "{c09:0A}{face:00}マツ　「ちくしょぉ～。うきぃ～」{p}\nヤス　「{c05}どうした、マツ{c06}?」{p}\nマツ　「あ、ああ、あぁ、ヤスさん…」{p}\nマツ　「ガチガチの本命に5000万つ{n}\n　　　　ぎ込んだのに(嘘)、見事にや{n}\n　　　　られたよぉ…」{p}\nマツ　「さよならぁ～…」{p}\n{pic:0D}ヤス　(マツ…。死ぬなよ…){c02}",
+   "en": "{c09:0A}{face:00}Matsu: Dammit! Aaargh!{p}\nYasu: {c05}What's up, Matsu{c06}?{p}\nMatsu: Oh... oh, ohh... Yasu...{p}\nMatsu: I put 50 million on{n}\na sure thing (not really),{n}\nand it lost big...{p}\nMatsu: Goodbye, cruel world...{p}\n{pic:0D}Yasu: (Matsu... Don't go{n}\ndroppin' dead on me...){c02}",
+   "notes": ""
+  },
+  {
+   "id": "G45",
+   "addr": "CB5ABB",
+   "bytes": 9,
+   "jp": "　　　・・・OK{c02}",
+   "en": "      ...OK{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G46",
+   "addr": "CB5AC4",
+   "bytes": 9,
+   "jp": "　　　・・・OK{c02}",
+   "en": "      ...OK{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G47",
+   "addr": "CB5ACD",
+   "bytes": 38,
+   "jp": "　セーブデータが破壊されています。{n}\n　最初からゲームを始めます。{c02}",
+   "en": " The save data is damaged.{n}\n Starting a new game.{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G48",
+   "addr": "CB5AF3",
+   "bytes": 27,
+   "jp": "{face:01}{c09:01}ヤス　「{c05}ちいっ。ひどい目にあったぜ{c06}…」{c02}",
+   "en": "{face:01}{c09:01}Yasu: {c05}Tch. What a beatin'{c06}...{c02}",
+   "notes": ""
+  },
+  {
+   "id": "G49",
+   "addr": "CB5B0E",
+   "bytes": 16,
+   "jp": "{face:02}{c09:01}『GAME　OVER』{c02}",
+   "en": "{face:02}{c09:01}\"GAME OVER\"{c02}",
+   "notes": ""
+  }
+ ]
+}
