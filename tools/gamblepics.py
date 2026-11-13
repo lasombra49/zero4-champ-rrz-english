@@ -9,6 +9,9 @@ $7E:43F0. Its signs, redrawn with deduplicated tiles (old sign tiles and the unu
   カーレース (the race track) -> CAR RACE (colour 9 on B, 5 x 7 capitals of tools/luminous.py)
   入口 -> IN; 大三元 (the mahjong parlor's name) -> MAHJONG; パチンコ -> PACHINKO (3 x 5 letters)
   a small vertical sign (two illegible kanji) -> left blank
+The ending's noodle shop (pictures 22 / 23: tiles from $7E:A400 = #$2B tile $2A0, map $7E:4930): 商店 -> SHOP,
+そば処 三香 -> SOBA MIKA; its wall menu (pictures 20 / 21: $7E:B000 = tile $300, map $7E:4A80): the tags
+タヌキ / キツネ -> SOBA / UDON (vertical).
 New blocks go to $FB:8000; the table entries point there.
 """
 import struct
@@ -27,7 +30,8 @@ TABLE = 0x090000
 TILES, MAPS = 0x2B, 0x2C
 BASE, SLOTS, MAP_AT, W, H = 0x120, 96, 0x3F0, 14, 12
 DEST, DEST_END = 0xFB8000, 0xFC0000
-F3 = dict(F3, I=["#", "#", "#", "#", "#"], S=["###", "#..", "###", "..#", "###"])
+F3 = dict(F3, I=["#", "#", "#", "#", "#"], S=["###", "#..", "###", "..#", "###"],
+          B=["##.", "#.#", "##.", "#.#", "##."], D=["##.", "#.#", "#.#", "#.#", "##."])
 
 
 def entry(rom, idx):
@@ -86,10 +90,38 @@ EDIT = [(c, r) for r in (3, 4) for c in range(0, 7)] + [(0, 5), (1, 5)] + \
        [(c, r) for r in (6, 7, 8) for c in range(4, 9)] + [(c, r) for r in (5, 6) for c in range(10, 14)]
 
 
+def shop(cv):
+    """Pictures 22 / 23, the ending's noodle shop: 商店 -> SHOP, そば処 三香 -> SOBA MIKA."""
+    fill(cv, 1, 9, 22, 20, {0xA}, 0xB)
+    text(cv, "SHOP", 4, 12, 0xA, F3)
+    fill(cv, 33, 34, 86, 46, {0xB}, 9)
+    text(cv, "SOBA MIKA", 33, 37, 0xB, luminous.F5)
+
+
+def menu_tags(cv):
+    """Pictures 20 / 21, the shop's wall menu: タヌキ / キツネ (tanuki / kitsune noodles) -> SOBA / UDON."""
+    for x0, word in ((8, "SOBA"), (24, "UDON")):
+        fill(cv, x0 + 1, 9, x0 + 6, 30, {9}, 0xB)
+        for k, ch in enumerate(word):
+            text(cv, ch, x0 + 2, 9 + 6 * k, 9, F3)
+
+
+EDIT_SHOP = [(c, r) for r in (1, 2) for c in range(0, 3)] + [(c, r) for r in (4, 5) for c in range(4, 11)]
+EDIT_TAGS = [(c, r) for r in (1, 2, 3) for c in (1, 3)]
+PICS = [(BASE, MAP_AT, signs, EDIT), (0x2A0, 0x930, shop, EDIT_SHOP), (0x300, 0xA80, menu_tags, EDIT_TAGS)]
+
+
 def build(rom):
     (st, dt), (sm, dm) = entry(rom, TILES), entry(rom, MAPS)
     tiles = bytearray(gfx2.decode(rom, st, dt)[1])
     maps = bytearray(gfx2.decode(rom, sm, dm)[1])
+    cvs = []
+    for base, map_at, fn, edit in PICS:
+        cvs.append(picture(tiles, maps, base, map_at, fn, edit))
+    return bytes(tiles), bytes(maps), cvs[0]
+
+
+def picture(tiles, maps, BASE, MAP_AT, signs, EDIT):
     words = list(struct.unpack_from(f"<{W * H}H", maps, MAP_AT))
 
     def cell(e):
@@ -120,7 +152,7 @@ def build(rom):
             made[b] = t
         words[r * W + c] = (words[r * W + c] & 0x3C00) | made[b]
     struct.pack_into(f"<{W * H}H", maps, MAP_AT, *words)
-    return bytes(tiles), bytes(maps), cv
+    return cv
 
 
 def main():
