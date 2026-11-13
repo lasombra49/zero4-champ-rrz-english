@@ -54,7 +54,7 @@
     1206
    ],
    "jp": "どこからか　さゆりばあさんの声が聞こえる・・・{page7}さすがのワシも　妖魔の世界のお主を助けることはできん{page7}もう1度　がんばってみてくれ{page7}ワシは信じておるぞ　お主の　勇気と力を{page7}{end}",
-   "en": "From somewhere, you hear Granny Sayuri...{page7}Even I can't save you in the demon world, lad.{page7}Try once more.{page7}I believe in you, in your courage and strength.{page7}{end}",
+   "en": "From somewhere, you hear Granny Sayuri...{page7}Even I can't save you in the demon world, kid.{page7}Try once more.{page7}I believe in you, in your courage and strength.{page7}{end}",
    "max": 106,
    "notes": "",
    "status": "translated"
@@ -439,7 +439,7 @@
     1264
    ],
    "jp": "おいばばあ　てめえ一体　何様だよ{br}人が黙って聞いてりゃ　偉そうに!{br}何がオレに無理だってんだよ{next}{end}",
-   "en": "Hey, old bag, just who do you think you are? I keep quiet, and you act all high and mighty!{p}Not up to WHAT?!{next}{end}",
+   "en": "Hey, old bag, just who do you think you are? I sit here quietly, and you act all high and mighty!{p}Not up to WHAT?!{next}{end}",
    "max": 64,
    "notes": "",
    "status": "translated"
@@ -483,7 +483,7 @@
     1268
    ],
    "jp": "い　いや　わかりゃいいんだけどよ・・・{br}それにしても　いったい何なんだよ{br}無道　説明してくれ!{next}{end}",
-   "en": "W-well, as long as you get it... But what's this all about, anyway? Mudo, explain!{next}{end}",
+   "en": "W-well, as long as you admit it... But what's this all about, anyway? Mudo, explain!{next}{end}",
    "max": 58,
    "notes": "",
    "status": "translated"
@@ -714,7 +714,7 @@
     1289
    ],
    "jp": "ここは素人が入ってくる所ではござらん{br}帰られよ{page}",
-   "en": "This is no place for an amateur.{br}Go home.{page}",
+   "en": "This is no place for an amateur.{br}Return home.{page}",
    "max": 31,
    "notes": "",
    "status": "translated"

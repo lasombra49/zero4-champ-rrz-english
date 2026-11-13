@@ -183,7 +183,7 @@
     4116
    ],
    "jp": "後ろの車のおじさん　すごーくこわい顔して{br24}にらんでるけど　どうしてかしら{wait}{br24}きっと　あんな顔なのね　かわいそうに{wait}{br24}それとも　トモちゃんが1番だから　ひがんでるのかしら{br24}こわいから　ほっときましょ　ムシムシ{page}やっと峠が終わったと思ったら　今度は赤信号{wait}{br24}いやあね　歩行者用だけ青なんてズルイわ{br24}平等に全部青にすればいいのに{wait}{br24}ところで　今　何時かしら{page}{end}",
-   "en": "The man in the car behind is glaring with a super scary face. I wonder why.{wait}{br}His face must just be like that. Poor guy.{wait}{br}Or maybe he's jealous 'cause Tomo-chan's in first. He's scary, so I'll ignore him. Ignore, ignore.{page}Just when the pass ended, a red light.{wait}{br}No fair, only the walk sign is green! They should make them all green, to be fair.{wait}{br}By the way, what time is it?{page}{end}",
+   "en": "The man in the car behind is glaring with a super scary face. I wonder why.{wait}{br}His face must just be like that. Poor guy.{wait}{br}Or maybe he's jealous 'cause Tomo-chan's in first. He's scary, so I'll ignore him. Ignore, ignore.{page}Just when I thought the pass was finally over, a red light.{wait}{br}No fair, only the walk sign is green! They should make them all green, to be fair.{wait}{br}By the way, what time is it?{page}{end}",
    "max": 217,
    "notes": "",
    "status": "translated"
@@ -304,7 +304,7 @@
     4127
    ],
    "jp": "ハハハ　まあいいじゃない{br24}今日は自習よ　かたいこと言いっこなし{page}この車?　いいでしょ　セリ坊っていうの{br24}トモちゃんの　お兄ちゃんのなんだけど{br24}ちょっと借りちゃった{page}セリ坊　よかったね　みんなが君のことほめてるよ{br24}カッコいいってさ{br24}トモちゃんは　かわいいと思うんだけどなあ{page}3時間目は国語　4時間目は社会{br24}あっという間に　今日の授業はおしまい{br24}だって土曜日なんだもん{page}さてセリ坊クン　おまっとさん{br24}いい子で待っててくれたかな?{br24}今からいいところに連れてってあげるね{page}ほんとは　より道しちゃいけないんだけど{br24}今日のトモちゃんは　ちょっぴり大胆{wait}{br24}「お母さん　ごめんなさい{br24}　今日はトモちゃん　悪い子です」{page}目的地は　家の近くのショッピングモール{br24}新しいお店が　できたんだ{page}帰り道でも　峠は1番{br24}こりゃ　ほんとにF1レーサーになるかも{wait}{br24}また後ろには　こわい顔のおじさんがいるけど{br24}トモちゃんには関係ないわ　シカトシカト{page}{end}",
-   "en": "Hahaha, oh, who cares? It's study hall today. No being stuffy.{page}This car? Nice, huh? It's called Seri-bo. It's Tomo-chan's big brother's, but I borrowed it a little.{page}Seri-bo, isn't that great? Everybody's praising you. They say you're cool. Tomo-chan thinks you're cute, though.{page}Third period is Japanese, fourth is social studies. School's over in no time. 'Cause it's Saturday!{page}Now, Mister Seri-bo, sorry to keep you waiting. Were you a good boy? Now I'll take you someplace nice.{page}I'm really not supposed to stop anywhere on the way home, but today Tomo-chan's a teeny bit daring.{wait}{br}\"Sorry, Mom. Today Tomo-chan is a bad girl.\"{page}Where to? The shopping mall near home. A new shop just opened there.{page}On the way back, first through the pass again. I might really become an F1 racer.{wait}{br}That scary-faced man is behind me again, but that's got nothing to do with Tomo-chan. Ignore, ignore.{page}{end}",
+   "en": "Tee-hee, oh, who cares? It's study hall today. Tomo-chan says no being stuffy.{page}This car? Nice, huh? It's called Seri-bo. It's Tomo-chan's big brother's, but I borrowed it a little.{page}Seri-bo, isn't that great? Everybody's praising you. They say you're cool. Tomo-chan thinks you're cute, though.{page}Third period is Japanese, fourth is social studies. School's over in no time. 'Cause it's Saturday!{page}Now, Mister Seri-bo, sorry to keep you waiting. Were you a good boy? Now I'll take you someplace nice.{page}I'm really not supposed to stop anywhere on the way home, but today Tomo-chan's a teeny bit daring.{wait}{br}\"Sorry, Mom. Today Tomo-chan is a bad girl.\"{page}Where to? The shopping mall near home. A new shop just opened there.{page}On the way back, first through the pass again. I might really become an F1 racer.{wait}{br}That scary-faced man is behind me again, but that's got nothing to do with Tomo-chan. Ignore, ignore.{page}{end}",
    "max": 496,
    "notes": "",
    "status": "translated"
@@ -337,7 +337,7 @@
     4130
    ],
    "jp": "「あっ　イヤ{dashL}{dashR}ン{br24}　急に　おシッコしたくなっちゃった{dashL}{dashR}っ!!」{br24}トモちゃん　ピ{dashL}{dashR}ンチ{wait}{br24}「アッア{dashL}{dashR}ン{br24}　もれちゃう{dashL}{dashR}っ」{page}ここから　おうちまで約400m　幸いまっすぐよ{br24}「よーし　こうなったら!」{page}{end}",
-   "en": "\"Oh, nooo!{br}All of a sudden I really have to pee!\"{br}Tomo-chan's in a pinch!{wait}{br}\"Oh nooo, I can't hold it!\"{page}It's about 400 meters from here to home, and luckily it's a straight line.{br}\"Okay, here goes!\"{page}{end}",
+   "en": "\"Oh, nooo!{br}All of a sudden I really gotta go pee-pee!\"{br}Tomo-chan's in a pinch!{wait}{br}\"Oh nooo, I can't hold it!\"{page}It's about 400 meters from here to home, and luckily it's a straight line.{br}\"Okay, here goes!\"{page}{end}",
    "max": 117,
    "notes": "",
    "status": "translated"
@@ -436,7 +436,7 @@
     4139
    ],
    "jp": "あーあ　トモちゃんやっちゃった　グッスン{br24}あと　ちょっとだったのにな　とっても残念{wait}{br24}よく考えたら　あそこのショッピングモールにも{br24}トイレは　あったハズよ{wait}{br24}もう　ふてくされて寝ちゃいましょ{page}{end}",
-   "en": "Aww, Tomo-chan did it. Sniffle.{br}I was sooo close. What a shame.{wait}{br}Come to think of it, that shopping mall had a restroom too, I bet.{wait}{br}I'll just sulk and go to bed.{page}{end}",
+   "en": "Aww, Tomo-chan had an accident. Sniffle.{br}I was sooo close. What a shame.{wait}{br}Come to think of it, that shopping mall had a restroom too, I bet.{wait}{br}I'll just sulk and go to bed.{page}{end}",
    "max": 109,
    "notes": "",
    "status": "translated"

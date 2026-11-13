@@ -173,7 +173,7 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 八百長 | fixed race / throw the race | |
 | 賭博 / 賭け / 大穴 | gambling, betting / bet / long shot | |
 | 草レース場 | the street-race spot | |
-| 妖魔 | demon(s) (D22) | 妖怪変化やちみもうりょう = "spooks and goblins"; 妖魔の世界 = the demon world; 妖魔人 = Demon Man |
+| 妖魔 | demon(s) (D22) | 妖怪変化やちみもうりょう = "ghouls and goblins" (as shipped, 0C0AEB / 0C0B00); 妖魔の世界 = the demon world; 妖魔人 = Demon Man |
 | 妖魔の眼 | the Demon Eye (D22) | "open your Demon Eye" |
 | 邪気 | miasma | |
 | ギル / ギルガメ | gil / Gilgame | jar of gil; keep the TV-show pun in a note |

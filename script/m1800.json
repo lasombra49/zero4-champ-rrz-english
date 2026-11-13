@@ -318,7 +318,7 @@
     1861
    ],
    "jp": "HPとMPを完全に回復します{br}また失神した人を復活させます{end}",
-   "en": "Fully restores HP and MP,{br}and revives the fainted.{end}",
+   "en": "Fully restores HP and MP,{br}and revives anyone who's down.{end}",
    "max": 41,
    "notes": "",
    "status": "translated"

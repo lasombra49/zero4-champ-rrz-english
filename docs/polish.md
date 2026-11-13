@@ -192,3 +192,47 @@ Tick each `[x]` when fixed, or `[x] ... waived: reason`. The release script refu
 - 0DA834 disbelief + joy; 0DB19F "Looking forward to today", Kurosawa "isn't" not "ain't"; 0DB7A0 "pressured me";
   0DC85C "win the day"; 0DD41C "Heiwajima's level is really high", "Of all the places to run into you!!";
   0DEDFE "Welcome, welcome!"; 0DF144 "I'm gonna win, no matter what".
+
+## Story pass minors (2026-11-13, work/qa/story)
+- [x] 0C2BD1 - Elixir revives 失神: "the fainted" vs the battle status "Down" ("revives anyone who's down") - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0C25E9 / 0C25F3 - 超居合斬 / 居合斬 "Super Draw" / "Quick Draw" lose the pair (e.g. "Quick Draw" / "Super Quick Draw" if it fits) - waived: boxes are 10/8 characters, "Super Quick Draw" can't fit
+- [x] 0C27AB - ブルセラアタック "Bloomer Attack" loses some of the joke - waived: nearest period-safe wording (reviewer agrees)
+- [x] 0C0CB0 - Sasuke archaic-lite: "...Return home." - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0C0FF4 - Sayuri: "He slays the demons down below..." ("That one" stilted) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0C0A19 - hero: "W-well, as long as you admit it..." - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0C0955 - hero: "I sit here and listen quietly, and you act all high and mighty!" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0C1464 - Sayuri's game over: "lad" -> "kid" (or "child") - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0C0AEB / 0C0B00 - "Ghouls and goblins" vs glossary "spooks and goblins" - waived: consistent in the chapter; glossary row to align
+- [x] 0C0CDD - hero: "I almost got killed..." (optional) - waived: "bought the farm" is period-correct and in voice
+- [x] 0D1902 - Takao: "...Like I'd ever do that. I'm not Yasu next door." (don't name the table flip) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D180B - Takao's gal-speak copy: "only the gods know, like, y'know?" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D165F - "Ooh, so, like, how's this?" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D1764 - "my darling husband, like, you know?" ("or whatever" sounds dismissive) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D24F3 - "A p-pelican truck!!" (the added "The delivery truck!!" explains the gag) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D276B - the crash branch reaches the ending without the truck reveal - waived: same in the JP
+- [x] 0D3296 - Tohoku woman: "...I went and wet myself" ("I done" leans Southern US) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D2887-0D2D17 - the old man's narration: one register (slightly formal), not mixed - waived for the test patch: mixed register reads as a folksy storyteller; revisit on feedback
+- [x] 0D4BD8 - Lake Ashi bet: "All right," I answered...; attribute her question ("...?" she said) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D648D - Tomo-chan lose branch: "Aww, Tomo-chan had an accident. Sniffle." - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D61A0 - Tomo-chan: "pee-pee" (baby talk) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D5ED0 - Tomo-chan win branch: "Tee-hee..." / "Tomo-chan says no being stuffy" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D5B4C - "Just when I thought the pass was finally over, a red light." - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D6602 / 0D66F5 - SPY wife: "don't forget to bring me a souvenir" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D3948 - Hanako's cackle: "Kee-hee-hee..." not "Hee hee" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D3E10 / 0D414F - Red Roadster: {br24} vs {br} spacing consistent; box wrap ≤ limit - waived: lint box fit passes; {br24} keeps deliberate breaks
+- [x] 0D708B - SPY 2: "The goal, on paper, was..."; "Letting on that I knew him by name would blow my cover" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D8034 - inspector: drop the "pal" ("Don't underestimate the Japanese police...") - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D77A2 - Sorino and Akemi hired at about the same time (clarify) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D8A20 - "Guess the tuning was a little off..." - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D8D87 - boxer ending: "a new world champion" if it matches the JP - waived: JP says only 新チャンピオン
+- [x] 0D9E97 / 0DA1D3 - hard {br24} breaks in EN: check the wrap - waived: lint box fit passes; {br24} keeps deliberate breaks
+- [x] 0DA2E4 - "All right, let's give it one more go!!" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0DE41D - "Nothing left to do but ruuun!!" - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0DF4A0 - Yoshida: "Hmmm... Yeah. Win or lose..." (self-talk, not "You're right") - waived: he answers the narrator's "Where's your fighting spirit, Yoshida!?"
+- [x] 0DDCD7 - Terminator gag: "that old classic we had to read in class" - waived: the next line carries the joke
+- [x] 0DDAAA - doctor's old-man voice: "...my boy!!" (optional) - applied 2026-11-13 (work/review/polish_20261113*.tsv)
+- [x] 0D4A0B, 0D5979, 0D567B, 0D56E2, 0DE5C2 - reviewer notes, no change needed - waived
+- [x] 0DCA92 / 0DC5BF - (mini04 Important) Randy's broken English kept in his last line and cheer - applied
+- [x] 0DA3D1 / 0DA469 / 0DA4AA - "First one / Second one / Third one" for "Run one..." - applied
+- [x] 0DA914 - "the Thierry team boss" - applied; 0DB7A0 - "to hear \"You're perfect\" from the whole world" - applied
+- [x] 0DC62D etc. - mayor's old-man flavour - waived: Randy carries the voice contrast; 0DA834 beetle set-up is in 0DA2E4's story (same chapter) - ok
