@@ -44,6 +44,7 @@ asm/gen/mjcalls.asm
 asm/gen/mjpanel.asm
 asm/gen/mjdraw.asm
 asm/gen/rpgnames.asm
+asm/gen/mjbanner.asm
 asm/gen/rankbanner.asm
 asm/gen/carpanel.asm
 asm/gen/shortarts.asm
