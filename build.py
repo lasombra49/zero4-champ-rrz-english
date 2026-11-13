@@ -26,14 +26,15 @@ import inventory  # noqa: E402
 
 ORIG = inventory.ROM_PATH
 TABLE, COUNT = inventory.TABLE, inventory.COUNT
-FREE_START, FREE_END = 0x300000, 0x3C0000      # banks $F0-$FB text; $FC-$FE graphics; $FF:E000 module text; $FF:F000+ engine
+FREE_START, FREE_END = 0x300000, 0x380000      # banks $F0-$F7 text; $F8-$FE graphics; $FF:E000 module text; $FF:F000+ engine
 ASAR = ROOT / "tools" / "asar" / "asar"
 ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm",   # marker + English (tools/mkfont,
           "gen/keyboard.asm", "gen/racecard.asm", "gen/credits.asm",          # modtext, filesel, keyboard,
           "gen/stealth.asm", "gen/tunescreen.asm", "gen/specscreen.asm",       # racecard, credits, stealth,
           "gen/scenepics.asm", "gen/vsmenu.asm", "gen/vsplates.asm",
           "gen/vsrank.asm", "gen/cardmode.asm", "gen/mjrules.asm",
-          "gen/pachinko.asm", "gen/luminous.asm"]
+          "gen/pachinko.asm", "gen/luminous.asm", "gen/mjresult.asm",
+          "gen/mjcalls.asm", "gen/mjpanel.asm"]
                                                                                 # tunescreen .py)
 _EN = []
 
@@ -202,14 +203,14 @@ def build(mode):
         import subprocess
         for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py",
                      "tunescreen.py", "specscreen.py", "scenepics.py", "vsmenu.py",
-                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py", "pachinko.py", "luminous.py"):
+                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py", "pachinko.py", "luminous.py", "mjresult.py", "mjcalls.py", "mjpanel.py"):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],
                                capture_output=True, text=True)
             if r.returncode:
                 sys.exit(f"asar {f}: {r.stdout}{r.stderr}")
-        writes += [[0xD07014 & 0x3FFFFF, 0x107019], [0x107031, 0x10703A], [0x3C0000, 0x400000],
+        writes += [[0xD07014 & 0x3FFFFF, 0x107019], [0x107031, 0x10703A], [0x380000, 0x400000],
                    [0x02DABA, 0x02DACF], [0x02DF28, 0x02DF41]]
     (OUT / "writes.json").write_text(json.dumps([[f"{a:06X}", f"{b:06X}"] for a, b in writes]))
     if mode == "identity":
