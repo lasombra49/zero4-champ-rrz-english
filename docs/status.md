@@ -266,7 +266,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
      Sweep 4 (work/qa/sweep4, clean boot, all 234) running on the 16:00 build. r2 chunk 003 flagged the Automax
      shop picture's katakana (entries 547/549): banner コーナー -> SALE, sale sign オフ -> OFF (2d0f0f0;
      scenepics Pic.fresh appends 6 tiles past the old end of the $7E:8000 buffer and rewrites the map) - NOT
-     yet built or checked in game: after sweep 4, build, warp s_EF2060, look at the picture, re-sweep that scene. Stealth board: done (the open note in round 3 is stale).
+     yet built or checked in game: after sweep 4, build, warp s_EF2060, look at the picture, re-sweep that scene.
+     DONE: sweep 4 complete (234 ok, all on the no-save path), Automax checked in game (SALE / 40 OFF, picture
+     intact), s_EF2060 re-captured on the new build; both now in work/qa/sweep. Final review r3_chunk_000-007
+     dispatched (the other 233 sheets differ from the current build only in that one picture). Stealth board: done (the open note in round 3 is stale).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
