@@ -198,9 +198,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
        (tools/mjcalls.py), panel E1..N4 + DORA (tools/mjpanel.py), rules (tools/mjrules.py). Compass winds
        東南西北 kept (they match the tile faces). Graphics may use banks $F8-$FE now (build.py FREE_END
        $380000; $F8:0000 mjresult, $F8:2000 mjcalls, $F8:4000-7FFF mjpanel; next free $F8:8000).
-       Left: mahjong 流局 / テンパイ / ノーテン brush lettering (sys1 #37, not yet seen in play: auto-play
-       rarely draws a hand; map unknown); blocks never loaded in the story sweep: #53 (2bpp menu words under
-       PUSH START), #54, #58, #62, #70-73 (連勝 / 優勝 / 2位 / 無念じゃ banners), #34 tiles 6-11. Reaching
+       Mahjong draw cards DRAW / TENPAI / NOTEN (tools/mjdraw.py), standing banners WIN STREAK / YOU WIN /
+       2ND / 3RD / OH NO! + alley notice (tools/mjbanner.py), RPG default party names (tools/rpgnames.py).
+       MINIGAMES MODE (2026-11-13): the title's 4th item, shown once SRAM $B0:6AFC is set (story cleared);
+       test it with a Lua write of $B0:6AFC = 1 (scratch evmode.lua: emu.write(0xB06AFC, 1) every frame)
+       and the route 800 -, start, 200 -, down, a, then the card (cursor 0-5: ARREST, Borderline, FACTORY,
+       pachinko, Gambling Demon, mahjong). Done: select cards (tools/mgcards.py), Factory title menu
+       2P VS PLAY / 2P 10 ROUNDS (tools/mgmenus.py), mahjong 八連荘 title logo MAHJONG LEGEND / PAARENCHAN /
+       EIGHT IN A ROW + menu HANCHAN / FULL GAME / STREAK TRIAL / RANKING (tools/mjlogo.py, mjtitle.py),
+       pachinko parlor front LUCKY PARLOR + OPEN stands (tools/pachfront.py; the front waits for an input
+       I did not find, original too), and ギャンブルの鬼 = Gambling Demon: its own text engine and script
+       (50 scenes, script/gamble/gamble.json, tools/gamble.py: script moved to $CC:A000, engine patched to
+       the dialogue font's codes + VWF; docs in the tool), title GAMBLING / DEMON, HUD CASH / GOAL, the
+       closing THE END sprite (tools/gamblegfx.py), town / noodle-shop signs (tools/gamblepics.py).
+       ARREST and Borderline show no Japanese. Bank use added: $F8:8000 mjdraw, $F8:A000 mjbanner,
+       $F8:E000 gamble HUD, $F8:E800 mgmenus, $F8:F000 mjtitle, $F9:0000 / $F9:8000 mjlogo, $F9:C000 gamble
+       sprites, $FA:0000 gamble title, $FA:8000 mgcards, $FB:0000 pachfront, $FB:8000 gamblepics, $CC:A000
+       gamble script; free: rest of $FB, $FC:0000 scenepics reserve.
+       Left: the Gambling Demon ending (G38, needs 100 million) and THE END sprite not yet seen in play; the
+       pachinko card past its front; #34 tiles 6-11, #58, #62 (blocks of the $C2:EF71 / EF78 / EF7F lists,
+       loaded by $C2:DE89 = a minigame-mode game, likely the pachinko card's machine stage). Reaching
        a mahjong game: warp.py mahjong_parlor --state-out, then the lineup / rules route in
        tools/mjresult.py's history (A, right, A, right, A, A; 5 x down + A on the rules); auto-play = --mash 20.
        Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
