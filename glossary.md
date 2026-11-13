@@ -185,7 +185,7 @@ The hero's name in RR-Z text is `{hero}` (control 09), not RR's `{c05}`.
 | 失神 | DOWN / knocked out | as RR (D11) |
 | 銀の/金の/プラチナの/ダイヤのさかずき | Silver / Gold / Platinum / Diamond Cup | |
 | 演歌CD / 不幸のCD / 中華CD / パチンコCD / サイレントCD | Enka CD / Misery CD / Chinese CD / Pachinko CD / Silent CD | room-music items |
-| Wチャンス! / ルミナスロード / パーフェクト7 | W Chance! / Luminous Road / Perfect 7 | pachinko machines |
+| Wチャンス! / ルミナスロード / パーフェクト7 | W Chance! / Luminous Road / Perfect 7 | pachinko machines; "Luminous" in the narrow menus and the hall panel |
 | 貯玉 / 景品交換所 / 打ち止め | ball savings / prize counter / machine closed (cap reached) | |
 | 半荘 | hanchan (half game) | mahjong |
 

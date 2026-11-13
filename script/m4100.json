@@ -73,7 +73,7 @@
     4106
    ],
    "jp": "私　トモちゃん　高校3年生{br24}ついに　念願の自動車免許がとれたの!{wait}{br24}きのうの晩はうれしくて　なかなか眠れなかったから{br24}けさは少し　おねぼうさん{page}{end}",
-   "en": "I'm Tomo-chan, a senior in high school.{br}I finally got the driver's license I've wanted sooo bad!{wait}{br}I was so happy last night I could hardly sleep, so this morning I'm a teeny bit of a sleepyhead.{page}{end}",
+   "en": "I'm Tomo-chan, a high school senior.{br}I finally got my driver's license, yaaay!{wait}{br}I was too happy to sleep last night, so this morning I overslept a teeny bit.{page}{end}",
    "max": 94,
    "notes": "",
    "status": "translated"
@@ -469,7 +469,7 @@
     4142
    ],
    "jp": "{clear16}{clear}かしこまりました{br}当店のシステムについて{br}ご説明させていただきます{next}当店には3種類の台がございまして{br}それらの操作方法はすべて同じに{br}なっています{next}Xボタンを押すと玉を借りることが{br}できます　1回押すごとに{br}100円分の玉　25個が出てきます{next}玉が無くなりますと　打ち出しが{br}できなくなりますので　玉の残数には{br}常に注意をしてください{next}打ち出す玉の強弱は十字の左右で{br}行います　LRキーでも同じですが{br}よりびみょうな調節を行うことができます{next}Yボタンを押している間は{br}玉の打ち出しは行われません{br}止め打ちのときなどに使用してください{next}終了したいときや　台を移りたいときは{br}Bボタンを押してください{next}店内での玉の移動は自由にできます{br}ただし　お帰りになるときは景品に{br}交換するか貯玉していただきます{next}貯玉は玉の貯金だと考えてください{br}引き出すことはできませんが{br}景品と交換することができます{next}持ち玉が100000個になりますと{br}打ち止めとなり　その時は必ず{br}貯玉していただくことになっております{next}{end}",
-   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}Once you're out of balls, you can't shoot, so keep an eye on how many you have.{next}Press left or right to set how hard balls shoot. L and R fine-tune it.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}Take your balls anywhere in the parlor, but when you leave, trade them or save them.{next}Saved balls are a bank account: you can't take them out, but you can trade them.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
+   "en": "{clear16}{clear}Certainly. Allow me to{br}explain how our parlor works.{next}We have three kinds of machine,{br}and they all work the same way.{next}Press X to borrow balls.{br}Each press gives you 25 balls,{br}100 yen's worth.{next}Once you're out of balls, you can't shoot, so keep an eye on how many you have.{next}Press left or right to set{br}how hard balls shoot.{br}L and R fine-tune it.{next}While you hold Y, no balls{br}are shot. Use it to pause{br}your shooting.{next}To quit, or to change machines,{br}press B.{next}Take your balls anywhere in the parlor, but when you leave, trade them or save them.{next}Saved balls are a bank account: you can't take them out, but you can trade them.{next}Once you have 100,000 balls,{br}the machine is closed, and you{br}must put them into savings.{next}{end}",
    "max": 580,
    "notes": "",
    "status": "translated"

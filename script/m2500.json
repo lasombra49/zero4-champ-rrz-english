@@ -414,7 +414,7 @@
     2537
    ],
    "jp": "{clear16}{nowait}{col24}Wチャンス!{br}ルミナスロード{br}パーフェクト7{br}景品交換所{br}店を出る{end}",
-   "en": "{clear16}{nowait}{col24}W Chance!{br}Luminous Rd{br}Perfect 7{br}Prizes{br}Leave{end}",
+   "en": "{clear16}{nowait}{col24}W Chance!{br}Luminous{br}Perfect 7{br}Prizes{br}Leave{end}",
    "max": 52,
    "notes": "",
    "status": "translated"

@@ -139,8 +139,9 @@ def main():
     blit(sh, [{x - 16 for x in r if x >= 16} for r in bm], 112, 16)
     # HRS (x 0-31), MIN (x 32-47), NEW GAME (x 64-111)
     sh.clear(0, 16, 48, 32); sh.clear(64, 16, 112, 32)
-    blit(sh, render(rom, "HRS", 32), 0, 16)
-    blit(sh, render(rom, "MIN", 16, tight=True), 32, 16)
+    # tiles $23/$33 (x 24-31) are the blank digit of the play time: HRS and its shadow stay left of x 24
+    blit(sh, render(rom, "HRS", 24), 0, 16)
+    blit(sh, render(rom, "MIN", 16, tight=True), 32, 16)   # its sprite moves 2 px right (records below)
     blit(sh, render(rom, "NEW GAME", 48, tight=True), 64, 16)
     # erase prompt: sheet x 5-15 -> screen 29-39 ("F"), x 16-79 -> screen 80-143, YES x 80-95, NO x 96-127
     sh.clear(5, 70, 128, 89, keep=3)              # the box frame (colour 3) stays
@@ -160,6 +161,10 @@ def main():
     for row in (0x01A4, 0x01EC, 0x0234):          # 空 record -> tile $26; き record x 136 -> 112
         lines.append(f"org ${recs + row + 2:06X} : db $26")
         lines.append(f"org ${recs + row + 4:06X} : db $70")
+    for row in (0x01A4, 0x01EC, 0x0234):          # play-time digit records: blank tile $3F (now EMPTY's Y
+        for k in range(10):                        # stem) -> $4F, blank in both sheets
+            lines.append(f"org ${recs + row + 0x20 + 4 * k + 2:06X} : db $4F")
+        lines.append(f"org ${recs + row + 0x10:06X} : db $DB")   # MIN sprite x 217 -> 219: a gap after the digits
     for a in (0x018C, 0x0190, 0x0194, 0x0198, 0x019C, 0x01A0):   # file digits x 56 -> 60
         lines.append(f"org ${recs + a:06X} : db $3C")
     for a in (0x02FC, 0x0300):                     # erase prompt digit x 64 -> 68
