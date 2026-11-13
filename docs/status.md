@@ -180,7 +180,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
        Bank $FE map: $FE:0000 filesel, $FE:1000 racecard, $FE:2000-3FFF credits, $FE:4000-7FFF stealth,
        $FE:8000-BFFF tunescreen (665 + 669), $FE:C000-FFFF specscreen (670 + 672-687, ~9.8 KB).
        Text uses $F0-$F4 (~300 KB, 594 KB left): banks $FC-$FD can hold more graphics (lower build.py
-       FREE_END is now $3C0000). $FC:0000-7FFF scenepics (reserved; 14 KB used); $FC:8000-BFFF vsmenu, $FC:C000-FFFF vsplates, $FD:0000-3FFF vsrank, $FD:4000-7FFF cardmode; next free $FD:8000.
+       FREE_END is now $3C0000). $FC:0000-7FFF scenepics (reserved; 14 KB used); $FC:8000-BFFF vsmenu, $FC:C000-FFFF vsplates, $FD:0000-3FFF vsrank, $FD:4000-7FFF cardmode, $FD:8000-9FFF mjrules, $FD:A000-DFFF pachinko, $FD:E000-FFFF luminous; bank $FD is full.
        Done: file select, name entry, race-day card, credits, Stealth board (other worker), tune screen
        (tools/tunescreen.py: car-name plates for all 16 cars, the six tune buttons, Super EFI button, part icon
        labels SUPER/HYPER/INTER/NORM/SLICK/RAIN/STUD), car spec screen (tools/specscreen.py: 16 car names
@@ -188,7 +188,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
        hero's car IDIOT / SLOW and Fujiharu's shop sign FUJI / HARU (tools/scenepics.py, a pixel editor for
        scene pictures), VS mode menus (tools/vsmenu.py: mode / players / race / course / points / play again), VS TUNE / PARTS plates (tools/vsplates.py), VS ranking titles, course line and default record name
        KING for チャンプ (4 characters max; tools/vsrank.py), VS Card Mode screen (tools/cardmode.py: tune strips,
-       DRY / WET / ICE tags, W / L and RACE N boxes, part icon labels as on the tune screen).
+       DRY / WET / ICE tags, W / L and RACE N boxes, part icon labels as on the tune screen), mahjong rule
+       screen (tools/mjrules.py), W Chance! LCD banner + Perfect 7 counter (tools/pachinko.py), Luminous Road
+       LCD texts: prologue, staff roll, defeat (tools/luminous.py; reach the machine with warp.lua
+       SCRIPT=0xEF282C CH=4, docs there).
+       Final sweep 2026-11-12 (work/qa/final1, 234 scenes, unique frames reviewed): story scenes clean.
+       Left: mahjong in play (yaku list, 東一局 / ドラ panel, seats, calls, 子 40符 満貫 line: tile strings at
+       $C3:0380-0ED0 over font #36, panel font #1); blocks never loaded in the story sweep: #53 (2bpp menu
+       words under PUSH START), #54, #58, #62, #70-73 (連勝 / 優勝 / 2位 / 無念じゃ banners), #34 tiles 6-11.
        Claimed by this worker (session 9aca4941): car spec screen (maker names, 円), race HUD / FLYING,
        W Chance / Perfect 7, mahjong, result banners, scene signage, VS mode (all menus, ranking, card
        mode: survey work/playtest/g_vs), the rest of docs/re/graphics.md.
