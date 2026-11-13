@@ -255,8 +255,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      sat on the digit (sprite x 219); Tomo-chan's intro page ran over her (0D5717 shortened); Buy a car
      highlight (Buying / Selling like 0E2xxx); "Luminous" in the hall menu; "L and R" break; 0EAC91 one
      page; 0EAD6A "Total so far". Re-sweep work/qa/sweep2 running; first sweep kept in work/qa/sweep_old.
-     Not checked: prizes of 100万+ would print "{num}0,000" as 1000,000 (same pattern in 5 lines; prize
-     values in the game not yet confirmed). Stealth board: done (the open note in round 3 is stale).
+     "{num}0,000 yen" (5 lines) is safe: the {num} prize (0E1D22) is the runner-up / best 4 / best 8 money
+     (50 / 25 / 10 万, 0E1C47; the 500万 win has its own line) and the dealer discounts are tens of 万. Stealth board: done (the open note in round 3 is stale).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
