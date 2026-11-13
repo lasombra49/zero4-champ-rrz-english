@@ -194,7 +194,7 @@
     4217
    ],
    "jp": "{nowait}　　　　楽南島物語{end}",
-   "en": "{nowait}{x:0}The Rakunan Island Story{end}",
+   "en": "{nowait}{x:6}Rakunan Island Story{end}",
    "max": 18,
    "notes": "",
    "status": "translated"
@@ -227,7 +227,7 @@
     4220
    ],
    "jp": "{nowait}世界でいちばん君が好き!!{end}",
-   "en": "{nowait}{x:0}I Love You Most in the World!!{end}",
+   "en": "{nowait}{x:2}I Love You Most of All!!{end}",
    "max": 21,
    "notes": "",
    "status": "translated"
