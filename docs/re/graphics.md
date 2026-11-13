@@ -42,6 +42,14 @@ Static sweep sheets: `tools/re/gfxsheet.py OUT [--system c5|d4] [--fmt snes2|sne
 
 ## Survey: tile-drawn Japanese (phase 1; in progress)
 
+Status 2026-11-12 (graphics pass): rows found and translated: G3-G5 + mahjong (tools/mjrules.py, mjresult.py,
+mjcalls.py, mjpanel.py; G3's #36 is the result-screen font, #40 / #41 the rule screen, #39 the call buttons, #0 /
+#1 the table panel), G6 = Luminous Road's LCD sprite font (tools/luminous.py), G22 = W Chance! LCD sprites
+(tools/pachinko.py, with Perfect 7's #27), G17 = VS Card Mode (tools/cardmode.py), G8 = VS ranking (vsrank.py).
+G23 (#34 LUMINOUS plate) shows English in play. Not reached by any warp or the story playtests: G7 (#70-73
+banners), G10 (#53), G11 (#54), G12 (#51), G13 (#58), G24 (#62); the arcade job is Factory (English) and
+Borderline is English. Mahjong #37 (流局 / テンパイ brush lettering) not yet seen in play.
+
 Status: the tour so far covers boot -> title -> file select -> name entry -> opening. Static sweeps read: system 1
 (all blocks, 4bpp and 2bpp) and system 2 (every distinct non-palette block, zoom 1; scene pictures are 8bpp and
 were only skimmed: check them in tour shots). Every block of both tables is now decoded and was looked at; the
