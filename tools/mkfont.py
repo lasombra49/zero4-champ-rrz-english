@@ -107,6 +107,15 @@ def build(d):
     return glyphs, adv, amap
 
 
+def english_glyphs():
+    """char -> (16 rows of 8-bit masks, VWF advance) of the English font, from the original ROM: for tools
+    that draw English into graphics (the built ROM only has these glyphs after asar runs)."""
+    glyphs, adv, amap = build(ROM.read_bytes())
+    out = {ch: (glyphs[code], adv[code]) for ch, code in amap.items()}
+    out[" "] = (glyphs[SPACE], adv[SPACE])
+    return out
+
+
 def main():
     d = ROM.read_bytes()
     glyphs, adv, amap = build(d)

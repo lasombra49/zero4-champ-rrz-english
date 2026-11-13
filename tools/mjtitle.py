@@ -1,14 +1,17 @@
-"""Mahjong 八連荘 (Minigames mode): the title menu in English.
+"""Minigames mode: the title menus of the mahjong (八連荘) and pachinko cards in English.
 
     python3 -X utf8 tools/mjtitle.py   -> build/gfxmjtitle.bin + asm/gen/mjtitle.asm (run by build.py)
 
-The title's sprites are sys1 #53 (4bpp, OBJ tiles at VRAM $6000): PUSH START BUTTON (tiles $00-$1F) and the menu
-words 半荘play / 一荘play / 連勝トライアル / ランキング as 16x16 sprites (tile t, t+1, t+16, t+17; fill 2,
-outline 1), cursor $84. $C2:E606 copies 22 OAM entries (x, y, tile, attr) from $C2:E710 to the OAM buffer; the
-cursor sits at x 72 left of the items (x 80, y 130 + 20 n).
-English: HANCHAN / FULL GAME / STREAK TRIAL / RANKING, drawn into the menu's tile area ($20-$83) and laid out
-by a rewritten $C2:E710 table (unused entries off screen). Letters: tools/luminous.py's 5 x 7 capitals scaled
-to 6 x 11, fill 2 with a 1 px outline of 1.
+Both titles take their sprites from sys1 #53 (4bpp, OBJ tiles at VRAM $6000): PUSH START BUTTON (tiles $00-$1F)
+and the menu words, shared between the two menus, as 16x16 sprites (tile t, t+1, t+16, t+17; fill 2, outline
+1), cursor $84:
+  mahjong   半荘play / 一荘play / 連勝トライアル / ランキング: $C2:E606 copies 22 OAM entries (x, y, tile,
+            attr) from $C2:E710; items at x 80, y 130 + 20 n, attr $34
+  pachinko  打止トライアル / フリープレイ / ランキング: $C2:E16A copies 18 entries from $C2:E40D; items at
+            x 80, y 112 + 24 n, attr $30
+English: HALF GAME / FULL GAME / STREAK TRIAL / RANKING and LIMIT TRIAL / FREE PLAY / RANKING. Each word is
+drawn once into the menu tile area ($20-$83) and both OAM tables are rewritten to lay the words out (unused
+entries off screen). Letters: tools/luminous.py's 5 x 7 capitals scaled to 6 x 11, fill 2, 1 px outline 1.
 """
 import sys
 from pathlib import Path
@@ -21,9 +24,11 @@ import luminous  # noqa: E402
 
 ROM = ROOT / "rom" / "Zero 4 Champ RR-Z (Japan).sfc"
 TABLE, IDX = 0x050000, 53
-OAM, COUNT = 0x02E710, 22
+MENUS = [  # OAM table, entries, first item y, item spacing, attr, items
+    (0x02E710, 22, 130, 20, 0x34, ["HALF GAME", "FULL GAME", "STREAK TRIAL", "RANKING"]),
+    (0x02E40D, 18, 112, 24, 0x30, ["LIMIT TRIAL", "FREE PLAY", "RANKING"]),
+]
 DEST, DEST_END = 0xF8F000, 0xF90000
-ITEMS = ["HANCHAN", "FULL GAME", "STREAK TRIAL", "RANKING"]
 F5 = dict(luminous.F5)
 F5.update({"Q": [".###.", "#...#", "#...#", "#...#", "#.#.#", "#..#.", ".##.#"],
            "X": ["#...#", "#...#", ".#.#.", "..#..", ".#.#.", "#...#", "#...#"]})
@@ -43,12 +48,10 @@ def put(d, t, x, y, v):
 
 
 def strip(text):
-    """Pixel rows (16 tall) of the item, width a multiple of 16."""
+    """Pixel rows (16 tall) of one word, width a multiple of 16."""
     w = (len(text) * PITCH + 15) // 16 * 16
     core = set()
     for k, ch in enumerate(text):
-        if ch == " ":
-            continue
         g = F5[ch]
         for r in range(GH):
             for c in range(GW):
@@ -71,33 +74,45 @@ def build(rom):
             for y in range(8):
                 for x in range(8):
                     put(d, t, x, y, 0)
-    oam = bytearray()
     slots = iter(SLOTS)
-    for n, text in enumerate(ITEMS):
-        px = strip(text)
-        for s in range(len(px[0]) // 16):
-            t = next(slots)
-            for y in range(16):
-                for x in range(16):
-                    put(d, t + (16 if y >= 8 else 0) + x // 8, x % 8, y % 8, px[y][16 * s + x])
-            oam += bytes([80 + 16 * s, 130 + 20 * n, t, 0x34])
-    assert len(oam) <= 4 * COUNT
-    while len(oam) < 4 * COUNT:
-        oam += bytes([0, 0xE0, 0x84, 0x34])        # unused: off screen
-    return bytes(d), bytes(oam)
+    words = {}                                    # word -> tiles of its 16x16 sprites
+    tables = []
+    for at, count, y0, dy, attr, items in MENUS:
+        oam = bytearray()
+        for n, item in enumerate(items):
+            x = 80
+            for word in item.split():
+                if word not in words:
+                    px = strip(word)
+                    words[word] = []
+                    for s in range(len(px[0]) // 16):
+                        t = next(slots)
+                        words[word].append(t)
+                        for yy in range(16):
+                            for xx in range(16):
+                                put(d, t + (16 if yy >= 8 else 0) + xx // 8, xx % 8, yy % 8, px[yy][16 * s + xx])
+                for s, t in enumerate(words[word]):
+                    oam += bytes([x + 16 * s, y0 + dy * n, t, attr])
+                x += PITCH * (len(word) + 1)
+        assert len(oam) <= 4 * count, items
+        while len(oam) < 4 * count:
+            oam += bytes([0, 0xE0, 0x84, attr])   # unused: off screen
+        tables.append((at, bytes(oam)))
+    return bytes(d), tables
 
 
 def main():
     rom = ROM.read_bytes()
-    data, oam = build(rom)
+    data, tables = build(rom)
     packed = lz.compress(data)
     assert lz.decompress(packed + b"\0" * 8, 0)[0] == data
     assert DEST + len(packed) <= DEST_END
     (ROOT / "build" / "gfxmjtitle.bin").write_bytes(packed)
-    lines = ["; generated by tools/mjtitle.py: mahjong title menu in English (sys1 #53, OAM table $C2:E710)",
+    lines = ["; generated by tools/mjtitle.py: mahjong / pachinko title menus in English (sys1 #53, OAM tables)",
              "hirom", f"org ${DEST:06X} : incbin \"../../build/gfxmjtitle.bin\"",
-             f"org ${0xC00000 | TABLE + 6 * IDX:06X} : db ${DEST & 0xFF:02X},${DEST >> 8 & 0xFF:02X},${DEST >> 16:02X}",
-             f"org ${0xC00000 | OAM:06X} : db " + ",".join(f"${b:02X}" for b in oam)]
+             f"org ${0xC00000 | TABLE + 6 * IDX:06X} : db ${DEST & 0xFF:02X},${DEST >> 8 & 0xFF:02X},${DEST >> 16:02X}"]
+    for at, oam in tables:
+        lines.append(f"org ${0xC00000 | at:06X} : db " + ",".join(f"${b:02X}" for b in oam))
     (ROOT / "asm" / "gen" / "mjtitle.asm").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"mjtitle: {len(packed)} bytes at ${DEST:06X}")
 

@@ -38,7 +38,7 @@ ENGINE = ["gen/font.asm", "vwf.asm", "gen/modtext.asm", "gen/filesel.asm",   # m
           "gen/rpgnames.asm", "gen/mjbanner.asm", "gen/gamble.asm",
           "gen/gamblegfx.asm", "gen/mgmenus.asm", "gen/mjtitle.asm",
           "gen/mjlogo.asm", "gen/mgcards.asm", "gen/pachfront.asm",
-          "gen/gamblepics.asm"]
+          "gen/gamblepics.asm", "gen/pachhall.asm"]
                                                                                 # tunescreen .py)
 _EN = []
 
@@ -207,7 +207,7 @@ def build(mode):
         import subprocess
         for tool in ("modtext.py", "filesel.py", "keyboard.py", "racecard.py", "credits.py", "stealth.py",
                      "tunescreen.py", "specscreen.py", "scenepics.py", "vsmenu.py",
-                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py", "pachinko.py", "luminous.py", "mjresult.py", "mjcalls.py", "mjpanel.py", "mjdraw.py", "rpgnames.py", "mjbanner.py", "gamble.py", "gamblegfx.py", "mgmenus.py", "mjtitle.py", "mjlogo.py", "mgcards.py", "pachfront.py", "gamblepics.py"):
+                     "vsplates.py", "vsrank.py", "cardmode.py", "mjrules.py", "pachinko.py", "luminous.py", "mjresult.py", "mjcalls.py", "mjpanel.py", "mjdraw.py", "rpgnames.py", "mjbanner.py", "gamble.py", "gamblegfx.py", "mgmenus.py", "mjtitle.py", "mjlogo.py", "mgcards.py", "pachfront.py", "gamblepics.py", "pachhall.py"):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / tool)], check=True)
         for f in ENGINE:
             r = subprocess.run([str(ASAR), "--fix-checksum=on", str(ROOT / "asm" / f), str(OUT / name)],

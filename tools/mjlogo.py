@@ -58,16 +58,8 @@ def tile_bytes(px):
 
 
 def dialogue_glyphs():
-    rom = BUILT.read_bytes()
-    en = Table.load(ROOT / "tbl" / "en.tbl")
-    t = (ROOT / "build" / "vwf_tables.asm").read_text().split("vwf_adv:")[1]
-    adv = [int(x, 16) for x in re.findall(r"\$([0-9A-Fa-f]{2})", t)]
-    out = {}
-    for ch in set(TOP[0] + SUB[0]):
-        c = en.encode(ch)[0]
-        o = 0x0FEF10 + 16 * (c - 6)
-        out[ch] = (list(rom[o:o + 16]), adv[c])
-    return out
+    import mkfont                                   # (the built ROM gets these glyphs only after asar)
+    return mkfont.english_glyphs()
 
 
 def small_text(canvas, text, y0, cx, glyphs):

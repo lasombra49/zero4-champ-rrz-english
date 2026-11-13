@@ -45,17 +45,9 @@ def put2(d, t, x, y, v):
 
 
 def glyphs():
-    """English dialogue glyphs from the built ROM: char -> (16 rows of 8-bit masks, advance)."""
-    rom = BUILT.read_bytes()
-    en = Table.load(ROOT / "tbl" / "en.tbl")
-    t = (ROOT / "build" / "vwf_tables.asm").read_text().split("vwf_adv:")[1]
-    adv = [int(x, 16) for x in re.findall(r"\$([0-9A-Fa-f]{2})", t)]
-    out = {}
-    for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!?.-' ":
-        c = en.encode(ch)[0]
-        o = 0x0FEF10 + 16 * (c - 6)
-        out[ch] = (list(rom[o:o + 16]), adv[c])
-    return out
+    """English dialogue glyphs: char -> (16 rows of 8-bit masks, advance) (tools/mkfont.py)."""
+    import mkfont
+    return mkfont.english_glyphs()
 
 
 def hud(rom):
