@@ -13,6 +13,7 @@ tools/*/
 !tools/emu-config/
 !tools/hooks/
 !tools/rr/
+!tools/art/
 *.sfc
 *.smc
 *.gba
