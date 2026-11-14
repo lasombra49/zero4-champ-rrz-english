@@ -172,7 +172,7 @@
     3915
    ],
    "jp": "それが傑作なんだよ{br}あいつが負けさせろって言った{br}白井選手がさ　優勝したんだ{next}{end}",
-   "en": "This is a riot. Shirai, the guy{br}he told me to make lose, went{br}and won the race.{next}{end}",
+   "en": "This is a riot. Shirai, the guy{br}he wanted beaten, went and{br}won the race.{next}{end}",
    "max": 54,
    "notes": "",
    "status": "translated"
@@ -590,7 +590,7 @@
     3953
    ],
    "jp": "誰を負けさせろって言ってたの?{next}{end}",
-   "en": "Who did he say to make lose?{next}{end}",
+   "en": "Who did he want beaten?{next}{end}",
    "max": 22,
    "notes": "",
    "status": "translated"
