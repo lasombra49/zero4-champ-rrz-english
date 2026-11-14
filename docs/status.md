@@ -275,7 +275,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      RELEASE CANDIDATE v1.0 BUILT (2026-11-13, `tools/release.py --version 1.0`, every gate passed):
      release/v1.0/Zero4ChampRRZ_EN_v1.0.zip, patched CRC32 FF805F5B. Sent to the user; NOT published.
      Next: the user's playtest / go-ahead to publish (GitHub release by the user's say-so only); the stunt
-     story's Yes/No row is the one screen not seen in play. Stealth board: done (the open note in round 3 is stale).
+     story's Yes/No row is the one screen not seen in play.
+     VS mode re-checked on the v1.0 image (2026-11-14, work/qa/vs_v10 + vs_v10c; route = work/playtest/g_vs
+     log.tsv inputs, then Start/A/B): players, race select, course select (incl. MIXED), race setup TUNE /
+     PARTS plates, 1P race HUD + FLYING, result card, PLAY AGAIN?, MODE SELECT, TOP 5 ranking pages,
+     POINTS, Card Mode board (W/L, RACE N, car strips), card tune screens, 2-car split race + WIN, board after
+     race 1: all English. Not seen in play: a LOSE / draw banner, the card-mode match winner screen, the
+     2-player (not COM) race start, ice / mixed ranking pages. Stealth board: done (the open note in round 3 is stale).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
