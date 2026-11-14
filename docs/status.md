@@ -269,7 +269,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
      yet built or checked in game: after sweep 4, build, warp s_EF2060, look at the picture, re-sweep that scene.
      DONE: sweep 4 complete (234 ok, all on the no-save path), Automax checked in game (SALE / 40 OFF, picture
      intact), s_EF2060 re-captured on the new build; both now in work/qa/sweep. Final review r3_chunk_000-007
-     dispatched (the other 233 sheets differ from the current build only in that one picture). Stealth board: done (the open note in round 3 is stale).
+     dispatched (the other 233 sheets differ from the current build only in that one picture).
+     Final review: 234 / 234 ok (r3_chunk_000-007; then 0F2B3D / 0F2F3A "wanted beaten", s_EFA4A0 / s_EFA698
+     re-captured and passed, r4_chunk). Story gate re-inited for the 6 parts those QA lines touched.
+     RELEASE CANDIDATE v1.0 BUILT (2026-11-13, `tools/release.py --version 1.0`, every gate passed):
+     release/v1.0/Zero4ChampRRZ_EN_v1.0.zip, patched CRC32 FF805F5B. Sent to the user; NOT published.
+     Next: the user's playtest / go-ahead to publish (GitHub release by the user's say-so only); the stunt
+     story's Yes/No row is the one screen not seen in play. Stealth board: done (the open note in round 3 is stale).
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
