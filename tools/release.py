@@ -129,6 +129,8 @@ def main(argv):
     ap.add_argument("--version", required=True, help="release version, e.g. 1.0")
     ap.add_argument("--force", action="store_true", help="overwrite this version's existing files")
     ap.add_argument("--test", action="store_true", help="skip the QA gates; name files *_test")
+    ap.add_argument("--waive-review", metavar="REASON", help="release build without the qa_gate verdict check, only "
+                    "on the user's decision; REASON is written to release/<tag>/gate_waiver.txt (polish.md still checked)")
     a = ap.parse_args(argv)
     if not re.fullmatch(r"\d+\.\d+(\.\d+)?", a.version):
         fail("--version must look like 1.0 or 1.0.1")
@@ -155,12 +157,15 @@ def main(argv):
     if a.test:
         print("   skipped (--test)")
     else:
-        run([sys.executable, "-X", "utf8", "tools/qa_records.py", "restore"])   # verdicts kept in git (qa-records/)
-        for m in MANIFESTS:
-            if not (ROOT / m).exists():
-                fail(f"{m} missing: run that QA pass first")
-            run([sys.executable, "-X", "utf8", str(skill() / "qa_gate.py"), "check", m,
-                 str(Path(m).parent / "verdicts")])
+        if a.waive_review:
+            print(f"   review verdict check WAIVED by the user: {a.waive_review}")
+        else:
+            run([sys.executable, "-X", "utf8", "tools/qa_records.py", "restore"])   # verdicts kept in git
+            for m in MANIFESTS:
+                if not (ROOT / m).exists():
+                    fail(f"{m} missing: run that QA pass first")
+                run([sys.executable, "-X", "utf8", str(skill() / "qa_gate.py"), "check", m,
+                     str(Path(m).parent / "verdicts")])
         open_items = [l for l in (ROOT / "docs" / "polish.md").read_text(encoding="utf-8").splitlines()
                       if l.lstrip().startswith("- [ ]")]
         if open_items:
@@ -179,6 +184,9 @@ def main(argv):
         fail("the patch applied to a clean original does not give the patched ROM")
     check.unlink()
 
+    if a.waive_review:   # the record of what was not re-checked stays with the release (not in the zip)
+        (out / "gate_waiver.txt").write_text(f"Review verdict check waived by the user.\nReason: {a.waive_review}\n",
+                                             encoding="utf-8")
     step("7 README + zip")
     base, patched = hashes(orig), hashes(final.read_bytes())
     (out / "README.txt").write_text(readme(a.version, base, patched, a.test), encoding="utf-8", newline="\r\n")

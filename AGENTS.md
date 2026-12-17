@@ -19,7 +19,8 @@ base. Tools in `tools/` were copied from it and still target RR until each is po
   Event scripts: `python3 -X utf8 tools/re/evdis.py stats|scenes|dis ADDR`.
 - Build: `python3 -X utf8 build.py` -> build/zero4rrz_en.sfc (4 MB). Release: `MESEN=$PWD/tools/mesen/Mesen python3 -X utf8 tools/release.py --version X.Y`
   (build, check, smoke, Japanese left, QA gates on work/qa/story + work/qa/sweep manifests and docs/polish.md, BPS made +
-  re-applied, README, zip in release/). `--test` skips the gates for test patches. Never publish without the user.
+  re-applied, README, zip in release/). `--test` skips the gates for test patches; `--waive-review "REASON"` (only on the user's
+  decision) skips the verdict check but names files normally and writes release/vX/gate_waiver.txt. Never publish without the user.
 
 ## Fresh session setup (nothing copyrighted is in git; the user attaches these)
 - ROM -> `rom/Zero 4 Champ RR-Z (Japan).sfc` (SHA-1 in `rom.sha1`). No DSP chip: HiROM FastROM, 3 MB, battery SRAM.
