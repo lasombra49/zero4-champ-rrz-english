@@ -38,6 +38,7 @@ Binding for every batch (and for RR-Z later). Voice and world notes: `docs/style
 | アイ | Ai | | |
 | あかね | Akane | RPG party, Kyoto dialect, ninja descent | |
 | マリアン | Marian | RPG party | |
+| あやのこうじ / ナスターシャ / りゅうけん | Ayano / Tasha / Ryuken | RPG default party names (tools/rpgnames.py): 6 letters max, a 7-letter name ("Natasha") hung the game at the party screen | Natasha |
 | しょうこ | Shoko | RPG party | |
 | 無道 | Mudo | RPG party, monk; recurs in RR-Z | |
 | 銀玉おやじ | Silver Ball Pops | RPG party, pachinko-mad salaryman. Party list (03F36B) has room only for "Ball Pops" | |

@@ -18,7 +18,7 @@ from tbl import Table  # noqa: E402
 ROM = ROOT / "rom" / "Zero 4 Champ RR-Z (Japan).sfc"
 RECORDS = 0x11D8C9
 SIZE = 0x69
-NAMES = [("あかざわ", "Akazawa"), ("あやのこうじ", "Ayano"), ("ナスターシャ", "Natasha"), ("りゅうけん", "Ryuken")]
+NAMES = [("あかざわ", "Akazawa"), ("あやのこうじ", "Ayano"), ("ナスターシャ", "Tasha"), ("りゅうけん", "Ryuken")]
 
 
 def main():
@@ -29,7 +29,9 @@ def main():
         at = RECORDS + SIZE * k
         assert rom[at:at + 8].rstrip(b"\0") == jp.encode(old), old
         b = en.encode(new)
-        assert len(b) <= 7, new
+        # 6 letters at most: a 7-letter companion name ("Natasha") hung the game on the party screen (2026-12-16).
+        # Record 0 is the hero's, replaced by the name entered at the start, so it may keep 7.
+        assert len(b) <= (7 if k == 0 else 6), new
         b = b + bytes(8 - len(b))
         lines.append(f"org ${0xC00000 | at:06X} : db " + ",".join(f"${x:02X}" for x in b) + f"    ; {old} -> {new}")
     (ROOT / "asm" / "gen" / "rpgnames.asm").write_text("\n".join(lines) + "\n", encoding="utf-8")
