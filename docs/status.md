@@ -282,6 +282,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
      POINTS, Card Mode board (W/L, RACE N, car strips), card tune screens, 2-car split race + WIN, board after
      race 1: all English. Not seen in play: a LOSE / draw banner, the card-mode match winner screen, the
      2-player (not COM) race start, ice / mixed ranking pages. Stealth board: done (the open note in round 3 is stale).
+     Pre-publish check 2026-12-16 (workspace rebuilt: asar from source, Mesen from the user's zip; rebuild was
+     byte-identical to the shipped v1.0). Reached in game (routes and probes in work/pp, not in git):
+     - Stunt Yes/No (0DA296): MINI=7, cycle gears (x+left/up, a+x+down...) from the mini route: false starts
+       give the fail branch; route cut at frame 7306 leaves the choice on screen. Correct.
+     - Card Mode full match (VS route + start/a/b repeated, 32000 frames): COM wins 3-0, board 0W3L / 3W0L,
+       then PLAY AGAIN?; same frames and timing as the JP run. The game has no LOSE or DRAW banner: race
+       sprite VRAM holds only WIN and FLYING (both original English art).
+     - Pachinko results: balls $7E:0C20 (24-bit), money $7E:1E14 (x100 yen). Held at 99990 -> limit screen
+       BIG / WIN + string 4; money 0 + 3 balls -> game over string 5. String 4 now "###: PAYOUT LIMIT /
+       REACHED. THANK YOU!" (69fcfd9; was "###...", JP is a PA call to machine 100's player).
+     - Unreached message ops (evdis: 104 ops, 73 segments; 0D56xx are the mini titles, seen): label jumps
+       reach the tune shop lines (0E4437), not the Fujiwara study investigation (0E8204-0E86D9, behind the
+       EFE17A "Ask more?" choices) or the return-from-the-other-world chat (0E77BE-0E787E). Still unseen.
+     The v1.0 zip given to the user predates 69fcfd9: rebuild before publishing. The QA gate data (work/qa)
+     was lost with the old workspace, so release.py's gates need a new sweep + review, or `--test`.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
