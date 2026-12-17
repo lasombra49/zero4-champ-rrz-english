@@ -43,7 +43,8 @@ LIST_COLS = (22, 30)
 LINES = [["WHICH MACHINE", "WILL YOU PLAY?"],                # $C2:E978 (Minigames mode)
          ["WHICH MACHINE", "SHOULD I PLAY?"],                 # $C2:E98E
          ["WHICH ONE SHOULD", "I CLEAN OUT?"],                # $C2:E9A2
-         ["###...PAYOUT LIMIT", "REACHED. THANK YOU!"],        # $C2:E9BA: ### = the machine number
+         ["###: PAYOUT LIMIT", "REACHED. THANK YOU!"],         # $C2:E9BA: ### = the machine number (JP: 100番台の
+                                                               # お客様・・・ a PA call to machine 100's player)
          ["I BURNED... BURNED OUT...", "TO PURE WHITE ASH..."]]   # $C2:E9F4 (Ashita no Joe)
 MAXW = 168
 
