@@ -155,6 +155,7 @@ def main(argv):
     if a.test:
         print("   skipped (--test)")
     else:
+        run([sys.executable, "-X", "utf8", "tools/qa_records.py", "restore"])   # verdicts kept in git (qa-records/)
         for m in MANIFESTS:
             if not (ROOT / m).exists():
                 fail(f"{m} missing: run that QA pass first")

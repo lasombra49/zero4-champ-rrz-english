@@ -38,6 +38,9 @@ base. Tools in `tools/` were copied from it and still target RR until each is po
   Decisions: `docs/decisions.md` (RR's D1-D20 carry over; RR-Z rulings start at D21).
 
 ## Rulings
+- QA records survive resets (user, 2026-12-16): after every review round (visual QA, story pass) run
+  `python3 -X utf8 tools/qa_records.py save` and commit `qa-records/` (manifests, verdict TSVs, chunk lists; no
+  screenshots). In a fresh workspace run `tools/qa_records.py restore` before any gate check.
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool or tools/fix.py; never sed/heredoc.
 - Period-correct 1995 English (D8): the lint enforces terms; tone is reviewed by reading against the style reference.
 - Names, terms and UI wording match RR's English wherever RR-Z reuses them.
