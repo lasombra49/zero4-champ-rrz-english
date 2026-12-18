@@ -308,6 +308,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
      modtext.py use mkfont.cell_code. (3) the original "I" sits in cols 3-5 ("RANK ING" in the VS menu):
      mkfont.cell_glyph moves it left one column for vsmenu, tunescreen, mjrules and the FIXED slot. Release
      zip in release/v1.0 predates these: rebuild before posting.
+     Same day, VS menus centred on x=128 (tools/vsmenu.py draws text at any pixel x; odd-length headers sit half a
+     cell off the grid in even-width boxes; item blocks recentred; PLAY AGAIN's YES/NO now use their own palettes,
+     both had YES's). Course select (screen 3) recoloured only cols 10-17 of each name row ($84:EEE1), so "WE"/"IC"
+     stayed white: name offsets moved 2 cells left, LDY #8 -> #10. Checked in game (normal + card paths).
+     Open question to the user: RPG status "Level" digit is right-aligned by the engine on the HP/ATK number
+     column, same as the JP (whose job names filled the box); only the job text (0C177F-0C17B7) is ours.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
