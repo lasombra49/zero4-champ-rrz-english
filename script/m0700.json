@@ -19,7 +19,7 @@
     702
    ],
    "jp": "{clear}{nowait}{col24}　　　　　　　　車を買う{br}{br}　　　　　　　　車を売る{end}",
-   "en": "{clear}{nowait}{col24}{x:64}Buying{br}{br}{x:64}Selling{end}",
+   "en": "{clear}{nowait}{col24}{x:71}Buying{br}{br}{x:72}Selling{end}",
    "max": 40,
    "notes": "",
    "status": "translated"

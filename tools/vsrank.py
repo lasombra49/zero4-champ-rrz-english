@@ -46,6 +46,8 @@ DEFAULT_NAME = "KING"      # チャンプ ("Champ"); a record name holds 4 chara
 
 def mkfont_code(ch):
     import mkfont
+    if ch == "I":        # the ranking draws names in fixed 8 px cells: the cropped VWF "I" sat at the cell's left
+        return next(c for c, src in mkfont.FIXED.items() if src == mkfont.REUSE["I"])   # edge ("KI NG"); use the centred copy
     return mkfont.REUSE[ch]
 
 
