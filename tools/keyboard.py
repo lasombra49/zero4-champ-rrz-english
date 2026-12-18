@@ -7,7 +7,8 @@ offset, glyph index (= 1-byte code - 6; the module copies the whole 8x16 font to
 in tiles 2k/2k+1). The cursor's pick reads the same glyph field ($C4:DD70), so rewriting the glyphs changes both
 what each key shows and what it enters. Cells: 10 rows (map rows 1, 3, .. 19) x 25 columns in blocks of 10
 (cols 2-11), 5 (13-17), 2 (19-20), 6 (22-27), 2 (29-30); glyph 0 = an empty key. The English layout fills the
-10-wide block and leaves the others empty. ◀ ▶ 削 終 are sprites (not here).
+10-wide block and leaves the others empty. ◀ ▶ 削 終 are sprites (not here). Narrow glyphs use mkfont's centred
+cell copies (mkfont.CELL), so the keys line up; the VWF draws those codes like the normal ones.
 """
 import sys
 from pathlib import Path
@@ -15,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from tbl import Table  # noqa: E402
+import mkfont  # noqa: E402
 
 TABLE, CELLS = 0xC271E0, 250
 SP = " "                      # the dialogue font's space (code $DB)
@@ -44,7 +46,8 @@ def main():
         if 2 <= col <= 11:
             ch = ROWS[(row - 1) // 2][col - 2]
             if ch:
-                b = tab.encode(ch)
+                c = mkfont.cell_code(ch)        # centred copy of a narrow glyph (I i l . , ' - !)
+                b = bytes([c]) if c else tab.encode(ch)
                 assert len(b) == 1, ch
                 g = b[0] - 6
         lines.append(f"org ${TABLE + 4 * n + 2:06X} : dw ${g:04X}")

@@ -45,7 +45,7 @@ def block(d, idx):
 
 def glyph_tiles(rom, ch, bg):
     """8 x 16 capital -> (top, bottom) 2bpp tiles: colour 3 on colour bg."""
-    g = mkfont.glyph(rom, mkfont.REUSE[ch])
+    g = mkfont.cell_glyph(rom, ch)
     out = []
     for half in (0, 8):
         t = bytearray(16)

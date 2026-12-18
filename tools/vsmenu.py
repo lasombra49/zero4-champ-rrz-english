@@ -55,7 +55,7 @@ def glyph_tiles(rom, ch):
     if ch == "-":
         g = [0] * 7 + [0x7C] + [0] * 8       # a dash at the capitals' middle
     else:
-        g = mkfont.glyph(rom, mkfont.REUSE[ch])
+        g = mkfont.cell_glyph(rom, ch)
     ink = {(x, y) for y in range(16) for x in range(8) if g[y] & (0x80 >> x)}
     px = {}
     for x, y in ink:

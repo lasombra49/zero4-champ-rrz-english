@@ -297,6 +297,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
        EFE17A "Ask more?" choices) or the return-from-the-other-world chat (0E77BE-0E787E). Still unseen.
      v1.0 REBUILT 2026-12-16 with 69fcfd9 (patched CRC32 7254BFF5; differs from the earlier v1.0 only in the checksum and the hall strings at $FB:D4AC): user chose to keep the earlier reviews, so built with `release.py --waive-review` (reason in release/v1.0/gate_waiver.txt); every other gate passed. Same evening: lowercase redrawn to one x-height (mkfont XH, advances unchanged) and a FREEZE fixed: RPG default party name 'Natasha' (7 letters) hung the party screen after 'Well, I'm off' on every English build incl. the first v1.0 (rpgnames.py now asserts 6; 'Tasha'). v1.0 rebuilt again, CRC32 6DDADD03; 2026-12-18 KING spacing + Buying/Selling centred -> CRC32 8E9FEF8E (waiver text updated). RetroGameTalk post + 17 showcase shots in work/pp (sent to the user). The RPG entry was never in the English sweep (RPG QA ran on the original ROM): full both-ROM freeze check DONE (qa-records/hangcheck/): 232 scenes, 0 freezes, 0 stale reads; RPG walk and Card Mode match identical to the JP. The QA gate data (work/qa)
      was lost with the old workspace, so release.py's gates need a new sweep + review, or `--test`.
+     2026-12-18 menu-centring pass (user asked for every menu as the game shows it; 68 shots sent as
+     rrz_menus.zip, made with work/pp/menushot.lua: a warp-sweep script that stops the mash at each {col24}
+     choice and shoots it, plus play.py sessions: buy a car from the ch04 dealer warp, then the Map hotspot
+     sweep finishes ch04). Fixed: (1) home Save/Load file row 0EEB51 read "hr 0 min 5" - the game draws the
+     numbers itself after the label cells; now "0h 5m" (labels at {x:111}/{x:151}; "min" clipped at the
+     frame). (2) 8 px cell text: narrow glyphs sat at the cell's left ("ABCDEFGHI J", "kl mnop" on the name
+     keyboard): mkfont.CELL = centred copies of i l . , ' - ! in unused kana slots (with vwf_left / vwf_adv,
+     so a hero name typed with them prints normally in dialogue - checked: "AIli Akazawa"); keyboard.py and
+     modtext.py use mkfont.cell_code. (3) the original "I" sits in cols 3-5 ("RANK ING" in the VS menu):
+     mkfont.cell_glyph moves it left one column for vsmenu, tunescreen, mjrules and the FIXED slot. Release
+     zip in release/v1.0 predates these: rebuild before posting.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world

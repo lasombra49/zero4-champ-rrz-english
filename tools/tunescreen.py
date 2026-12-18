@@ -74,7 +74,7 @@ def letter_tiles(rom, d, need):
     out = {}
     for ch in sorted(need):
         top, bot = free.pop(0), free.pop(0)
-        g = mkfont.glyph(rom, mkfont.REUSE[ch])      # 16 rows, MSB left, capitals rows 1-12
+        g = mkfont.cell_glyph(rom, ch)               # 16 rows, MSB left, capitals rows 1-12
         for t in (top, bot):
             for y in range(8):
                 for x in range(8):

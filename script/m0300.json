@@ -813,7 +813,7 @@
     376
    ],
    "jp": "{nowait}{col24}{num}　　　　　　　　　　時間　　分{br}{br}{end}",
-   "en": "{nowait}{col24}{num}{x:80}hr{x:120}min{br}{br}{end}",
+   "en": "{nowait}{col24}{num}{x:111}h{x:151}m{br}{br}{end}",
    "max": 30,
    "notes": "",
    "status": "translated"
