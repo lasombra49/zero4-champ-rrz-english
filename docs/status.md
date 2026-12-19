@@ -312,8 +312,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      cell off the grid in even-width boxes; item blocks recentred; PLAY AGAIN's YES/NO now use their own palettes,
      both had YES's). Course select (screen 3) recoloured only cols 10-17 of each name row ($84:EEE1), so "WE"/"IC"
      stayed white: name offsets moved 2 cells left, LDY #8 -> #10. Checked in game (normal + card paths).
-     Open question to the user: RPG status "Level" digit is right-aligned by the engine on the HP/ATK number
-     column, same as the JP (whose job names filled the box); only the job text (0C177F-0C17B7) is ours.
+     RPG status "Level" digit: right-aligned by the engine on the HP/ATK number column, same as the JP.
+     User (2026-12-18): leave it as the original has it.
   1. Phase 2 gaps: scenes entered mid-block show the home background until their own picture op (use
      `--fine` per segment for exact entries); skip or auto-finish minigames on a
      solver path (op 6E: arcade job before Reiko, 0E44A7); RPG warps inside the dungeon and the other world
