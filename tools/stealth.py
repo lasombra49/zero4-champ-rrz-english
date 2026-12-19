@@ -49,7 +49,7 @@ WINDOWS = {
     136: ([None, "USE", "DISCARD"], 3),           # (card canvas) 使う 捨てる
     146: (["PRESS A TO STOP"], 2),                # Aボタンで止まります (canvas below)
 }
-CARDS = [None, "Move 1 Card", "Move 2 Card", "Move 3 Card", "Move 4 Card", "Move 5 Card", "Move 6 Card",
+CARDS = [None, "1-Step Card", "2-Step Card", "3-Step Card", "4-Step Card", "5-Step Card", "6-Step Card",   # N歩移動カード
          "Tip-Off Card", None, None, "One More Go Card", "Move Stealth Card", "Nap Time Card", "Snatch Card",
          "Lasso", "Doping Card", "Glue Trap Card", "Joke Card"]
 # 1-6歩移動 たれこみ (-) (-) もう1回やらせて 敵移動 お休みなさい 横取り 投げ縄 ドーピング とりもち ジョーク
